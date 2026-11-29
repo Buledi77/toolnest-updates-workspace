@@ -34,6 +34,13 @@ def load_tool(slug: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+
+def _plain(value):
+    """Render list-like factual fields as readable text instead of a Python list repr."""
+    if isinstance(value, (list, tuple)):
+        return "; ".join(str(v).strip() for v in value if str(v).strip())
+    return value
+
 def esc(text: str) -> str:
     return html.escape(str(text))
 
@@ -268,11 +275,11 @@ def render_pricing_section(data: dict) -> str:
 
     # Free plan details
     if free_plan_status:
-        lines.append(f'<div class="p-free-note"><b>Free plan:</b> {esc(free_plan_status)}</div>')
+        lines.append(f'<div class="p-free-note"><b>Free plan:</b> {esc(_plain(free_plan_status))}</div>')
 
     # Trial details
     if trial_status:
-        lines.append(f'<div class="p-trial-note"><b>Trial:</b> {esc(trial_status)}</div>')
+        lines.append(f'<div class="p-trial-note"><b>Trial:</b> {esc(_plain(trial_status))}</div>')
 
     # Plans table
     if plans:
