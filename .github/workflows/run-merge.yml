@@ -10,20 +10,13 @@ jobs:
   merge:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Run catalog merge script
-        run: python3 scripts/merge_catalog.py
-
-      - name: Commit catalog output
-        run: |
+      - run: python3 scripts/merge_catalog.py
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/catalog/
-          git diff --staged --quiet || (git commit -m "chore: merge catalog data" && git push)
+          git diff --staged --quiet || (git commit -m "chore: merge catalog" && git push)
