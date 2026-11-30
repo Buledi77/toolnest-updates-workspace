@@ -53,33 +53,36 @@
 .hsearch:focus-within{border-color:#2DD4BF;box-shadow:0 0 0 3px rgba(45,212,191,.25),0 8px 32px rgba(0,0,0,.25)}
 @media(max-width:560px){.hsearch{flex-wrap:wrap;border-radius:24px;padding:10px}.hsearch input{flex:1 1 60%;order:2}.hsearch>svg{order:1}.hsearch .btn{order:3;width:100%;margin-top:2px}}
 
-.trap-strip{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(5,38,37,.86);border:1px solid rgba(255,255,255,.15);color:#E6F2EF;font-size:13px}
+.trap-strip{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(5,38,37,.88);border:1px solid rgba(255,255,255,.15);color:#E6F2EF;font-size:13px}
 .trap-label{font-weight:700;color:#5EEAD4;margin-right:4px}
 .trap-pill{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.08);color:#F3FAF8;text-decoration:none;border:1px solid rgba(255,255,255,.14);transition:background .2s,border-color .2s}
 .trap-pill:hover{background:rgba(45,212,191,.18);border-color:#2DD4BF}
 
-.goal-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.goal-pill{padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 13.5px var(--font-body);cursor:pointer;transition:all .2s}
+.goal-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.goal-pill{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 13.5px var(--font-body);cursor:pointer;transition:all .2s}
 .goal-pill.active,.goal-pill:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
 
-.dcard{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)}
+.dcard{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s,border-color .25s}
+.dcard:hover{transform:translateY(-2px);border-color:var(--brand);box-shadow:var(--shadow-md)}
 .dcard-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
 .dcard-badge{padding:4px 10px;border-radius:999px;background:var(--soft);font-weight:700;color:var(--ink)}
-.dcard h3{margin:6px 0 8px;font-size:21px;line-height:1.25}
+.dcard-head{display:flex;align-items:center;gap:12px;margin:10px 0 8px}
+.dcard-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#0f6b5c,#14b8a6);color:#fff;font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:.02em;flex:none}
+.dcard h3{margin:0;font-size:21px;line-height:1.2}
 .dcard h3 a{text-decoration:none;color:var(--ink)}
 .dcard h3 a:hover{color:var(--brand)}
-.dcard-row{font-size:14px;line-height:1.45;margin:0 0 10px}
-.dcard-skip{padding:10px 12px;border-radius:12px;background:rgba(220,38,38,.07);border-left:3px solid #dc2626;font-size:13.5px;line-height:1.45}
-.dcard-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px}
-.cmp-btn{padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 12.5px var(--font-body);cursor:pointer}
+.dcard-row{font-size:14px;line-height:1.5;margin:0 0 10px}
+.dcard-skip{padding:11px 13px;border-radius:12px;background:rgba(220,38,38,.08);border-left:3px solid #dc2626;font-size:13.5px;line-height:1.5}
+.dcard-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px}
+.cmp-btn{padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 12.5px var(--font-body);cursor:pointer;transition:all .2s}
 .cmp-btn.selected{background:var(--brand);color:#fff;border-color:var(--brand)}
 
-.matrix-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px;box-shadow:var(--shadow-sm);overflow-x:auto}
-.matrix-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.matrix-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow-sm);overflow-x:auto}
+.matrix-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .matrix-tab{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13.5px var(--font-body);cursor:pointer}
 .matrix-tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
 .matrix-table{width:100%;border-collapse:collapse;min-width:640px;font-size:14px}
-.matrix-table th,.matrix-table td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.matrix-table th,.matrix-table td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.45}
 .matrix-table th{background:var(--soft);font-weight:700;color:var(--ink)}
 .matrix-table tr:last-child td{border-bottom:0}
 .matrix-row-label{font-weight:700;color:var(--ink);width:170px}
@@ -263,12 +266,12 @@
   };
 
   const tools = [
-    { slug: "ahrefs", name: "Ahrefs", cat: "SEO", goal: "seo", price: "From $129/mo (Lite)", best: "Backlink research & SEO workflows", skip: "Skip if you need daily rank tracking on entry tiers or cheap extra seats.", url: "/tools/ahrefs.html" },
-    { slug: "semrush", name: "Semrush", cat: "SEO", goal: "seo", price: "Subscription suite", best: "SEO + PPC + competitor & content research", skip: "Skip if you only need one simple task without suite overhead.", url: "/tools/semrush.html" },
-    { slug: "grammarly", name: "Grammarly", cat: "Writing", goal: "writing", price: "Free & paid plans", best: "Polishing emails, drafts, and clarity fast", skip: "Skip if you want full long-form drafting from scratch.", url: "/tools/grammarly.html" },
-    { slug: "elevenlabs", name: "ElevenLabs", cat: "Voice & Video", goal: "video", price: "Credit-based plans", best: "Natural voiceovers for videos and courses", skip: "Skip if high character volume drains credits faster than expected.", url: "/tools/elevenlabs.html" },
-    { slug: "descript", name: "Descript", cat: "Voice & Video", goal: "video", price: "Tiered editing plans", best: "Editing video and podcasts like text docs", skip: "Skip if you need heavy cinema-grade motion compositing.", url: "/tools/descript.html" },
-    { slug: "systeme", name: "Systeme.io", cat: "Sales", goal: "sales", price: "Free & paid tiers", best: "Funnels, email lists, and courses in one place", skip: "Skip if you need complex custom enterprise CRM workflows.", url: "/tools/systeme.html" }
+    { slug: "ahrefs", mark: "AH", name: "Ahrefs", cat: "SEO", goal: "seo", price: "From $129/mo (Lite)", best: "Backlink research & SEO workflows", skip: "Skip if you need daily rank tracking on entry tiers or cheap extra seats.", url: "/tools/ahrefs.html" },
+    { slug: "semrush", mark: "SE", name: "Semrush", cat: "SEO", goal: "seo", price: "Subscription suite", best: "SEO + PPC + competitor & content research", skip: "Skip if you only need one simple task without suite overhead.", url: "/tools/semrush.html" },
+    { slug: "grammarly", mark: "GR", name: "Grammarly", cat: "Writing", goal: "writing", price: "Free & paid plans", best: "Polishing emails, drafts, and clarity fast", skip: "Skip if you want full long-form drafting from scratch.", url: "/tools/grammarly.html" },
+    { slug: "elevenlabs", mark: "EL", name: "ElevenLabs", cat: "Voice & Video", goal: "video", price: "Credit-based plans", best: "Natural voiceovers for videos and courses", skip: "Skip if high character volume drains credits faster than expected.", url: "/tools/elevenlabs.html" },
+    { slug: "descript", mark: "DE", name: "Descript", cat: "Voice & Video", goal: "video", price: "Tiered editing plans", best: "Editing video and podcasts like text docs", skip: "Skip if you need heavy cinema-grade motion compositing.", url: "/tools/descript.html" },
+    { slug: "systeme", mark: "SY", name: "Systeme.io", cat: "Sales", goal: "sales", price: "Free & paid tiers", best: "Funnels, email lists, and courses in one place", skip: "Skip if you need complex custom enterprise CRM workflows.", url: "/tools/systeme.html" }
   ];
 
   const matrixBox = document.getElementById("matrixBox");
@@ -329,7 +332,10 @@
               <span class="dcard-badge">${t.cat}</span>
               <span>${t.price}</span>
             </div>
-            <h3><a href="${t.url}">${t.name}</a></h3>
+            <div class="dcard-head">
+              <span class="dcard-mark" aria-hidden="true">${t.mark}</span>
+              <h3><a href="${t.url}">${t.name}</a></h3>
+            </div>
             <p class="dcard-row"><strong>Best for:</strong> ${t.best}</p>
             <p class="dcard-skip"><strong>Skip if:</strong> ${t.skip}</p>
           </div>
