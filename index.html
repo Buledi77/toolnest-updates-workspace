@@ -45,12 +45,19 @@
 .trap-note b{color:#5EEAD4}
 .trap-note a{color:#F3FAF8;text-decoration:underline}
 
+#goals{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+#goals .g-btn{width:100%;text-align:left;padding:11px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.94);color:#052625;font:700 13.5px var(--font-body);cursor:pointer;transition:all .2s}
+#goals .g-btn:hover{background:#ffffff;transform:translateX(2px)}
+#goals .g-btn.active{background:#0F6B5C;color:#ffffff;border-color:#2DD4BF}
+
 #featured .card:has(.card-link){cursor:pointer}
 #featured .card .card-link:focus-visible{outline:none}
 #featured .card:has(.card-link:focus-visible){outline:2px solid var(--ring);outline-offset:3px}
 #featured .card.all-card{justify-content:center;align-items:flex-start;gap:14px;background:linear-gradient(160deg,var(--soft),var(--surface));border-style:dashed}
 #featured .card.all-card h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em}
 #featured .card.all-card p{color:var(--muted);max-width:30ch}
+.f-skip{margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(220,38,38,.07);border-left:3px solid #dc2626;font-size:13px;line-height:1.4}
+
 .catgrid a{display:flex;flex-direction:column;gap:4px;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);text-decoration:none;transition:transform .3s var(--spring),border-color .3s,box-shadow .3s;box-shadow:var(--shadow-sm)}
 .catgrid a:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:var(--shadow-md)}
 .catgrid b{font-family:var(--font-display);font-size:19px;letter-spacing:-.02em;color:var(--ink)}
@@ -195,6 +202,24 @@
  <p class="sub">Tools we cover closely. Each card says what the tool is best for and who should skip it. Open the profile for pricing, trade-offs, and alternatives.</p>
  <p class="aff-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Visit buttons open the tool's official site. Some are affiliate links, so we may earn a commission at no extra cost to you. Picks are never for sale. <a href="/affiliate-disclosure.html">Disclosure</a></span></p>
  <div class="grid" id="featuredGrid">
+ <article class="card">
+ <h3><a class="card-link" href="/tools/ahrefs.html">Ahrefs</a></h3>
+ <p>Backlink index and SEO research workflow. Check Lite credit and extra-seat limits before scaling a team.</p>
+ <div class="f-skip"><strong>Skip if:</strong> You need cheap extra seats or daily rank updates on entry tiers.</div>
+ <div class="c-act"><a class="rlink" href="/tools/ahrefs.html">Read profile &rarr;</a></div>
+ </article>
+ <article class="card">
+ <h3><a class="card-link" href="/tools/semrush.html">Semrush</a></h3>
+ <p>All-in-one SEO, keyword, and marketing suite for multi-channel workflows.</p>
+ <div class="f-skip"><strong>Skip if:</strong> You only need one narrow SEO task without suite overhead.</div>
+ <div class="c-act"><a class="rlink" href="/tools/semrush.html">Read profile &rarr;</a></div>
+ </article>
+ <article class="card">
+ <h3><a class="card-link" href="/tools/systeme.html">Systeme.io</a></h3>
+ <p>Funnels, email lists, and courses in one place for lean solo setups.</p>
+ <div class="f-skip"><strong>Skip if:</strong> You need complex enterprise CRM or heavy custom automation.</div>
+ <div class="c-act"><a class="rlink" href="/tools/systeme.html">Read profile &rarr;</a></div>
+ </article>
  <article class="card all-card">
  <h3>See all <span data-tool-count>153+</span> tools</h3>
  <p>Search, filter by category and sort the full catalog. Every card opens a full review.</p>
@@ -262,7 +287,7 @@
   const goalsWrap = document.getElementById("goals");
   const stageBody = document.getElementById("stageBody");
   if(goalsWrap && stageBody){
-    goalsWrap.innerHTML = goals.map((g, idx) => `<button type="button" class="goal-pill ${idx===0?"active":""}" data-g="${g.id}">${g.label}</button>`).join("");
+    goalsWrap.innerHTML = goals.map((g, idx) => `<button type="button" class="g-btn ${idx===0?"active":""}" data-g="${g.id}">${g.label}</button>`).join("");
     function showGoal(id){
       const item = goals.find(x => x.id === id) || goals[0];
       stageBody.innerHTML = `<h3 style="margin:0 0 8px">${item.tool}</h3><p class="s-why">${item.why}</p><p style="margin-top:12px"><a class="rlink" href="${item.url}">Open ${item.tool} profile &rarr;</a></p>`;
