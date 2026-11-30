@@ -1,0 +1,102 @@
+{
+  "id": "hightouch",
+  "slug": "hightouch",
+  "name": "hightouch",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Basic Reverse ETL (Free)",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "syncs": 2,
+          "destinations": "Unlimited",
+          "seats": "Unlimited"
+        },
+        "notes": "Free tier"
+      },
+      {
+        "name": "Composable CDP",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Reverse ETL",
+            "Events",
+            "Customer Studio",
+            "Identity Resolution"
+          ]
+        },
+        "notes": "Usage-based, custom quote"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "SOC 2",
+            "ISO 27001",
+            "custom SLAs",
+            "dedicated support"
+          ]
+        },
+        "notes": "Custom quote, $10K-$100K+/mo"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/hightouch.html",
+    "lastmod": ""
+  }
+}

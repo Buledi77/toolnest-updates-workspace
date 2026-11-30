@@ -1,0 +1,100 @@
+{
+  "id": "copyai",
+  "slug": "copyai",
+  "name": "copyai",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "No free trial",
+    "plans": [
+      {
+        "name": "Chat",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": 24,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "seats": 5
+        },
+        "notes": "Unlimited words in Chat. 5 seats included."
+      },
+      {
+        "name": "Growth",
+        "priceMonthly": 1000,
+        "priceAnnualMonthlyEquivalent": 1000,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "seats": 75,
+          "workflowCredits": 20000
+        },
+        "notes": "Annual billing only. Workflow automation."
+      },
+      {
+        "name": "Expansion",
+        "priceMonthly": 2000,
+        "priceAnnualMonthlyEquivalent": 2000,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "seats": 150,
+          "workflowCredits": 45000
+        },
+        "notes": "Annual billing only."
+      },
+      {
+        "name": "Scale",
+        "priceMonthly": 3000,
+        "priceAnnualMonthlyEquivalent": 3000,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "seats": 200,
+          "workflowCredits": 75000
+        },
+        "notes": "Annual billing only."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/copyai.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "breadbutter",
+  "slug": "breadbutter",
+  "name": "breadbutter",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Visitor journey tracking",
+            "lead capture"
+          ]
+        },
+        "notes": "Customer feedback tool"
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Advanced analytics"
+          ]
+        },
+        "notes": "Custom quote"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/breadbutter.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "spiky",
+  "slug": "spiky",
+  "name": "spiky",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "meetings": 3
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 18,
+        "priceAnnualMonthlyEquivalent": 15,
+        "sourceTier": "web-research",
+        "limits": {
+          "meetings": 30,
+          "features": [
+            "Spiky Agent",
+            "custom branding"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": 24,
+        "sourceTier": "web-research",
+        "limits": {
+          "meetings": 30,
+          "features": [
+            "CRM",
+            "Slack",
+            "AI coaching"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Premium",
+        "priceMonthly": 49,
+        "priceAnnualMonthlyEquivalent": 40,
+        "sourceTier": "web-research",
+        "limits": {
+          "meetings": "Unlimited",
+          "features": [
+            "Real-time coaching",
+            "executive dashboard"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Custom AI models",
+            "dedicated CSM"
+          ]
+        },
+        "notes": "Custom quote"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/spiky.html",
+    "lastmod": ""
+  }
+}

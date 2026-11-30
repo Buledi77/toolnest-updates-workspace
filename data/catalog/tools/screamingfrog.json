@@ -1,0 +1,125 @@
+{
+  "id": "screamingfrog",
+  "slug": "screamingfrog",
+  "name": "screamingfrog",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [
+    "Desktop-only software; no cloud-based automated crawling",
+    "Free version limited to 500 URLs per crawl with no JavaScript rendering",
+    "No keyword research, rank tracking, or backlink analysis",
+    "Annual subscription only; no monthly billing option",
+    "Requires 16GB+ RAM for large site crawls",
+    "One license per person; no shared license model"
+  ],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "EUR",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day refund policy on paid license",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": 0,
+        "limits": {
+          "urlsPerCrawl": 500
+        },
+        "notes": "No JavaScript rendering, no saved crawls, no configuration changes"
+      },
+      {
+        "name": "SEO Spider (1-4 seats)",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {
+          "urlsPerCrawl": "unlimited"
+        },
+        "notes": "€245/year per license; annual subscription only; regional pricing varies"
+      },
+      {
+        "name": "SEO Spider (5-9 seats)",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {
+          "urlsPerCrawl": "unlimited"
+        },
+        "notes": "€235/year per license; bulk discount"
+      },
+      {
+        "name": "SEO Spider (10-19 seats)",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {
+          "urlsPerCrawl": "unlimited"
+        },
+        "notes": "€219/year per license; bulk discount"
+      },
+      {
+        "name": "SEO Spider (20+ seats)",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {
+          "urlsPerCrawl": "unlimited"
+        },
+        "notes": "€209/year per license; bulk discount"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "whyChoose": "Cloud-based with Site Audit plus keyword research and rank tracking. Better for teams needing a full SEO platform."
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "whyChoose": "Site Audit tool included with broader SEO features. Better for teams that also need backlink analysis."
+    },
+    {
+      "slug": "mozpro",
+      "name": "Moz Pro",
+      "whyChoose": "Site Crawl included with rank tracking and keyword research. Better for teams needing core SEO tools."
+    }
+  ],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/screamingfrog.html",
+    "lastmod": ""
+  }
+}

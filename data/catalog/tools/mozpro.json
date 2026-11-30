@@ -1,0 +1,140 @@
+{
+  "id": "mozpro",
+  "slug": "mozpro",
+  "name": "mozpro",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [
+    "Rank tracking and site crawls update weekly, not daily - too slow for monitoring launches hour by hour",
+    "No JavaScript rendering in site crawls, limiting analysis of modern single-page applications",
+    "Backlink analysis depth trails Ahrefs and Semrush in index freshness and coverage",
+    "Tight query allowances on lower plans - Starter allows only 75 keyword queries per month",
+    "Limited content planning capabilities compared to dedicated content strategy tools",
+    "Extra seats cost $49 per month each, making team expansion expensive on lower tiers"
+  ],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial available on Standard and above",
+    "plans": [
+      {
+        "name": "Starter",
+        "priceMonthly": 49,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {
+          "users": 1,
+          "trackedSites": 1,
+          "trackedKeywords": 50,
+          "pagesCrawledPerMonth": 20000,
+          "keywordQueriesPerMonth": 75
+        },
+        "notes": "No annual billing published; no AI Visibility tracking; no scheduled reports Entry-level plan mentioned on Enterprise page; not a separate plan tier on pricing page."
+      },
+      {
+        "name": "Standard",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 79,
+        "limits": {
+          "users": 1,
+          "trackedSites": 3,
+          "trackedKeywords": 300,
+          "pagesCrawledPerMonth": 400000,
+          "keywordQueriesPerMonth": 150,
+          "backlinkQueriesPerMonth": 5000
+        },
+        "notes": "Includes AI Visibility tracking, unlimited scheduled reports, full backlink analysis"
+      },
+      {
+        "name": "Medium",
+        "priceMonthly": 179,
+        "priceAnnualMonthlyEquivalent": 143,
+        "limits": {
+          "users": 2,
+          "trackedSites": 10,
+          "trackedKeywords": 1500,
+          "pagesCrawledPerMonth": 2000000,
+          "keywordQueriesPerMonth": 5000
+        },
+        "notes": "Most popular; branded client reports, AI Visibility dashboards, report templates"
+      },
+      {
+        "name": "Large",
+        "priceMonthly": 299,
+        "priceAnnualMonthlyEquivalent": 239,
+        "limits": {
+          "users": 3,
+          "trackedSites": 25,
+          "trackedKeywords": 3000,
+          "pagesCrawledPerMonth": 5000000,
+          "keywordQueriesPerMonth": 10000
+        },
+        "notes": "Highest self-serve tier; all features at maximum quotas"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {},
+        "notes": "Custom pricing; contact Moz sales team for quote"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "whyChoose": "Broader marketing platform with PPC data, content marketing tools, and daily rank updates. Better for teams that need more than just SEO."
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "whyChoose": "Superior backlink analysis with fresher index data and more detailed competitor research. Better for link-building focused workflows."
+    },
+    {
+      "slug": "screamingfrog",
+      "name": "Screaming Frog",
+      "whyChoose": "Specialized technical crawler with deeper site audit capabilities, JavaScript rendering, and one-time purchase option. Better for technical SEO audits."
+    }
+  ],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/mozpro.html",
+    "lastmod": ""
+  }
+}

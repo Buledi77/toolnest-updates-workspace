@@ -1,0 +1,90 @@
+{
+  "id": "flocksy",
+  "slug": "flocksy",
+  "name": "flocksy",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "2 Daily Hours",
+        "priceMonthly": 1699,
+        "priceAnnualMonthlyEquivalent": 1199,
+        "sourceTier": "web-research",
+        "limits": {
+          "hours": 42
+        },
+        "notes": "Dedicated creative team"
+      },
+      {
+        "name": "4 Daily Hours",
+        "priceMonthly": 3099,
+        "priceAnnualMonthlyEquivalent": 2199,
+        "sourceTier": "web-research",
+        "limits": {
+          "hours": 84
+        },
+        "notes": "Dedicated creative team"
+      },
+      {
+        "name": "8 Daily Hours",
+        "priceMonthly": 5899,
+        "priceAnnualMonthlyEquivalent": 3799,
+        "sourceTier": "web-research",
+        "limits": {
+          "hours": 168
+        },
+        "notes": "Dedicated creative team"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/flocksy.html",
+    "lastmod": ""
+  }
+}

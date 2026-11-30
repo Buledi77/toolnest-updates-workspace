@@ -1,0 +1,108 @@
+{
+  "id": "notebooklm",
+  "slug": "notebooklm",
+  "name": "notebooklm",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Standard (Free)",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "notebooks": 100,
+          "sourcesPerNotebook": 50,
+          "usage": "Compute-based, refreshes every 5 hours"
+        },
+        "notes": "Free with Google account, not a trial"
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 4.99,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "notebooks": 200,
+          "sourcesPerNotebook": 100,
+          "usage": "2x Standard"
+        },
+        "notes": "Via Google AI Plus subscription"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 19.99,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "notebooks": 500,
+          "sourcesPerNotebook": 300,
+          "usage": "4x Standard"
+        },
+        "notes": "Via Google AI Pro subscription"
+      },
+      {
+        "name": "Ultra",
+        "priceMonthly": 99.99,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "notebooks": "Unlimited",
+          "sourcesPerNotebook": 500,
+          "usage": "5x Pro"
+        },
+        "notes": "Via Google AI Ultra subscription"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/notebooklm.html",
+    "lastmod": ""
+  }
+}

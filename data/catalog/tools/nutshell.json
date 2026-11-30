@@ -1,0 +1,131 @@
+{
+  "id": "nutshell",
+  "slug": "nutshell",
+  "name": "nutshell",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Foundation",
+        "priceMonthly": 19,
+        "priceAnnualMonthlyEquivalent": 13,
+        "sourceTier": "web-research",
+        "limits": {
+          "contacts": "Unlimited",
+          "openLeads": 100,
+          "pipelines": 1,
+          "aiOutcomes": 10
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Growth",
+        "priceMonthly": 32,
+        "priceAnnualMonthlyEquivalent": 25,
+        "sourceTier": "web-research",
+        "limits": {
+          "contacts": "Unlimited",
+          "aiOutcomes": 20,
+          "features": [
+            "Activity reports",
+            "lead assignment"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 49,
+        "priceAnnualMonthlyEquivalent": 42,
+        "sourceTier": "web-research",
+        "limits": {
+          "pipelines": 5,
+          "aiOutcomes": 40,
+          "features": [
+            "Automation",
+            "sequences",
+            "advanced reporting"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Business",
+        "priceMonthly": 67,
+        "priceAnnualMonthlyEquivalent": 59,
+        "sourceTier": "web-research",
+        "limits": {
+          "pipelines": 10,
+          "aiOutcomes": 100,
+          "features": [
+            "Audit log",
+            "advanced scheduler"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": 89,
+        "priceAnnualMonthlyEquivalent": 79,
+        "sourceTier": "web-research",
+        "limits": {
+          "pipelines": "Unlimited",
+          "aiOutcomes": 150,
+          "features": [
+            "SSO",
+            "read-only SQL"
+          ]
+        },
+        "notes": "Per user per month"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/nutshell.html",
+    "lastmod": ""
+  }
+}

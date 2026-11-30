@@ -1,0 +1,94 @@
+{
+  "id": "castmagic",
+  "slug": "castmagic",
+  "name": "castmagic",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "Free trial available",
+    "plans": [
+      {
+        "name": "Hobby",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": 19,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "transcribedHours": 30,
+          "spaces": 3,
+          "storage": "50 GB"
+        },
+        "notes": "Solo creators. Library total."
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 69,
+        "priceAnnualMonthlyEquivalent": 48,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "transcribedHours": 100,
+          "spaces": 10,
+          "storage": "250 GB"
+        },
+        "notes": "API access included. Onboarding call."
+      },
+      {
+        "name": "Team",
+        "priceMonthly": 199,
+        "priceAnnualMonthlyEquivalent": 139,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "transcribedHours": 400,
+          "spaces": 25,
+          "storage": "1 TB",
+          "seats": 5
+        },
+        "notes": "Priority support. Unlimited team size."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/castmagic.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "replyio",
+  "slug": "replyio",
+  "name": "replyio",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial",
+    "plans": [
+      {
+        "name": "Email Volume (1K)",
+        "priceMonthly": 59,
+        "priceAnnualMonthlyEquivalent": 49,
+        "sourceTier": "web-research",
+        "limits": {
+          "activeContacts": 1000
+        },
+        "notes": "Per user, email-only"
+      },
+      {
+        "name": "Email Volume (10K)",
+        "priceMonthly": 179,
+        "priceAnnualMonthlyEquivalent": 159,
+        "sourceTier": "web-research",
+        "limits": {
+          "activeContacts": 10000,
+          "users": "Unlimited"
+        },
+        "notes": "Unlimited users above 5K contacts"
+      },
+      {
+        "name": "Multichannel",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 89,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Email",
+            "LinkedIn",
+            "calls",
+            "SMS",
+            "WhatsApp"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Jason AI SDR",
+        "priceMonthly": 800,
+        "priceAnnualMonthlyEquivalent": 500,
+        "sourceTier": "web-research",
+        "limits": {
+          "activeContacts": 1000,
+          "features": [
+            "AI SDR agent",
+            "intent signals"
+          ]
+        },
+        "notes": "Per month, unlimited users"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/replyio.html",
+    "lastmod": ""
+  }
+}

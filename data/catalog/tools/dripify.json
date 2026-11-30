@@ -1,0 +1,99 @@
+{
+  "id": "dripify",
+  "slug": "dripify",
+  "name": "dripify",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Basic",
+        "priceMonthly": 59,
+        "priceAnnualMonthlyEquivalent": 39,
+        "sourceTier": "web-research",
+        "limits": {
+          "campaigns": 1,
+          "messagesPerDay": 30,
+          "emailCredits": 100
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 79,
+        "priceAnnualMonthlyEquivalent": 59,
+        "sourceTier": "web-research",
+        "limits": {
+          "campaigns": "Unlimited",
+          "messagesPerDay": 100,
+          "features": [
+            "Dedicated inbox",
+            "CSV export",
+            "webhooks"
+          ]
+        },
+        "notes": "Per user per month"
+      },
+      {
+        "name": "Advanced",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 79,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "A/B testing",
+            "team management",
+            "lead tagging"
+          ]
+        },
+        "notes": "Per user per month"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/dripify.html",
+    "lastmod": ""
+  }
+}

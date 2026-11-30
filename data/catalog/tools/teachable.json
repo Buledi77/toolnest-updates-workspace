@@ -1,0 +1,109 @@
+{
+  "id": "teachable",
+  "slug": "teachable",
+  "name": "teachable",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial",
+    "plans": [
+      {
+        "name": "Starter",
+        "priceMonthly": 39,
+        "priceAnnualMonthlyEquivalent": 29,
+        "sourceTier": "web-research",
+        "limits": {
+          "products": 5,
+          "transactionFee": "7.5%"
+        },
+        "notes": "First course creators"
+      },
+      {
+        "name": "Builder",
+        "priceMonthly": 89,
+        "priceAnnualMonthlyEquivalent": 69,
+        "sourceTier": "web-research",
+        "limits": {
+          "products": 10,
+          "transactionFee": "0%"
+        },
+        "notes": "Affiliates, advanced features"
+      },
+      {
+        "name": "Growth",
+        "priceMonthly": 189,
+        "priceAnnualMonthlyEquivalent": 139,
+        "sourceTier": "web-research",
+        "limits": {
+          "products": 50,
+          "transactionFee": "0%",
+          "features": [
+            "Certificates",
+            "white label"
+          ]
+        },
+        "notes": "Multi-product schools"
+      },
+      {
+        "name": "Advanced",
+        "priceMonthly": 399,
+        "priceAnnualMonthlyEquivalent": 309,
+        "sourceTier": "web-research",
+        "limits": {
+          "products": 100,
+          "transactionFee": "0%",
+          "features": [
+            "Unlimited integrations",
+            "custom admin"
+          ]
+        },
+        "notes": "Enterprise users"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/teachable.html",
+    "lastmod": ""
+  }
+}

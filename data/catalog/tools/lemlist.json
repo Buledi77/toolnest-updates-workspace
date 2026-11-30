@@ -1,0 +1,107 @@
+{
+  "id": "lemlist",
+  "slug": "lemlist",
+  "name": "lemlist",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Email (50K)",
+        "priceMonthly": 69,
+        "priceAnnualMonthlyEquivalent": 55,
+        "sourceTier": "web-research",
+        "limits": {
+          "emails": "50,000 per month",
+          "users": "Unlimited",
+          "senders": "Unlimited"
+        },
+        "notes": "Warmup included"
+      },
+      {
+        "name": "Email (200K)",
+        "priceMonthly": 159,
+        "priceAnnualMonthlyEquivalent": 127,
+        "sourceTier": "web-research",
+        "limits": {
+          "emails": "200,000 per month",
+          "users": "Unlimited"
+        },
+        "notes": ""
+      },
+      {
+        "name": "Email (1M)",
+        "priceMonthly": 659,
+        "priceAnnualMonthlyEquivalent": 527,
+        "sourceTier": "web-research",
+        "limits": {
+          "emails": "1,000,000 per month",
+          "users": "Unlimited"
+        },
+        "notes": ""
+      },
+      {
+        "name": "Multichannel",
+        "priceMonthly": 109,
+        "priceAnnualMonthlyEquivalent": 87,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "LinkedIn",
+            "SMS",
+            "calls"
+          ],
+          "credits": 400,
+          "senders": 5
+        },
+        "notes": "Per user per month"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/lemlist.html",
+    "lastmod": ""
+  }
+}

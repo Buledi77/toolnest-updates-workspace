@@ -1,0 +1,101 @@
+{
+  "id": "lusha",
+  "slug": "lusha",
+  "name": "lusha",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial on every plan",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": 40,
+          "seats": 1
+        },
+        "notes": "Email = 1 credit, phone = 10 credits"
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 49.9,
+        "priceAnnualMonthlyEquivalent": 37.45,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": 400,
+          "seats": 1
+        },
+        "notes": "Per month"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 69.9,
+        "priceAnnualMonthlyEquivalent": 52.45,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": 600,
+          "seats": 2
+        },
+        "notes": "CSV enrichment, signals, webhooks"
+      },
+      {
+        "name": "Premium",
+        "priceMonthly": 399.9,
+        "priceAnnualMonthlyEquivalent": 299.95,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": 3400,
+          "seats": 5
+        },
+        "notes": "Advanced API, credit limits per user"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/lusha.html",
+    "lastmod": ""
+  }
+}

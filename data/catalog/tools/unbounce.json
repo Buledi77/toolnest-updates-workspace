@@ -1,0 +1,120 @@
+{
+  "id": "unbounce",
+  "slug": "unbounce",
+  "name": "unbounce",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Starter",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": 22,
+        "sourceTier": "web-research",
+        "limits": {
+          "visitors": "500 per month",
+          "pages": 5
+        },
+        "notes": "Drag-and-drop builder, lead forms"
+      },
+      {
+        "name": "Build",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 74,
+        "sourceTier": "web-research",
+        "limits": {
+          "visitors": "20,000 per month",
+          "pages": "Unlimited"
+        },
+        "notes": "Popups, sticky bars, AI copywriting"
+      },
+      {
+        "name": "Experiment",
+        "priceMonthly": 149,
+        "priceAnnualMonthlyEquivalent": 112,
+        "sourceTier": "web-research",
+        "limits": {
+          "visitors": "30,000 per month",
+          "features": [
+            "A/B testing",
+            "dynamic text replacement"
+          ]
+        },
+        "notes": "Unlimited A/B tests"
+      },
+      {
+        "name": "Optimize",
+        "priceMonthly": 249,
+        "priceAnnualMonthlyEquivalent": 187,
+        "sourceTier": "web-research",
+        "limits": {
+          "visitors": "50,000 per month",
+          "features": [
+            "Smart Traffic AI",
+            "audience insights"
+          ]
+        },
+        "notes": "AI traffic routing"
+      },
+      {
+        "name": "Agency",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": 349,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "White-label",
+            "client management"
+          ]
+        },
+        "notes": "Billed annually"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/unbounce.html",
+    "lastmod": ""
+  }
+}

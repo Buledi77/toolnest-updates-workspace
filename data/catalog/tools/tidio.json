@@ -1,0 +1,104 @@
+{
+  "id": "tidio",
+  "slug": "tidio",
+  "name": "tidio",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "conversations": 50,
+          "seats": 10
+        },
+        "notes": "50 Flows visitors"
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": 24.17,
+        "sourceTier": "web-research",
+        "limits": {
+          "conversations": 100,
+          "seats": 10
+        },
+        "notes": "Live chat, ticketing"
+      },
+      {
+        "name": "Growth",
+        "priceMonthly": 59,
+        "priceAnnualMonthlyEquivalent": 49.17,
+        "sourceTier": "web-research",
+        "limits": {
+          "conversations": 250,
+          "seats": 10
+        },
+        "notes": "Advanced analytics, permissions"
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 300,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "conversations": "Custom",
+          "features": [
+            "Lyro Connect",
+            "dedicated CSM"
+          ]
+        },
+        "notes": "Plus usage-based pricing"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/tidio.html",
+    "lastmod": ""
+  }
+}

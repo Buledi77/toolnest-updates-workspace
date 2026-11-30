@@ -1,0 +1,127 @@
+{
+  "id": "surferseo",
+  "slug": "surferseo",
+  "name": "surferseo",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [
+    "Focused on content optimization; no keyword research, rank tracking, or backlink analysis",
+    "No free trial; only a 7-day money-back guarantee",
+    "Discovery plan limited to 120 documents per month",
+    "Higher cost for content-heavy teams; Peace of Mind at $299/month",
+    "Does not replace keyword research tools like Ahrefs or Semrush",
+    "Content scoring is Surfer's proprietary algorithm, not a Google ranking factor"
+  ],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day money-back guarantee; no free trial",
+    "plans": [
+      {
+        "name": "Discovery",
+        "priceMonthly": 59,
+        "priceAnnualMonthlyEquivalent": 49,
+        "limits": {
+          "documentsPerMonth": 50,
+          "aiPromptsTracked": 25
+        },
+        "notes": "Entry plan for testing Surfer; billed yearly at $49/mo"
+      },
+      {
+        "name": "Standard",
+        "priceMonthly": 119,
+        "priceAnnualMonthlyEquivalent": 99,
+        "limits": {
+          "documentsPerMonth": 360,
+          "aiPromptsTracked": 50
+        },
+        "notes": "Billed yearly at $99/mo; save $240/yr"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 219,
+        "priceAnnualMonthlyEquivalent": 182,
+        "limits": {
+          "documentsPerMonth": 360,
+          "aiPromptsTracked": 100
+        },
+        "notes": "Billed yearly at $182/mo; save $444/yr"
+      },
+      {
+        "name": "Peace of Mind",
+        "priceMonthly": 359,
+        "priceAnnualMonthlyEquivalent": 299,
+        "limits": {
+          "documentsPerMonth": "unlimited",
+          "aiPromptsTracked": 200
+        },
+        "notes": "Billed yearly at $299/mo; save $720/yr"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": 999,
+        "priceAnnualMonthlyEquivalent": null,
+        "limits": {},
+        "notes": "Custom limits for large organizations"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "whyChoose": "Includes content optimization plus keyword research, rank tracking, and broader SEO tools. Better value for full SEO needs."
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "whyChoose": "Content Explorer for content research plus backlink analysis. Better for content strategy with link-building."
+    },
+    {
+      "slug": "grammarly",
+      "name": "Grammarly",
+      "whyChoose": "Writing assistant focused on grammar and style. Better for basic writing quality without SEO optimization."
+    }
+  ],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/surferseo.html",
+    "lastmod": ""
+  }
+}

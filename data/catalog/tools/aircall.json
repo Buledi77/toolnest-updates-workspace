@@ -1,0 +1,87 @@
+{
+  "id": "aircall",
+  "slug": "aircall",
+  "name": "aircall",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial",
+    "plans": [
+      {
+        "name": "Essentials",
+        "priceMonthly": 40,
+        "priceAnnualMonthlyEquivalent": 30,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "minLicenses": 3,
+          "features": [
+            "IVR",
+            "call recording",
+            "SMS"
+          ]
+        },
+        "notes": "Per license per month. 1 number included."
+      },
+      {
+        "name": "Professional",
+        "priceMonthly": 70,
+        "priceAnnualMonthlyEquivalent": 50,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "minLicenses": 3,
+          "features": [
+            "Power Dialer",
+            "voicemail drop",
+            "Salesforce"
+          ]
+        },
+        "notes": "Per license per month."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/aircall.html",
+    "lastmod": ""
+  }
+}

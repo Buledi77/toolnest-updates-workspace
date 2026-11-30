@@ -1,0 +1,117 @@
+{
+  "id": "sproutsocial",
+  "slug": "sproutsocial",
+  "name": "sproutsocial",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "30-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Essentials",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 79,
+        "sourceTier": "web-research",
+        "limits": {
+          "socialProfiles": 5,
+          "features": [
+            "Publishing",
+            "optimal send times",
+            "Trellis AI"
+          ]
+        },
+        "notes": "Per seat per month"
+      },
+      {
+        "name": "Standard",
+        "priceMonthly": 249,
+        "priceAnnualMonthlyEquivalent": 199,
+        "sourceTier": "web-research",
+        "limits": {
+          "socialProfiles": 5,
+          "features": [
+            "Consolidated inbox",
+            "keyword monitoring",
+            "review management"
+          ]
+        },
+        "notes": "Per seat per month"
+      },
+      {
+        "name": "Professional",
+        "priceMonthly": 399,
+        "priceAnnualMonthlyEquivalent": 299,
+        "sourceTier": "web-research",
+        "limits": {
+          "socialProfiles": "Unlimited",
+          "features": [
+            "Message tagging",
+            "competitor insights",
+            "AI Assist"
+          ]
+        },
+        "notes": "Per seat per month"
+      },
+      {
+        "name": "Advanced",
+        "priceMonthly": 499,
+        "priceAnnualMonthlyEquivalent": 399,
+        "sourceTier": "web-research",
+        "limits": {
+          "socialProfiles": "Unlimited",
+          "features": [
+            "Sprout API",
+            "helpdesk integrations",
+            "chatbots"
+          ]
+        },
+        "notes": "Per seat per month"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/sproutsocial.html",
+    "lastmod": ""
+  }
+}

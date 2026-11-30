@@ -1,0 +1,100 @@
+{
+  "id": "trainual",
+  "slug": "trainual",
+  "name": "trainual",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial",
+    "plans": [
+      {
+        "name": "Core",
+        "priceMonthly": 249,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "seats": 10,
+          "extraSeats": "$3/seat"
+        },
+        "notes": "AI documentation, flowcharts, screen recording"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 319,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "seats": 10,
+          "extraSeats": "$4/seat",
+          "features": [
+            "Video transcription",
+            "e-signatures",
+            "SCORM"
+          ]
+        },
+        "notes": "Individual training paths"
+      },
+      {
+        "name": "Premium",
+        "priceMonthly": 399,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "seats": 10,
+          "extraSeats": "$5/seat",
+          "features": [
+            "SSO",
+            "custom branding",
+            "unlimited video"
+          ]
+        },
+        "notes": "Custom domain, unlimited version history"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/trainual.html",
+    "lastmod": ""
+  }
+}

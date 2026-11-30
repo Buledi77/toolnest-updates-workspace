@@ -1,0 +1,97 @@
+{
+  "id": "ifttt",
+  "slug": "ifttt",
+  "name": "ifttt",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "No free trial; free plan serves as ongoing trial",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 1000
+        },
+        "notes": "Standard speed. Unlimited applets."
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 3,
+        "priceAnnualMonthlyEquivalent": 2,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 5000
+        },
+        "notes": "Faster execution speed."
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 8,
+        "priceAnnualMonthlyEquivalent": 5,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 20000
+        },
+        "notes": "Even faster execution."
+      },
+      {
+        "name": "Pro+",
+        "priceMonthly": 20,
+        "priceAnnualMonthlyEquivalent": 14,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 100000
+        },
+        "notes": "AI services, filter code, multiple accounts."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/ifttt.html",
+    "lastmod": ""
+  }
+}

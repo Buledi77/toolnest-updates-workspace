@@ -1,0 +1,103 @@
+{
+  "id": "hubspot",
+  "slug": "hubspot",
+  "name": "hubspot",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial available on paid plans with no credit card required.",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "contacts": "unlimited",
+          "emails": "2000/month",
+          "users": 1
+        },
+        "notes": "Core CRM features"
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 20,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "contacts": "unlimited",
+          "emails": "10000/month",
+          "users": 3
+        },
+        "notes": "Email scheduling, ad management, basic automation"
+      },
+      {
+        "name": "Professional",
+        "priceMonthly": 1200,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "contacts": "unlimited",
+          "users": 5
+        },
+        "notes": "Advanced marketing, sales, and service hubs"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": 5000,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "contacts": "unlimited",
+          "users": 10
+        },
+        "notes": "AI-powered features, custom reporting"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/hubspot.html",
+    "lastmod": ""
+  }
+}

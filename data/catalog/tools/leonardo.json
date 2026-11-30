@@ -1,0 +1,107 @@
+{
+  "id": "leonardo",
+  "slug": "leonardo",
+  "name": "leonardo",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "tokens": "150 per day",
+          "generations": "public"
+        },
+        "notes": "Auto model only, public creations"
+      },
+      {
+        "name": "Essential",
+        "priceMonthly": 12,
+        "priceAnnualMonthlyEquivalent": 10,
+        "sourceTier": "web-research",
+        "limits": {
+          "tokens": "8,500 per month",
+          "rollover": "Up to 25,500",
+          "modelTrainings": 10
+        },
+        "notes": "Private generations, 80+ models"
+      },
+      {
+        "name": "Premium",
+        "priceMonthly": 30,
+        "priceAnnualMonthlyEquivalent": 24,
+        "sourceTier": "web-research",
+        "limits": {
+          "tokens": "25,000 per month",
+          "rollover": "Up to 75,000",
+          "modelTrainings": 20
+        },
+        "notes": "Unlimited relaxed images on selected models"
+      },
+      {
+        "name": "Ultimate",
+        "priceMonthly": 60,
+        "priceAnnualMonthlyEquivalent": 48,
+        "sourceTier": "web-research",
+        "limits": {
+          "tokens": "60,000 per month",
+          "rollover": "Up to 180,000",
+          "modelTrainings": 50
+        },
+        "notes": "Unlimited relaxed images and selected video models"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/leonardo.html",
+    "lastmod": ""
+  }
+}

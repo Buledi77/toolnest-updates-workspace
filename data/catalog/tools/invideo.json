@@ -1,0 +1,87 @@
+{
+  "id": "invideo",
+  "slug": "invideo",
+  "name": "invideo",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "No free trial; free plan serves as ongoing trial",
+    "plans": [
+      {
+        "name": "Starter",
+        "priceMonthly": 20,
+        "priceAnnualMonthlyEquivalent": 10,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 400
+        },
+        "notes": "Per seat. Seedance 2.0 Fast and Mini only."
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 60,
+        "priceAnnualMonthlyEquivalent": 30,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 2000
+        },
+        "notes": "Per seat. All frontier agents, Seedance 2.5 at 1080p."
+      },
+      {
+        "name": "Max",
+        "priceMonthly": 150,
+        "priceAnnualMonthlyEquivalent": 75,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": "5000-15000"
+        },
+        "notes": "Per seat. All models and features."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/invideo.html",
+    "lastmod": ""
+  }
+}

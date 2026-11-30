@@ -1,0 +1,109 @@
+{
+  "id": "bolt",
+  "slug": "bolt",
+  "name": "bolt",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "tokens": "1M per month",
+          "dailyCap": "300K",
+          "rollover": "No",
+          "hosting": "333K web requests/month"
+        },
+        "notes": "Entry-level access — Bolt branding on sites"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 25,
+        "priceAnnualMonthlyEquivalent": 18,
+        "sourceTier": "official",
+        "limits": {
+          "tokens": "From 10M per month",
+          "dailyCap": "None",
+          "rollover": "Up to 2 months",
+          "hosting": "1M web requests/month"
+        },
+        "notes": "Custom domains, no Bolt branding, SEO tools, AI image editing"
+      },
+      {
+        "name": "Teams",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "perMember": "$30 per member per month",
+          "tokens": "Per member, not shared",
+          "features": "Central billing, admin controls, private NPM registry"
+        },
+        "notes": "Team collaboration with centralized management"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official",
+        "limits": {
+          "pricing": "Custom",
+          "features": "SSO, audit logs, compliance support, dedicated account manager"
+        },
+        "notes": "Large organizations with custom requirements"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/bolt.html",
+    "lastmod": ""
+  }
+}

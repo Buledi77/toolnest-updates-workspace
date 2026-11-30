@@ -1,0 +1,156 @@
+{
+  "id": "chatgpt",
+  "slug": "chatgpt",
+  "name": "chatgpt",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "No free trial; free plan serves as ongoing trial",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "model": "GPT-5.6 Luna",
+          "usage": "Limited"
+        },
+        "notes": "Unlimited text chats; uploads, image creation, deep research and Codex are limited"
+      },
+      {
+        "name": "Go",
+        "priceMonthly": 8,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "usage": "More messages, uploads and images"
+        },
+        "notes": "This plan may include ads. No annual billing option."
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 20,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "model": "GPT-6 reasoning models",
+          "features": [
+            "projects",
+            "scheduled tasks",
+            "custom GPTs"
+          ]
+        },
+        "notes": "Most popular for individual use. No annual billing option."
+      },
+      {
+        "name": "Pro 100",
+        "priceMonthly": 100,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "model": "GPT-6 Astra Pro reasoning",
+          "features": [
+            "dot agent",
+            "longer Codex sessions"
+          ]
+        },
+        "notes": "Includes a dot, OpenAI's always-on agent."
+      },
+      {
+        "name": "Pro 200",
+        "priceMonthly": 200,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "model": "GPT-6 Astra Pro reasoning",
+          "usage": "Larger allowance than Pro 100"
+        },
+        "notes": "Heavy daily users."
+      },
+      {
+        "name": "Pro 500",
+        "priceMonthly": 500,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "model": "GPT-6 Astra Pro reasoning",
+          "speed": "Ultrafast tier",
+          "usage": "Highest allowance"
+        },
+        "notes": "Developers and researchers. Only Pro tier with Ultrafast."
+      },
+      {
+        "name": "Business Standard",
+        "priceMonthly": 25,
+        "priceAnnualMonthlyEquivalent": 20,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "minSeats": 2,
+          "features": [
+            "shared workspaces",
+            "SAML SSO",
+            "SOC 2 Type 2"
+          ]
+        },
+        "notes": "Per user per month. OpenAI guarantees it will not train on your data."
+      },
+      {
+        "name": "Business Premium",
+        "priceMonthly": 125,
+        "priceAnnualMonthlyEquivalent": 100,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "minSeats": 2,
+          "usage": "5x Standard usage"
+        },
+        "notes": "Higher-volume team members."
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/chatgpt.html",
+    "lastmod": ""
+  }
+}

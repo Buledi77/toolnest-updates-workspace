@@ -1,0 +1,122 @@
+{
+  "id": "runway",
+  "slug": "runway",
+  "name": "runway",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "125 one-time",
+          "storage": "5GB"
+        },
+        "notes": "Watermarked videos, limited model selection"
+      },
+      {
+        "name": "Standard",
+        "priceMonthly": 15,
+        "priceAnnualMonthlyEquivalent": 12,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "625 per month",
+          "storage": "20GB",
+          "projects": 3
+        },
+        "notes": "All AI video and image models, no watermark"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 35,
+        "priceAnnualMonthlyEquivalent": 28,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "2,250 per month",
+          "storage": "100GB",
+          "projects": 5,
+          "brandKits": 1
+        },
+        "notes": "1 custom voice clone, unlimited 4K video upscaling"
+      },
+      {
+        "name": "Max",
+        "priceMonthly": 95,
+        "priceAnnualMonthlyEquivalent": 76,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "9,500 per month",
+          "storage": "500GB",
+          "projects": 10,
+          "brandKits": 3
+        },
+        "notes": "Early access to new models, HDR and ProRes output"
+      },
+      {
+        "name": "Team",
+        "priceMonthly": 69,
+        "priceAnnualMonthlyEquivalent": 55,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "6,900 per seat pooled",
+          "minSeats": 2,
+          "maxSeats": 9,
+          "storage": "1TB"
+        },
+        "notes": "Per seat per month, shared workspace"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/runway.html",
+    "lastmod": ""
+  }
+}

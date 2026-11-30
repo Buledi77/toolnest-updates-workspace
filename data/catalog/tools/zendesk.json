@@ -1,0 +1,115 @@
+{
+  "id": "zendesk",
+  "slug": "zendesk",
+  "name": "zendesk",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial",
+    "plans": [
+      {
+        "name": "Support Team",
+        "priceMonthly": 25,
+        "priceAnnualMonthlyEquivalent": 19,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Email ticketing",
+            "basic automations"
+          ]
+        },
+        "notes": "Per agent per month"
+      },
+      {
+        "name": "Suite Team",
+        "priceMonthly": 69,
+        "priceAnnualMonthlyEquivalent": 55,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Multichannel",
+            "chat",
+            "messaging",
+            "voice",
+            "AI agents"
+          ]
+        },
+        "notes": "Per agent per month"
+      },
+      {
+        "name": "Suite Professional",
+        "priceMonthly": 149,
+        "priceAnnualMonthlyEquivalent": 115,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Skills-based routing",
+            "IVR",
+            "custom roles",
+            "HIPAA"
+          ]
+        },
+        "notes": "Per agent per month"
+      },
+      {
+        "name": "Suite Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Sandbox",
+            "audit logs",
+            "multi-brand"
+          ]
+        },
+        "notes": "Quote-only, per agent per month"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/zendesk.html",
+    "lastmod": ""
+  }
+}

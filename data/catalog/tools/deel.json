@@ -1,0 +1,117 @@
+{
+  "id": "deel",
+  "slug": "deel",
+  "name": "deel",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "HR Core",
+        "priceMonthly": 5,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "perEmployee": true
+        },
+        "notes": "Per employee per month"
+      },
+      {
+        "name": "Global Payroll",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "perEmployee": true,
+          "features": [
+            "Multi-currency",
+            "local tax filings"
+          ]
+        },
+        "notes": "Per employee per month"
+      },
+      {
+        "name": "Contractor Management",
+        "priceMonthly": 49,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "perContractor": true
+        },
+        "notes": "Per contractor per month"
+      },
+      {
+        "name": "Contractor of Record",
+        "priceMonthly": 325,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "perContractor": true
+        },
+        "notes": "Per contractor per month"
+      },
+      {
+        "name": "EOR",
+        "priceMonthly": 599,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "perEmployee": true,
+          "features": [
+            "Legal employment in 130+ countries"
+          ]
+        },
+        "notes": "Per employee per month, salary on top"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/deel.html",
+    "lastmod": ""
+  }
+}

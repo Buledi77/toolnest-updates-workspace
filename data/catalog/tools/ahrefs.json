@@ -1,0 +1,151 @@
+{
+  "id": "ahrefs",
+  "slug": "ahrefs",
+  "name": "ahrefs",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [
+    "Higher price point than Moz Pro; Lite starts at $129 per month versus Moz's $99 Standard",
+    "Focused on SEO; does not cover PPC, social media, or broader marketing workflows",
+    "Lite plan caps at 1,000 credits per user per month and 2,500 rows per report",
+    "Extra users are expensive: $40-$100 per month depending on plan",
+    "No free trial; only a 7-day money-back guarantee on annual plans",
+    "Rank tracking updates weekly, not daily"
+  ],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "No free trial; 7-day money-back guarantee on annual plans",
+    "plans": [
+      {
+        "name": "Starter",
+        "priceMonthly": 29,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "reported",
+        "limits": {
+          "credits": 200,
+          "users": 1
+        },
+        "notes": "Reported by multiple sources on 2026-11-22; vendor page not confirmed. Keyword research and competitor checks only; no extra users allowed"
+      },
+      {
+        "name": "Lite",
+        "priceMonthly": 129,
+        "priceAnnualMonthlyEquivalent": 108,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": 1000,
+          "users": 1,
+          "extraUsers": 2,
+          "extraUserCost": 40,
+          "trackedKeywords": 750,
+          "crawlCredits": 1000,
+          "reportRows": 2500
+        },
+        "notes": "Prices from the vendor's pricing page as of 2026-11-22. 6 months historical data; API and MCP access included"
+      },
+      {
+        "name": "Standard",
+        "priceMonthly": 249,
+        "priceAnnualMonthlyEquivalent": 208,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": "unlimited",
+          "users": 1,
+          "extraUsers": 5,
+          "extraUserCost": 60,
+          "trackedKeywords": 2000,
+          "crawlCredits": "unlimited",
+          "reportRows": 30000
+        },
+        "notes": "Prices from the vendor's pricing page as of 2026-11-22. 2 years historical data; most popular for consultants"
+      },
+      {
+        "name": "Advanced",
+        "priceMonthly": 449,
+        "priceAnnualMonthlyEquivalent": 374,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "credits": "unlimited",
+          "users": 1,
+          "extraUsers": 10,
+          "extraUserCost": 80,
+          "trackedKeywords": 5000,
+          "crawlCredits": "unlimited",
+          "reportRows": 75000
+        },
+        "notes": "Prices from the vendor's pricing page as of 2026-11-22. 5 years historical data; Looker Studio integration"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": 1499,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "official-snippet",
+        "limits": {
+          "users": 3,
+          "extraUserCost": 100,
+          "trackedKeywords": 10000
+        },
+        "notes": "Prices from the vendor's pricing page as of 2026-11-22. Annual commitment required; custom limits"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "whyChoose": "Broader marketing platform with PPC, social media, and content tools. Better for teams needing more than SEO."
+    },
+    {
+      "slug": "mozpro",
+      "name": "Moz Pro",
+      "whyChoose": "Lower price point for core SEO. Better for budget-conscious teams focused on rank tracking and site audits."
+    },
+    {
+      "slug": "screamingfrog",
+      "name": "Screaming Frog",
+      "whyChoose": "Specialized technical crawler at a lower annual cost. Better for deep technical SEO audits."
+    }
+  ],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/ahrefs.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "semrush",
+  "slug": "semrush",
+  "name": "semrush",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [
+    "Website monitoring, daily tracked keywords, AI prompts, and reports are plan-specific with hard limits",
+    "API access is Advanced plan only, not available on lower tiers",
+    "AI Visibility covers one domain; additional domains cost $99 per month each",
+    "Extra seats are expensive: $45-$100 per month depending on plan",
+    "The platform's breadth creates a learning and governance burden for small teams",
+    "Search-volume, traffic, and visibility data are estimates; use them comparatively rather than as exact counts"
+  ],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "7-day free trial on paid plans",
+    "plans": [
+      {
+        "name": "Free",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": 0,
+        "limits": {
+          "projects": 1,
+          "reportsPerDay": 10
+        },
+        "notes": "Evaluation access only, not a substitute for paid workflow"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [
+    {
+      "slug": "mozpro",
+      "name": "Moz Pro",
+      "whyChoose": "Focused SEO tool at a lower price point. Better for teams that need core SEO without the breadth of Semrush."
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "whyChoose": "Superior backlink analysis and content research tools. Better for link-building focused workflows."
+    },
+    {
+      "slug": "screamingfrog",
+      "name": "Screaming Frog",
+      "whyChoose": "Specialized technical crawler with deeper site audit capabilities and one-time purchase option."
+    }
+  ],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/semrush.html",
+    "lastmod": ""
+  }
+}

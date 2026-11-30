@@ -1,0 +1,110 @@
+{
+  "id": "synthesia",
+  "slug": "synthesia",
+  "name": "synthesia",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Basic",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "video": "10 minutes per month",
+          "credits": 500,
+          "avatars": 9
+        },
+        "notes": "Watermarked, share by link only"
+      },
+      {
+        "name": "Starter",
+        "priceMonthly": 19,
+        "priceAnnualMonthlyEquivalent": 14,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "1,250 extra per month",
+          "avatars": "125+",
+          "personalAvatars": 3,
+          "editors": 1
+        },
+        "notes": "Downloads without logo"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 89,
+        "priceAnnualMonthlyEquivalent": 59,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "6,000 extra per month",
+          "avatars": "180+",
+          "personalAvatars": 5,
+          "editors": 1
+        },
+        "notes": "Interactive videos, custom fonts, priority support"
+      },
+      {
+        "name": "Business",
+        "priceMonthly": 99,
+        "priceAnnualMonthlyEquivalent": 79,
+        "sourceTier": "web-research",
+        "limits": {
+          "credits": "6,000 shared per month",
+          "editors": 10,
+          "guests": "unlimited"
+        },
+        "notes": "Per member, plus 0/month for each extra member. SCORM export, 140+ language translation"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/synthesia.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "callrail",
+  "slug": "callrail",
+  "name": "callrail",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial, no credit card",
+    "plans": [
+      {
+        "name": "Lead Tracking",
+        "priceMonthly": 55,
+        "priceAnnualMonthlyEquivalent": 50,
+        "sourceTier": "web-research",
+        "limits": {
+          "numbers": 5,
+          "minutes": 250,
+          "texts": 25
+        },
+        "notes": "Extra numbers $3/mo, extra minutes $0.06/min"
+      },
+      {
+        "name": "Lead Tracking Complete",
+        "priceMonthly": 105,
+        "priceAnnualMonthlyEquivalent": 95,
+        "sourceTier": "web-research",
+        "limits": {
+          "numbers": 5,
+          "minutes": 250,
+          "formSubmissions": 1000
+        },
+        "notes": "Form tracking and attribution"
+      },
+      {
+        "name": "Lead Conversion",
+        "priceMonthly": 165,
+        "priceAnnualMonthlyEquivalent": 150,
+        "sourceTier": "web-research",
+        "limits": {
+          "numbers": 5,
+          "minutes": 250,
+          "transcriptionMinutes": 10000
+        },
+        "notes": "AI call summaries and sentiment"
+      },
+      {
+        "name": "Lead Conversion Complete",
+        "priceMonthly": 215,
+        "priceAnnualMonthlyEquivalent": 195,
+        "sourceTier": "web-research",
+        "limits": {
+          "numbers": 5,
+          "minutes": 250,
+          "formSubmissions": 1000,
+          "transcriptionMinutes": 10000
+        },
+        "notes": "All features combined"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/callrail.html",
+    "lastmod": ""
+  }
+}

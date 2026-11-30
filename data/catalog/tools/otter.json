@@ -1,0 +1,115 @@
+{
+  "id": "otter",
+  "slug": "otter",
+  "name": "otter",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": {
+      "exists": null,
+      "days": null
+    },
+    "plans": [
+      {
+        "name": "Basic",
+        "priceMonthly": 0,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "minutes": "300 per month",
+          "maxConversation": "30 minutes",
+          "fileImports": "3 for life",
+          "aiChat": "20 per month"
+        },
+        "notes": "Zoom/Teams/Google Meet integration"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": 16.99,
+        "priceAnnualMonthlyEquivalent": 8.33,
+        "sourceTier": "web-research",
+        "limits": {
+          "minutes": "1,200 per month",
+          "maxConversation": "90 minutes",
+          "fileImports": "10 per month",
+          "aiChat": 50
+        },
+        "notes": "Per user per month, up to 5 workspace members"
+      },
+      {
+        "name": "Business",
+        "priceMonthly": 30,
+        "priceAnnualMonthlyEquivalent": 19.99,
+        "sourceTier": "web-research",
+        "limits": {
+          "minutes": "Unlimited",
+          "maxConversation": "4 hours",
+          "fileImports": "Unlimited",
+          "aiChat": 200
+        },
+        "notes": "Per user per month, up to 25 billed users"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "minutes": "Unlimited",
+          "features": [
+            "SSO",
+            "SCIM",
+            "HIPAA add-on",
+            "API"
+          ]
+        },
+        "notes": "Custom quote"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/otter.html",
+    "lastmod": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "squarespace",
+  "slug": "squarespace",
+  "name": "squarespace",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial",
+    "plans": [
+      {
+        "name": "Basic",
+        "priceMonthly": 25,
+        "priceAnnualMonthlyEquivalent": 19,
+        "sourceTier": "web-research",
+        "limits": {
+          "transactionFee": "2%"
+        },
+        "notes": "Blogs, portfolios, small business websites"
+      },
+      {
+        "name": "Core",
+        "priceMonthly": 39,
+        "priceAnnualMonthlyEquivalent": 29,
+        "sourceTier": "web-research",
+        "limits": {
+          "transactionFee": "0%",
+          "features": [
+            "Sales analytics",
+            "CSS/JS customization"
+          ]
+        },
+        "notes": "Small business with ecommerce"
+      },
+      {
+        "name": "Plus",
+        "priceMonthly": 65,
+        "priceAnnualMonthlyEquivalent": 49,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Quantity limits",
+            "reserved cart",
+            "lower card rates"
+          ]
+        },
+        "notes": "Mid-level online stores"
+      },
+      {
+        "name": "Advanced",
+        "priceMonthly": 139,
+        "priceAnnualMonthlyEquivalent": 99,
+        "sourceTier": "web-research",
+        "limits": {
+          "features": [
+            "Advanced ecommerce",
+            "abandoned cart recovery"
+          ]
+        },
+        "notes": "Large-scale ecommerce"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/squarespace.html",
+    "lastmod": ""
+  }
+}

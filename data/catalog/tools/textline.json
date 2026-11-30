@@ -1,0 +1,102 @@
+{
+  "id": "textline",
+  "slug": "textline",
+  "name": "textline",
+  "aliases": [],
+  "official_url": "",
+  "logo": "",
+  "status": "active",
+  "categories": [],
+  "summary": "",
+  "best_for": [],
+  "skip_if": [],
+  "limitations": [],
+  "workflows": [],
+  "capabilities": [],
+  "integrations": [],
+  "learning_curve": "",
+  "team_fit": [],
+  "pricing": {
+    "model": "unknown",
+    "currency": "USD",
+    "billing_basis": "",
+    "regions": [],
+    "free_plan": {
+      "exists": null,
+      "limits": ""
+    },
+    "trial": "14-day free trial",
+    "plans": [
+      {
+        "name": "Essentials",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "agents": 3,
+          "credits": 600,
+          "numbers": 1,
+          "history": "3 years"
+        },
+        "notes": "Quote-based, $50/extra agent, $0.03/credit"
+      },
+      {
+        "name": "Pro",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "agents": 5,
+          "credits": 2000,
+          "numbers": 2,
+          "history": "Unlimited",
+          "features": [
+            "Unified inbox",
+            "Salesforce",
+            "custom surveys"
+          ]
+        },
+        "notes": "Quote-based, $70/extra agent"
+      },
+      {
+        "name": "Enterprise",
+        "priceMonthly": null,
+        "priceAnnualMonthlyEquivalent": null,
+        "sourceTier": "web-research",
+        "limits": {
+          "agents": "Unlimited",
+          "features": [
+            "Custom plans",
+            "QBRs"
+          ]
+        },
+        "notes": "Custom pricing"
+      }
+    ],
+    "checked_on": "",
+    "status": "unverified"
+  },
+  "alternatives": [],
+  "readiness": {
+    "state": "UNVERIFIED",
+    "verified_fields": 0,
+    "total_fields": 0
+  },
+  "evidence": {
+    "claim_refs": [],
+    "source_ids": [],
+    "last_verified_at": "",
+    "next_review_at": ""
+  },
+  "monetization": {
+    "affiliate_status": "unknown",
+    "affiliate_url": "",
+    "official_non_affiliate_url": "",
+    "disclosure_key": "standard_affiliate"
+  },
+  "publishing": {
+    "indexable": false,
+    "canonical_url": "/tools/textline.html",
+    "lastmod": ""
+  }
+}
