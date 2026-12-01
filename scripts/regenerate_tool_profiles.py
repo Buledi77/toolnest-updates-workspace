@@ -765,6 +765,7 @@ def generate_page(data: dict) -> str:
     html_parts.append('<link rel="stylesheet" href="/assets/site.min.css">')
     html_parts.append(f'<script type="application/ld+json">{webpage_json}</script>')
     html_parts.append('<link rel="stylesheet" href="/assets/mobile-nav.min.css">')
+    html_parts.append('<link rel="stylesheet" href="/assets/tool-experience.css">')
     html_parts.append('<script src="/assets/mobile-nav.min.js" defer></script>')
     html_parts.append('<meta property="og:site_name" content="ToolNest">')
     html_parts.append('<meta property="og:type" content="article">')
