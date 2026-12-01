@@ -192,7 +192,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
         html = read_page("tools/index.html")
         problems = []
         title = re.search(r"<title>(.*?)</title>", html)
-        expected_title = f"Software Tools Directory: {total} Listings, {profiles} Researched Profiles"
+        expected_title = f"Software Tools: {total} Listings, {profiles} Researched"
         if not title or not title.group(1).startswith(expected_title):
             problems.append("<title> does not distinguish %s listings from %s profiles" % (total, profiles))
         itemlist = re.search(r'<script id="tn-tools-itemlist" type="application/ld\+json">(.*?)</script>', html, re.DOTALL)

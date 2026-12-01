@@ -81,14 +81,18 @@ def extract_internal_links(html_path):
         return []
 
     links = []
-    href_pattern = re.compile(r'href=["\'](/[^"\']+)["\']')
+    href_pattern = re.compile(r'href=["\']([^"\']+)["\']')
     for match in href_pattern.finditer(content):
         href = match.group(1)
-        if href.startswith(("http://", "https://", "#", "mailto:", "tel:", "javascript:")):
+        if href.startswith(("http://", "https://", "//", "#", "mailto:", "tel:", "javascript:")):
             continue
-        if not href.endswith(".html"):
+        path = href.split("?", 1)[0].split("#", 1)[0]
+        if path in {"", "/"}:
+            target = "index.html"
+        elif path.endswith(".html"):
+            target = path.lstrip("/")
+        else:
             continue
-        target = href.lstrip("/")
         links.append(target)
     return links
 
@@ -103,6 +107,8 @@ def build_link_graph():
         links = extract_internal_links(info["path"])
         graph[rel_path] = links
         for target in links:
+            if target == rel_path:
+                continue
             if target not in reverse_graph:
                 reverse_graph[target] = []
             reverse_graph[target].append(rel_path)

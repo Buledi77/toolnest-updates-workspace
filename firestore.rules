@@ -12,6 +12,10 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    match /reviewStatsEvents/{eventId} {
+      allow read, write: if false;
+    }
+
     match /reviewSubmissions/{submissionId} {
       allow create: if request.auth != null
         && request.resource.data.keys().hasAll([

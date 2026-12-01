@@ -9,6 +9,9 @@
   var requestedStats = new Set();
   var statsListeners = new Set();
   var reviewsListeners = new Set();
+  var toolReviewListeners = new Map();
+  var toolReviewUnsubscribers = new Map();
+  var remoteToolReviews = new Map();
   var statsUnsubscribers = new Map();
   var remoteReviews = [];
   var remote = null;
@@ -184,6 +187,80 @@
     return function () { reviewsListeners.delete(listener); };
   }
 
+  function getToolReviews(toolSlug) {
+    if (remote) return (remoteToolReviews.get(toolSlug) || []).slice();
+    return localReviews.filter(function (review) {
+      return review.toolSlug === toolSlug;
+    }).sort(function (a, b) { return b.ts - a.ts; }).slice(0, 6);
+  }
+
+  function notifyToolReviews(toolSlug) {
+    var listeners = toolReviewListeners.get(toolSlug);
+    if (!listeners) return;
+    var reviews = getToolReviews(toolSlug);
+    listeners.forEach(function (listener) { listener(reviews.slice()); });
+  }
+
+  function startToolReviewListener(toolSlug) {
+    if (!remote || toolReviewUnsubscribers.has(toolSlug)) return;
+    var firestore = remote.firestore;
+    var reviewQuery = firestore.query(
+      firestore.collection(remote.db, "publishedReviews"),
+      firestore.where("toolSlug", "==", toolSlug),
+      firestore.where("status", "==", "published"),
+      firestore.orderBy("publishedAt", "desc"),
+      firestore.limit(6)
+    );
+    var unsubscribe = firestore.onSnapshot(reviewQuery, function (snapshot) {
+      var reviews = snapshot.docs.map(function (document) {
+        var data = document.data();
+        return {
+          toolSlug: String(data.toolSlug || ""),
+          rating: Number(data.rating) || 0,
+          author: String(data.author || ""),
+          verdict: String(data.verdict || "Shared experience"),
+          note: String(data.note || ""),
+          ts: data.publishedAt && typeof data.publishedAt.toMillis === "function"
+            ? data.publishedAt.toMillis()
+            : 0
+        };
+      }).filter(function (review) {
+        return review.toolSlug === toolSlug && review.rating >= 1 &&
+          review.rating <= 5 && review.note;
+      });
+      remoteToolReviews.set(toolSlug, reviews);
+      notifyToolReviews(toolSlug);
+    }, function (error) {
+      console.error("ToolNest could not load published reviews for " + toolSlug + ".", error);
+      setStatus("firebase", "Published reviews could not be loaded. Please try again later.");
+    });
+    toolReviewUnsubscribers.set(toolSlug, unsubscribe);
+  }
+
+  function subscribeToolReviews(toolSlug, listener) {
+    if (!allowedSlugs.has(toolSlug)) throw new Error("Cannot subscribe to reviews for an unknown tool.");
+    if (!toolReviewListeners.has(toolSlug)) toolReviewListeners.set(toolSlug, new Set());
+    var listeners = toolReviewListeners.get(toolSlug);
+    listeners.add(listener);
+    listener(getToolReviews(toolSlug));
+    startToolReviewListener(toolSlug);
+    return function () {
+      listeners.delete(listener);
+      if (listeners.size) return;
+      toolReviewListeners.delete(toolSlug);
+      var unsubscribe = toolReviewUnsubscribers.get(toolSlug);
+      if (unsubscribe) unsubscribe();
+      toolReviewUnsubscribers.delete(toolSlug);
+      remoteToolReviews.delete(toolSlug);
+    };
+  }
+
+  function startToolReviewListeners() {
+    toolReviewListeners.forEach(function (_, toolSlug) {
+      startToolReviewListener(toolSlug);
+    });
+  }
+
   function startPublishedReviewListener() {
     var firestore = remote.firestore;
     var reviewQuery = firestore.query(
@@ -224,7 +301,13 @@
 
   async function initializeFirebase() {
     try {
-      var configModule = await import("./firebase-config.js");
+      var configModule;
+      try {
+        configModule = await import("./firebase-config.js");
+      } catch (error) {
+        setStatus("local", "Firebase configuration is missing or could not be loaded. Reviews are saved only in this browser.");
+        return;
+      }
       var config = configModule.firebaseConfig;
       if (!isUsableConfig(config)) return;
 
@@ -246,12 +329,17 @@
       remote = { db: firestoreModule.getFirestore(app), firestore: firestoreModule };
       setStatus("firebase", "Reviews are live. New submissions are held for moderation before publication.");
       startPublishedReviewListener();
+      startToolReviewListeners();
       watchStats(Array.from(requestedStats));
       notifyStats();
     } catch (error) {
       console.error("ToolNest Firebase reviews could not initialize; using local-only reviews.", error);
       remote = null;
       remoteStats.clear();
+      notifyStats();
+      toolReviewListeners.forEach(function (_, toolSlug) {
+        notifyToolReviews(toolSlug);
+      });
       setStatus(
         "local",
         localStorageAvailable
@@ -305,6 +393,7 @@
     safeWrite(LOCAL_KEY, JSON.stringify(localReviews));
     notifyStats();
     notifyReviews();
+    notifyToolReviews(toolSlug);
     return { mode: "local", pending: false, storageAvailable: localStorageAvailable };
   }
 
@@ -319,12 +408,16 @@
       console.error("ToolNest reviews could not read the catalog.", error);
     }
   }
+  document.querySelectorAll("[data-tn-live-reviews][data-tool-slug]").forEach(function (section) {
+    allowedSlugs.add(section.getAttribute("data-tool-slug"));
+  });
 
   global.ToolNestReviews = {
     getStats: getStats,
     subscribeStats: subscribeStats,
     watchStats: watchStats,
     subscribeReviews: subscribeReviews,
+    subscribeToolReviews: subscribeToolReviews,
     submitReview: submitReview,
     getStatus: function () { return { mode: mode, message: statusMessage }; }
   };

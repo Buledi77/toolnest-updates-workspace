@@ -16,6 +16,15 @@ ALTERNATIVES_DIR = ROOT / "alternatives"
 TEMPLATE_PATH = ALTERNATIVES_DIR / "adobeexpress-alternatives.html"
 
 
+def remove_unverified_review_dates(page):
+    page = re.sub(
+        r'(ToolNest Research\s*&middot;\s*)Editorial review \d{4}-\d{2}-\d{2}\s*&middot;\s*',
+        r'\1',
+        page,
+    )
+    return page.replace('<span>Last reviewed October 2026</span>', '')
+
+
 def get_missing_alternatives():
     """Get the list of missing alternatives from the site quality validator."""
     sys.path.insert(0, str(ROOT / "tests"))
@@ -43,7 +52,7 @@ def generate_stub_alternatives_page(slug, name):
 <meta name="robots" content="index,follow,max-image-preview:large">
 </head><body>
 <a class="skip" href="#top">Skip to content</a><header class="top"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a><nav aria-label="Main"><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav><button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div><nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header><main id="top"><section class="hero phero"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/alternatives/index.html">Alternatives</a></li><li aria-current="page">Best {name} alternatives</li></ol></nav><p class="eyebrow">Alternatives by use case</p><h1>Best {name} alternatives</h1><p class="lede">Options to consider when {name} is not the best fit for your workflow, budget structure or required integrations.</p><div class="pmeta"><span>Last reviewed October 2026</span><a href="/about.html">How ToolNest reviews tools</a></div></div></section><div class="wrap tn-trust-strip"><p class="tn-research-line">ToolNest Research &middot; Editorial review 2026-11-20 &middot; <a href="/how-we-test.html">Research-based profile</a></p><p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p></div><div class="wrap p-layout"><div class="p-main"><section class="p-sec"><h2>Start with why you are switching</h2><p>{name} is a tool in this category. Choose an alternative only when another product matches the real job more closely.</p></section><section class="p-sec"><h2>Shortlist</h2><p>We are still building the alternatives shortlist for {name}. Check back soon for a ranked comparison of the best options.</p></section></div></div></main><footer class="site-footer"><div class="wrap"><p>&copy; 2026 ToolNest. All rights reserved.</p></div></footer><script src="/assets/mobile-nav.min.js"></script></body></html>'''
-    return page
+    return remove_unverified_review_dates(page)
 
 
 def generate_alternatives_page(slug, tool_data, catalog):
@@ -111,7 +120,7 @@ def generate_alternatives_page(slug, tool_data, catalog):
 </head><body>
 
 <a class="skip" href="#top">Skip to content</a><header class="top"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a><nav aria-label="Main"><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav><button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div><nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header><main id="top"><section class="hero phero"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/alternatives/index.html">Alternatives</a></li><li aria-current="page">Best {name} alternatives</li></ol></nav><p class="eyebrow">Alternatives by use case</p><h1>Best {name} alternatives</h1><p class="lede">Options to consider when {name} is not the best fit for your workflow, budget structure or required integrations.</p><div class="pmeta"><span>Last reviewed October 2026</span><a href="/about.html">How ToolNest reviews tools</a></div></div></section><div class="wrap tn-trust-strip"><p class="tn-research-line">ToolNest Research &middot; Editorial review 2026-11-20 &middot; <a href="/how-we-test.html">Research-based profile</a></p><p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p></div><div class="wrap p-layout"><div class="p-main"><section class="p-sec"><h2>Start with why you are switching</h2><p>{name} is a {category.lower()} tool. Choose an alternative only when another product matches the real job more closely.</p></section><section class="p-sec"><h2>Shortlist</h2><div class="p-ranks">{alt_section}</div></section></div></div></main><footer class="site-footer"><div class="wrap"><p>&copy; 2026 ToolNest. All rights reserved.</p></div></footer><script src="/assets/mobile-nav.min.js"></script></body></html>'''
-    return page
+    return remove_unverified_review_dates(page)
 
 
 def main():

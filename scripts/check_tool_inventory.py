@@ -29,6 +29,9 @@ SPECIAL_TOOL_PAGES = {
     "overlap-checker",
     "workflow-explorer",
     "automation-budget-estimator",
+    "state-of-seo-pricing-2026",
+    "price-and-limit-changes",
+    "seo-cost-calculator",
     "index",
 }
 

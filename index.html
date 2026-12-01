@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ToolNest — Software Decisions, Comparisons &amp; Real Trade-Offs</title>
+  <title>ToolNest | Compare Software &amp; Find the Right Tool</title>
   <meta name="description" content="Browse 633 software listings, including 153 researched profiles, with clear fit guidance, comparisons, and moderated user reviews.">
+  <link rel="canonical" href="https://www.toolnestai.tech/">
+  <meta property="og:url" content="https://www.toolnestai.tech/">
+  <meta property="og:title" content="ToolNest | Compare Software &amp; Find the Right Tool">
+  <meta property="og:description" content="Browse 633 software listings, including 153 researched profiles, with clear fit guidance, comparisons, and moderated user reviews.">
+  <meta property="og:image" content="https://www.toolnestai.tech/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ToolNest | Compare Software &amp; Find the Right Tool">
+  <meta name="twitter:description" content="Browse 633 software listings, including 153 researched profiles, with clear fit guidance, comparisons, and moderated user reviews.">
+  <meta name="twitter:image" content="https://www.toolnestai.tech/assets/og-default.png">
   <style>
     :root{--bg:#ffffff;--surface:#f8fafc;--ink:#0f172a;--muted:#334155;--line:#cbd5e1;--brand:#047857;--brand-dk:#065f46;--brand-lt:#ecfdf5;--brand-bd:#a7f3d0;--navy:#0f172a;--amber:#d97706;--amber-lt:#fffbeb;--amber-bd:#fde68a;--amber-tx:#92400e;--teal-lt:#f0fdfa;--teal-bd:#99f6e4;--teal-tx:#115e59;--rose-lt:#fff1f2;--rose-bd:#fecdd3;--rose-tx:#9f1239}
     *{box-sizing:border-box}
@@ -121,6 +130,7 @@
     .ft-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
     .ft-links{display:flex;gap:18px;flex-wrap:wrap}
   </style>
+  <link rel="stylesheet" href="/assets/tool-experience.css">
 </head>
 <body>
   <header class="hd">
@@ -141,14 +151,14 @@
       <p>Browse <strong>633 software listings</strong>, including 153 researched profiles, with fit guidance, comparisons, and published user reviews.</p>
       <div class="search-shell">
         <form class="sbox" id="tn-hero-search-form" role="search" action="/tools/index.html" method="get">
-          <input type="search" id="tn-hero-search-input" name="q" autocomplete="off" placeholder="Type any tool or workflow (e.g. semrush, SEO, CRM)..." aria-label="Search tools">
+          <input type="search" id="tn-hero-search-input" name="q" autocomplete="off" placeholder="Type any tool or workflow (e.g. semrush, SEO, CRM)..." aria-label="Search tools" aria-autocomplete="list" aria-controls="tn-hero-sug" aria-expanded="false">
           <button class="btn-p" type="submit">Find my tool</button>
         </form>
-        <div class="hero-sug" id="tn-hero-sug" role="listbox"></div>
+        <div class="hero-sug" id="tn-hero-sug" role="listbox" aria-label="Tool suggestions"></div>
       </div>
       <div class="live-results" id="tn-hero-results">
         <div class="live-res-hd">
-          <strong id="tn-hero-res-title">Matching tools</strong>
+          <strong id="tn-hero-res-title" aria-live="polite">Matching tools</strong>
           <div style="display:flex;gap:8px;align-items:center">
             <a id="tn-hero-res-all" class="btn-s" style="padding:6px 12px;font-size:.8rem" href="/tools/index.html">View all matches &rarr;</a>
             <button type="button" id="tn-hero-res-clear" class="btn-s" style="padding:6px 12px;font-size:.8rem">Clear</button>
@@ -311,6 +321,7 @@
   var selectedTool=null;
   var currentMatches=[];
   var activeIdx=0;
+  var heroSuggestionIndex=-1;
   var reviewApi=window.ToolNestReviews;
   var reviewStatus=document.getElementById('tn-review-status');
   function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -386,10 +397,30 @@
     });
     reviewApi.watchStats(slugs);
   }
+  function closeHeroSuggestions(){
+    heroSuggestionIndex=-1;
+    if(heroSug)heroSug.classList.remove('open');
+    if(heroInput){
+      heroInput.setAttribute('aria-expanded','false');
+      heroInput.removeAttribute('aria-activedescendant');
+    }
+  }
+  function activateHeroSuggestion(index){
+    if(!heroSug)return;
+    var options=heroSug.querySelectorAll('[data-slug]');
+    if(!options.length)return;
+    heroSuggestionIndex=(index+options.length)%options.length;
+    Array.prototype.forEach.call(options,function(option,optionIndex){
+      var selected=optionIndex===heroSuggestionIndex;
+      option.setAttribute('aria-selected',String(selected));
+      if(selected)heroInput.setAttribute('aria-activedescendant',option.id);
+    });
+  }
   function updateHeroSearch(q,showBox){
     var term=String(q||'').trim();
     if(!term){
-      if(heroSug){heroSug.classList.remove('open');heroSug.innerHTML='';}
+      closeHeroSuggestions();
+      if(heroSug)heroSug.innerHTML='';
       if(!showBox&&heroResBox){heroResBox.classList.remove('open');}
       watchRenderedReviewStats();
       return;
@@ -400,18 +431,21 @@
         heroSug.innerHTML=matches.map(function(t){
           var profile=PROFILE_BY_SLUG[t.slug];
           var description=profile?profile.best:'Legacy directory listing; profile not yet researched.';
-          return '<button type="button" role="option" class="hsug-row" data-slug="'+esc(t.slug)+'" data-name="'+esc(t.name)+'"><span><strong>'+esc(t.name)+'</strong> &mdash; '+esc(description)+'</span><span class="hsug-meta">'+esc(t.cat)+'</span></button>';
+          return '<button type="button" role="option" aria-selected="false" id="tn-hero-option-'+esc(t.slug)+'" class="hsug-row" data-slug="'+esc(t.slug)+'" data-name="'+esc(t.name)+'"><span><strong>'+esc(t.name)+'</strong> &mdash; '+esc(description)+'</span><span class="hsug-meta">'+esc(t.cat)+'</span></button>';
         }).join('');
         heroSug.classList.add('open');
+        heroInput.setAttribute('aria-expanded','true');
+        heroSuggestionIndex=-1;
+        heroInput.removeAttribute('aria-activedescendant');
         Array.prototype.forEach.call(heroSug.querySelectorAll('[data-slug]'),function(b){
           b.addEventListener('click',function(){
             var nm=b.getAttribute('data-name')||term;
             if(heroInput)heroInput.value=nm;
-            heroSug.classList.remove('open');
+            closeHeroSuggestions();
             renderHeroResults(nm);
           });
         });
-      }else{heroSug.classList.remove('open');}
+      }else{closeHeroSuggestions();}
     }
     if(showBox)renderHeroResults(term);
   }
@@ -433,17 +467,32 @@
   if(heroInput){
     heroInput.addEventListener('input',function(){updateHeroSearch(heroInput.value,true);});
     heroInput.addEventListener('focus',function(){if(heroInput.value.trim())updateHeroSearch(heroInput.value,true);});
+    heroInput.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'&&heroSug&&heroSug.classList.contains('open')){
+        e.preventDefault();
+        activateHeroSuggestion(heroSuggestionIndex+1);
+      }else if(e.key==='ArrowUp'&&heroSug&&heroSug.classList.contains('open')){
+        e.preventDefault();
+        activateHeroSuggestion(heroSuggestionIndex<0?heroSug.querySelectorAll('[data-slug]').length-1:heroSuggestionIndex-1);
+      }else if(e.key==='Enter'&&heroSuggestionIndex>=0&&heroSug&&heroSug.classList.contains('open')){
+        e.preventDefault();
+        var option=heroSug.querySelectorAll('[data-slug]')[heroSuggestionIndex];
+        if(option)option.click();
+      }else if(e.key==='Escape'){
+        closeHeroSuggestions();
+      }
+    });
   }
   if(heroForm){
     heroForm.addEventListener('submit',function(e){
       var term=heroInput?heroInput.value.trim():'';
-      if(term){e.preventDefault();if(heroSug)heroSug.classList.remove('open');renderHeroResults(term);}
+      if(term){e.preventDefault();closeHeroSuggestions();renderHeroResults(term);}
     });
   }
   if(heroResClear){
     heroResClear.addEventListener('click',function(){
       if(heroInput)heroInput.value='';
-      if(heroSug)heroSug.classList.remove('open');
+      closeHeroSuggestions();
       if(heroResBox)heroResBox.classList.remove('open');
       watchRenderedReviewStats();
     });
@@ -484,7 +533,7 @@
     });
     document.addEventListener('click',function(e){
       if(!e.target.closest||!e.target.closest('.picker-wrap')){if(revSuggest)revSuggest.classList.remove('open');}
-      if(!e.target.closest||!e.target.closest('.search-shell')){if(heroSug)heroSug.classList.remove('open');}
+      if(!e.target.closest||!e.target.closest('.search-shell'))closeHeroSuggestions();
     });
   }
   function renderMenu(){

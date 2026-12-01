@@ -178,6 +178,13 @@ def update_metadata(html, count, profile_count):
         '<main><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">',
         '<main><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">',
     )
+    html = html.replace("<body>", '<body class="tn-directory">', 1)
+    if '/assets/tool-experience.css' not in html:
+        html = html.replace(
+            "</head>",
+            '<link rel="stylesheet" href="/assets/tool-experience.css">\n</head>',
+            1,
+        )
     return html.replace(">>>>>>>", "")
 
 

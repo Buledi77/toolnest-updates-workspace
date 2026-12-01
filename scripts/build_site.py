@@ -14,11 +14,17 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from content_metrics import measure, section_name, unique_marked_sections
+from tool_page_ux import (
+    ensure_tool_page_ux,
+    remove_legacy_decision_clarity,
+    researched_tool_page_slugs,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_CONFIG = ROOT / "data" / "site.json"
 INDEX_ALLOWLIST = ROOT / "data" / "index-allowlist.json"
 MIN_INDEXABLE_WORDS = 450
+MAX_META_DESCRIPTION_LENGTH = 155
 REVIEW_DIR = ROOT / "data" / "reviews"
 PUBLIC_HOST = "https://www.toolnestai.tech"
 FONT_CSS_URL = (
@@ -272,7 +278,7 @@ def make_title(parser: PageParser, path: Path, used: set[str]) -> str:
     relative = path.relative_to(ROOT).as_posix()
     if relative == "tools/index.html":
         catalog = load_catalog()
-        directory_title = "Software Tools Directory: {count} Listings, {profiles} Researched Profiles | ToolNest".format(
+        directory_title = "Software Tools: {count} Listings, {profiles} Researched | ToolNest".format(
             count=len(catalog),
             profiles=sum(bool(item.get("id")) for item in catalog),
         )
@@ -331,6 +337,12 @@ def make_title(parser: PageParser, path: Path, used: set[str]) -> str:
     base = re.sub(r"\s{2,}", " ", base).strip(" |:-,")
     # Clean up stray punctuation around colons (e.g., "Notion : who" -> "Notion: who")
     base = re.sub(r"\s*:\s*", ": ", base)
+    base = re.sub(
+        r":\s*who it is for and who should skip it$",
+        "",
+        base,
+        flags=re.IGNORECASE,
+    ).strip(" |:-")
     # If base starts with a colon after stripping, remove it
     base = base.lstrip(": ")
 
@@ -422,8 +434,8 @@ def make_description(parser: PageParser, path: Path, used: set[str]) -> str:
     generic_template = "compare fit, trade-offs, alternatives, and current"
     if generic_template in existing:
         existing = ""
-    # Only accept existing descriptions that are in the 140-160 range and don't end on weak stop words
-    if existing and 140 <= len(existing) <= 160 and existing not in used:
+    # Keep useful existing descriptions within the site's 155-character target.
+    if existing and 120 <= len(existing) <= MAX_META_DESCRIPTION_LENGTH and existing not in used:
         # Check for weak stop-word endings
         clean = existing.rstrip(" |:-,")
         words = clean.split()
@@ -439,13 +451,24 @@ def make_description(parser: PageParser, path: Path, used: set[str]) -> str:
         subject = re.sub(pat, "", subject, flags=re.IGNORECASE).strip(" |:-")
     subject = re.sub(r"\s{2,}", " ", subject).strip(" |:-,")
 
-    # Generate page-type-specific descriptions (target 140-160 chars)
+    # Generate concise, page-type-specific descriptions.
     if relative.startswith("tools/"):
-        description = (
-            f"{subject}: editorial review covering strengths, trade-offs, pricing, and "
-            "who should choose or skip this tool for your workflow. "
-            "Check official sources for the latest details."
+        tool_subject = re.sub(
+            r":\s*who it is for and who should skip it$",
+            "",
+            subject,
+            flags=re.IGNORECASE,
         )
+        if relative == "tools/price-and-limit-changes.html":
+            description = (
+                "Price and limit change log: source-linked vendor updates to pricing and "
+                "plan limits. Confirm current details on official pricing pages."
+            )
+        else:
+            description = (
+                f"{tool_subject}: pricing, workflow fit, key trade-offs, and who should "
+                "choose or skip it. Check official vendor pages for current plan details."
+            )
     elif relative.startswith("compare/"):
         description = (
             f"{subject}: head-to-head comparison covering features, pricing differences, "
@@ -483,6 +506,11 @@ def make_description(parser: PageParser, path: Path, used: set[str]) -> str:
             "The page you are looking for does not exist or has moved. "
             "Use the search bar or browse our tools directory to find what you need."
         )
+    elif relative == "editorial-policy.html":
+        description = (
+            "ToolNest editorial policy: how our research, pricing checks, rankings, and "
+            "corrections work. Learn what we verify and where affiliate links are disclosed."
+        )
     else:
         description = (
             f"{subject}: editorial analysis with features, pricing, and decision "
@@ -490,29 +518,17 @@ def make_description(parser: PageParser, path: Path, used: set[str]) -> str:
             "Verified details, trade-offs, and recommendations."
         )
 
-    # Trim to 160 chars without breaking words or leaving weak endings
-    if len(description) > 160:
-        description = description[:160].rsplit(" ", 1)[0]
+    # Trim without breaking words or leaving weak endings.
+    if len(description) > MAX_META_DESCRIPTION_LENGTH:
+        description = description[:MAX_META_DESCRIPTION_LENGTH].rsplit(" ", 1)[0]
         description = strip_weak_ending(description).rstrip(" ,;:-")
-
-    # Pad to 140 chars if too short
-    if len(description) < 140:
-        extra = " See official sources for the latest pricing and feature updates."
-        while len(description) < 140 and len(description) + len(extra) <= 160:
-            description += extra
-        if len(description) < 140:
-            # Last resort: pad with spaces then trim
-            description = (description + " " * (140 - len(description)))[:140]
 
     if description in used:
         stem = path.stem.replace("-", " ").title()
         description = f"{description} ({stem} guide)."
-    if len(description) > 160:
-        description = description[:160].rsplit(" ", 1)[0]
+    if len(description) > MAX_META_DESCRIPTION_LENGTH:
+        description = description[:MAX_META_DESCRIPTION_LENGTH].rsplit(" ", 1)[0]
         description = strip_weak_ending(description).rstrip(" ,;:-")
-    if len(description) < 140:
-        description = (description + " " * (140 - len(description)))[:140]
-
     return description
 
 
@@ -890,12 +906,10 @@ def add_editorial_strip(content: str, path: Path, config: dict) -> str:
         if re.search(r"(?<!not )hands-on tested", content, re.IGNORECASE)
         else "Research-based profile"
     )
-    updated = git_date(path)
     name = "ToolNest Research"
     strip = (
         '<div class="wrap tn-trust-strip">'
-        f'<p class="tn-research-line">{name} '
-        f'&middot; Editorial review {updated} &middot; '
+        f'<p class="tn-research-line">{name} &middot; '
         f'<a href="/how-we-test.html">{status}</a></p>'
         '<p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>'
         "</div>"
@@ -1887,7 +1901,7 @@ def _alt_href_for(slug: str) -> str:
 
 
 def add_decision_clarity_block(content, *args, **kwargs):
-    return content
+    return remove_legacy_decision_clarity(content)
 
 
 
@@ -1903,6 +1917,7 @@ def main() -> None:
     build_minified_assets()
     config = json.loads(SITE_CONFIG.read_text(encoding="utf-8"))
     allowlist = load_allowlist()
+    researched_tool_slugs = researched_tool_page_slugs()
     metrics = {}
     for path in sorted(ROOT.rglob("*.html")):
         relative = path.relative_to(ROOT).as_posix()
@@ -1910,8 +1925,9 @@ def main() -> None:
             content = path.read_text(encoding="utf-8")
             metrics[relative] = measure(content)
     unique = unique_marked_sections(metrics)
+    redirects = redirect_sources()
     indexable = {
-        relative: False if relative in NOINDEX_PAGES else (
+        relative: False if relative in NOINDEX_PAGES or page_route(relative) in redirects else (
             page_route(relative) in allowlist
             or (item.words >= MIN_INDEXABLE_WORDS and bool(unique[relative]))
         )
@@ -1926,6 +1942,8 @@ def main() -> None:
             continue
         content = path.read_text(encoding="utf-8")
         relative = path.relative_to(ROOT).as_posix()
+        if relative.startswith("tools/") and path.stem in researched_tool_slugs:
+            content = ensure_tool_page_ux(content, path.stem)
         parser = parse_page(content)
         title = make_title(parser, path, used_titles)
         description = make_description(parser, path, used_descriptions)

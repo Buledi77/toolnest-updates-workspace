@@ -110,8 +110,16 @@ def get_threshold_for_claim(claim_type: str, policy: dict) -> int:
 def get_production_tool_ids() -> set:
     """Get the set of 153 production tool IDs from tools-v1.json."""
     v1 = load_json(TOOLS_V1_PATH)
-    tools = (v1 if isinstance(v1,list) else v1.get("tools", []) if isinstance(v1, dict) else v1
-    return {t["id"] for t in tools}
+    tools = v1 if isinstance(v1, list) else (
+        v1.get("tools", []) if isinstance(v1, dict) else []
+    )
+    return {
+        tool["id"]
+        for tool in tools
+        if isinstance(tool, dict)
+        and isinstance(tool.get("id"), str)
+        and tool["id"]
+    }
 
 
 def get_expansion_only_ids() -> set:

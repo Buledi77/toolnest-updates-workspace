@@ -28,6 +28,15 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from build_site import (
+    MIN_INDEXABLE_WORDS,
+    NOINDEX_PAGES,
+    SKIP_PAGES,
+    page_route,
+    redirect_sources,
+)
+from content_metrics import measure, unique_marked_sections
+
 ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_PATH = ROOT / "sitemap.xml"
 INDEX_ALLOWLIST_PATH = ROOT / "data" / "index-allowlist.json"
@@ -341,7 +350,9 @@ def run_seo_check():
         # Check catalog tools are in search index
         if LEGACY_DATA_PATH.is_file():
             catalog = load_json(LEGACY_DATA_PATH)
-            for tool in (catalog if isinstance(catalog,list) else catalog.get("tools", []):
+            for tool in (
+                catalog if isinstance(catalog, list) else catalog.get("tools", [])
+            ):
                 tid = tool.get("id")
                 if tid and tid not in search_ids:
                     search_errors.append(f"Catalog tool {tid} not in search index")
@@ -422,19 +433,43 @@ def run_seo_check():
     # 13. Check Tier-C indexability consistency (v2 editorial vs HTML robots)
     tier_c_tools = ["circle", "deel", "gamma", "nutshell", "quo", "survicate", "tidio"]
     tier_c_errors = []
+    indexability_metrics = {}
+    for html_path in ROOT.rglob("*.html"):
+        relative = html_path.relative_to(ROOT).as_posix()
+        if ".git" not in html_path.parts and relative not in {"404.html", *SKIP_PAGES}:
+            indexability_metrics[relative] = measure(
+                html_path.read_text(encoding="utf-8")
+            )
+    unique_sections = unique_marked_sections(indexability_metrics)
+    redirects = redirect_sources()
     for tool in tier_c_tools:
         tool_path = f"tools/{tool}.html"
         meta = page_metas.get(tool_path)
         if meta:
             robots = meta.get("robots", "")
-            # All Tier-C tools should have consistent robots directives
-            # The authoritative rule: build_site.py quality gate determines indexability
-            # v2 editorial status is metadata only
             if not robots:
                 tier_c_errors.append(f"{tool_path}: missing robots directive")
-            elif "noindex" in robots.lower():
-                # Check if this is intentional (quality gate failure)
-                tier_c_errors.append(f"{tool_path}: has noindex — verify quality gate result is intentional")
+                continue
+            metrics = indexability_metrics.get(tool_path)
+            if not metrics:
+                tier_c_errors.append(f"{tool_path}: missing from indexability metrics")
+                continue
+            expected_indexable = (
+                False
+                if tool_path in NOINDEX_PAGES or page_route(tool_path) in redirects
+                else page_route(tool_path) in index_allowlist
+                or (
+                    metrics.words >= MIN_INDEXABLE_WORDS
+                    and bool(unique_sections.get(tool_path))
+                )
+            )
+            directives = {part.strip().lower() for part in robots.split(",")}
+            actual_indexable = "index" in directives and "noindex" not in directives
+            if actual_indexable != expected_indexable:
+                expected = "indexable" if expected_indexable else "noindex"
+                tier_c_errors.append(
+                    f"{tool_path}: robots directive does not match quality gate; expected {expected}"
+                )
 
     results["checks"]["tier_c_indexability"] = {
         "passed": len(tier_c_errors) == 0,

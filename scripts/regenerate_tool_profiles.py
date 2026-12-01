@@ -20,6 +20,8 @@ import re
 import sys
 from pathlib import Path
 
+from tool_page_ux import alternative_info, ensure_tool_page_ux
+
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_JSON_DIR = ROOT / "data" / "tools"
 TOOLS_HTML_DIR = ROOT / "tools"
@@ -83,8 +85,7 @@ def tool_slug_for_id(tool_id: str) -> str:
 
 
 def tool_route(tool_id: str) -> str:
-    slug = tool_slug_for_id(tool_id)
-    return f"/tools/{slug}.html"
+    return alternative_info(tool_id)[1]
 
 
 def comparison_route(slug: str) -> str | None:
@@ -418,13 +419,12 @@ def render_alternatives_section(data: dict) -> str:
     lines.append('<div class="p-alt-grid">')
 
     for alt_id in alternatives[:6]:
-        alt_slug = tool_slug_for_id(alt_id)
-        alt_route = tool_route(alt_id)
-        alt_name = alt_id.replace("-", " ").title()
+        alt_name, alt_route, _, profile_type = alternative_info(alt_id)
         lines.append(f'<div class="p-alt-card">')
         lines.append(f'<a href="{alt_route}" class="p-alt-link">')
         lines.append(f"<b>{esc(alt_name)}</b>")
-        lines.append(f'<span class="p-alt-action">View profile →</span>')
+        action = "View researched profile →" if profile_type == "Researched profile" else "Find directory listing →"
+        lines.append(f'<span class="p-alt-action">{action}</span>')
         lines.append("</a></div>")
 
     lines.append("</div></section>")
@@ -830,7 +830,7 @@ def generate_page(data: dict) -> str:
     html_parts.append("</div></section>")
 
     # Trust strip
-    html_parts.append('<div class="wrap tn-trust-strip"><p class="tn-research-line">ToolNest Research &middot; Editorial review 2026-11-23 &middot; <a href="/how-we-test.html">Research-based profile</a></p><p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p></div>')
+    html_parts.append('<div class="wrap tn-trust-strip"><p class="tn-research-line">ToolNest Research &middot; <a href="/how-we-test.html">Research-based profile</a></p><p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p></div>')
 
     # Content layout
     html_parts.append('<div class="wrap p-layout"><div class="p-main">')
@@ -853,7 +853,7 @@ def generate_page(data: dict) -> str:
     html_parts.append('<div class="f-end"><p>© 2026 ToolNest</p><a class="totop" href="#top">Back to top</a></div></div></div></footer>')
     html_parts.append("</body></html>")
 
-    return "\n".join(html_parts)
+    return ensure_tool_page_ux("\n".join(html_parts), slug, name)
 
 
 def main():

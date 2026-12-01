@@ -4,8 +4,10 @@
 import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -52,6 +54,27 @@ class TinyFishEnrichmentTests(unittest.TestCase):
             tinyfish.staged_output_path(None).is_relative_to(tinyfish.STAGING_DIR.resolve())
         )
 
+    def test_default_budget_caps_profile_pilot_at_79_max_cost_runs(self):
+        scheduled, deferred = tinyfish.budget_plan(
+            tinyfish.load_authoritative_tools(), tinyfish.MAX_AGENT_STEPS, tinyfish.Decimal("0")
+        )
+        self.assertEqual(79, len(scheduled))
+        self.assertEqual(74, len(deferred))
+        self.assertEqual(
+            tinyfish.Decimal("37.92"),
+            tinyfish.PRICE_PER_STEP_USD * tinyfish.MAX_AGENT_STEPS * len(scheduled),
+        )
+
+    def test_worst_case_budget_reservations_cannot_exceed_38_dollars(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            staging = Path(temporary)
+            ledger = staging / "ledger.sqlite3"
+            with patch.object(tinyfish, "STAGING_DIR", staging), patch.object(tinyfish, "LEDGER_PATH", ledger):
+                for index in range(79):
+                    self.assertIsNotNone(tinyfish.reserve_run_budget(str(index), 30))
+                self.assertIsNone(tinyfish.reserve_run_budget("over-budget", 30))
+                self.assertEqual(tinyfish.Decimal("37.92"), tinyfish.reserved_budget())
+
     def test_dry_run_needs_no_key_and_makes_no_api_call(self):
         result = subprocess.run(
             [sys.executable, str(ROOT / "scripts" / "enrich_with_tinyfish.py"), "--tool-id", "semrush"],
@@ -64,6 +87,8 @@ class TinyFishEnrichmentTests(unittest.TestCase):
         self.assertEqual("dry-run", report["mode"])
         self.assertEqual(0, report["api_calls"])
         self.assertEqual(["semrush"], [tool["tool_id"] for tool in report["tools"]])
+        self.assertEqual("38.00", report["budget_usd"])
+        self.assertEqual(30, report["max_agent_steps"])
 
 
 if __name__ == "__main__":

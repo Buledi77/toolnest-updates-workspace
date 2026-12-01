@@ -22,6 +22,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORTS_DIR = ROOT / "reports" / "phase3"
+MODULE_REPORTS = {
+    "A": "tool-inventory-report.json",
+    "B": "data-coverage-report.json",
+    "C": "evidence-freshness-report.json",
+    "D": "source-link-integrity.json",
+    "E": "affiliate-integrity-report.json",
+    "F": "seo-integrity-report.json",
+    "G": "internal-link-graph.json",
+}
 
 # Add project root to path so we can import scripts
 sys.path.insert(0, str(ROOT))
@@ -177,6 +186,12 @@ def main():
         print(f"Running module {module_id}...")
         result = run_module(module_id, check_external=args.check_external)
         all_results.append(result)
+        report_name = MODULE_REPORTS.get(module_id)
+        if report_name:
+            report_path = REPORTS_DIR / report_name
+            with report_path.open("w", encoding="utf-8") as report_file:
+                json.dump(result.get("result", {}), report_file, indent=2, ensure_ascii=False)
+                report_file.write("\n")
         print()
 
     duration = time.time() - start_time

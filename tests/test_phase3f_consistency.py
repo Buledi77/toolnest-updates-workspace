@@ -16,6 +16,17 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from build_site import (  # noqa: E402
+    MIN_INDEXABLE_WORDS,
+    NOINDEX_PAGES,
+    SKIP_PAGES,
+    load_allowlist,
+    page_route,
+    redirect_sources,
+)
+from content_metrics import measure, unique_marked_sections  # noqa: E402
 
 
 class TestTierCIndexability(unittest.TestCase):
@@ -36,7 +47,16 @@ class TestTierCIndexability(unittest.TestCase):
             self.assertIsNotNone(robots, f"{tool}: missing robots directive")
 
     def test_tier_c_tools_consistent_with_quality_gate(self):
-        """Tier-C tools with index,follow must pass the quality gate (words >= 450)."""
+        """Tier-C robots directives match the shared build-site indexability gate."""
+        metrics = {}
+        for html_path in ROOT.rglob("*.html"):
+            relative = html_path.relative_to(ROOT).as_posix()
+            if ".git" not in html_path.parts and relative not in {"404.html", *SKIP_PAGES}:
+                metrics[relative] = measure(html_path.read_text(encoding="utf-8"))
+        unique_sections = unique_marked_sections(metrics)
+        allowlist = load_allowlist()
+        redirects = redirect_sources()
+
         for tool in self.tier_c_tools:
             html_path = ROOT / "tools" / f"{tool}.html"
             content = html_path.read_text(encoding="utf-8")
@@ -44,13 +64,24 @@ class TestTierCIndexability(unittest.TestCase):
                 r'name=["\']robots["\']\s+content=["\']([^"\']+)["\']',
                 content, re.IGNORECASE
             )
-            if robots and "index" in robots.group(1).lower():
-                # Indexable pages must have sufficient content
-                words = len(content.split())
-                self.assertGreaterEqual(
-                    words, 450,
-                    f"{tool}: indexable but only {words} words (below 450 threshold)"
+            self.assertIsNotNone(robots, f"{tool}: missing robots directive")
+            relative = f"tools/{tool}.html"
+            expected_indexable = (
+                False
+                if relative in NOINDEX_PAGES or page_route(relative) in redirects
+                else page_route(relative) in allowlist
+                or (
+                    metrics[relative].words >= MIN_INDEXABLE_WORDS
+                    and bool(unique_sections.get(relative))
                 )
+            )
+            directives = {part.strip().lower() for part in robots.group(1).split(",")}
+            actual_indexable = "index" in directives and "noindex" not in directives
+            self.assertEqual(
+                actual_indexable,
+                expected_indexable,
+                f"{tool}: robots directive disagrees with the shared quality gate",
+            )
 
 
 class TestShellLeakage(unittest.TestCase):

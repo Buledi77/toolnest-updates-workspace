@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Weekly growth measurement: indexable pages, sitemap URLs, orphans, thin pages.
+"""Weekly growth measurement: indexable pages, sitemap URLs, low-link pages, thin pages.
 
 Also reads any GSC CSV exports the owner places in data/gsc/ (never fabricated).
 """
@@ -43,7 +43,8 @@ def main() -> None:
         "indexable_pages": m["indexable"],
         "noindex_pages": m["noindex"],
         "sitemap_urls": m["sitemap_urls"],
-        "orphan_pages_under_5_inbound": len(m["orphans_under_5_inbound"]),
+        "low_inbound_pages_under_5": len(m["low_inbound_under_5"]),
+        "orphan_pages": len(m["zero_inbound"]),
         "unreachable_sitemap_urls": len(m["unreachable_from_home"]),
         "titles_over_60": len(m["titles_over_60"]),
         "descriptions_over_155": len(m["descs_over_155"]),
@@ -54,7 +55,8 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {OUT}")
-    for k in ("indexable_pages", "sitemap_urls", "orphan_pages_under_5_inbound",
+    for k in ("indexable_pages", "sitemap_urls", "low_inbound_pages_under_5",
+              "orphan_pages",
               "unreachable_sitemap_urls", "duplicate_h2_pages"):
         print(f"  {k}: {report[k]}")
 

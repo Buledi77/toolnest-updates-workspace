@@ -20,11 +20,14 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_JSON_DIR = ROOT / "data" / "tools"
 TOOLS_HTML_DIR = ROOT / "tools"
+sys.path.insert(0, str(ROOT / "scripts"))
+from tool_page_ux import alternative_info
 
 
 def load_tool(slug: str) -> dict:
@@ -116,13 +119,12 @@ def validate(slug: str) -> list[str]:
     relationships = data.get("relationships", {})
     alternatives = relationships.get("alternatives", [])
     if alternatives:
-        if 'id="alternatives"' not in html_content:
+        if 'id="alternatives"' not in html_content and 'class="tn-pro-alts"' not in html_content:
             issues.append("Has alternatives data but no alternatives section")
 
     # Check internal links to alternatives
     for alt_id in alternatives:
-        alt_slug = alt_id if alt_id != "moz-pro" else "mozpro"
-        alt_link = f"/tools/{alt_slug}.html"
+        _, alt_link, _, _ = alternative_info(alt_id)
         if alt_link not in html_content:
             issues.append(f"Alternative link {alt_link} missing")
 
@@ -149,7 +151,7 @@ def validate(slug: str) -> list[str]:
             has_real_capabilities = True
             break
     if has_real_capabilities:
-        if 'id="capabilities"' not in html_content:
+        if 'id="capabilities"' not in html_content and 'id="use-cases"' not in html_content:
             issues.append("Has capabilities data but no capabilities section")
 
     # Check evidence section (if claims exist)

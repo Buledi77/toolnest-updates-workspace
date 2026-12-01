@@ -545,14 +545,21 @@ class TestProductionScope(unittest.TestCase):
     """Test production scope validation."""
     
     def test_expansion_tools_excluded(self):
-        from validate_production_scope import get_expansion_only_ids, get_production_tool_ids
+        from validate_production_scope import (
+            get_catalog_listing_slugs,
+            get_expansion_only_ids,
+            get_production_tool_ids,
+            validate_production_scope,
+        )
         
         expansion = get_expansion_only_ids()
+        listing_slugs = get_catalog_listing_slugs()
         production = get_production_tool_ids()
         
-        # Expansion tools should not be in production
         self.assertTrue(len(expansion) > 0)
         self.assertEqual(len(production & expansion), 0)
+        self.assertEqual(listing_slugs & expansion, set())
+        self.assertTrue(validate_production_scope()["checks"]["homepage"]["passed"])
 
 
 class TestDateSafety(unittest.TestCase):

@@ -6,17 +6,23 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sqlite3
 import sys
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from decimal import Decimal, ROUND_FLOOR
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "tools-v1.json"
 STAGING_DIR = ROOT / "data" / "staging" / "tinyfish"
+LEDGER_PATH = STAGING_DIR / "budget-ledger.sqlite3"
 API_URL = "https://agent.tinyfish.ai/v1/automation/run-sse"
+MAX_BUDGET_USD = Decimal("38.00")
+PRICE_PER_STEP_USD = Decimal("0.016")
+MAX_AGENT_STEPS = 30
 
 
 class TinyFishError(RuntimeError):
@@ -35,7 +41,7 @@ def load_authoritative_tools() -> list[dict[str, Any]]:
     return tools
 
 
-def make_payload(tool: dict[str, Any]) -> dict[str, Any]:
+def make_payload(tool: dict[str, Any], max_steps: int = MAX_AGENT_STEPS) -> dict[str, Any]:
     name = str(tool["name"]).strip()
     site = str(tool["site"]).strip()
     return {
@@ -51,7 +57,7 @@ def make_payload(tool: dict[str, Any]) -> dict[str, Any]:
         "browser_profile": "lite",
         "agent_config": {
             "mode": "strict",
-            "max_steps": 30,
+            "max_steps": max_steps,
             "max_duration_seconds": 300
         },
         "output_schema": {
@@ -120,8 +126,10 @@ def parse_sse(response: Any) -> dict[str, Any]:
     }
 
 
-def run_tinyfish(tool: dict[str, Any], api_key: str, timeout: int) -> dict[str, Any]:
-    request_data = json.dumps(make_payload(tool)).encode("utf-8")
+def run_tinyfish(
+    tool: dict[str, Any], api_key: str, timeout: int, max_steps: int
+) -> dict[str, Any]:
+    request_data = json.dumps(make_payload(tool, max_steps)).encode("utf-8")
     request = urllib.request.Request(
         API_URL,
         data=request_data,
@@ -159,12 +167,57 @@ def staged_output_path(value: str | None) -> Path:
     return candidate
 
 
+def reserved_budget() -> Decimal:
+    if not LEDGER_PATH.exists():
+        return Decimal("0")
+    with sqlite3.connect(LEDGER_PATH) as connection:
+        rows = connection.execute("SELECT reserved_usd FROM reservations").fetchall()
+    return sum((Decimal(row[0]) for row in rows), Decimal("0"))
+
+
+def reserve_run_budget(tool_id: str, max_steps: int) -> Decimal | None:
+    reservation = PRICE_PER_STEP_USD * max_steps
+    STAGING_DIR.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(LEDGER_PATH, timeout=30) as connection:
+        connection.execute(
+            "CREATE TABLE IF NOT EXISTS reservations ("
+            "tool_id TEXT NOT NULL, reserved_usd TEXT NOT NULL, "
+            "reserved_at TEXT NOT NULL)"
+        )
+        connection.execute("BEGIN IMMEDIATE")
+        rows = connection.execute("SELECT reserved_usd FROM reservations").fetchall()
+        spent = sum((Decimal(row[0]) for row in rows), Decimal("0"))
+        if spent + reservation > MAX_BUDGET_USD:
+            connection.rollback()
+            return None
+        connection.execute(
+            "INSERT INTO reservations (tool_id, reserved_usd, reserved_at) VALUES (?, ?, ?)",
+            (tool_id, str(reservation), datetime.now(timezone.utc).isoformat()),
+        )
+    return spent + reservation
+
+
+def budget_plan(
+    tools: list[dict[str, Any]], max_steps: int, spent: Decimal
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    per_run = PRICE_PER_STEP_USD * max_steps
+    remaining = max(Decimal("0"), MAX_BUDGET_USD - spent)
+    affordable_runs = int((remaining / per_run).to_integral_value(rounding=ROUND_FLOOR))
+    return tools[:affordable_runs], tools[affordable_runs:]
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--execute", action="store_true", help="Call TinyFish; default mode is a no-network dry run.")
     parser.add_argument("--tool-id", action="append", dest="tool_ids", help="Limit execution to this authoritative tool ID; repeatable.")
     parser.add_argument("--limit", type=int, help="Limit the selected tools, useful for a small paid pilot.")
     parser.add_argument("--timeout", type=int, default=330, help="Per-tool HTTP timeout in seconds (default: 330).")
+    parser.add_argument(
+        "--max-agent-steps",
+        type=int,
+        default=MAX_AGENT_STEPS,
+        help=f"Maximum TinyAgent steps per tool (1-{MAX_AGENT_STEPS}; default: {MAX_AGENT_STEPS}).",
+    )
     parser.add_argument("--output", help="Write results under data/staging/tinyfish/ (execution only).")
     return parser.parse_args()
 
@@ -175,6 +228,8 @@ def main() -> int:
         raise SystemExit("--limit must be a positive integer.")
     if args.timeout < 1:
         raise SystemExit("--timeout must be a positive integer.")
+    if not 1 <= args.max_agent_steps <= MAX_AGENT_STEPS:
+        raise SystemExit(f"--max-agent-steps must be between 1 and {MAX_AGENT_STEPS}.")
 
     tools = load_authoritative_tools()
     by_id = {tool["id"]: tool for tool in tools}
@@ -186,24 +241,37 @@ def main() -> int:
     if args.limit is not None:
         tools = tools[:args.limit]
 
+    spent = reserved_budget()
+    scheduled, deferred = budget_plan(tools, args.max_agent_steps, spent)
+    per_run = PRICE_PER_STEP_USD * args.max_agent_steps
+
     if not args.execute:
         preview = {
             "mode": "dry-run",
             "api_calls": 0,
+            "budget_usd": str(MAX_BUDGET_USD),
+            "reserved_worst_case_usd": str(spent),
+            "max_agent_steps": args.max_agent_steps,
+            "max_cost_per_tool_usd": str(per_run),
             "authoritative_tools_selected": len(tools),
+            "authoritative_tools_scheduled": len(scheduled),
+            "authoritative_tools_deferred_by_budget": [tool["id"] for tool in deferred],
             "tools": [
                 {
                     "tool_id": tool["id"],
                     "name": tool["name"],
                     "official_site": tool["site"],
-                    "request": make_payload(tool)
+                    "request": make_payload(tool, args.max_agent_steps)
                 }
-                for tool in tools
+                for tool in scheduled
             ],
-            "output_policy": "Execution results are written only under data/staging/tinyfish/."
+            "output_policy": "Execution results are written only under data/staging/tinyfish/; each request reserves its maximum possible cost against the $38 lifetime cap."
         }
         print(json.dumps(preview, indent=2, ensure_ascii=False))
         return 0
+
+    if not scheduled:
+        raise SystemExit("No TinyFish runs fit within the remaining $38 worst-case budget.")
 
     api_key = os.environ.get("TINYFISH_API_KEY", "").strip()
     if not api_key:
@@ -214,13 +282,22 @@ def main() -> int:
         "collected_at": datetime.now(timezone.utc).isoformat(),
         "mode": "execute",
         "catalog_policy": "153 authoritative id records only; no catalog files are modified",
+        "budget_usd": str(MAX_BUDGET_USD),
+        "max_agent_steps": args.max_agent_steps,
+        "max_cost_per_tool_usd": str(per_run),
+        "reserved_worst_case_usd_before_run": str(spent),
+        "deferred_tool_ids": [tool["id"] for tool in deferred],
         "results": []
     }
     failures = 0
 
-    for tool in tools:
+    for tool in scheduled:
+        total_reserved = reserve_run_budget(tool["id"], args.max_agent_steps)
+        if total_reserved is None:
+            print("TinyFish $38 worst-case budget is exhausted; stopping before another request.", file=sys.stderr)
+            break
         try:
-            result = run_tinyfish(tool, api_key, args.timeout)
+            result = run_tinyfish(tool, api_key, args.timeout, args.max_agent_steps)
             report["results"].append({
                 "tool_id": tool["id"],
                 "name": tool["name"],
@@ -239,10 +316,12 @@ def main() -> int:
             })
             print(f"{tool['id']}: {error}", file=sys.stderr)
 
+        report["reserved_worst_case_usd"] = str(total_reserved)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(f"Staged {len(report['results'])} result(s) in {output_path.relative_to(ROOT)}.")
+    print(f"Worst-case TinyFish spend reserved: ${report.get('reserved_worst_case_usd', str(spent))}.")
     print(f"Failures: {failures}")
     return 1 if failures else 0
 

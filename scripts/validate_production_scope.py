@@ -45,8 +45,31 @@ def load_json(path: Path) -> Any:
 def get_production_tool_ids() -> Set[str]:
     """Get the set of 153 production tool IDs from tools-v1.json."""
     v1 = load_json(TOOLS_V1_PATH)
-    tools = (v1 if isinstance(v1,list) else v1.get("tools", []) if isinstance(v1, dict) else v1
-    return {t["id"] for t in tools}
+    tools = v1 if isinstance(v1, list) else (
+        v1.get("tools", []) if isinstance(v1, dict) else []
+    )
+    return {
+        tool["id"]
+        for tool in tools
+        if isinstance(tool, dict)
+        and isinstance(tool.get("id"), str)
+        and tool["id"]
+    }
+
+
+def get_catalog_listing_slugs() -> Set[str]:
+    """Get every listing slug, including legacy listings without researched IDs."""
+    v1 = load_json(TOOLS_V1_PATH)
+    tools = v1 if isinstance(v1, list) else (
+        v1.get("tools", []) if isinstance(v1, dict) else []
+    )
+    return {
+        tool["slug"]
+        for tool in tools
+        if isinstance(tool, dict)
+        and isinstance(tool.get("slug"), str)
+        and tool["slug"]
+    }
 
 
 def get_expansion_only_ids() -> Set[str]:
@@ -54,7 +77,7 @@ def get_expansion_only_ids() -> Set[str]:
     if not CATALOG_RECON_PATH.is_file():
         return set()
     recon = load_json(CATALOG_RECON_PATH)
-    return set(recon.get("expansion_only_tools", []))
+    return set(recon.get("expansion_only_tools", [])) - get_catalog_listing_slugs()
 
 
 def check_html_file(path: Path, expansion_ids: Set[str]) -> List[dict]:
@@ -66,11 +89,12 @@ def check_html_file(path: Path, expansion_ids: Set[str]) -> List[dict]:
         return issues
     
     for eid in expansion_ids:
-        # Check for tool_id references in various formats
+        # Match IDs and profile routes, not brand-name substrings such as
+        # "Replit" inside the allowed listing name "Replit Agent".
         patterns = [
-            rf'\b{re.escape(eid)}\b',  # Direct ID match
-            rf'href=["\'].*?/{re.escape(eid)}',  # Link to tool
-            rf'data-tool=["\']?{re.escape(eid)}',  # Data attribute
+            rf'["\']{re.escape(eid)}["\']',
+            rf'href=["\'][^"\']*/tools/{re.escape(eid)}(?:\.html|[/?#])',
+            rf'\bdata-(?:tool|slug|id)=["\']{re.escape(eid)}["\']',
         ]
         for pattern in patterns:
             if re.search(pattern, content, re.IGNORECASE):
