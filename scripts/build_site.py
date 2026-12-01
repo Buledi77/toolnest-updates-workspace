@@ -1317,7 +1317,15 @@ def add_breadcrumb_schema(
 
 
 def load_catalog() -> list[dict]:
-    return json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8")).get("tools", [])
+    v1_path = ROOT / "data" / "tools-v1.json"
+    if v1_path.exists():
+        raw = json.loads(v1_path.read_text(encoding="utf-8"))
+        items = raw if isinstance(raw, list) else raw.get("tools", [])
+        if isinstance(items, list) and items:
+            return [x for x in items if isinstance(x, dict)]
+    legacy = json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
+    items = legacy if isinstance(legacy, list) else legacy.get("tools", [])
+    return [x for x in items if isinstance(x, dict)]
 
 
 def ensure_tools_directory_noscript(content: str, relative: str) -> str:
@@ -1326,7 +1334,19 @@ def ensure_tools_directory_noscript(content: str, relative: str) -> str:
     if relative != "tools/index.html":
         return content
 
-    tools = sorted(load_catalog(), key=lambda t: t["name"].lower())
+    def tool_cat_label(item: dict) -> str:
+        c = item.get("cat")
+        if isinstance(c, str) and c.strip():
+            return c.strip()
+        cat_obj = item.get("category")
+        if isinstance(cat_obj, dict) and isinstance(cat_obj.get("label"), str) and cat_obj["label"].strip():
+            return cat_obj["label"].strip()
+        if isinstance(cat_obj, str) and cat_obj.strip():
+            return cat_obj.strip()
+        return "Software"
+
+    raw_tools = [t for t in load_catalog() if isinstance(t, dict) and (t.get("name") or t.get("id"))]
+    tools = sorted(raw_tools, key=lambda t: str(t.get("name") or t.get("id") or "").lower())
     count = len(tools)
 
     # Build the noscript list
@@ -1338,10 +1358,11 @@ def ensure_tools_directory_noscript(content: str, relative: str) -> str:
     lines.append(f'    <h2>All {count} tool profiles</h2>')
     lines.append('    <ul>')
     for t in tools:
-        name = html.escape(t["name"])
-        cat = html.escape(t["cat"])
-        slug = t["id"]
-        lines.append(f'      <li><a href="/tools/{slug}.html">{name}</a> &mdash; {cat}</li>')
+        name = html.escape(str(t.get("name") or t.get("id") or ""))
+        cat = html.escape(tool_cat_label(t))
+        slug = html.escape(str(t.get("id") or t.get("slug") or ""))
+        if slug:
+            lines.append(f'      <li><a href="/tools/{slug}.html">{name}</a> &mdash; {cat}</li>')
     lines.append('    </ul>')
     lines.append('  </nav>')
     noscript_block = "\n".join(lines)
