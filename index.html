@@ -8,16 +8,22 @@
  <style>
  :root {
  --bg: #ffffff;
- --surface: #f8fafc;
+ --surface: #f4fbf8;
  --ink: #0f172a;
  --muted: #334155;
  --line: #cbd5e1;
- --accent: #0f766e;
- --accent-dark: #115e59;
- --soft: #f0fdfa;
- --warn-bg: #fef2f2;
- --warn-line: #fecaca;
- --warn-ink: #7f1d1d;
+ --emerald: #047857;
+ --emerald-dark: #065f46;
+ --emerald-soft: #ecfdf5;
+ --amber-soft: #fffbeb;
+ --amber-line: #fde68a;
+ --amber-ink: #92400e;
+ --sky-soft: #eff6ff;
+ --sky-line: #bfdbfe;
+ --sky-ink: #1e40af;
+ --rose-soft: #fef2f2;
+ --rose-line: #fecaca;
+ --rose-ink: #991b1b;
  }
  * { box-sizing: border-box; }
  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
@@ -26,34 +32,34 @@
 
  header.hd { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
  .hd-in { display: flex; align-items: center; gap: 16px; min-height: 64px; flex-wrap: wrap; }
- .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 1.15rem; color: var(--ink); }
- .pill-cnt { font-size: 0.75rem; font-weight: 700; color: var(--accent); background: var(--soft); border: 1px solid #99f6e4; padding: 2px 9px; border-radius: 999px; }
- .top-search { flex: 1 1 260px; display: flex; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 6px 12px; }
+ .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 1.18rem; color: var(--ink); }
+ .pill-cnt { font-size: 0.75rem; font-weight: 800; color: var(--emerald); background: var(--emerald-soft); border: 1px solid #a7f3d0; padding: 2px 9px; border-radius: 999px; }
+ .top-search { flex: 1 1 250px; display: flex; border: 1px solid var(--line); border-radius: 10px; background: #f8fafc; padding: 6px 12px; }
  .top-search input { width: 100%; border: 0; background: transparent; outline: none; font-size: 0.92rem; color: var(--ink); }
  nav.top-nav { display: flex; align-items: center; gap: 18px; font-size: 0.92rem; font-weight: 600; color: var(--muted); }
  nav.top-nav a:hover { color: var(--ink); }
- .btn-teal { background: var(--accent); color: #ffffff !important; padding: 9px 15px; border-radius: 9px; font-weight: 700; font-size: 0.9rem; border: 0; cursor: pointer; display: inline-block; }
- .btn-teal:hover { background: var(--accent-dark); }
- .btn-line { background: #ffffff; color: var(--ink) !important; border: 1px solid var(--line); padding: 9px 14px; border-radius: 9px; font-weight: 600; font-size: 0.9rem; display: inline-block; }
+ .btn-eg { background: var(--emerald); color: #ffffff !important; padding: 9px 15px; border-radius: 9px; font-weight: 700; font-size: 0.9rem; border: 0; cursor: pointer; display: inline-block; }
+ .btn-eg:hover { background: var(--emerald-dark); }
+ .btn-out { background: #ffffff; color: var(--ink) !important; border: 1px solid var(--line); padding: 9px 14px; border-radius: 9px; font-weight: 600; font-size: 0.9rem; display: inline-block; cursor: pointer; }
 
- .hero { padding: 44px 0 34px; background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%); border-bottom: 1px solid var(--line); }
- .hero-grid { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 28px; align-items: start; }
+ .hero { position: relative; overflow: hidden; padding: 44px 0 36px; background: radial-gradient(circle at 12% 18%, #d1fae5 0%, transparent 42%), radial-gradient(circle at 88% 15%, #fef3c7 0%, transparent 40%), linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%); border-bottom: 1px solid var(--line); }
+ .hero-grid { display: grid; grid-template-columns: 1.32fr 0.88fr; gap: 28px; align-items: start; }
  @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } }
- .kicker { font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
- h1.h-main { margin: 0 0 12px; font-size: clamp(2.1rem, 4.2vw, 3.1rem); line-height: 1.08; letter-spacing: -0.03em; color: var(--ink); font-weight: 800; }
- .h-sub { margin: 0 0 20px; font-size: 1.03rem; color: var(--muted); max-width: 60ch; }
- .search-panel { display: flex; gap: 10px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; box-shadow: 0 4px 16px rgba(15,23,42,.05); max-width: 640px; }
+ .kicker { display: inline-block; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--emerald); background: var(--emerald-soft); border: 1px solid #a7f3d0; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+ h1.h-main { margin: 0 0 12px; font-size: clamp(2.15rem, 4.3vw, 3.15rem); line-height: 1.07; letter-spacing: -0.03em; color: var(--ink); font-weight: 800; }
+ .h-sub { margin: 0 0 20px; font-size: 1.04rem; color: var(--muted); max-width: 60ch; }
+ .search-panel { display: flex; gap: 10px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; box-shadow: 0 6px 20px rgba(4,120,87,.08); max-width: 640px; }
  .search-panel input { flex: 1 1 220px; border: 0; outline: none; padding: 8px 10px; font-size: 0.95rem; color: var(--ink); }
- .quick-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
- .q-chip { font-size: 0.8rem; font-weight: 600; color: var(--muted); background: var(--surface); border: 1px solid #e2e8f0; padding: 4px 10px; border-radius: 999px; }
- .q-chip:hover { border-color: var(--accent); color: var(--accent); }
+ .stats-strip { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+ .stat-pill { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px 14px; font-size: 0.84rem; color: var(--muted); }
+ .stat-pill strong { color: var(--ink); font-size: 0.95rem; }
 
- .evidence-card { background: #ffffff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; box-shadow: 0 6px 22px rgba(15,23,42,.05); }
- .evidence-card h2 { margin: 0 0 6px; font-size: 1.15rem; color: var(--ink); }
- .evidence-card p.lead { margin: 0 0 14px; font-size: 0.88rem; color: var(--muted); }
+ .ev-card { background: #ffffff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; box-shadow: 0 8px 24px rgba(15,23,42,.06); }
+ .ev-card h2 { margin: 0 0 6px; font-size: 1.15rem; color: var(--ink); }
+ .ev-card p.lead { margin: 0 0 14px; font-size: 0.88rem; color: var(--muted); }
  .ev-row { display: flex; gap: 10px; margin-bottom: 12px; font-size: 0.88rem; color: var(--muted); }
  .ev-row:last-child { margin-bottom: 0; }
- .ev-num { flex: 0 0 22px; height: 22px; border-radius: 999px; background: var(--soft); color: var(--accent); border: 1px solid #99f6e4; font-weight: 800; font-size: 0.76rem; display: inline-flex; align-items: center; justify-content: center; margin-top: 2px; }
+ .ev-num { flex: 0 0 22px; height: 22px; border-radius: 999px; background: var(--emerald-soft); color: var(--emerald); border: 1px solid #a7f3d0; font-weight: 800; font-size: 0.76rem; display: inline-flex; align-items: center; justify-content: center; margin-top: 2px; }
 
  .sec { padding: 34px 0; }
  .sec-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
@@ -61,35 +67,48 @@
  .sec-top p { margin: 2px 0 0; font-size: 0.9rem; color: var(--muted); }
 
  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
- .tab-btn { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--muted); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
- .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+ .tab-btn { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--muted); font-size: 0.84rem; font-weight: 700; cursor: pointer; }
+ .tab-btn.active { background: var(--emerald); color: #fff; border-color: var(--emerald); }
 
  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
  @media (max-width: 960px) { .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
  @media (max-width: 620px) { .grid-3 { grid-template-columns: 1fr; } }
 
  .t-card { border: 1px solid var(--line); border-radius: 12px; padding: 18px; background: #fff; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
- .t-card:hover { border-color: var(--accent); }
- .t-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
- .t-cat { font-size: 0.74rem; font-weight: 700; color: var(--accent); background: var(--soft); padding: 3px 9px; border-radius: 999px; }
+ .t-card:hover { border-color: var(--emerald); box-shadow: 0 6px 18px rgba(4,120,87,.07); }
+ .t-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+ .t-cat { font-size: 0.74rem; font-weight: 700; color: var(--emerald); background: var(--emerald-soft); padding: 3px 9px; border-radius: 999px; }
+ .t-rev-cnt { font-size: 0.74rem; font-weight: 700; color: var(--sky-ink); background: var(--sky-soft); border: 1px solid var(--sky-line); padding: 2px 8px; border-radius: 999px; }
  .t-price { font-size: 0.78rem; font-weight: 700; color: var(--muted); }
  .t-head { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
- .t-logo { width: 32px; height: 32px; border-radius: 8px; border: 1px solid #e2e8f0; background: var(--surface); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.78rem; color: var(--accent); overflow: hidden; flex-shrink: 0; }
+ .t-logo { width: 34px; height: 34px; border-radius: 9px; border: 1px solid #e2e8f0; background: #f8fafc; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.78rem; color: var(--emerald); overflow: hidden; flex-shrink: 0; }
  .t-logo img { width: 20px; height: 20px; object-fit: contain; }
- .t-head h3 { margin: 0; font-size: 1.04rem; }
+ .t-head h3 { margin: 0; font-size: 1.05rem; }
  .t-best { margin: 0; font-size: 0.88rem; color: var(--muted); }
- .t-skip { background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink); font-size: 0.82rem; padding: 8px 10px; border-radius: 8px; }
+ .t-skip { background: var(--rose-soft); border: 1px solid var(--rose-line); color: var(--rose-ink); font-size: 0.82rem; padding: 8px 10px; border-radius: 8px; }
  .t-foot { display: flex; justify-content: space-between; align-items: center; font-size: 0.86rem; font-weight: 700; padding-top: 8px; border-top: 1px solid #f1f5f9; }
- .t-foot a.open-a { color: var(--accent); }
+ .t-foot a.open-a { color: var(--emerald); }
  .t-foot a.ext-a { color: var(--muted); font-weight: 600; }
 
- .cmp-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
- .cmp-box { border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: var(--surface); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
- .cmp-box:hover { border-color: var(--accent); background: #fff; }
- .cmp-box strong { font-size: 0.92rem; }
- .cmp-box span { font-size: 0.82rem; color: var(--accent); font-weight: 700; }
+ .insights-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+ @media (max-width: 860px) { .insights-grid { grid-template-columns: 1fr; } }
+ .ins-card { border-radius: 12px; padding: 18px; border: 1px solid var(--line); }
+ .ins-card.g { background: var(--emerald-soft); border-color: #a7f3d0; }
+ .ins-card.a { background: var(--amber-soft); border-color: var(--amber-line); }
+ .ins-card.b { background: var(--sky-soft); border-color: var(--sky-line); }
+ .ins-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+ .ins-card h3 { margin: 6px 0 6px; font-size: 1.04rem; }
+ .ins-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
 
- footer.ft { border-top: 1px solid var(--line); background: var(--surface); padding: 24px 0; margin-top: 20px; font-size: 0.88rem; color: var(--muted); }
+ .review-box { border: 1px solid var(--line); border-radius: 14px; padding: 20px; background: #f8fafc; }
+ .rev-form { display: grid; gap: 10px; margin-top: 12px; }
+ .rev-row2 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+ @media (max-width: 720px) { .rev-row2 { grid-template-columns: 1fr; } }
+ .rev-form input, .rev-form select, .rev-form textarea { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-size: 0.9rem; font-family: inherit; }
+ .rev-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 14px; }
+ .rev-item { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px; font-size: 0.88rem; }
+
+ footer.ft { border-top: 1px solid var(--line); background: #f8fafc; padding: 24px 0; margin-top: 24px; font-size: 0.88rem; color: var(--muted); }
  .ft-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
  .ft-nav { display: flex; gap: 18px; flex-wrap: wrap; }
  </style>
@@ -126,7 +145,7 @@
  <a href="/tools/index.html">All tools</a>
  <a href="/compare/index.html">Comparisons</a>
  <a href="/best/index.html">Best picks</a>
- <a class="btn-teal" href="/tools/index.html">Browse directory</a>
+ <a class="btn-eg" href="/tools/index.html">Browse directory</a>
  </nav>
  </div>
  </header>
@@ -134,36 +153,35 @@
  <section class="hero">
  <div class="wrap hero-grid">
  <div>
- <div class="kicker">Independent Software Decision Support</div>
+ <span class="kicker">Evergreen Buyer Intelligence &middot; 600+ Tools</span>
  <h1 class="h-main">Choose the right tool with evidence, not hype.</h1>
- <p class="h-sub">Compare real workflow fit, skip-if boundaries, and pricing transparency across <strong>600+ tools</strong>—built to help you decide faster without paid ranking fluff.</p>
+ <p class="h-sub">Real workflow fit, skip-if warnings, pricing clarity, and live community workflow notes—built to beat bloated directories with clean, high-signal decisions.</p>
  <form class="search-panel" action="/tools/index.html" method="get">
- <input type="text" name="q" placeholder="What job do you need software to do? (e.g. email marketing, SEO)" aria-label="What job do you need software to do?">
- <button class="btn-teal" type="submit">Find matching tools</button>
- <a class="btn-line" href="/compare/index.html">Compare side by side</a>
+ <input type="text" name="q" placeholder="What are you trying to solve? (e.g. SEO, email automation, CRM)" aria-label="What are you trying to solve?">
+ <button class="btn-eg" type="submit">Find matching tools</button>
+ <a class="btn-out" href="/compare/index.html">Compare side by side</a>
  </form>
- <div class="quick-tags">
- <a class="q-chip" href="/tools/index.html?q=AI">AI Tools</a>
- <a class="q-chip" href="/tools/index.html?q=SEO">SEO &amp; Marketing</a>
- <a class="q-chip" href="/tools/index.html?q=CRM">CRM &amp; Sales</a>
- <a class="q-chip" href="/tools/index.html?free=1">Free tier tools</a>
+ <div class="stats-strip">
+ <div class="stat-pill"><strong>600+</strong> researched tools</div>
+ <div class="stat-pill"><strong id="total-notes-count">0</strong> live workflow notes logged</div>
+ <div class="stat-pill"><strong>0</strong> paid ranking placements</div>
  </div>
  </div>
 
- <aside class="evidence-card" aria-label="Know what is known">
+ <aside class="ev-card" aria-label="Know what is known">
  <h2>Know what is known</h2>
- <p class="lead">Clear separation between recorded facts and fit guidance.</p>
+ <p class="lead">Facts stay separate from fit guidance so buyers see real trade-offs.</p>
  <div class="ev-row">
  <span class="ev-num">1</span>
- <div><strong>Pricing transparency:</strong> Starting price or free-tier status shown upfront, with a clear reminder to verify current limits.</div>
+ <div><strong>Pricing &amp; tiers:</strong> Starting prices or free-tier status shown clearly, with a prompt to verify current plan limits.</div>
  </div>
  <div class="ev-row">
  <span class="ev-num">2</span>
- <div><strong>Fit paired with skip-if:</strong> Every pick states who it helps and when to skip it.</div>
+ <div><strong>Best fit + skip-if:</strong> Every card pairs practical strengths with clear reasons to pass.</div>
  </div>
  <div class="ev-row">
  <span class="ev-num">3</span>
- <div><strong>No invented scores:</strong> Practical trade-offs over synthetic star ratings.</div>
+ <div><strong>Automatic note counts:</strong> Every workflow note submitted updates counts automatically.</div>
  </div>
  </aside>
  </div>
@@ -173,10 +191,10 @@
  <div class="wrap">
  <div class="sec-top">
  <div>
- <h2>Explore tools by workflow category</h2>
- <p>Switch tabs to inspect practical fit and skip-if notes across 600+ tools.</p>
+ <h2>Interactive picks by category</h2>
+ <p>Switch tabs to explore tools, logos, pricing status, skip-if boundaries, and note counts.</p>
  </div>
- <a class="btn-line" href="/tools/index.html">View all 633 tools</a>
+ <a class="btn-out" href="/tools/index.html">See all 633 tools</a>
  </div>
  <div class="tabs" id="cat-tabs"></div>
  <div class="grid-3" id="featured-cards"></div>
@@ -187,16 +205,54 @@
  <div class="wrap">
  <div class="sec-top">
  <div>
- <h2>Popular head-to-head comparisons</h2>
- <p>Compare fit, pricing trade-offs, and who should skip each option.</p>
+ <h2>Buyer insights for smarter stack choices</h2>
+ <p>High-signal patterns buyers check before signing annual contracts.</p>
  </div>
- <a class="btn-line" href="/compare/index.html">All comparisons</a>
+ <a class="btn-out" href="/compare/index.html">Open comparisons</a>
  </div>
- <div class="cmp-strip">
- <a class="cmp-box" href="/compare/semrush-vs-ahrefs.html"><strong>Semrush vs Ahrefs</strong><span>Compare &rarr;</span></a>
- <a class="cmp-box" href="/compare/notion-vs-asana.html"><strong>Notion vs Asana</strong><span>Compare &rarr;</span></a>
- <a class="cmp-box" href="/compare/activecampaign-vs-hubspot.html"><strong>ActiveCampaign vs HubSpot</strong><span>Compare &rarr;</span></a>
- <a class="cmp-box" href="/compare/zapier-vs-make.html"><strong>Zapier vs Make</strong><span>Compare &rarr;</span></a>
+ <div class="insights-grid">
+ <div class="ins-card g">
+ <div class="ins-tag" style="color:var(--emerald)">Workflow Fit First</div>
+ <h3>Match the daily job, not the longest feature list</h3>
+ <p>Teams waste budget paying for enterprise suites when a focused tool handles 90% of weekly execution cleanly.</p>
+ </div>
+ <div class="ins-card a">
+ <div class="ins-tag" style="color:var(--amber-ink)">Pricing Watch</div>
+ <h3>Check seat, contact, and credit scaling early</h3>
+ <p>Low entry prices can jump fast once usage credits, team seats, or automation runs scale past starter tiers.</p>
+ </div>
+ <div class="ins-card b">
+ <div class="ins-tag" style="color:var(--sky-ink)">Side-by-Side Check</div>
+ <h3>Compare skip-if rules before shortlisting</h3>
+ <p>Reading who should skip a tool saves hours of demos and reveals overlap with software you already own.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <section class="sec" style="padding-top:0">
+ <div class="wrap">
+ <div class="review-box" id="home-review-hub">
+ <div class="sec-top" style="margin-bottom:4px">
+ <div>
+ <h2>Share a workflow review or note (auto-counts per tool)</h2>
+ <p>Pick any tool—your note is saved and automatically increments that tool's live note counter.</p>
+ </div>
+ </div>
+ <form class="rev-form" id="home-rev-form">
+ <div class="rev-row2">
+ <select id="rev-tool-select" name="toolSlug" aria-label="Select tool"></select>
+ <input type="text" name="author" placeholder="Your name or role (e.g. Growth lead)">
+ <select name="verdict" aria-label="Verdict">
+ <option value="Strong fit">Strong fit</option>
+ <option value="Good with caveats">Good with caveats</option>
+ <option value="Skip / switched">Skip / switched</option>
+ </select>
+ </div>
+ <textarea name="note" rows="2" required placeholder="Share real experience: speed, pricing limits, or who should skip..."></textarea>
+ <div><button class="btn-eg" type="submit">Submit review &amp; update count</button></div>
+ </form>
+ <div class="rev-list" id="home-rev-list"></div>
  </div>
  </div>
  </section>
@@ -220,9 +276,14 @@
  (function () {
  var TOOLS = [];
  try { TOOLS = JSON.parse(document.getElementById("tn-home-data").textContent || "[]"); } catch (e) {}
+ if (!TOOLS.length) return;
+
  var tabsEl = document.getElementById("cat-tabs");
  var gridEl = document.getElementById("featured-cards");
- if (!tabsEl || !gridEl || !TOOLS.length) return;
+ var selEl = document.getElementById("rev-tool-select");
+ var formEl = document.getElementById("home-rev-form");
+ var listEl = document.getElementById("home-rev-list");
+ var totalCntEl = document.getElementById("total-notes-count");
 
  var featuredCats = ["All", "AI Tools", "SEO", "Email Marketing", "CRM & Sales", "Developer Tools", "Design"];
  var activeCat = "All";
@@ -239,11 +300,49 @@
  if (t.has_free_tier === true) return "Free tier";
  return "Check pricing";
  }
+ function getNotesFor(slug) {
+ try { return JSON.parse(localStorage.getItem("tn_pf_" + slug) || "[]"); } catch (e) { return []; }
+ }
+ function saveNotesFor(slug, rows) {
+ try { localStorage.setItem("tn_pf_" + slug, JSON.stringify(rows.slice(0, 30))); } catch (e) {}
+ }
+ function allRecentNotes() {
+ var out = [];
+ for (var i = 0; i < TOOLS.length; i++) {
+ var t = TOOLS[i];
+ var rows = getNotesFor(t.slug);
+ for (var j = 0; j < rows.length; j++) {
+ out.push({ slug: t.slug, toolName: t.name, author: rows[j].author, verdict: rows[j].verdict, note: rows[j].note });
+ }
+ }
+ return out;
+ }
+ function refreshCounts() {
+ var all = allRecentNotes();
+ if (totalCntEl) totalCntEl.textContent = String(all.length);
+ if (listEl) {
+ if (!all.length) {
+ listEl.innerHTML = "";
+ } else {
+ listEl.innerHTML = all.slice(0, 6).map(function (r) {
+ return '<div class="rev-item"><strong>' + esc(r.toolName) + '</strong> &middot; <span style="color:var(--emerald);font-weight:700">' + esc(r.verdict) + '</span>' +
+ '<div style="font-size:0.78rem;color:var(--muted)">By ' + esc(r.author || "User") + '</div>' +
+ '<p style="margin:6px 0 0">' + esc(r.note) + '</p></div>';
+ }).join("");
+ }
+ }
+ }
+
+ if (selEl) {
+ selEl.innerHTML = TOOLS.slice(0, 200).map(function (t) {
+ return '<option value="' + esc(t.slug) + '">' + esc(t.name) + ' (' + esc(t.cat) + ')</option>';
+ }).join("");
+ }
 
  function renderTabs() {
+ if (!tabsEl) return;
  tabsEl.innerHTML = featuredCats.map(function (c) {
- var cls = c === activeCat ? "tab-btn active" : "tab-btn";
- return '<button type="button" class="' + cls + '" data-c="' + esc(c) + '">' + esc(c) + '</button>';
+ return '<button type="button" class="tab-btn ' + (c === activeCat ? "active" : "") + '" data-c="' + esc(c) + '">' + esc(c) + '</button>';
  }).join("");
  Array.prototype.forEach.call(tabsEl.querySelectorAll("[data-c]"), function (btn) {
  btn.addEventListener("click", function () {
@@ -255,6 +354,7 @@
  }
 
  function renderCards() {
+ if (!gridEl) return;
  var list = activeCat === "All"
  ? TOOLS.filter(function (t) { return t.best; }).slice(0, 6)
  : TOOLS.filter(function (t) { return t.cat.toLowerCase().indexOf(activeCat.toLowerCase()) >= 0; }).slice(0, 6);
@@ -262,12 +362,13 @@
 
  gridEl.innerHTML = list.map(function (t) {
  var href = "/tools/" + encodeURIComponent(t.slug) + ".html";
+ var cnt = getNotesFor(t.slug).length;
  var logoHtml = '<span class="t-logo">' +
  (t.logo ? '<img src="' + esc(t.logo) + '" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'" width="128" height="128" decoding="async" fetchpriority="high">' : '') +
  '<span style="' + (t.logo ? "display:none" : "") + '">' + esc(t.initials) + '</span></span>';
  return '<article class="t-card">' +
  '<div>' +
- '<div class="t-meta"><span class="t-cat">' + esc(t.cat) + '</span><span class="t-price">' + esc(priceTxt(t)) + '</span></div>' +
+ '<div class="t-meta"><span class="t-cat">' + esc(t.cat) + '</span><span class="t-rev-cnt">' + cnt + ' notes</span><span class="t-price">' + esc(priceTxt(t)) + '</span></div>' +
  '<div class="t-head">' + logoHtml + '<h3><a href="' + href + '">' + esc(t.name) + '</a></h3></div>' +
  '<p class="t-best" style="margin-top:8px">' + esc(t.best) + '</p>' +
  '</div>' +
@@ -279,8 +380,30 @@
  }).join("");
  }
 
+ if (formEl) {
+ formEl.addEventListener("submit", function (e) {
+ e.preventDefault();
+ var fd = new FormData(formEl);
+ var slug = String(fd.get("toolSlug") || "");
+ var note = String(fd.get("note") || "").trim();
+ if (!slug || !note) return;
+ var rows = getNotesFor(slug);
+ rows.unshift({
+ author: String(fd.get("author") || "").trim() || "User",
+ verdict: String(fd.get("verdict") || "Strong fit"),
+ note: note
+ });
+ saveNotesFor(slug, rows);
+ formEl.reset();
+ if (selEl) selEl.value = slug;
+ renderCards();
+ refreshCounts();
+ });
+ }
+
  renderTabs();
  renderCards();
+ refreshCounts();
  })();
  </script>
 </body>
