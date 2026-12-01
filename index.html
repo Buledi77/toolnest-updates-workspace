@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>ToolNest — Smart Software Decisions, Comparisons &amp; Real Trade-Offs</title>
-  <meta name="description" content="Compare 600+ software tools with clear fit guidance, skip-if boundaries, transparent pricing, buyer insights, and community reviews.">
+  <meta name="description" content="Compare 600+ software tools with clear fit guidance, skip-if boundaries, transparent pricing, buyer insights, and user reviews.">
   <style>
     :root{--bg:#fff;--surface:#f8fafc;--ink:#0f172a;--muted:#334155;--line:#cbd5e1;--brand:#047857;--brand-dk:#065f46;--brand-lt:#ecfdf5;--brand-bd:#a7f3d0;--teal-lt:#f0fdfa;--teal-bd:#99f6e4;--teal-tx:#115e59;--amber-lt:#fffbeb;--amber-bd:#fde68a;--amber-tx:#92400e;--rose-lt:#fff1f2;--rose-bd:#fecdd3;--rose-tx:#9f1239}
     *{box-sizing:border-box}
@@ -20,7 +20,7 @@
     .btn-p{background:var(--brand);color:#fff!important;padding:9px 16px;border-radius:9px;font-weight:700;font-size:.9rem;border:0;cursor:pointer;display:inline-block}
     .btn-p:hover{background:var(--brand-dk)}
     .btn-s{background:#fff;color:var(--ink)!important;border:1px solid var(--line);padding:9px 15px;border-radius:9px;font-weight:600;font-size:.9rem;display:inline-block}
-    .hero{position:relative;overflow:hidden;padding:54px 0 46px;background:linear-gradient(180deg,#f0fdf4 0%,#fff 100%);border-bottom:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;padding:52px 0 44px;background:linear-gradient(180deg,#f0fdf4 0%,#fff 100%);border-bottom:1px solid var(--line)}
     .g1{position:absolute;left:-20px;top:24px;width:96px;height:96px;border-radius:20px;background:#10b981;opacity:.22;transform:rotate(14deg);pointer-events:none}
     .g2{position:absolute;left:28px;bottom:18px;width:62px;height:62px;border-radius:999px;background:#f59e0b;opacity:.28;pointer-events:none}
     .g3{position:absolute;right:-20px;top:30px;width:106px;height:106px;border-radius:999px;background:#0d9488;opacity:.20;pointer-events:none}
@@ -34,7 +34,7 @@
     .chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:.83rem;font-weight:600;color:var(--muted)}
     .chips a{background:#fff;border:1px solid var(--line);padding:4px 12px;border-radius:999px}
     .chips a:hover{border-color:var(--brand);color:var(--brand)}
-    .sec{padding:38px 0}
+    .sec{padding:36px 0}
     .sec-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
     .sec-hd h2{margin:0;font-size:1.42rem;letter-spacing:-.02em;font-weight:800}
     .sec-hd p{margin:3px 0 0;font-size:.9rem;color:var(--muted)}
@@ -62,6 +62,12 @@
     .tfoot{display:flex;justify-content:space-between;align-items:center;font-size:.84rem;font-weight:700;padding-top:8px;border-top:1px solid #f1f5f9}
     .trev{font-size:.75rem;font-weight:700;color:var(--teal-tx);background:var(--teal-lt);border:1px solid var(--teal-bd);padding:2px 9px;border-radius:999px}
     .tfoot a{color:var(--brand)}
+    .cmp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    @media(max-width:980px){.cmp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:580px){.cmp-grid{grid-template-columns:1fr}}
+    .cmp-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface);display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:.9rem}
+    .cmp-card:hover{border-color:var(--brand);background:#fff}
+    .cmp-card span{color:var(--brand);font-size:.82rem}
     .igrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
     @media(max-width:980px){.igrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:580px){.igrid{grid-template-columns:1fr}}
@@ -74,9 +80,17 @@
     .icard p{margin:0;font-size:.86rem;color:var(--muted)}
     .rpanel{background:linear-gradient(135deg,#f0fdf4 0%,#fffbeb 100%);border:1px solid var(--line);border-radius:16px;padding:22px}
     .rform{display:grid;gap:12px;margin-top:12px}
-    .rrow{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px}
+    .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px}
     @media(max-width:760px){.rrow{grid-template-columns:1fr}}
-    .rform select,.rform input,.rform textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:.92rem;color:var(--ink);font-family:inherit}
+    .picker-wrap{position:relative}
+    .rform input,.rform select,.rform textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:.92rem;color:var(--ink);font-family:inherit}
+    .suggest-box{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:30;background:#fff;border:1px solid #94a3b8;border-radius:10px;box-shadow:0 12px 28px rgba(15,23,42,.14);max-height:240px;overflow-y:auto;display:none}
+    .suggest-box.open{display:block}
+    .sug-item{width:100%;text-align:left;padding:9px 12px;border:0;border-bottom:1px solid #f1f5f9;background:#fff;color:var(--ink);font-size:.88rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .sug-item:last-child{border-bottom:0}
+    .sug-item:hover,.sug-item.active{background:var(--brand-lt);color:var(--brand-dk)}
+    .sug-cat{font-size:.74rem;color:var(--muted);font-weight:600}
+    .picked-pill{margin-top:6px;font-size:.8rem;color:var(--brand-dk);font-weight:700}
     .rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-top:14px}
     .ritem{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px;font-size:.88rem}
     footer.ft{border-top:1px solid var(--line);background:var(--surface);padding:24px 0;margin-top:24px;font-size:.88rem;color:var(--muted)}
@@ -130,8 +144,22 @@
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-hd">
+        <div><h2>Compare popular choices side by side</h2><p>Direct trade-offs across leading tools before you commit.</p></div>
+        <a class="btn-s" href="/compare/index.html">All comparisons</a>
+      </div>
+      <div class="cmp-grid">
+        <a class="cmp-card" href="/compare/semrush-vs-ahrefs.html"><span>Semrush vs Ahrefs</span><span>Compare &rarr;</span></a>
+        <a class="cmp-card" href="/compare/notion-vs-asana.html"><span>Notion vs Asana</span><span>Compare &rarr;</span></a>
+        <a class="cmp-card" href="/compare/activecampaign-vs-hubspot.html"><span>ActiveCampaign vs HubSpot</span><span>Compare &rarr;</span></a>
+        <a class="cmp-card" href="/compare/zapier-vs-make.html"><span>Zapier vs Make</span><span>Compare &rarr;</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd">
         <div><h2>Insights for smarter buyer decisions</h2><p>Practical trade-offs that help teams pick software faster and avoid overlapping spend.</p></div>
-        <a class="btn-s" href="/compare/index.html">Compare tools</a>
+        <a class="btn-s" href="/how-we-test.html">How we evaluate</a>
       </div>
       <div class="igrid">
         <div class="icard c1"><div style="font-size:.72rem;font-weight:800;color:var(--brand);text-transform:uppercase">Workflow Fit</div><h3>Match daily tasks first</h3><p>Pick software around your core weekly workflow instead of paying for unused enterprise bundles.</p></div>
@@ -145,11 +173,16 @@
     <div class="wrap">
       <div class="rpanel">
         <div class="sec-hd" style="margin-bottom:6px">
-          <div><h2>Using software? Leave a review.</h2><p>Share real workflow feedback—reviews appear below and update that tool's review count.</p></div>
+          <div><h2>Using software? Leave a review.</h2><p>Type a letter or tool name to search instantly, pick the software, and share your real experience.</p></div>
         </div>
         <form class="rform" id="tn-rev-form">
           <div class="rrow">
-            <select id="tn-rev-tool" name="toolSlug" aria-label="Select tool"></select>
+            <div class="picker-wrap">
+              <input type="text" id="tn-rev-search" autocomplete="off" placeholder="Type to search software (e.g. s for Semrush, Slack, Notion)..." aria-label="Search software to review">
+              <input type="hidden" id="tn-rev-slug" name="toolSlug">
+              <div class="suggest-box" id="tn-rev-suggest" role="listbox"></div>
+              <div class="picked-pill" id="tn-rev-picked"></div>
+            </div>
             <input type="text" name="author" placeholder="Your name or role (optional)">
             <select name="verdict" aria-label="Fit summary">
               <option value="Strong fit">Strong fit</option>
@@ -186,17 +219,58 @@
   if(!Array.isArray(TOOLS)||!TOOLS.length)return;
   var menuEl=document.getElementById('tn-cat-menu');
   var gridEl=document.getElementById('tn-tools-grid');
-  var selEl=document.getElementById('tn-rev-tool');
+  var revSearch=document.getElementById('tn-rev-search');
+  var revSlug=document.getElementById('tn-rev-slug');
+  var revSuggest=document.getElementById('tn-rev-suggest');
+  var revPicked=document.getElementById('tn-rev-picked');
   var formEl=document.getElementById('tn-rev-form');
   var listEl=document.getElementById('tn-rev-list');
   var cats=['All','AI Tools','SEO','Email Marketing','CRM & Sales','Developer Tools','Design'];
   var active='All';
+  var selectedTool=TOOLS[0];
+  var currentMatches=[];
+  var activeIdx=0;
   function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function priceStr(t){if(typeof t.price_from==='number'&&t.price_from>0)return 'From $'+t.price_from+(t.billing_basis?'/'+t.billing_basis:'');if(t.has_free_tier)return 'Free tier';return 'Check pricing';}
   function getRevs(slug){try{return JSON.parse(localStorage.getItem('tn_rev_'+slug)||'[]');}catch(e){return[];}}
   function setRevs(slug,rows){try{localStorage.setItem('tn_rev_'+slug,JSON.stringify(rows.slice(0,30)));}catch(e){}}
   function allRevs(){var out=[];for(var i=0;i<TOOLS.length;i++){var t=TOOLS[i];var r=getRevs(t.slug);for(var j=0;j<r.length;j++){out.push({slug:t.slug,name:t.name,author:r[j].author,verdict:r[j].verdict,note:r[j].note});}}return out;}
-  if(selEl){selEl.innerHTML=TOOLS.slice(0,250).map(function(t){return '<option value="'+esc(t.slug)+'">'+esc(t.name)+'</option>';}).join('');}
+  function selectTool(t,syncInput){if(!t)return;selectedTool=t;if(revSlug)revSlug.value=t.slug;if(syncInput&&revSearch)revSearch.value=t.name;if(revPicked)revPicked.textContent='Selected software: '+t.name+' ('+t.cat+')';}
+  function rankMatches(q){
+    var term=String(q||'').trim().toLowerCase();
+    if(!term)return TOOLS.slice(0,12);
+    var starts=[];var contains=[];
+    for(var i=0;i<TOOLS.length;i++){
+      var t=TOOLS[i];var nl=t.name.toLowerCase();var cl=t.cat.toLowerCase();
+      if(nl.indexOf(term)===0)starts.push(t);
+      else if(nl.indexOf(term)>=0||cl.indexOf(term)>=0)contains.push(t);
+    }
+    return starts.concat(contains).slice(0,15);
+  }
+  function renderSuggest(q){
+    if(!revSuggest)return;
+    currentMatches=rankMatches(q);activeIdx=0;
+    if(!currentMatches.length){revSuggest.innerHTML='<div class="sug-item"><span>No matching software found</span></div>';revSuggest.classList.add('open');return;}
+    revSuggest.innerHTML=currentMatches.map(function(t,idx){
+      return '<button type="button" class="sug-item'+(idx===activeIdx?' active':'')+'" data-idx="'+idx+'"><span><strong>'+esc(t.name)+'</strong></span><span class="sug-cat">'+esc(t.cat)+'</span></button>';
+    }).join('');
+    revSuggest.classList.add('open');
+    Array.prototype.forEach.call(revSuggest.querySelectorAll('[data-idx]'),function(btn){
+      btn.addEventListener('mousedown',function(ev){ev.preventDefault();var idx=Number(btn.getAttribute('data-idx'));if(currentMatches[idx]){selectTool(currentMatches[idx],true);revSuggest.classList.remove('open');}});
+    });
+  }
+  if(revSearch){
+    revSearch.addEventListener('focus',function(){renderSuggest(revSearch.value);});
+    revSearch.addEventListener('input',function(){renderSuggest(revSearch.value);});
+    revSearch.addEventListener('keydown',function(e){
+      if(!revSuggest||!revSuggest.classList.contains('open'))return;
+      if(e.key==='ArrowDown'){e.preventDefault();activeIdx=Math.min(activeIdx+1,currentMatches.length-1);renderSuggest(revSearch.value);}
+      else if(e.key==='ArrowUp'){e.preventDefault();activeIdx=Math.max(activeIdx-1,0);renderSuggest(revSearch.value);}
+      else if(e.key==='Enter'&&currentMatches[activeIdx]){e.preventDefault();selectTool(currentMatches[activeIdx],true);revSuggest.classList.remove('open');}
+      else if(e.key==='Escape'){revSuggest.classList.remove('open');}
+    });
+    document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('.picker-wrap')){if(revSuggest)revSuggest.classList.remove('open');}});
+  }
   function renderMenu(){
     if(!menuEl)return;
     menuEl.innerHTML=cats.map(function(c){return '<button type="button" class="cat-b'+(c===active?' on':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>';}).join('');
@@ -233,18 +307,19 @@
     formEl.addEventListener('submit',function(e){
       e.preventDefault();
       var fd=new FormData(formEl);
-      var slug=String(fd.get('toolSlug')||'');
+      var slug=String(fd.get('toolSlug')||(selectedTool&&selectedTool.slug)||'').trim();
       var note=String(fd.get('note')||'').trim();
       if(!slug||!note)return;
       var rows=getRevs(slug);
       rows.unshift({author:String(fd.get('author')||'').trim()||'Reader',verdict:String(fd.get('verdict')||'Strong fit'),note:note});
       setRevs(slug,rows);
       formEl.reset();
-      if(selEl)selEl.value=slug;
+      selectTool(selectedTool,true);
       renderGrid();
       renderRevs();
     });
   }
+  selectTool(TOOLS[0],false);
   renderMenu();renderGrid();renderRevs();
 })();
   </script>
