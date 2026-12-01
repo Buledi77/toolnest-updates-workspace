@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-11-23T18:23:03.025215",
-  "validation_rule": "v1 catalog count must equal authoritative tools; v2 enriched count may exceed v1 for expansion research records",
+  "generated_at": "2026-12-01T07:24:13.633066",
+  "validation_rule": "v1 directory listings may include legacy rows; authoritative v1 profile IDs must match researched records, while v2 may include expansion research",
   "counts": {
+    "v1_directory_listings": 633,
     "v1_authoritative": 153,
+    "v1_legacy_listings": 480,
     "v2_enriched": 163,
     "v2_legacy": 45,
     "v2_expansion": 112,
@@ -24,21 +26,41 @@
   "missing_v2_records": [],
   "name_conflicts": [
     {
-      "tool_id": "screamingfrog",
-      "v1_name": "Screaming Frog",
-      "v2_name": "Screaming Frog SEO Spider"
-    },
-    {
       "tool_id": "keap",
       "v1_name": "Keap (formerly Infusionsoft)",
       "v2_name": "Keap"
+    },
+    {
+      "tool_id": "screamingfrog",
+      "v1_name": "Screaming Frog",
+      "v2_name": "Screaming Frog SEO Spider"
     }
   ],
   "sitemap_coverage": {
-    "status": "PASS",
+    "status": "FAIL",
     "total_v1_tools": 153,
-    "tools_in_sitemap": 153,
-    "missing_from_sitemap": []
+    "tools_in_sitemap": 134,
+    "missing_from_sitemap": [
+      "activecampaign",
+      "beautifulai",
+      "circle",
+      "consensus",
+      "deel",
+      "gamma",
+      "getresponse",
+      "gorgias",
+      "instapage",
+      "lemlist",
+      "manychat",
+      "moosend",
+      "murf",
+      "netlify",
+      "nutshell",
+      "pipedrive",
+      "quo",
+      "survicate",
+      "tidio"
+    ]
   },
   "issues": [
     {
@@ -47,14 +69,14 @@
       "description": "2 tools have different names in v1 vs v2 (rebranding/product name changes)",
       "conflicts": [
         {
-          "tool_id": "screamingfrog",
-          "v1_name": "Screaming Frog",
-          "v2_name": "Screaming Frog SEO Spider"
-        },
-        {
           "tool_id": "keap",
           "v1_name": "Keap (formerly Infusionsoft)",
           "v2_name": "Keap"
+        },
+        {
+          "tool_id": "screamingfrog",
+          "v1_name": "Screaming Frog",
+          "v2_name": "Screaming Frog SEO Spider"
         }
       ]
     }

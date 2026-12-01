@@ -21,7 +21,7 @@ TOOLS_V1_PATH = ROOT / "data" / "tools-v1.json"
 
 # Import scoring function from test_decision_scenarios
 sys.path.insert(0, str(ROOT / "tests"))
-from test_decision_scenarios import score_tool, load_json
+from test_decision_scenarios import free_plan_availability, score_tool, load_json
 
 
 def run_golden_cases(tools):
@@ -126,7 +126,7 @@ def run_golden_cases(tools):
     # === GOLDEN CASE 5: Free Plan Requirement Affects Result ===
     print("\n=== GOLDEN CASE 5: Free Plan Requirement ===")
     # Tools with verified free plans should appear when free_plan_only=True
-    free_tools = [t for t in tools if (t.get("pricing") or {}).get("freePlan", {}).get("available") is True]
+    free_tools = [t for t in tools if free_plan_availability(t) is True]
     if free_tools:
         scored_free = []
         for tool in free_tools:
@@ -137,7 +137,7 @@ def run_golden_cases(tools):
               len(scored_free) > 0,
               f"{len(scored_free)} tools with free plan found")
         # Tools with freePlan=false should be filtered out
-        no_free = [t for t in tools if (t.get("pricing") or {}).get("freePlan", {}).get("available") is False]
+        no_free = [t for t in tools if free_plan_availability(t) is False]
         if no_free:
             filtered = score_tool(no_free[0], [], [no_free[0].get("cat", "")], [], free_plan_only=True)
             check("Free plan: tools without free plan filtered out",
@@ -230,7 +230,8 @@ def run_golden_cases(tools):
 
 def main():
     tools_data = load_json(TOOLS_V1_PATH)
-    tools = tools_data["tools"]
+    rows = tools_data if isinstance(tools_data, list) else tools_data["tools"]
+    tools = [tool for tool in rows if tool.get("id")]
 
     print(f"Running Golden Decision Cases with {len(tools)} tools...")
     results, passed, failed = run_golden_cases(tools)

@@ -41,7 +41,8 @@ def load_tools_v1():
     """Load tools-v1.json and return a dict mapping id -> tool info."""
     with open(DATA_V1_FILE) as f:
         data = json.load(f)
-    return {t["id"]: t for t in data["tools"]}
+    tools = data if isinstance(data, list) else data["tools"]
+    return {tool["id"]: tool for tool in tools if tool.get("id")}
 
 
 def find_case_insensitive(filename):

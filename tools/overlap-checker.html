@@ -504,7 +504,9 @@
  fetch(TOOLS_URL)
  .then(function(r) { return r.json(); })
  .then(function(data) {
- var toolsArray = data.tools || data;
+ var toolsArray = (Array.isArray(data) ? data : data.tools || []).filter(function(tool){
+ return tool && tool.id;
+ });
  buildDataFromV1(toolsArray);
  startApp();
  })

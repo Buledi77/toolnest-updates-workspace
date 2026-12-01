@@ -503,7 +503,8 @@
 
  function loadTools(){
  return fetch(TOOLS_URL).then(function(r){return r.json();}).then(function(d){
- tools = d.tools || [];
+ var rows = Array.isArray(d) ? d : d.tools || [];
+ tools = rows.filter(function(tool){return tool && tool.id;});
  tools.sort(function(a,b){return a.name.localeCompare(b.name);});
  buildCatFilter();
  renderToolList();

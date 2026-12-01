@@ -639,7 +639,8 @@
  function loadTools(){
  // Load base tools for filter UI, then load evidence bundle for scoring
  fetch(TOOLS_URL).then(function(r){return r.json();}).then(function(d){
- tools = d.tools || [];
+ var rows = Array.isArray(d) ? d : d.tools || [];
+ tools = rows.filter(function(tool){return tool && tool.id;});
  buildUseCaseList();
  renderFilters();
  // Load evidence bundle for scoring
@@ -1012,7 +1013,8 @@ function renderFilters(){
  // Free plan filter — only when verified unavailable
  if(freePlanOnly){
  var fp = (t.pricing && t.pricing.freePlan) || {};
- if(fp.available === false) continue;
+ var freePlanAvailable = typeof fp === 'boolean' ? fp : fp.available;
+ if(freePlanAvailable === false) continue;
  // If unknown (null/undefined), do NOT filter — just lower confidence
  }
 

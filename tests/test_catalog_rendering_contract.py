@@ -27,6 +27,12 @@ def load_catalog():
     return json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
 
 
+def directory_records(catalog):
+    if isinstance(catalog, list):
+        return catalog
+    return catalog.get("tools", []) + catalog.get("directory_listings", [])
+
+
 @functools.lru_cache(maxsize=None)
 def _names_in(directory):
     return frozenset(entry.name for entry in directory.iterdir())
@@ -50,25 +56,24 @@ class CatalogRenderingContractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.catalog = load_catalog()
-        cls.tools = cls.catalog["tools"]
-        cls.by_id = {tool.get("id"): tool for tool in cls.tools}
+        cls.tools = directory_records(cls.catalog)
+        cls.authoritative = [tool for tool in cls.tools if tool.get("id")]
+        cls.by_id = {tool.get("id"): tool for tool in cls.authoritative}
 
     def assertNoProblems(self, problems, headline):
         self.assertEqual([], problems, headline + ":\n  " + "\n  ".join(problems))
 
     # -- the shape of the catalog itself ----------------------------------------------------------------
 
-    def test_envelope_count_matches_the_records(self):
-        self.assertEqual(
-            self.catalog["count"],
-            len(self.tools),
-            "data/tools-v1.json says count=%s but holds %s records" % (self.catalog["count"], len(self.tools)),
-        )
+    def test_catalog_split_keeps_633_listings_and_153_profiles(self):
+        self.assertEqual(633, len(self.tools), "data/tools-v1.json should retain all 633 listings")
+        self.assertEqual(153, len(self.authoritative), "only 153 id-bearing records are researched profiles")
+        self.assertEqual(480, len(self.tools) - len(self.authoritative), "legacy listings must remain identifiable")
 
     def test_ids_are_unique_url_safe_slugs(self):
         problems = []
         seen = set()
-        for tool in self.tools:
+        for tool in self.authoritative:
             tool_id = tool.get("id")
             if not isinstance(tool_id, str) or not SLUG_RE.match(tool_id):
                 problems.append("invalid id %r" % (tool_id,))
@@ -80,7 +85,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
     def test_no_test_fixtures_in_the_production_catalog(self):
         leaked = [
             tool.get("id")
-            for tool in self.tools
+            for tool in self.authoritative
             if re.search(r"fixture", "%s %s" % (tool.get("id"), tool.get("name")), re.IGNORECASE)
         ]
         self.assertEqual(
@@ -91,7 +96,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
 
     def test_every_record_has_the_fields_the_pages_render(self):
         problems = []
-        for tool in self.tools:
+        for tool in self.authoritative:
             for field in REQUIRED_FIELDS:
                 if not tool.get(field):
                     problems.append("%s: missing %s" % (tool.get("id"), field))
@@ -104,7 +109,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
 
     def test_category_slugs_are_consistent_and_have_a_page(self):
         slugs_by_label = {}
-        for tool in self.tools:
+        for tool in self.authoritative:
             category = tool.get("category") or {}
             slugs_by_label.setdefault(category.get("label"), set()).add(category.get("slug"))
         problems = []
@@ -119,12 +124,12 @@ class CatalogRenderingContractTests(unittest.TestCase):
     # -- everything a record points at must exist ---------------------------------------------------------
 
     def test_every_tool_has_a_review_page(self):
-        missing = [t["id"] for t in self.tools if t.get("id") and not exists_exact_case("tools/%s.html" % t["id"])]
+        missing = [t["id"] for t in self.authoritative if not exists_exact_case("tools/%s.html" % t["id"])]
         self.assertEqual([], missing, "records without tools/<id>.html (cards would link to a 404): %s" % missing)
 
     def test_logo_files_exist_and_are_valid_images(self):
         problems = []
-        for tool in self.tools:
+        for tool in self.authoritative:
             logo = tool.get("logo")
             if not logo:
                 continue  # reported by the required-fields check
@@ -154,50 +159,73 @@ class CatalogRenderingContractTests(unittest.TestCase):
 
     # -- the homepage hard-codes ids that must resolve in the catalog ------------------------------------
 
-    def _homepage_ids(self):
+    def test_homepage_cards_use_researched_catalog_profiles(self):
         html = read_page("index.html")
-        featured = re.search(r"var FEATURED = (\[[^\]]*\]);", html)
-        goals = re.search(r"var GOALS = \[(.*?)\n\s*\];", html, re.DOTALL)
-        self.assertIsNotNone(featured, "var FEATURED not found in index.html; update this test if it moved")
-        self.assertIsNotNone(goals, "var GOALS not found in index.html; update this test if it moved")
-        goal_tools = re.findall(r'tool:\s*"([^"]+)"', goals.group(1))
-        also = [i for group in re.findall(r"also_consider:\s*\[([^\]]*)\]", goals.group(1)) for i in re.findall(r'"([^"]+)"', group)]
-        guides = re.findall(r'guide:\s*"([^"]+)"', goals.group(1))
-        self.assertTrue(goal_tools, "no goals parsed from index.html")
-        return json.loads(featured.group(1)), goal_tools, also, guides
-
-    def test_homepage_featured_and_goal_ids_exist_in_the_catalog(self):
-        featured, goal_tools, also, guides = self._homepage_ids()
+        embedded = re.search(
+            r'<script id="tn-home-catalog" type="application/json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(embedded, "Homepage catalog data is missing")
+        homepage_tools = json.loads(embedded.group(1))
         problems = []
-        for label, ids in (("featured", featured), ("goal tool", goal_tools), ("also_consider", also)):
-            for tool_id in ids:
-                if tool_id not in self.by_id:
-                    problems.append("%s %s is not in the catalog (the picker/featured card would never render)" % (label, tool_id))
-        for guide in guides:
-            if not exists_exact_case(guide.lstrip("/")):
-                problems.append("goal guide %s does not exist" % guide)
+        listing_slugs = {tool.get("slug") for tool in self.tools if tool.get("slug")}
+        for tool in homepage_tools:
+            tool_id = tool.get("slug")
+            if tool_id not in listing_slugs and tool_id not in self.by_id:
+                problems.append("%s is not in the directory catalog" % tool_id)
+            if tool.get("logo"):
+                profile = self.by_id.get(tool_id)
+                if not profile:
+                    problems.append("%s has a logo but is not a researched profile" % tool_id)
+                elif tool.get("logo") != profile.get("logo"):
+                    problems.append("%s homepage logo differs from its catalog profile" % tool_id)
+        if not homepage_tools:
+            problems.append("Homepage has no searchable tools")
         self.assertNoProblems(problems, "homepage ids")
 
     # -- numbers that are written into static HTML must agree with the catalog ----------------------------
 
     def test_static_directory_counts_match_the_catalog(self):
         total = len(self.tools)
+        profiles = len(self.authoritative)
         html = read_page("tools/index.html")
         problems = []
-        title = re.search(r"<title>[^<]*?(\d+) Researched Tools", html)
-        if not title or int(title.group(1)) != total:
-            problems.append("<title> says %s, catalog has %s" % (title.group(1) if title else "nothing", total))
-        itemlist = re.search(r'id="tn-tools-itemlist">.*?"numberOfItems":(\d+)', html, re.DOTALL)
-        if not itemlist or int(itemlist.group(1)) != total:
-            problems.append("ItemList numberOfItems is %s, catalog has %s" % (itemlist.group(1) if itemlist else "missing", total))
-        heading = re.search(r"<h2>All (\d+) tool profiles</h2>", html)
-        if not heading or int(heading.group(1)) != total:
-            problems.append("'All N tool profiles' says %s, catalog has %s" % (heading.group(1) if heading else "missing", total))
+        title = re.search(r"<title>(.*?)</title>", html)
+        expected_title = f"Software Tools Directory: {total} Listings, {profiles} Researched Profiles"
+        if not title or not title.group(1).startswith(expected_title):
+            problems.append("<title> does not distinguish %s listings from %s profiles" % (total, profiles))
+        itemlist = re.search(r'<script id="tn-tools-itemlist" type="application/ld\+json">(.*?)</script>', html, re.DOTALL)
+        if not itemlist:
+            problems.append("ItemList JSON-LD is missing")
+        else:
+            itemlist_data = json.loads(itemlist.group(1))
+            if itemlist_data.get("numberOfItems") != total:
+                problems.append("ItemList numberOfItems is %s, catalog has %s" % (itemlist_data.get("numberOfItems"), total))
+        embedded = re.search(
+            r'<script id="toolnest-inline-catalog" type="application/json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+        if not embedded:
+            problems.append("Directory catalog data is missing")
+        else:
+            embedded_rows = json.loads(embedded.group(1))
+            if len(embedded_rows) != total:
+                problems.append("Directory embeds %s listings, catalog has %s" % (len(embedded_rows), total))
+            embedded_profiles = sum(bool(row.get("authoritative")) for row in embedded_rows)
+            if embedded_profiles != profiles:
+                problems.append("Directory marks %s researched profiles, catalog has %s" % (embedded_profiles, profiles))
+            keys = [row.get("listingId") for row in embedded_rows]
+            if len(keys) != len(set(keys)):
+                problems.append("Directory listing IDs are not unique")
+        if ">>>>>>>" in html:
+            problems.append("Merge-marker artifact remains in tools/index.html")
         self.assertNoProblems(problems, "static counts on tools/index.html")
 
     def test_category_pages_do_not_misstate_how_many_tools_exist(self):
         label_by_slug = {}
-        for tool in self.tools:
+        for tool in self.authoritative:
             category = tool.get("category") or {}
             label_by_slug[category.get("slug")] = category.get("label")
         problems = []
@@ -205,7 +233,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
             slug = page.stem
             if slug == "index" or slug not in label_by_slug:
                 continue
-            in_catalog = sum(1 for t in self.tools if t.get("cat") == label_by_slug[slug])
+            in_catalog = sum(1 for t in self.authoritative if t.get("cat") == label_by_slug[slug])
             html = page.read_text(encoding="utf-8")
             section = html.split('id="tools"', 1)[-1].split("</section>", 1)[0]
             listed = len(re.findall(r'<article class="card" id="t-', section))
@@ -221,6 +249,67 @@ class CatalogRenderingContractTests(unittest.TestCase):
                     % (page.name, claim_part.group(1), claim_part.group(2), in_catalog, listed)
                 )
         self.assertNoProblems(problems, "category page counts")
+
+    def test_comparison_cards_link_to_existing_routes(self):
+        problems = []
+        compare_html = read_page("compare/index.html")
+        homepage_html = read_page("index.html")
+        cards = re.findall(r'<a class="comparison-card" href="/compare/([^"]+)"', compare_html)
+        if len(cards) != 63:
+            problems.append(f"compare/index.html has {len(cards)} cards; its displayed count is 63")
+        if 'href="/#picker"' in compare_html and 'id="picker"' not in homepage_html:
+            problems.append("compare navigation links to a missing homepage #picker target")
+        for relative in ("index.html", "compare/index.html"):
+            html = read_page(relative)
+            for href in re.findall(
+                r'<a\b[^>]*class="[^"]*\b(?:cmp-card|comparison-card)\b[^"]*"[^>]*href="([^"]+)"',
+                html,
+            ):
+                route = href.split("?", 1)[0].split("#", 1)[0].lstrip("/")
+                if route and not exists_exact_case(route):
+                    problems.append(f"{relative}: {href} has no matching file")
+        self.assertNoProblems(problems, "comparison routes")
+
+    def test_comparison_tables_and_logos_have_mobile_fallbacks(self):
+        stylesheet = '/assets/comparison-responsive.css'
+        table_pages = [
+            page for page in (ROOT / "compare").glob("*.html")
+            if "tn-cmp-table" in page.read_text(encoding="utf-8")
+        ]
+        missing_styles = [
+            page.name for page in table_pages
+            if stylesheet not in page.read_text(encoding="utf-8")
+        ]
+        css = (ROOT / "assets" / "comparison-responsive.css").read_text(encoding="utf-8")
+        logo_script = (ROOT / "assets" / "js" / "comparison-logos.js").read_text(encoding="utf-8")
+        compare_index = read_page("compare/index.html")
+        self.assertEqual([], missing_styles, "comparison tables without mobile styles")
+        self.assertIn("min-width: 620px", css)
+        self.assertIn('addEventListener("error"', logo_script)
+        self.assertIn("cc-monogram", logo_script)
+        self.assertIn("/assets/js/comparison-logos.js", compare_index)
+
+    def test_directory_profile_actions_only_target_existing_profiles(self):
+        html = read_page("tools/index.html")
+        embedded = re.search(
+            r'<script id="toolnest-inline-catalog" type="application/json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(embedded, "Directory catalog data is missing")
+        rows = json.loads(embedded.group(1))
+        problems = []
+        for row in rows:
+            profile_id = row.get("profileId")
+            if profile_id and not exists_exact_case(f"tools/{profile_id}.html"):
+                problems.append(f"{row.get('listingId')}: missing profile page {profile_id}")
+            if not row.get("authoritative") and row.get("best"):
+                problems.append(f"{row.get('listingId')}: legacy row exposes researched fit copy")
+        self.assertNoProblems(problems, "directory profile actions")
+
+    def test_unearned_verified_reader_label_is_absent(self):
+        html = read_page("index.html").lower()
+        self.assertNotIn("verified reader", html)
 
 
 if __name__ == "__main__":

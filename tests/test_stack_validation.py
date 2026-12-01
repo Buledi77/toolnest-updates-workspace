@@ -139,7 +139,8 @@ def run_stack_tests(tools):
 
 def main():
     tools_data = load_json(TOOLS_V1_PATH)
-    tools = tools_data["tools"]
+    rows = tools_data if isinstance(tools_data, list) else tools_data["tools"]
+    tools = [tool for tool in rows if tool.get("id")]
 
     print(f"Running Stack Analyzer validation tests with {len(tools)} tools...")
     results, passed, failed = run_stack_tests(tools)

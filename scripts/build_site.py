@@ -270,9 +270,17 @@ def strip_weak_ending(text: str) -> str:
 
 def make_title(parser: PageParser, path: Path, used: set[str]) -> str:
     relative = path.relative_to(ROOT).as_posix()
+    if relative == "tools/index.html":
+        catalog = load_catalog()
+        directory_title = "Software Tools Directory: {count} Listings, {profiles} Researched Profiles | ToolNest".format(
+            count=len(catalog),
+            profiles=sum(bool(item.get("id")) for item in catalog),
+        )
+    else:
+        directory_title = ""
     overrides = {
         "index.html": "Choose the Right Software for Your Workflow | ToolNest",
-        "tools/index.html": "Software Tools Directory: {count} Researched Tools | ToolNest".format(count=len(load_catalog())),
+        "tools/index.html": directory_title,
         "compare/index.html": "Compare Software Tools: 63 Head-to-Head Guides | ToolNest",
         "contact.html": "Contact ToolNest: Corrections, Suggestions & Questions",
         "best/index.html": "Best Software Tools by Category: 14 Guides | ToolNest",

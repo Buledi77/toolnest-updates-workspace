@@ -36,11 +36,20 @@ def save_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def load_v1_tool_ids() -> Dict[str, Dict]:
-    """Load tools-v1.json and return dict indexed by tool id."""
+def load_v1_records() -> List[Dict]:
+    """Load every directory row from tools-v1.json, supporting list or envelope shape."""
     data = load_json(TOOLS_V1_PATH)
-    tools_list = data.get("tools", [])
-    return {t["id"]: t for t in tools_list}
+    tools_list = data if isinstance(data, list) else data.get("tools", [])
+    return [tool for tool in tools_list if isinstance(tool, dict)]
+
+
+def load_v1_tool_ids() -> Dict[str, Dict]:
+    """Return only authoritative profile records indexed by id."""
+    return {
+        tool["id"]: tool
+        for tool in load_v1_records()
+        if isinstance(tool.get("id"), str) and tool["id"]
+    }
 
 
 def load_v2_tool_ids() -> Dict[str, Tuple[Dict, Path]]:
@@ -102,13 +111,21 @@ def validate_catalog_counts() -> Dict[str, Any]:
     
     # Load data
     print("\nLoading data...")
-    v1_tools = load_v1_tool_ids()
+    v1_records = load_v1_records()
+    v1_tools = {
+        tool["id"]: tool
+        for tool in v1_records
+        if isinstance(tool.get("id"), str) and tool["id"]
+    }
     v2_tools = load_v2_tool_ids()
     
     v1_ids = set(v1_tools.keys())
     v2_ids = set(v2_tools.keys())
     
-    print(f"  V1 catalog tools: {len(v1_ids)}")
+    directory_only_count = sum(not tool.get("id") for tool in v1_records)
+    print(f"  V1 directory listings: {len(v1_records)}")
+    print(f"  V1 authoritative profiles: {len(v1_ids)}")
+    print(f"  V1 legacy listings: {directory_only_count}")
     print(f"  V2 enriched records: {len(v2_ids)}")
     
     # Categorize v2 tools
@@ -183,9 +200,11 @@ def validate_catalog_counts() -> Dict[str, Any]:
     # Build reconciliation report
     report = {
         "generated_at": datetime.now().isoformat(),
-        "validation_rule": "v1 catalog count must equal authoritative tools; v2 enriched count may exceed v1 for expansion research records",
+        "validation_rule": "v1 directory listings may include legacy rows; authoritative v1 profile IDs must match researched records, while v2 may include expansion research",
         "counts": {
+            "v1_directory_listings": len(v1_records),
             "v1_authoritative": len(v1_ids),
+            "v1_legacy_listings": directory_only_count,
             "v2_enriched": len(v2_ids),
             "v2_legacy": len(v2_categories["legacy"]),
             "v2_expansion": len(v2_categories["expansion"]),
@@ -209,7 +228,9 @@ def validate_catalog_counts() -> Dict[str, Any]:
     print("\n" + "=" * 60)
     print("VALIDATION SUMMARY")
     print("=" * 60)
+    print(f"  V1 Directory Listings: {len(v1_records)}")
     print(f"  V1 Authoritative: {len(v1_ids)}")
+    print(f"  V1 Legacy Listings: {directory_only_count}")
     print(f"  V2 Enriched: {len(v2_ids)}")
     print(f"  Expansion-only: {len(expansion_only)}")
     print(f"  Missing v2 records: {len(in_v1_only)}")

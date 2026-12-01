@@ -53,6 +53,10 @@ def save_json(path, data):
         f.write("\n")
 
 
+def catalog_rows(data):
+    return data if isinstance(data, list) else data.get("tools", [])
+
+
 class TestCanonicalPropagation(unittest.TestCase):
     """Test that canonical fact changes propagate to all consumers."""
 
@@ -95,9 +99,10 @@ class TestCanonicalPropagation(unittest.TestCase):
 
         # The tools-v1.json the tests run against is a COPY of the backup plus the fixture tool.
         cls.working_v1 = copy.deepcopy(cls.saved_v1)
-        cls.fixture_in_v1 = any(t.get("id") == "fixture-tool" for t in cls.working_v1.get("tools", []))
+        rows = catalog_rows(cls.working_v1)
+        cls.fixture_in_v1 = any(t.get("id") == "fixture-tool" for t in rows)
         if not cls.fixture_in_v1:
-            cls.working_v1["tools"].append({
+            rows.append({
                 "id": "fixture-tool",
                 "name": "Fixture Tool",
                 "discovery": {"platforms": ["web"], "categories": ["Testing"]},
@@ -167,7 +172,7 @@ class TestCanonicalPropagation(unittest.TestCase):
             update_tools_v1_from_canonical(canonical)
             v1_data = load_json(TOOLS_V1_PATH)
             fixture_v1 = None
-            for tool in v1_data.get("tools", []):
+            for tool in catalog_rows(v1_data):
                 if tool.get("id") == "fixture-tool":
                     fixture_v1 = tool
                     break
@@ -209,7 +214,7 @@ class TestCanonicalPropagation(unittest.TestCase):
             update_tools_v1_from_canonical(canonical)
             v1_data = load_json(TOOLS_V1_PATH)
             fixture_v1 = None
-            for tool in v1_data.get("tools", []):
+            for tool in catalog_rows(v1_data):
                 if tool.get("id") == "fixture-tool":
                     fixture_v1 = tool
                     break
@@ -247,7 +252,7 @@ class TestCanonicalPropagation(unittest.TestCase):
             update_tools_v1_from_canonical(canonical)
             v1_data = load_json(TOOLS_V1_PATH)
             fixture_v1 = None
-            for tool in v1_data.get("tools", []):
+            for tool in catalog_rows(v1_data):
                 if tool.get("id") == "fixture-tool":
                     fixture_v1 = tool
                     break

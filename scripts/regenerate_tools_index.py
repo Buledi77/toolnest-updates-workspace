@@ -1,158 +1,205 @@
 #!/usr/bin/env python3
-"""Regenerate tools/index.html from the catalog so that:
-- The noscript fallback lists ALL tools (not just 50)
-- All hardcoded '50' counts are replaced with the actual catalog count
-- JSON-LD, meta description, OG tags, and Article JSON-LD reflect the real count
-- The catalog source (data/tools.json) is the single source of truth
-"""
+"""Rebuild the searchable 633-row directory from the mixed v1 catalog."""
 
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+CATALOG_JSON = ROOT / "data" / "tools-v1.json"
 TOOLS_JSON = ROOT / "data" / "tools.json"
 TOOLS_INDEX = ROOT / "tools" / "index.html"
+SITE_URL = "https://www.toolnestai.tech"
+
+CATEGORY_ALIASES = {
+    "ai-tools": "AI Tools",
+    "crm-sales": "CRM & Sales",
+    "marketing-email": "Email Marketing",
+    "productivity-design": "Productivity & Design",
+    "seo": "SEO",
+    "voice-video": "Voice & Video",
+}
 
 
-def load_catalog():
-    with open(TOOLS_JSON) as f:
-        data = json.load(f)
-    return data["tools"]
+def load_catalogs():
+    rows = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
+    if not isinstance(rows, list):
+        rows = rows.get("tools", []) + rows.get("directory_listings", [])
+    authoritative = json.loads(TOOLS_JSON.read_text(encoding="utf-8"))["tools"]
+    return rows, authoritative
 
 
-def html_escape(s):
-    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+def category_label(record, canonical_labels):
+    category = record.get("category")
+    if isinstance(category, dict):
+        return category.get("label") or record.get("cat") or "Other"
+    if record.get("cat"):
+        return str(record["cat"])
+    raw = str(category or "Other")
+    return CATEGORY_ALIASES.get(raw.lower(), canonical_labels.get(raw, raw.replace("-", " ").title()))
 
 
-def generate_noscript_list(tools):
-    """Generate alphabetically sorted <li> items for the noscript fallback."""
-    sorted_tools = sorted(tools, key=lambda t: t["name"].lower())
-    items = []
-    for t in sorted_tools:
-        name = html_escape(t["name"])
-        cat = html_escape(t["cat"])
-        slug = t["id"]
-        items.append(f'      <li><a href="/tools/{slug}.html">{name}</a> &mdash; {cat}</li>')
-    return "\n".join(items)
+def initials(name):
+    words = [word for word in re.split(r"\s+", name.strip()) if word]
+    return "".join(word[0] for word in words[:2]).upper() or "?"
+
+
+def directory_rows(rows, authoritative):
+    profiles = {tool["id"]: tool for tool in authoritative}
+    canonical_labels = {
+        tool["category"]["slug"]: tool["category"]["label"]
+        for tool in authoritative
+        if isinstance(tool.get("category"), dict)
+    }
+    output = []
+    for record in rows:
+        tool_id = record.get("id")
+        slug = str(tool_id or record.get("slug") or "").strip()
+        name = str(record.get("name") or "").strip()
+        if not slug or not name:
+            raise ValueError(f"Directory row is missing a slug or name: {record!r}")
+
+        profile_id = tool_id or (slug if slug in profiles else "")
+        is_profile = bool(tool_id and tool_id in profiles)
+        legacy = not is_profile
+        category = category_label(record, canonical_labels)
+        if profile_id in profiles:
+            category = category_label(profiles[profile_id], canonical_labels)
+        summary = str(record.get("summary") or "").strip()
+        output.append({
+            "listingId": slug if is_profile else "legacy-" + slug,
+            "id": slug,
+            "name": name,
+            "cat": category,
+            "authoritative": is_profile,
+            "profileId": profile_id,
+            "best": str(record.get("best") or "") if is_profile else "",
+            "summary": summary,
+            "skipIf": str(record.get("skip_if") or record.get("skipIf") or "") if is_profile else "",
+            "price_from": record.get("price_from"),
+            "billing_basis": record.get("billing_basis") or "",
+            "has_free_tier": record.get("has_free_tier") is True,
+            "site": str(record.get("site") or "") if is_profile else "",
+            "affiliateUrl": str(record.get("affiliateUrl") or "") if is_profile else "",
+            "logo": str(record.get("logo") or "") if is_profile else "",
+            "initials": initials(name),
+            "legacy": legacy,
+        })
+    return output
+
+
+def replace_script(html, script_id, value):
+    payload = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    pattern = rf'(<script id="{re.escape(script_id)}" type="application/json">).*?(</script>)'
+    updated, count = re.subn(pattern, lambda match: match.group(1) + payload + match.group(2), html, count=1, flags=re.DOTALL)
+    if count != 1:
+        raise ValueError(f"Could not find script block {script_id!r} in {TOOLS_INDEX}")
+    return updated
+
+
+def replace_jsonld_itemlist(html, rows):
+    itemlist = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "ToolNest software directory",
+        "numberOfItems": len(rows),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": position,
+                "name": row["name"],
+                **(
+                    {"url": f"{SITE_URL}/tools/{row['profileId']}.html"}
+                    if row["profileId"] else {}
+                ),
+            }
+            for position, row in enumerate(rows, start=1)
+        ],
+    }
+    tag = '<script id="tn-tools-itemlist" type="application/ld+json">'
+    payload = json.dumps(itemlist, ensure_ascii=False, separators=(",", ":"))
+    if 'id="tn-tools-itemlist"' in html:
+        pattern = r'<script id="tn-tools-itemlist" type="application/ld\+json">.*?</script>'
+        return re.sub(pattern, tag + payload + "</script>", html, count=1, flags=re.DOTALL)
+    return html.replace("</head>", tag + payload + "</script>\n</head>", 1)
+
+
+def update_metadata(html, count, profile_count):
+    title = f"Software Tools Directory: {count} Listings, {profile_count} Researched Profiles | ToolNest"
+    description = (
+        f"Browse {count} software listings, including {profile_count} researched ToolNest profiles. "
+        "Legacy listings are identified separately and may need vendor verification."
+    )
+    html = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", html, count=1, flags=re.DOTALL)
+    html = re.sub(
+        r'(<meta name="description" content=")[^"]*(")',
+        lambda match: match.group(1) + description + match.group(2),
+        html,
+        count=1,
+    )
+    for meta in ("og:title", "twitter:title"):
+        html = re.sub(
+            rf'(<meta property="{meta}" content="|<meta name="{meta}" content=")[^"]*(")',
+            lambda match: match.group(1) + title + match.group(2),
+            html,
+            count=1,
+        )
+    for meta in ("og:description", "twitter:description"):
+        html = re.sub(
+            rf'(<meta property="{meta}" content="|<meta name="{meta}" content=")[^"]*(")',
+            lambda match: match.group(1) + description + match.group(2),
+            html,
+            count=1,
+        )
+    html = html.replace("633 tools", f"{count} listings")
+    html = html.replace(
+        "Software tools directory (633 researched tools)",
+        f"Software tools directory ({count} listings, {profile_count} researched profiles)",
+    )
+    html = html.replace(
+        "Software Tools Directory: 633 Researched Tools | ToolNest",
+        title,
+    )
+    html = html.replace(
+        "Software tools directory (633 researched tools): editorial review covering strengths, trade-offs, pricing, and who should choose or skip this tool",
+        description,
+    )
+    html = html.replace(
+        "Software tools directory (633 researched tools)",
+        f"Software tools directory ({count} listings, {profile_count} researched profiles)",
+    )
+    html = html.replace(
+        "Filter by name, workflow, category, or free-tier availability. Every entry highlights practical fit, pricing status, and when to skip.",
+        "Search by name, workflow, category, or free-tier signal. The 153 researched profiles include ToolNest fit notes; legacy listings are clearly marked.",
+    )
+    html = html.replace("All categories (633)", f"All categories ({count} listings)")
+    html = html.replace("Showing 24 of 633 tools", f"Showing 1-24 of {count} listings")
+    html = html.replace(
+        '<main><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">',
+        '<main><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">',
+    )
+    return html.replace(">>>>>>>", "")
 
 
 def main():
-    tools = load_catalog()
-    count = len(tools)
-    print(f"Catalog contains {count} tools")
-
-    with open(TOOLS_INDEX) as f:
-        html = f.read()
-
-    # 1. Replace the noscript <ul> content (lines 124-175 area)
-    # The noscript section has: <h2>All 50 tool reviews</h2> followed by <ul>...</ul>
-    noscript_h2 = re.search(r'<h2>All \d+ tool reviews</h2>', html)
-    if noscript_h2:
-        html = html.replace(
-            noscript_h2.group(0),
-            f'<h2>All {count} tool reviews</h2>'
+    rows, authoritative = load_catalogs()
+    directory = directory_rows(rows, authoritative)
+    count = len(directory)
+    profile_count = sum(row["authoritative"] for row in directory)
+    if (count, profile_count) != (633, 153):
+        raise ValueError(
+            f"Expected 633 directory listings and 153 authoritative profiles; found {count} and {profile_count}."
         )
-        print(f"Updated noscript h2 to '{count} tool reviews'")
 
-    # Replace the <ul>...</ul> block inside noscript with all tools
-    ul_match = re.search(
-        r'(<nav class="catlinks" aria-label="All tool reviews">.*?<ul>)\s*(.*?)\s*(</ul>)',
-        html,
-        re.DOTALL
-    )
-    if ul_match:
-        new_list = generate_noscript_list(tools)
-        replacement = f'{ul_match.group(1)}\n{new_list}\n{ul_match.group(3)}'
-        html = html.replace(ul_match.group(0), replacement)
-        print(f"Replaced noscript <ul> with {count} tool links")
-
-    # 2. Fix JSON-LD SoftwareApplication - "AI Tools Directory: 50"
-    html = re.sub(
-        r'("name":\s*)"AI Tools Directory: \d+"',
-        rf'\g<1>"AI Tools Directory: {count}"',
-        html
-    )
-    print(f"Updated JSON-LD SoftwareApplication name to '{count}'")
-
-    # 3. Fix meta description - "Search 50 AI and business tools"
-    html = re.sub(
-        r'("name="description" content=")Search \d+ AI and business tools',
-        rf'\g<1>Search {count} AI and business tools',
-        html
-    )
-    print(f"Updated meta description to '{count}'")
-
-    # 4. Fix OG title - "50 Reviewed Tools"
-    html = re.sub(
-        r'("og:title" content="Software Tools Directory: )\d+ Reviewed Tools',
-        rf'\g<1>{count} Reviewed Tools',
-        html
-    )
-    print(f"Updated OG title to '{count}'")
-
-    # 5. Fix OG description - "Search 50 AI and business tools"
-    html = re.sub(
-        r'("og:description" content=")Search \d+ AI and business tools',
-        rf'\g<1>Search {count} AI and business tools',
-        html
-    )
-    print(f"Updated OG description to '{count}'")
-
-    # 6. Fix Twitter title - "50 Reviewed Tools"
-    html = re.sub(
-        r'("twitter:title" content="Software Tools Directory: )\d+ Reviewed Tools',
-        rf'\g<1>{count} Reviewed Tools',
-        html
-    )
-    print(f"Updated Twitter title to '{count}'")
-
-    # 7. Fix Twitter description - "Search 50 AI and business tools"
-    html = re.sub(
-        r'("twitter:description" content=")Search \d+ AI and business tools',
-        rf'\g<1>Search {count} AI and business tools',
-        html
-    )
-    print(f"Updated Twitter description to '{count}'")
-
-    # 8. Fix Article JSON-LD headline - "50 Reviewed Tools"
-    html = re.sub(
-        r'("headline":"Software Tools Directory: )\d+ Reviewed Tools',
-        rf'\g<1>{count} Reviewed Tools',
-        html
-    )
-    print(f"Updated Article JSON-LD headline to '{count}'")
-
-    # 9. Fix Article JSON-LD description - "Search 50 AI and business tools"
-    html = re.sub(
-        r'("description":"Search )\d+ AI and business tools',
-        rf'\g<1>{count} AI and business tools',
-        html
-    )
-    print(f"Updated Article JSON-LD description to '{count}'")
-
-    # 10. Fix <title> tag - "50 Reviewed Tools"
-    html = re.sub(
-        r'(<title>Software Tools Directory: )\d+ Reviewed Tools',
-        rf'\g<1>{count} Reviewed Tools',
-        html
-    )
-    print(f"Updated <title> tag to '{count}'")
-
-    # Write the updated file
-    with open(TOOLS_INDEX, "w") as f:
-        f.write(html)
-
-    print(f"\nDone. tools/index.html updated with {count} tools.")
-
-    # Verify no remaining hardcoded "50" references that should be dynamic
-    remaining = re.findall(r'50\s*(?:tool|Tool|Reviewed)', html)
-    if remaining:
-        print(f"WARNING: {len(remaining)} remaining '50 tool' references found:")
-        for r in remaining:
-            print(f"  - {r}")
-    else:
-        print("No remaining hardcoded '50 tool' references.")
+    html = TOOLS_INDEX.read_text(encoding="utf-8")
+    html = replace_script(html, "toolnest-inline-catalog", directory)
+    categories = sorted({row["cat"] for row in directory}, key=str.casefold)
+    html = replace_script(html, "toolnest-cats", categories)
+    html = html.replace("var PROFILE_COUNT = 153;", f"var PROFILE_COUNT = {profile_count};")
+    html = update_metadata(html, count, profile_count)
+    html = replace_jsonld_itemlist(html, directory)
+    TOOLS_INDEX.write_text(html, encoding="utf-8")
+    print(f"Updated {TOOLS_INDEX.relative_to(ROOT)}: {count} listings, {profile_count} researched profiles.")
 
 
 if __name__ == "__main__":

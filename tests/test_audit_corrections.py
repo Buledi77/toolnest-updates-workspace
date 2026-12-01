@@ -21,7 +21,8 @@ class TestAlsoConsiderIdsResolve(unittest.TestCase):
 
     def test_also_consider_ids_resolve(self):
         tools_data = _load_json("data/tools-v1.json")
-        valid_ids = {t["id"] for t in tools_data["tools"]}
+        tools = tools_data if isinstance(tools_data, list) else tools_data["tools"]
+        valid_ids = {t["id"] for t in tools if t.get("id")}
 
         catalog = _load_json("data/recommendations/task-catalog.json")
         for task in catalog["tasks"]:
@@ -36,7 +37,8 @@ class TestAlsoConsiderIdsResolve(unittest.TestCase):
     def test_also_consider_ids_in_homepage(self):
         """Also consider IDs embedded in index.html must also resolve."""
         tools_data = _load_json("data/tools-v1.json")
-        valid_ids = {t["id"] for t in tools_data["tools"]}
+        tools = tools_data if isinstance(tools_data, list) else tools_data["tools"]
+        valid_ids = {t["id"] for t in tools if t.get("id")}
 
         html = _read_html("index.html")
         # Extract also_consider arrays from the GOALS JavaScript

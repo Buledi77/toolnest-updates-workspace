@@ -50,6 +50,8 @@
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 @media(max-width:640px){
  .cmp-group-title{font-size:16px}
+ .cmp-cat-chip{min-height:36px;white-space:nowrap}
+ .cmp-group .card-grid{grid-template-columns:minmax(0,1fr)!important}
 }
 </style>
 <a class="skip" href="#top">Skip to content</a><header class="top"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a><nav aria-label="Main"><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html" aria-current="page">Compare</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav><button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div><nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header>
@@ -79,7 +81,7 @@
 <p>Each guide gives a quick answer, strengths, skip conditions and links to alternatives.</p>
 <div class="cmp-search-bar">
 <label for="cmpSearch" class="sr-only">Search comparisons</label>
-<input type="text" id="cmpSearch" class="cmp-search-input" placeholder="Search by tool name…" autocomplete="off">
+<input type="search" id="cmpSearch" class="cmp-search-input" placeholder="Search by tool name…" autocomplete="off">
 </div>
 <div class="cmp-cat-filter" id="cmpCatFilter" role="group" aria-label="Filter by category">
 <button class="cmp-cat-chip active" data-cat="all">All (63)</button>
@@ -101,7 +103,7 @@
 <button class="cmp-cat-chip" data-cat="Writing">Writing (9)</button>
 <button class="cmp-cat-chip" data-cat="Writing ↔ Marketing">Writing ↔ Marketing (1)</button>
 </div>
-<div id="cmpNoResults" class="cmp-no-results" style="display:none"><p>No comparisons match your search.</p></div>
+<div id="cmpNoResults" class="cmp-no-results" role="status" aria-live="polite" style="display:none"><p>No comparisons match your search.</p></div>
 <div class="cmp-group" data-group="AI Assistants">
 <h3 class="cmp-group-title">AI Assistants</h3>
 <div class="card-grid">
@@ -707,8 +709,11 @@
  var noResults = document.getElementById('cmpNoResults');
  var groups = document.querySelectorAll('.cmp-group');
  var chips = catFilter.querySelectorAll('.cmp-cat-chip');
- var searchQuery = '';
+ var params = new URLSearchParams(window.location.search);
+ var initialQuery = params.get('q') || '';
+ var searchQuery = initialQuery.trim().toLowerCase();
  var activeCat = 'all';
+ searchInput.value = initialQuery;
 
  function filterComparisons(){
  var visibleCount = 0;
@@ -746,16 +751,20 @@
  filterComparisons();
  });
 
+ chips.forEach(function(chip){chip.setAttribute('aria-pressed',chip.classList.contains('active')?'true':'false');});
  chips.forEach(function(chip){
  chip.addEventListener('click', function(){
- chips.forEach(function(c){c.classList.remove('active');});
+ chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
  chip.classList.add('active');
+ chip.setAttribute('aria-pressed','true');
  activeCat = chip.getAttribute('data-cat');
  filterComparisons();
  });
  });
+ filterComparisons();
 })();
 </script>
 
+<script src="/assets/js/comparison-logos.js" defer></script>
 </body>
 </html>

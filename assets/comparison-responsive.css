@@ -1,0 +1,32 @@
+.tn-pro-card {
+  min-width: 0;
+}
+
+.comparison-card .cc-logo {
+  position: relative;
+}
+
+.comparison-card .cc-logo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  object-fit: contain;
+}
+
+.comparison-card .cc-logo .cc-monogram[hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .tn-pro-card {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tn-cmp-table {
+    min-width: 620px;
+  }
+}

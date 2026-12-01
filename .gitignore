@@ -72,3 +72,5 @@ check_review_logos.js
 screenshot_logos.js
 node_modules/
 .env
+assets/js/firebase-config.js
+data/staging/tinyfish/

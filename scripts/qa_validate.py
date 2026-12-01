@@ -113,12 +113,13 @@ def check_catalog_integrity():
     v1_path = os.path.join(ROOT, 'data', 'tools-v1.json')
     if os.path.exists(v1_path):
         data = json.load(open(v1_path))
-        tools = data.get('tools', [])
-        ids = [t['id'] for t in tools]
+        rows = data if isinstance(data, list) else data.get('tools', [])
+        tools = [tool for tool in rows if isinstance(tool, dict) and tool.get('id')]
+        ids = [tool['id'] for tool in tools]
         if len(ids) != len(set(ids)):
             issues.append(f"tools-v1.json: duplicate IDs found")
         if len(tools) != 153:
-            issues.append(f"tools-v1.json: expected 153 tools, found {len(tools)}")
+            issues.append(f"tools-v1.json: expected 153 authoritative profiles, found {len(tools)}")
     return issues
 
 def check_evidence_status_validity():

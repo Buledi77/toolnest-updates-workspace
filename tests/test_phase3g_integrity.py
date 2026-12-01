@@ -270,11 +270,11 @@ class TestCatalogIntegrity:
     def test_tools_html_count_matches_catalog_plus_utilities(self):
         """HTML files in tools/ = 153 catalog profiles + known utility pages."""
         html_files = glob.glob(os.path.join(TOOLS_DIR, "*.html"))
-        expected = UTILITY_PAGES | {
-            f"{t['id']}.html" for t in json.load(
-                open(os.path.join(DATA_DIR, "..", "tools-v1.json"), encoding="utf-8")
-            )["tools"]
-        }
+        catalog = json.load(
+            open(os.path.join(DATA_DIR, "..", "tools-v1.json"), encoding="utf-8")
+        )
+        tools = catalog if isinstance(catalog, list) else catalog["tools"]
+        expected = UTILITY_PAGES | {f"{t['id']}.html" for t in tools if t.get("id")}
         assert len(html_files) == len(expected), (
             f"Expected {len(expected)} HTML files in tools/, found {len(html_files)}"
         )

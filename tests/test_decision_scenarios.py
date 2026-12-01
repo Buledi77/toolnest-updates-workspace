@@ -29,13 +29,20 @@ def normalize(s: str) -> str:
     return s.lower().replace("[^a-z0-9]", "").lower()
 
 
+def free_plan_availability(tool):
+    free_plan = (tool.get("pricing") or {}).get("freePlan")
+    if isinstance(free_plan, bool):
+        return free_plan
+    if isinstance(free_plan, dict):
+        return free_plan.get("available")
+    return None
+
+
 def score_tool(tool, selected_use_cases, selected_categories, selected_platforms, free_plan_only=False):
     """Replicate the frontend scoring logic in Python."""
     # Free plan filter
-    if free_plan_only:
-        fp = (tool.get("pricing") or {}).get("freePlan") or {}
-        if fp.get("available") is False:
-            return None  # Filtered out
+    if free_plan_only and free_plan_availability(tool) is False:
+        return None  # Filtered out
 
     score = 0
     reasons = []
@@ -165,14 +172,13 @@ def run_scenarios(tools):
     print("\n=== PRICE SCENARIOS ===")
 
     # Free-only scenario
-    free_tools = [t for t in tools if (t.get("pricing") or {}).get("freePlan", {}).get("available") is True]
+    free_tools = [t for t in tools if free_plan_availability(t) is True]
     check("Free-only: at least 1 tool has verified free plan", len(free_tools) >= 0,
           f"Found {len(free_tools)} tools with free plan")
 
     # Unknown pricing should not count as free
     for tool in tools[:10]:
-        fp = (tool.get("pricing") or {}).get("freePlan") or {}
-        if fp.get("available") is None and tool.get("cat"):
+        if free_plan_availability(tool) is None and tool.get("cat"):
             # Provide category criteria so the tool can score
             result = score_tool(tool, [], [tool["cat"]], [], free_plan_only=True)
             # Unknown free-plan should NOT be filtered out (not verified as unavailable)
@@ -292,8 +298,7 @@ def run_scenarios(tools):
 
     # Unknown free-plan must not count as free
     for tool in tools:
-        fp = (tool.get("pricing") or {}).get("freePlan") or {}
-        if fp.get("available") is None and tool.get("cat"):
+        if free_plan_availability(tool) is None and tool.get("cat"):
             # With free_plan_only=True, unknown should NOT be filtered
             result = score_tool(tool, [], [tool["cat"]], [], free_plan_only=True)
             check("Unknown free-plan: not filtered as unavailable",
@@ -328,7 +333,8 @@ def run_scenarios(tools):
 
 def main():
     tools_data = load_json(TOOLS_V1_PATH)
-    tools = tools_data["tools"]
+    rows = tools_data if isinstance(tools_data, list) else tools_data["tools"]
+    tools = [tool for tool in rows if tool.get("id")]
 
     print(f"Running Decision Engine scenario tests with {len(tools)} tools...")
 
