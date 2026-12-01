@@ -51,7 +51,7 @@ def get_tools_v2_record(tool_id):
 
 def build_stack_overlap_readiness():
     catalog = load_json("data/tools.json")
-    tools = {t["id"]: t for t in catalog.get("tools", [])}
+    tools = {t["id"]: t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])}
 
     # Load commercial data
     commercial = {}

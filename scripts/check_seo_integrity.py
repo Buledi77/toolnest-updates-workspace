@@ -341,7 +341,7 @@ def run_seo_check():
         # Check catalog tools are in search index
         if LEGACY_DATA_PATH.is_file():
             catalog = load_json(LEGACY_DATA_PATH)
-            for tool in catalog.get("tools", []):
+            for tool in (catalog if isinstance(catalog,list) else catalog.get("tools", []):
                 tid = tool.get("id")
                 if tid and tid not in search_ids:
                     search_errors.append(f"Catalog tool {tid} not in search index")

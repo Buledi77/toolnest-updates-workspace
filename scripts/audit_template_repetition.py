@@ -54,7 +54,7 @@ def collect_alternative_text() -> List[Dict[str, Any]]:
     relationships: List[Dict[str, Any]] = []
     
     v1_data = load_json(TOOLS_V1_PATH)
-    tools = v1_data.get("tools", [])
+    tools = (v1_data if isinstance(v1_data,list) else v1_data.get("tools",[]), [])
     
     for tool in tools:
         tool_id = tool.get("id", "")

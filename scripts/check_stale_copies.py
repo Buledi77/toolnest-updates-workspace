@@ -138,7 +138,7 @@ def check_tool_json_stale(tool_id: str, canonical: dict, tool_data: dict) -> Lis
 def check_tools_v1_stale(canonical_facts: dict, v1_data: dict) -> List[dict]:
     """Check tools-v1.json for stale copies against canonical facts."""
     findings = []
-    tools = v1_data.get("tools", [])
+    tools = (v1_data if isinstance(v1_data,list) else v1_data.get("tools",[]), [])
     
     for tool in tools:
         tool_id = tool.get("id", "")

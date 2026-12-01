@@ -130,7 +130,7 @@ def check_html_evidence_signals(section_ids, section_text):
 def get_tools_json_entry(tool_id):
     """Get the tools.json catalog entry for a tool."""
     catalog = load_json("data/tools.json")
-    for t in catalog.get("tools", []):
+    for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []):
         if t.get("id") == tool_id:
             return t
     return None

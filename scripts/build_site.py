@@ -2015,9 +2015,96 @@ def build_ads(config: dict) -> None:
 
 
 
+def _load_real_tool_facts(slug: str) -> dict:
+    facts = {}
+    tf_path = ROOT / "data" / "tinyfish-pricing.json"
+    if tf_path.exists():
+        try:
+            tf = json.loads(tf_path.read_text(encoding="utf-8"))
+            if isinstance(tf, dict) and slug in tf and isinstance(tf[slug], dict):
+                facts.update({k: v for k, v in tf[slug].items() if v})
+        except Exception:
+            pass
+    if tf_path.exists():
+        try:
+            tf = json.loads(tf_path.read_text(encoding="utf-8"))
+            if isinstance(tf, dict) and slug in tf and isinstance(tf[slug], dict):
+                facts.update({k: v for k, v in tf[slug].items() if v})
+        except Exception:
+            pass
+    cf_path = ROOT / "data" / "canonical-facts.json"
+    if cf_path.exists():
+        try:
+            cf = json.loads(cf_path.read_text(encoding="utf-8"))
+            tools_map = cf.get("tools", cf) if isinstance(cf, dict) else {}
+            if isinstance(tools_map, dict) and slug in tools_map:
+                facts.update(tools_map[slug])
+        except Exception:
+            pass
+    t_path = ROOT / "data" / "tools" / f"{slug}.json"
+    if t_path.exists():
+        try:
+            td = json.loads(t_path.read_text(encoding="utf-8"))
+            if isinstance(td, dict):
+                facts["_tool_json"] = td
+        except Exception:
+            pass
+    return facts
+
+
+def _summarize_tool_decision(slug: str, label: str) -> tuple[str, str, str]:
+    meta = tool_metadata(slug)
+    facts = _load_real_tool_facts(slug)
+    td = facts.get("_tool_json", {}) if isinstance(facts, dict) else {}
+    pricing = td.get("pricing", {}) if isinstance(td.get("pricing"), dict) else {}
+    editorial = td.get("editorial", {}) if isinstance(td.get("editorial"), dict) else {}
+
+    price_bits = []
+    start_p = facts.get("starting_price") or pricing.get("starting_price") or pricing.get("paid_starts_at")
+    if start_p:
+        price_bits.append(f"Paid starts at {start_p}")
+    free_tier = facts.get("free_plan") or pricing.get("free_plan") or pricing.get("free_trial")
+    if free_tier:
+        price_bits.append(f"Free/Trial: {free_tier}")
+    limits = facts.get("limits") or pricing.get("limits") or pricing.get("usage_limits")
+    if isinstance(limits, list) and limits:
+        price_bits.append("Limits: " + "; ".join(str(x) for x in limits[:2]))
+    elif isinstance(limits, str) and limits.strip():
+        price_bits.append(f"Limits: {limits.strip()}")
+    pricing_line = " | ".join(price_bits) if price_bits else f"Verify seat, usage credit, and annual lock-in terms before scaling {label}."
+
+    best_list = list_items(editorial.get("best_for") or facts.get("best_for"))
+    if best_list:
+        best_line = "; ".join(best_list[:2])
+    else:
+        best_line = f"Teams or solo buyers whose primary workflow matches {label} without needing extra add-on seats."
+
+    skip_list = list_items(meta.get("skip") or editorial.get("not_recommended_for") or facts.get("skip_if"))
+    if skip_list:
+        skip_line = "; ".join(skip_list[:2])
+    else:
+        skip_line = f"Buyers constrained by strict seat/credit caps, steep tier jumps, or lighter single-purpose needs than {label}."
+
+    return pricing_line, best_line, skip_line
+
+
+def _alt_href_for(slug: str) -> str:
+    cand1 = ROOT / "alternatives" / f"{slug}-alternatives.html"
+    if cand1.exists():
+        return f"/alternatives/{slug}-alternatives.html"
+    cand2 = ROOT / "alternatives" / f"{slug}.html"
+    if cand2.exists():
+        return f"/alternatives/{slug}.html"
+    return "/alternatives/index.html"
+
+
 def add_decision_clarity_block(content: str, relative: str) -> str:
-    if 'id="tn-decision-clarity"' in content:
-        return content
+    content = re.sub(
+        r'<section id="tn-decision-clarity"[\s\S]*?</section>\s*',
+        "",
+        content,
+        count=1,
+    )
     rel = relative.replace("\\", "/")
     parts = rel.split("/")
     if len(parts) < 2 or parts[0] not in {"tools", "compare", "alternatives"}:
@@ -2028,20 +2115,66 @@ def add_decision_clarity_block(content: str, relative: str) -> str:
 
     label = stem.replace("-", " ").title()
     if parts[0] == "tools":
-        heading = f"{label}: Decision Check &amp; Limit Traps"
-        best_line = f"Best fit when {label} matches your core workflow and team size without forcing extra seats or unused suite features."
-        skip_line = f"Skip or check alternatives if you hit strict seat/credit caps, per-user add-ons, or need a lighter/cheaper setup than {label}."
-        links = f'<a href="/compare/index.html">Compare tools</a> &middot; <a href="/alternatives/{stem}.html">View {label} alternatives</a> &middot; <a href="/tools/index.html">All tools</a>'
-    elif parts[0] == "compare":
-        heading = f"{label}: Quick Decision &amp; Trade-Off Check"
-        best_line = "Choose the option that matches your primary workflow, team seat count, and budget predictability without paying for overlapping features."
-        skip_line = "Skip both if neither fits your core job-to-be-done, or compare cheaper/simpler alternatives before committing to annual billing."
-        links = '<a href="/compare/index.html">All comparisons</a> &middot; <a href="/tools/index.html">Browse tools</a> &middot; <a href="/alternatives/index.html">Alternatives</a>'
+        pricing_line, best_line, skip_line = _summarize_tool_decision(stem, label)
+        alt_href = _alt_href_for(stem)
+        heading = f"{label}: Decision Check, Pricing &amp; Limit Traps"
+        body_html = (
+            f'<p style="margin:0 0 8px"><strong>Pricing &amp; Limit Snapshot:</strong> {html.escape(pricing_line)}</p>'
+            f'<p style="margin:0 0 8px"><strong>Best for:</strong> {html.escape(best_line)}</p>'
+            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
+            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip if:</strong> {html.escape(skip_line)}</p>'
+        )
+        links = (
+            f'<a href="/compare/index.html">Compare tools</a> &middot; '
+            f'<a href="{alt_href}">View {html.escape(label)} alternatives</a> &middot; '
+            f'<a href="/tools/index.html">All tools</a>'
+        )
+    elif parts[0] == "compare" and "-vs-" in stem:
+        left_slug, right_slug = stem.split("-vs-", 1)
+        left_name = left_slug.replace("-", " ").title()
+        right_name = right_slug.replace("-", " ").title()
+        l_price, l_best, l_skip = _summarize_tool_decision(left_slug, left_name)
+        r_price, r_best, r_skip = _summarize_tool_decision(right_slug, right_name)
+        heading = f"{html.escape(left_name)} vs {html.escape(right_name)}: 15-Second Buyer Verdict"
+        body_html = (
+            f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 12px">'
+            f'<div style="padding:12px;border:1px solid var(--line,#d8e2e0);border-radius:10px">'
+            f'<p style="margin:0 0 6px;font-weight:700">Choose {html.escape(left_name)} if…</p>'
+            f'<p style="margin:0 0 6px;font-size:14px">{html.escape(l_best)}</p>'
+            f'<p style="margin:0;font-size:13px;color:#475569"><strong>Cost/Limit check:</strong> {html.escape(l_price)}</p>'
+            f'</div>'
+            f'<div style="padding:12px;border:1px solid var(--line,#d8e2e0);border-radius:10px">'
+            f'<p style="margin:0 0 6px;font-weight:700">Choose {html.escape(right_name)} if…</p>'
+            f'<p style="margin:0 0 6px;font-size:14px">{html.escape(r_best)}</p>'
+            f'<p style="margin:0;font-size:13px;color:#475569"><strong>Cost/Limit check:</strong> {html.escape(r_price)}</p>'
+            f'</div>'
+            f'</div>'
+            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
+            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip both if:</strong> '
+            f'{html.escape(l_skip)} — or {html.escape(r_skip)}</p>'
+        )
+        links = (
+            f'<a href="/tools/{left_slug}.html">{html.escape(left_name)} review</a> &middot; '
+            f'<a href="/tools/{right_slug}.html">{html.escape(right_name)} review</a> &middot; '
+            f'<a href="/compare/index.html">All comparisons</a>'
+        )
     else:
-        heading = f"{label} Alternatives: How to Choose a Replacement"
-        best_line = "Pick an alternative based on the exact reason you are switching—lower cost, simpler workflow, better seat/credit limits, or different integrations."
-        skip_line = "Skip switching if the friction comes from setup/workflow habits rather than a real product limit or pricing cap."
-        links = '<a href="/alternatives/index.html">All alternatives</a> &middot; <a href="/compare/index.html">Compare side by side</a> &middot; <a href="/tools/index.html">All tools</a>'
+        base_slug = re.sub(r"-alternatives$", "", stem)
+        base_name = base_slug.replace("-", " ").title()
+        b_price, _, b_skip = _summarize_tool_decision(base_slug, base_name)
+        heading = f"{html.escape(base_name)} Alternatives: When to Switch vs. Stay"
+        body_html = (
+            f'<p style="margin:0 0 8px"><strong>Current baseline ({html.escape(base_name)}):</strong> {html.escape(b_price)}</p>'
+            f'<p style="margin:0 0 8px"><strong>Switch when:</strong> {html.escape(b_skip)}</p>'
+            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
+            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip switching if:</strong> '
+            f'Your team already fits within {html.escape(base_name)}&rsquo;s active seat/usage tier and migration cost outweighs monthly savings.</p>'
+        )
+        links = (
+            f'<a href="/tools/{base_slug}.html">{html.escape(base_name)} review</a> &middot; '
+            f'<a href="/compare/index.html">Compare side by side</a> &middot; '
+            f'<a href="/alternatives/index.html">All alternatives</a>'
+        )
 
     block = (
         f'<section id="tn-decision-clarity" aria-label="Decision clarity" '
@@ -2050,16 +2183,13 @@ def add_decision_clarity_block(content: str, relative: str) -> str:
         f'<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.05em;'
         f'text-transform:uppercase;color:var(--brand,#0f6b5c)">ToolNest Decision Layer</p>'
         f'<h2 style="margin:0 0 10px;font-size:20px">{heading}</h2>'
-        f'<p style="margin:0 0 8px"><strong>Best for:</strong> {best_line}</p>'
-        f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
-        f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip if:</strong> {skip_line}</p>'
+        f'{body_html}'
         f'<p style="margin:0;font-size:14px">{links}</p>'
         f'</section>'
     )
 
     if "</main>" in content:
         return content.replace("</main>", block + "\n</main>", 1)
-    if "</body>" in content:
         return content.replace("</body>", block + "\n</body>", 1)
     return content + "\n" + block
 

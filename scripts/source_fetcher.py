@@ -395,7 +395,7 @@ class SourceFetcher:
         production_ids = set()
         if TOOLS_V1_PATH.is_file():
             v1 = load_json(TOOLS_V1_PATH)
-            tools = v1.get("tools", []) if isinstance(v1, dict) else v1
+            tools = (v1 if isinstance(v1,list) else v1.get("tools", []) if isinstance(v1, dict) else v1
             production_ids = {t["id"] for t in tools}
         
         # Filter out expansion-only tools

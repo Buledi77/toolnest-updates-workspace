@@ -124,7 +124,7 @@ def main():
     print("\nUpdating tools-v1.json...")
     v1 = load(V1)
     updated = 0
-    for tool in v1.get("tools", []):
+    for tool in (v1 if isinstance(v1,list) else v1.get("tools", []):
         tid = tool.get("id")
         if tid in PRICING_UPDATES:
             tool["pricing"] = PRICING_UPDATES[tid]

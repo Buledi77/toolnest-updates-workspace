@@ -28,7 +28,7 @@ def load_json(path):
 def get_tools_in_category(category_name):
     """Get tools in a category from tools.json."""
     catalog = load_json("data/tools.json")
-    return [t for t in catalog.get("tools", []) if t.get("cat") == category_name]
+    return [t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []) if t.get("cat") == category_name]
 
 
 def get_best_of_page(category_slug):
@@ -46,7 +46,7 @@ def get_best_of_page(category_slug):
 def get_comparisons_for_category(category_name):
     """Find comparison pages involving tools in this category."""
     catalog = load_json("data/tools.json")
-    tool_ids = [t["id"] for t in catalog.get("tools", []) if t.get("cat") == category_name]
+    tool_ids = [t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []) if t.get("cat") == category_name]
 
     compare_dir = Path("compare")
     comparisons = []
@@ -63,7 +63,7 @@ def get_comparisons_for_category(category_name):
 def get_alternatives_for_category(category_name):
     """Find alternatives pages for tools in this category."""
     catalog = load_json("data/tools.json")
-    tool_ids = [t["id"] for t in catalog.get("tools", []) if t.get("cat") == category_name]
+    tool_ids = [t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []) if t.get("cat") == category_name]
 
     alternatives = []
     for tid in tool_ids:

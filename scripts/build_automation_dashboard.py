@@ -58,7 +58,7 @@ def build_dashboard():
     pipeline_report = load_json("reports/phase6/pipeline-proof-report.json")
 
     # Calculate base metrics
-    production_tools = v1.get("tools", [])
+    production_tools = (v1 if isinstance(v1,list) else v1.get("tools", [])
     production_ids = {t["id"] for t in production_tools}
     expansion_only = set(recon.get("expansion_only_tools", []))
     production_count = len(production_ids - expansion_only)

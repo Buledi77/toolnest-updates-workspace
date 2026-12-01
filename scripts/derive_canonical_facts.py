@@ -401,7 +401,7 @@ def update_tools_v1_from_canonical(canonical_facts: dict) -> bool:
     except Exception:
         return False
     
-    tools = v1_data.get("tools", [])
+    tools = v1_data if isinstance(v1_data, list) else v1_data.get("tools", [])
     changed = False
     
     for tool in tools:

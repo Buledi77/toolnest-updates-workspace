@@ -1,0 +1,188 @@
+{
+  "mozpro": {
+    "starting_price": "$49/mo (Starter plan, no yearly option; Standard starts at $79/mo billed annually)",
+    "free_plan": "30-day free trial on Medium plan ($179/mo), no permanent free tier",
+    "limits": [
+      "1,500 tracked keywords/mo on Medium plan; 3,000/mo on Large plan; 300/mo on Standard",
+      "500k pages crawled per week on Medium plan; 1.25M/wk on Large; 100k/wk on Standard",
+      "Add-ons: +$49/mo per additional user seat, +$10/mo per additional campaign, +$20/mo per 200 keywords, +$15/mo per 50k crawled pages"
+    ],
+    "best_for": "Small to mid-sized businesses and SEO professionals who need comprehensive keyword tracking, site crawls, and AI-powered insights with a proven, data-rich platform.",
+    "skip_if": "Enterprises needing custom-scale campaigns, unlimited data, or dedicated account management — you should request a custom enterprise quote instead of any listed plan.",
+    "source_url": "https://moz.com/products/pro/pricing"
+  },
+  "semrush": {
+    "starting_price": "$117.33/mo billed annually ($139/mo list price)",
+    "free_plan": "Free forever at $0/mo; limited to 1 demo project, 10 reports/day across all tools, and basic onboarding; AI Visibility features disabled",
+    "limits": [
+      "Annual plans: SEO $117.33/mo, Starter $165.17/mo, Pro+ $248.17/mo; Advanced is custom pricing",
+      "Website monitoring scales from 5 sites (SEO/Starter) to 15 (Pro+) to 40+ (Advanced); keyword tracking from 500 to 1,500 to 5,000+",
+      "Add-on pricing: additional users start at $45/mo, Lead Generation add-on $90/mo, Base Report $10/report, Pro Report $20/report"
+    ],
+    "best_for": "Mid-size SEO teams and agencies that need deep keyword research, competitor analysis, rank tracking, site audits, and growing AI visibility reporting across multiple projects and domains.",
+    "skip_if": "Solo operators or tiny businesses on a tight budget should consider the free tier or cheaper alternatives (e.g., Ubersuggest, Ahrefs Web Tools), and enterprises requiring custom SLAs, dedicated infrastructure, or unlimited data should skip directly to the custom Enterprise/Advanced plan.",
+    "source_url": "https://www.semrush.com/pricing/"
+  },
+  "claude": {
+    "starting_price": "$20/mo (or $17/mo billed annually at $200 up front)",
+    "free_plan": "Free forever with limited usage every 5 hours and every week",
+    "limits": [
+      "Free: limited usage resets on rolling 5-hour and weekly windows",
+      "Max: 5x Pro usage every 5 hours + $100/month in API credits",
+      "Ultra: 10x Pro usage, no 5-hour limit for verified accounts + $200/month in API credits"
+    ],
+    "best_for": "Individuals and professionals who want AI assistance for everyday work (Pro) or all-day heavy use (Max/Ultra) with access to Claude's latest models and features like Fable, Artifacts, and Claude Code.",
+    "skip_if": "Teams or enterprises needing multi-seat management, SSO, or administrative controls should skip the individual plans and look at Team or Enterprise pricing instead.",
+    "source_url": "https://www.anthropic.com/pricing"
+  },
+  "gemini": {
+    "starting_price": "$4.99/mo for Google AI Plus; $19.99/mo for Google AI Pro; $99.99/mo for Google AI Ultra 5x; $199.99/mo for Google AI Ultra 20x",
+    "free_plan": "No free tier; standard Google Account includes 15 GB storage. Students get Google AI Pro free for 1 year, or $8.99/mo for AI Pro + YouTube Premium.",
+    "limits": [
+      "Google AI Plus: 400 GB storage, double Gemini access, no YouTube Premium",
+      "Google AI Pro: 5 TB storage, 4x Gemini access, YouTube Premium Lite individual ($8.99/mo value), family sharing up to 5 people",
+      "Google AI Ultra 5x: 20 TB storage, 5x Gemini usage limits vs Pro, YouTube Premium Family plan, family sharing up to 5 people",
+      "Google AI Ultra 20x: 30 TB storage, 20x Gemini usage limits vs Pro, YouTube Premium Family plan, family sharing up to 5 people"
+    ],
+    "best_for": "Individuals and families who want Google AI features (Gemini, Deep Research, Chrome auto browse) bundled with generous cloud storage, YouTube Premium, and add-on benefits like Google Health Premium and Google Home Premium.",
+    "skip_if": "You should skip this if you only need basic AI chatbot access without added storage or entertainment perks, or if your use case requires Google Workspace (business accounts are not eligible—only personal Google Accounts can subscribe).",
+    "source_url": "https://one.google.com/about/google-ai-plans/"
+  },
+  "monday": {
+    "starting_price": "$9/mo per seat billed annually",
+    "free_plan": "Free forever up to 2 seats",
+    "limits": [
+      "Free plan limited to 2 seats and 3 boards max",
+      "Standard plan includes 250 automation/integration actions per month",
+      "AI credits: Basic 1,000/mo, Standard 2,000/mo, Pro 3,000/mo, Enterprise custom; additional credits can be purchased at $90/1000 credits (Standard) or $120/1000 credits (Pro)",
+      "Enterprise plan capped at 250 workflows and 25,000 API calls/day"
+    ],
+    "best_for": "SMBs and mid-market teams across departments (marketing, sales, ops, HR, IT) who need a visual, customizable work management platform with strong automation and growing AI capabilities.",
+    "skip_if": "Teams that need truly unlimited automation/actions or prefer a flat per-seat model without add-on AI credits and per-board limits should skip monday.com for more transparently priced alternatives.",
+    "source_url": "https://monday.com/pricing"
+  },
+  "notion": {
+    "starting_price": "$12/mo per seat billed monthly ($10/mo billed annually)",
+    "free_plan": "Free forever, unlimited pages and blocks, but limited to 10 external guests and 512 MB file storage",
+    "limits": [
+      "File storage: 512 MB (Free), 256 GB + 5 GB/seat (Plus), 512 GB + 10 GB/seat (Business), custom (Enterprise)",
+      "AI credits: 1,500 standard + 500 select credits per seat/month on Business; Enterprise offers custom amounts",
+      "Extra seats cost $12/mo (Plus) or $24/mo (Business); custom domains are paid per domain separately"
+    ],
+    "best_for": "Teams and small businesses seeking an all-in-one workspace for notes, project management, databases, wikis, and AI-powered content generation under a single platform.",
+    "skip_if": "Organizations that require native offline desktop app access, real-time multiplayer editing on documents (Notion has no native real-time co-editing), or built-in time tracking and native Gantt charts without workarounds.",
+    "source_url": "https://www.notion.com/pricing"
+  },
+  "screamingfrog": {
+    "starting_price": "$279/year per user",
+    "free_plan": "Free forever up to 500 URLs",
+    "limits": [
+      "Free version: 500 URL crawl limit; paid license: unlimited URLs (dependent on allocated memory and storage)",
+      "License pricing tiers: 1–4 licenses at £279/license/year, 5–9 licenses at £265/license/year, 10–19 licenses at £249/license/year, 20+ licenses at £235/license/year",
+      "Paid license excludes additional features: free version lacks scheduling, JavaScript rendering, crawl comparison, custom search/extraction, and integrations (GA, Search Console, PageSpeed, AI)"
+    ],
+    "best_for": "SEO professionals and agencies who need desktop-based technical crawling with no per-user seat fees and unlimited URLs, especially for sites where free-tier cloud crawlers fall short.",
+    "skip_if": "You should skip this tool if you need a cloud-based, multi-user collaborative platform with built-in keyword tracking and real-time collaboration, as Screaming Frog is a single-user desktop application with no shared dashboards.",
+    "source_url": "https://www.screamingfrog.co.uk/seo-spider/pricing/"
+  },
+  "streak": {
+    "starting_price": "$49/user/mo billed annually ($59/user/mo monthly)",
+    "free_plan": "Free tier available with email/link tracking, snippets, 50 mail merge sends/day, Streak Share, and thread splitter — no CRM pipelines",
+    "limits": [
+      "20 AI credits/user/month (Pro), 150 AI credits/user/month (Pro+), 500 AI credits/user/month (Enterprise)",
+      "Mail merge capped at 1,500 sends/day on paid plans",
+      "Optional AI credit packs: $100/mo (1,000 credits), $200/mo (2,500 credits), $500/mo (10,000 credits), $1,000/mo (25,000 credits)"
+    ],
+    "best_for": "Teams and individuals who live in Gmail and need a lightweight, pipeline-based CRM without leaving their inbox.",
+    "skip_if": "Organizations that require a standalone CRM outside of Gmail, or those needing complex data migration and multi-CRM integrations beyond Google Workspace.",
+    "source_url": "https://www.streak.com/pricing"
+  },
+  "systeme": {
+    "starting_price": "$17/mo billed annually ($20/mo billed monthly)",
+    "free_plan": "Free forever, no credit card required, up to 2,000 contacts",
+    "limits": [
+      "Free: 2,000 contacts, 3 funnels, 1 course, 1 custom domain, 1 automation rule, 500 students",
+      "Startup: 5,000 contacts, 10 funnels, 5 courses, 3 domains, 10 automation rules, 10 email campaigns",
+      "Webinar: 10,000 contacts, 50 funnels, 20 courses, 10 domains, 100 automation rules, 10 evergreen webinars"
+    ],
+    "best_for": "Solo entrepreneurs and small businesses building sales funnels, email marketing, and online courses in one affordable all-in-one platform.",
+    "skip_if": "You need multi-tenant agency features, white-label reselling beyond sub-accounts, or enterprise-grade dedicated support with SLAs.",
+    "source_url": "https://systeme.io/pricing"
+  },
+  "ahrefs": {
+    "starting_price": "$129/mo billed monthly ($109/mo billed annually)",
+    "free_plan": "Ahrefs Free: limited access to Site Explorer and Site Audit for website owners; no free trial for paid plans",
+    "limits": [
+      "Lite plan: 750 tracked keywords, 100,000 crawl credits, 6 months of historical data",
+      "Standard plan: 2,000 tracked keywords, 500,000 crawl credits, 2 years of historical data",
+      "Advanced plan: 5,000 tracked keywords, 1.5M crawl credits, 5 years of historical data"
+    ],
+    "best_for": "Ahrefs is ideal for serious SEO professionals and agencies who need comprehensive backlink analysis, keyword research, and competitive intelligence tools backed by a proprietary web index.",
+    "skip_if": "Budget-conscious beginners, solopreneurs, or casual content creators should skip Ahrefs in favor of cheaper alternatives like Ubersuggest, SEMrush starter plans, or free SEO tools.",
+    "source_url": "https://ahrefs.com/pricing"
+  },
+  "hubspot": {
+    "starting_price": "$7/mo/seat billed annually (or $20/mo/seat billed monthly) for Starter; $800/mo billed annually for Professional; $3,600/mo billed annually for Enterprise",
+    "free_plan": "Free forever up to 2 users with basic marketing, sales, service, content, data, and revenue tools at $0/mo",
+    "limits": [
+      "Starter: 500 HubSpot Credits and 1,000 marketing contacts; Professional: 3,000 HubSpot Credits and 2,000 marketing contacts ($45/mo per additional core seat); Enterprise: 5,000 HubSpot Credits and 10,000 marketing contacts ($75/mo per additional core seat)",
+      "Professional requires a one-time $3,000 Professional Onboarding fee; Enterprise requires a one-time $7,000 Enterprise Onboarding fee",
+      "AEO plan: $50/mo ($45/mo billed annually) for 25 AI prompts daily across 3 search engines"
+    ],
+    "best_for": "Growing to mid-size businesses that want an all-in-one CRM plus integrated marketing, sales, service, and AI tools with automation capabilities.",
+    "skip_if": "Solo solopreneurs or tiny teams with under $200/mo marketing tech budgets should skip — even the Starter plan scales to per-seat pricing and Professional/Enterprise start at hundreds or thousands per month.",
+    "source_url": "https://www.hubspot.com/pricing"
+  },
+  "clickup": {
+    "starting_price": "$9/user/mo billed annually ($12/user/mo monthly)",
+    "free_plan": "Free forever with unlimited members, 60 MB storage, unlimited tasks/subtasks, and basic project views",
+    "limits": [
+      "AI credits: 1K credits/user/mo (Core), 1.5K credits/user/mo (Business), 10K credits/user/mo (MAX); additional credits $10 per 10K",
+      "Automations: 1K/month (Core), 10K/month (Business), 1M/month (Enterprise & MAX)",
+      "Storage: 60 MB (Free), unlimited (all paid plans)"
+    ],
+    "best_for": "Small to mid-size teams seeking an all-in-one workspace that replaces multiple tools (task management, docs, chat, time tracking) at a competitive per-seat price.",
+    "skip_if": "Teams needing deep enterprise-grade security/compliance (custom SSO, HIPAA, white-labeling) should bypass Core and jump straight to Enterprise, as the free plan's 60 MB storage is inadequate for most workloads.",
+    "source_url": "https://clickup.com/pricing"
+  },
+  "asana": {
+    "starting_price": "$10.99/mo billed annually",
+    "free_plan": "Free forever, up to 2 users with unlimited tasks/projects, list/board/calendar views, 100MB max file size, and 100+ free integrations",
+    "limits": [
+      "Personal plan capped at 2 users",
+      "AI prepaid requests at $0.50/request or pay-as-you-go at $0.60/request",
+      "File uploads limited to 100MB max per file on free tier"
+    ],
+    "best_for": "Small teams and individuals looking for an intuitive, AI-enhanced task management tool with strong free tier and straightforward per-user pricing.",
+    "skip_if": "Organizations needing unlimited seats on the free plan, heavy custom reporting, or on-premises deployment should skip and look elsewhere.",
+    "source_url": "https://asana.com/pricing"
+  },
+  "descript": {
+    "starting_price": "$16/mo billed annually (Hobbyist)",
+    "free_plan": "Free forever with 60 min media/month, 100 one-time AI credits, 720p export, and limited AI tools",
+    "limits": [
+      "Media hours: 60 min (Free) → 10–40 min/mo (paid plans) → custom (Enterprise)",
+      "AI credits: 100 one-time (Free) → 400–1,500/mo (paid) → custom (Enterprise)",
+      "Seats: 1–3 for Creator, up to 5 for Business, custom for Enterprise"
+    ],
+    "best_for": "Solo creators and small teams who want an all-in-one text-based editor with AI-powered video and audio tools, stock media, and multi-language dubbing.",
+    "skip_if": "You need dedicated professional editing features (advanced color grading, multi-track audio mixing, motion graphics) or have very high-volume production needs exceeding 40 media hours per month.",
+    "source_url": "https://www.descript.com/pricing"
+  },
+  "apollo": {
+    "starting_price": "$49/mo per seat billed annually",
+    "free_plan": "Free forever at $0 with 900 credits, 2 sequences, and AI Assistant (5 chats, 10 messages per chat)",
+    "limits": [
+      "Free plan: 900 credits, 2 sequences per team, 25 record selection limit, 250 daily email sends",
+      "Basic plan: $49/seat/mo annual — 30,000 credits, 1,000 record selection, 250 daily email sends, 5,000 AI writing words/month",
+      "Professional plan: $79/seat/mo annual — 48,000 credits, 2,500 record selection, unlimited sequences, 250,000 AI writing words/month",
+      "Organization plan: Custom pricing — custom credits, 10,000 record selection, 800,000 AI writing words/month, unlimited daily emails",
+      "Inbound plan Essentials: $119/team/mo, Max: $639/team/mo (both annual)",
+      "Advanced Dialer add-on: $119/team/mo billed annually",
+      "Annual billing saves 24% vs monthly; unused credits do not roll over; unlimited features subject to Fair Use Policy"
+    ],
+    "best_for": "Apollo is ideal for B2B sales teams and SDRs who need a unified platform combining a 240M-contact database, automated outreach sequences, email/phone data credits, and AI-powered prospecting at a per-seat price point starting at $49/mo.",
+    "skip_if": "Skip Apollo if you only need simple contact lookup or email finding without outreach automation — the credit-based system can get expensive for light users, and all seats on an account must be on the same plan with no option to mix plan levels.",
+    "source_url": "https://www.apollo.io/pricing"
+  }
+}

@@ -105,7 +105,7 @@ def classify_trial(tool_id, claims, disputes, v2_record):
 def build_free_plan_trial_foundation():
     """Build free plan and trial foundation data."""
     catalog = load_json("data/tools.json")
-    tool_ids = [t["id"] for t in catalog.get("tools", [])]
+    tool_ids = [t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])]
 
     foundation = {
         "schema_version": "free-plan-trial-foundation-v1",

@@ -204,7 +204,7 @@ def find_canonical_facts() -> dict:
     ledger = load_json(LEDGER_PATH) if LEDGER_PATH.is_file() else {"sources": [], "claims": []}
     v1 = load_json(TOOLS_V1_PATH) if TOOLS_V1_PATH.is_file() else {"tools": []}
     
-    tools = v1.get("tools", [])
+    tools = (v1 if isinstance(v1,list) else v1.get("tools", [])
     tool_map = {t["id"]: t for t in tools}
     
     # Group claims by tool and type

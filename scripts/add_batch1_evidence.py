@@ -1220,7 +1220,7 @@ def main():
     # Update tools-v1.json with pricing data
     print("\nUpdating tools-v1.json...")
     v1_data = load_json(TOOLS_V1_PATH)
-    tools = v1_data.get("tools", [])
+    tools = (v1_data if isinstance(v1_data,list) else v1_data.get("tools",[]), [])
 
     # Pricing updates for tools-v1
     pricing_updates = {

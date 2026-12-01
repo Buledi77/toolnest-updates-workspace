@@ -44,7 +44,7 @@ def load_json(path):
 def get_all_tool_ids():
     """Get all tool IDs from tools.json catalog."""
     catalog = load_json("data/tools.json")
-    return [t["id"] for t in catalog.get("tools", [])]
+    return [t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])]
 
 
 def get_v2_id_for_legacy(tool_id):

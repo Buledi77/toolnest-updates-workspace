@@ -71,3 +71,4 @@ check_logos.js
 check_review_logos.js
 screenshot_logos.js
 node_modules/
+.env

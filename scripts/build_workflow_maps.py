@@ -32,7 +32,7 @@ def load_json(path):
 
 def build_workflow_maps():
     catalog = load_json("data/tools.json")
-    tools = {t["id"]: t for t in catalog.get("tools", [])}
+    tools = {t["id"]: t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])}
 
     # Load taxonomy
     taxonomy = load_json("data/taxonomy/taxonomy-v1.json")

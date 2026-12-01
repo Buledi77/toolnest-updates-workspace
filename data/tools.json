@@ -51,7 +51,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $9.99/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $9.99/month"
     },
     {
       "id": "adwisely",
@@ -108,7 +108,7 @@
       "affiliateUrl": "",
       "startingPrice": "$40/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $30/license/month"
+      "pricingStatus": "Paid — subscriptions from $30/license/month"
     },
     {
       "id": "amplitude",
@@ -196,7 +196,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $49/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $49/month"
     },
     {
       "id": "bill",
@@ -268,7 +268,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $9/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $9/month"
     },
     {
       "id": "browseai",
@@ -376,7 +376,7 @@
       "affiliateUrl": "",
       "startingPrice": "$29/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $19/month"
+      "pricingStatus": "Paid — subscriptions from $19/month"
     },
     {
       "id": "chatgpt",
@@ -397,7 +397,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $8/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $8/month"
     },
     {
       "id": "circle",
@@ -431,7 +431,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $20/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $20/month"
     },
     {
       "id": "clevertap",
@@ -518,7 +518,7 @@
       "affiliateUrl": "",
       "startingPrice": "$34/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $25/user/month"
+      "pricingStatus": "Paid — subscriptions from $25/user/month"
     },
     {
       "id": "confetti",
@@ -585,7 +585,7 @@
       "affiliateUrl": "",
       "startingPrice": "$29/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $24/month for 5 seats"
+      "pricingStatus": "Paid — subscriptions from $24/month for 5 seats"
     },
     {
       "id": "deel",
@@ -619,7 +619,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $16/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $16/month"
     },
     {
       "id": "dext",
@@ -674,7 +674,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $6/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $6/month"
     },
     {
       "id": "expertex",
@@ -712,7 +712,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $16/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $16/month"
     },
     {
       "id": "fireflies",
@@ -733,7 +733,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $10/user/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $10/user/month"
     },
     {
       "id": "flexiquiz",
@@ -788,7 +788,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $10/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $10/month"
     },
     {
       "id": "freshbooks",
@@ -882,7 +882,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $19/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $19/month"
     },
     {
       "id": "gorgias",
@@ -936,7 +936,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $25/user/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $25/user/month"
     },
     {
       "id": "hemingway",
@@ -957,7 +957,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free web editor plus paid subscriptions from $8.33/month"
+      "pricingStatus": "Freemium — free web editor plus paid subscriptions from $8.33/month"
     },
     {
       "id": "hibob",
@@ -1059,7 +1059,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $2/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $2/month"
     },
     {
       "id": "instantly",
@@ -1079,7 +1079,7 @@
       "affiliateUrl": "",
       "startingPrice": "$47/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $47/month"
+      "pricingStatus": "Paid — subscriptions from $47/month"
     },
     {
       "id": "instapage",
@@ -1112,7 +1112,7 @@
       "affiliateUrl": "",
       "startingPrice": "$39/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $29/seat/month"
+      "pricingStatus": "Paid — subscriptions from $29/seat/month"
     },
     {
       "id": "invideo",
@@ -1133,7 +1133,7 @@
       "startingPrice": "$20/mo",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $10/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $10/month"
     },
     {
       "id": "jasper",
@@ -1153,7 +1153,7 @@
       "affiliateUrl": "",
       "startingPrice": "$69/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $59/seat/month"
+      "pricingStatus": "Paid — subscriptions from $59/seat/month"
     },
     {
       "id": "kapwing",
@@ -1174,7 +1174,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $16/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $16/month"
     },
     {
       "id": "keap",
@@ -1212,7 +1212,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $39/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $39/month"
     },
     {
       "id": "krispcall",
@@ -1232,7 +1232,7 @@
       "affiliateUrl": "",
       "startingPrice": "$15/mo",
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Paid \u2014 subscriptions from $12/user/month"
+      "pricingStatus": "Paid — subscriptions from $12/user/month"
     },
     {
       "id": "learnworlds",
@@ -1354,7 +1354,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $9/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $9/month"
     },
     {
       "id": "manychat",
@@ -1503,7 +1503,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free self-hosted tier plus cloud subscriptions from $20/month"
+      "pricingStatus": "Freemium — free self-hosted tier plus cloud subscriptions from $20/month"
     },
     {
       "id": "netlify",
@@ -1587,7 +1587,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $16/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $16/month"
     },
     {
       "id": "omniseo",
@@ -2135,7 +2135,7 @@
       "startingPrice": "Free",
       "freePlan": true,
       "checkedOn": "2026-11-23",
-      "pricingStatus": "Freemium \u2014 free tier plus paid subscriptions from $25/month"
+      "pricingStatus": "Freemium — free tier plus paid subscriptions from $25/month"
     },
     {
       "id": "survicate",
@@ -2685,5 +2685,3365 @@
         "Pricing verified from official sources on 2026-11-22"
       ]
     }
-  ]
+  ],
+  "surfer-seo": {
+    "slug": "surfer-seo",
+    "name": "Surfer SEO",
+    "category": "seo",
+    "summary": "Surfer SEO software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clearscope": {
+    "slug": "clearscope",
+    "name": "Clearscope",
+    "category": "seo",
+    "summary": "Clearscope software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "scalenut": {
+    "slug": "scalenut",
+    "name": "Scalenut",
+    "category": "seo",
+    "summary": "Scalenut software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "frase": {
+    "slug": "frase",
+    "name": "Frase",
+    "category": "seo",
+    "summary": "Frase software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rank-math": {
+    "slug": "rank-math",
+    "name": "Rank Math",
+    "category": "seo",
+    "summary": "Rank Math software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "yoast-seo": {
+    "slug": "yoast-seo",
+    "name": "Yoast SEO",
+    "category": "seo",
+    "summary": "Yoast SEO software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "all-in-one-seo": {
+    "slug": "all-in-one-seo",
+    "name": "All in One SEO",
+    "category": "seo",
+    "summary": "All in One SEO software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "se-ranking": {
+    "slug": "se-ranking",
+    "name": "SE Ranking",
+    "category": "seo",
+    "summary": "SE Ranking software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "spyfu": {
+    "slug": "spyfu",
+    "name": "SpyFu",
+    "category": "seo",
+    "summary": "SpyFu software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mangools": {
+    "slug": "mangools",
+    "name": "Mangools",
+    "category": "seo",
+    "summary": "Mangools software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kwfinder": {
+    "slug": "kwfinder",
+    "name": "KWFinder",
+    "category": "seo",
+    "summary": "KWFinder software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "serpwatcher": {
+    "slug": "serpwatcher",
+    "name": "SERPWatcher",
+    "category": "seo",
+    "summary": "SERPWatcher software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "linkminer": {
+    "slug": "linkminer",
+    "name": "LinkMiner",
+    "category": "seo",
+    "summary": "LinkMiner software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "majestic": {
+    "slug": "majestic",
+    "name": "Majestic",
+    "category": "seo",
+    "summary": "Majestic software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cognitiveseo": {
+    "slug": "cognitiveseo",
+    "name": "CognitiveSEO",
+    "category": "seo",
+    "summary": "CognitiveSEO software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "seo-powersuite": {
+    "slug": "seo-powersuite",
+    "name": "SEO Powersuite",
+    "category": "seo",
+    "summary": "SEO Powersuite software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sitebulb": {
+    "slug": "sitebulb",
+    "name": "Sitebulb",
+    "category": "seo",
+    "summary": "Sitebulb software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "botify": {
+    "slug": "botify",
+    "name": "Botify",
+    "category": "seo",
+    "summary": "Botify software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lumar": {
+    "slug": "lumar",
+    "name": "Lumar",
+    "category": "seo",
+    "summary": "Lumar software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "conductor": {
+    "slug": "conductor",
+    "name": "Conductor",
+    "category": "seo",
+    "summary": "Conductor software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "brightedge": {
+    "slug": "brightedge",
+    "name": "BrightEdge",
+    "category": "seo",
+    "summary": "BrightEdge software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "stat-search-analytics": {
+    "slug": "stat-search-analytics",
+    "name": "STAT Search Analytics",
+    "category": "seo",
+    "summary": "STAT Search Analytics software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "accuranker": {
+    "slug": "accuranker",
+    "name": "AccuRanker",
+    "category": "seo",
+    "summary": "AccuRanker software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nightwatch": {
+    "slug": "nightwatch",
+    "name": "Nightwatch",
+    "category": "seo",
+    "summary": "Nightwatch software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wincher": {
+    "slug": "wincher",
+    "name": "Wincher",
+    "category": "seo",
+    "summary": "Wincher software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "awr-cloud": {
+    "slug": "awr-cloud",
+    "name": "AWR Cloud",
+    "category": "seo",
+    "summary": "AWR Cloud software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "raven-tools": {
+    "slug": "raven-tools",
+    "name": "Raven Tools",
+    "category": "seo",
+    "summary": "Raven Tools software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "agencyanalytics": {
+    "slug": "agencyanalytics",
+    "name": "AgencyAnalytics",
+    "category": "seo",
+    "summary": "AgencyAnalytics software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "dashthis": {
+    "slug": "dashthis",
+    "name": "DashThis",
+    "category": "seo",
+    "summary": "DashThis software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "whatagraph": {
+    "slug": "whatagraph",
+    "name": "Whatagraph",
+    "category": "seo",
+    "summary": "Whatagraph software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "seoptimer": {
+    "slug": "seoptimer",
+    "name": "SEOptimer",
+    "category": "seo",
+    "summary": "SEOptimer software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nibbler": {
+    "slug": "nibbler",
+    "name": "Nibbler",
+    "category": "seo",
+    "summary": "Nibbler software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "woorank": {
+    "slug": "woorank",
+    "name": "Woorank",
+    "category": "seo",
+    "summary": "Woorank software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "similarweb": {
+    "slug": "similarweb",
+    "name": "Similarweb",
+    "category": "seo",
+    "summary": "Similarweb software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "semrush-sensor": {
+    "slug": "semrush-sensor",
+    "name": "Semrush Sensor",
+    "category": "seo",
+    "summary": "Semrush Sensor software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-search-console": {
+    "slug": "google-search-console",
+    "name": "Google Search Console",
+    "category": "seo",
+    "summary": "Google Search Console software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-analytics": {
+    "slug": "google-analytics",
+    "name": "Google Analytics",
+    "category": "seo",
+    "summary": "Google Analytics software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-tag-manager": {
+    "slug": "google-tag-manager",
+    "name": "Google Tag Manager",
+    "category": "seo",
+    "summary": "Google Tag Manager software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "screaming-frog-log-analyser": {
+    "slug": "screaming-frog-log-analyser",
+    "name": "Screaming Frog Log Analyser",
+    "category": "seo",
+    "summary": "Screaming Frog Log Analyser software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "jetoctopus": {
+    "slug": "jetoctopus",
+    "name": "JetOctopus",
+    "category": "seo",
+    "summary": "JetOctopus software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "oncrawl": {
+    "slug": "oncrawl",
+    "name": "Oncrawl",
+    "category": "seo",
+    "summary": "Oncrawl software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "contentking": {
+    "slug": "contentking",
+    "name": "ContentKing",
+    "category": "seo",
+    "summary": "ContentKing software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "marketmuse": {
+    "slug": "marketmuse",
+    "name": "MarketMuse",
+    "category": "seo",
+    "summary": "MarketMuse software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "neuronwriter": {
+    "slug": "neuronwriter",
+    "name": "NeuronWriter",
+    "category": "seo",
+    "summary": "NeuronWriter software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "outranking": {
+    "slug": "outranking",
+    "name": "Outranking",
+    "category": "seo",
+    "summary": "Outranking software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "writerzen": {
+    "slug": "writerzen",
+    "name": "WriterZen",
+    "category": "seo",
+    "summary": "WriterZen software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "keysearch": {
+    "slug": "keysearch",
+    "name": "KeySearch",
+    "category": "seo",
+    "summary": "KeySearch software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lowfruits": {
+    "slug": "lowfruits",
+    "name": "LowFruits",
+    "category": "seo",
+    "summary": "LowFruits software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ubersuggest": {
+    "slug": "ubersuggest",
+    "name": "Ubersuggest",
+    "category": "seo",
+    "summary": "Ubersuggest software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "answerthepublic": {
+    "slug": "answerthepublic",
+    "name": "AnswerThePublic",
+    "category": "seo",
+    "summary": "AnswerThePublic software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "alsoasked": {
+    "slug": "alsoasked",
+    "name": "AlsoAsked",
+    "category": "seo",
+    "summary": "AlsoAsked software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "keyword-cupid": {
+    "slug": "keyword-cupid",
+    "name": "Keyword Cupid",
+    "category": "seo",
+    "summary": "Keyword Cupid software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "thruuu": {
+    "slug": "thruuu",
+    "name": "Thruuu",
+    "category": "seo",
+    "summary": "Thruuu software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zimmwriter": {
+    "slug": "zimmwriter",
+    "name": "ZimmWriter",
+    "category": "seo",
+    "summary": "ZimmWriter software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "koalawriter": {
+    "slug": "koalawriter",
+    "name": "KoalaWriter",
+    "category": "seo",
+    "summary": "KoalaWriter software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "byword": {
+    "slug": "byword",
+    "name": "Byword",
+    "category": "seo",
+    "summary": "Byword software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cuppa": {
+    "slug": "cuppa",
+    "name": "Cuppa",
+    "category": "seo",
+    "summary": "Cuppa software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "agility-writer": {
+    "slug": "agility-writer",
+    "name": "Agility Writer",
+    "category": "seo",
+    "summary": "Agility Writer software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "seo-writing-ai": {
+    "slug": "seo-writing-ai",
+    "name": "SEO Writing AI",
+    "category": "seo",
+    "summary": "SEO Writing AI software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "indexmenow": {
+    "slug": "indexmenow",
+    "name": "IndexMeNow",
+    "category": "seo",
+    "summary": "IndexMeNow software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "omega-indexer": {
+    "slug": "omega-indexer",
+    "name": "Omega Indexer",
+    "category": "seo",
+    "summary": "Omega Indexer software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sinbyte": {
+    "slug": "sinbyte",
+    "name": "Sinbyte",
+    "category": "seo",
+    "summary": "Sinbyte software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "speedyindex": {
+    "slug": "speedyindex",
+    "name": "SpeedyIndex",
+    "category": "seo",
+    "summary": "SpeedyIndex software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gsc-guardian": {
+    "slug": "gsc-guardian",
+    "name": "GSC Guardian",
+    "category": "seo",
+    "summary": "GSC Guardian software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rank-ranger": {
+    "slug": "rank-ranger",
+    "name": "Rank Ranger",
+    "category": "seo",
+    "summary": "Rank Ranger software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "positionly": {
+    "slug": "positionly",
+    "name": "Positionly",
+    "category": "seo",
+    "summary": "Positionly software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "serpstat": {
+    "slug": "serpstat",
+    "name": "Serpstat",
+    "category": "seo",
+    "summary": "Serpstat software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "morningscore": {
+    "slug": "morningscore",
+    "name": "Morningscore",
+    "category": "seo",
+    "summary": "Morningscore software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "diib": {
+    "slug": "diib",
+    "name": "Diib",
+    "category": "seo",
+    "summary": "Diib software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sistrix": {
+    "slug": "sistrix",
+    "name": "Sistrix",
+    "category": "seo",
+    "summary": "Sistrix software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "xovi": {
+    "slug": "xovi",
+    "name": "Xovi",
+    "category": "seo",
+    "summary": "Xovi software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ryte": {
+    "slug": "ryte",
+    "name": "Ryte",
+    "category": "seo",
+    "summary": "Ryte software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "oncrawl-audit": {
+    "slug": "oncrawl-audit",
+    "name": "OnCrawl Audit",
+    "category": "seo",
+    "summary": "OnCrawl Audit software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "prerender": {
+    "slug": "prerender",
+    "name": "Prerender",
+    "category": "seo",
+    "summary": "Prerender software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cloudflare-zaraz": {
+    "slug": "cloudflare-zaraz",
+    "name": "Cloudflare Zaraz",
+    "category": "seo",
+    "summary": "Cloudflare Zaraz software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nitropack": {
+    "slug": "nitropack",
+    "name": "NitroPack",
+    "category": "seo",
+    "summary": "NitroPack software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wp-rocket": {
+    "slug": "wp-rocket",
+    "name": "WP Rocket",
+    "category": "seo",
+    "summary": "WP Rocket software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "perfmatters": {
+    "slug": "perfmatters",
+    "name": "Perfmatters",
+    "category": "seo",
+    "summary": "Perfmatters software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "flyingpress": {
+    "slug": "flyingpress",
+    "name": "FlyingPress",
+    "category": "seo",
+    "summary": "FlyingPress software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "asset-cleanup": {
+    "slug": "asset-cleanup",
+    "name": "Asset CleanUp",
+    "category": "seo",
+    "summary": "Asset CleanUp software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "shortpixel": {
+    "slug": "shortpixel",
+    "name": "ShortPixel",
+    "category": "seo",
+    "summary": "ShortPixel software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "imagify": {
+    "slug": "imagify",
+    "name": "Imagify",
+    "category": "seo",
+    "summary": "Imagify software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tinypng": {
+    "slug": "tinypng",
+    "name": "TinyPNG",
+    "category": "seo",
+    "summary": "TinyPNG software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "smush": {
+    "slug": "smush",
+    "name": "Smush",
+    "category": "seo",
+    "summary": "Smush software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ewww-image-optimizer": {
+    "slug": "ewww-image-optimizer",
+    "name": "EWWW Image Optimizer",
+    "category": "seo",
+    "summary": "EWWW Image Optimizer software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bunny-cdn": {
+    "slug": "bunny-cdn",
+    "name": "Bunny CDN",
+    "category": "seo",
+    "summary": "Bunny CDN software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fastly": {
+    "slug": "fastly",
+    "name": "Fastly",
+    "category": "seo",
+    "summary": "Fastly software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "akamai": {
+    "slug": "akamai",
+    "name": "Akamai",
+    "category": "seo",
+    "summary": "Akamai software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "imperva": {
+    "slug": "imperva",
+    "name": "Imperva",
+    "category": "seo",
+    "summary": "Imperva software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "stackpath": {
+    "slug": "stackpath",
+    "name": "StackPath",
+    "category": "seo",
+    "summary": "StackPath software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kinsta": {
+    "slug": "kinsta",
+    "name": "Kinsta",
+    "category": "seo",
+    "summary": "Kinsta software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wp-engine": {
+    "slug": "wp-engine",
+    "name": "WP Engine",
+    "category": "seo",
+    "summary": "WP Engine software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cloudways": {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "seo",
+    "summary": "Cloudways software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rocket-net": {
+    "slug": "rocket-net",
+    "name": "Rocket.net",
+    "category": "seo",
+    "summary": "Rocket.net software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pressable": {
+    "slug": "pressable",
+    "name": "Pressable",
+    "category": "seo",
+    "summary": "Pressable software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "flywheel": {
+    "slug": "flywheel",
+    "name": "Flywheel",
+    "category": "seo",
+    "summary": "Flywheel software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "siteground": {
+    "slug": "siteground",
+    "name": "SiteGround",
+    "category": "seo",
+    "summary": "SiteGround software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bluehost": {
+    "slug": "bluehost",
+    "name": "Bluehost",
+    "category": "seo",
+    "summary": "Bluehost software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hostinger": {
+    "slug": "hostinger",
+    "name": "Hostinger",
+    "category": "seo",
+    "summary": "Hostinger software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "namecheap": {
+    "slug": "namecheap",
+    "name": "Namecheap",
+    "category": "seo",
+    "summary": "Namecheap software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "porkbun": {
+    "slug": "porkbun",
+    "name": "Porkbun",
+    "category": "seo",
+    "summary": "Porkbun software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cloudflare": {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "category": "seo",
+    "summary": "Cloudflare software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "vercel": {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "seo",
+    "summary": "Vercel software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "netlify": {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "seo",
+    "summary": "Netlify software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "render": {
+    "slug": "render",
+    "name": "Render",
+    "category": "seo",
+    "summary": "Render software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "railway": {
+    "slug": "railway",
+    "name": "Railway",
+    "category": "seo",
+    "summary": "Railway software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fly-io": {
+    "slug": "fly-io",
+    "name": "Fly.io",
+    "category": "seo",
+    "summary": "Fly.io software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "digitalocean": {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "seo",
+    "summary": "DigitalOcean software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "linode": {
+    "slug": "linode",
+    "name": "Linode",
+    "category": "seo",
+    "summary": "Linode software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "vultr": {
+    "slug": "vultr",
+    "name": "Vultr",
+    "category": "seo",
+    "summary": "Vultr software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hetzner": {
+    "slug": "hetzner",
+    "name": "Hetzner",
+    "category": "seo",
+    "summary": "Hetzner software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "aws": {
+    "slug": "aws",
+    "name": "AWS",
+    "category": "seo",
+    "summary": "AWS software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-cloud": {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "seo",
+    "summary": "Google Cloud software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "microsoft-azure": {
+    "slug": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "category": "seo",
+    "summary": "Microsoft Azure software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "chatgpt": {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "category": "ai-tools",
+    "summary": "ChatGPT software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "claude": {
+    "slug": "claude",
+    "name": "Claude",
+    "category": "ai-tools",
+    "summary": "Claude software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-gemini": {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "category": "ai-tools",
+    "summary": "Google Gemini software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "perplexity-ai": {
+    "slug": "perplexity-ai",
+    "name": "Perplexity AI",
+    "category": "ai-tools",
+    "summary": "Perplexity AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "microsoft-copilot": {
+    "slug": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "category": "ai-tools",
+    "summary": "Microsoft Copilot software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "midjourney": {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "category": "ai-tools",
+    "summary": "Midjourney software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "dall-e-3": {
+    "slug": "dall-e-3",
+    "name": "DALL-E 3",
+    "category": "ai-tools",
+    "summary": "DALL-E 3 software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-firefly": {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "category": "ai-tools",
+    "summary": "Adobe Firefly software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ideogram": {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "category": "ai-tools",
+    "summary": "Ideogram software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "flux-ai": {
+    "slug": "flux-ai",
+    "name": "Flux AI",
+    "category": "ai-tools",
+    "summary": "Flux AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "leonardo-ai": {
+    "slug": "leonardo-ai",
+    "name": "Leonardo.ai",
+    "category": "ai-tools",
+    "summary": "Leonardo.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "playground-ai": {
+    "slug": "playground-ai",
+    "name": "Playground AI",
+    "category": "ai-tools",
+    "summary": "Playground AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "krea-ai": {
+    "slug": "krea-ai",
+    "name": "Krea AI",
+    "category": "ai-tools",
+    "summary": "Krea AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "magnific-ai": {
+    "slug": "magnific-ai",
+    "name": "Magnific AI",
+    "category": "ai-tools",
+    "summary": "Magnific AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "runway": {
+    "slug": "runway",
+    "name": "Runway",
+    "category": "ai-tools",
+    "summary": "Runway software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pika": {
+    "slug": "pika",
+    "name": "Pika",
+    "category": "ai-tools",
+    "summary": "Pika software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "luma-dream-machine": {
+    "slug": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "category": "ai-tools",
+    "summary": "Luma Dream Machine software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kling-ai": {
+    "slug": "kling-ai",
+    "name": "Kling AI",
+    "category": "ai-tools",
+    "summary": "Kling AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hailuo-ai": {
+    "slug": "hailuo-ai",
+    "name": "Hailuo AI",
+    "category": "ai-tools",
+    "summary": "Hailuo AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "heygen": {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "category": "ai-tools",
+    "summary": "HeyGen software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "synthesia": {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "category": "ai-tools",
+    "summary": "Synthesia software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "d-id": {
+    "slug": "d-id",
+    "name": "D-ID",
+    "category": "ai-tools",
+    "summary": "D-ID software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "captions": {
+    "slug": "captions",
+    "name": "Captions",
+    "category": "ai-tools",
+    "summary": "Captions software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "descript": {
+    "slug": "descript",
+    "name": "Descript",
+    "category": "ai-tools",
+    "summary": "Descript software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "opusclip": {
+    "slug": "opusclip",
+    "name": "OpusClip",
+    "category": "ai-tools",
+    "summary": "OpusClip software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "veed-io": {
+    "slug": "veed-io",
+    "name": "Veed.io",
+    "category": "ai-tools",
+    "summary": "Veed.io software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kapwing": {
+    "slug": "kapwing",
+    "name": "Kapwing",
+    "category": "ai-tools",
+    "summary": "Kapwing software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "invideo-ai": {
+    "slug": "invideo-ai",
+    "name": "InVideo AI",
+    "category": "ai-tools",
+    "summary": "InVideo AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fliki": {
+    "slug": "fliki",
+    "name": "Fliki",
+    "category": "ai-tools",
+    "summary": "Fliki software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "murf-ai": {
+    "slug": "murf-ai",
+    "name": "Murf.ai",
+    "category": "ai-tools",
+    "summary": "Murf.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "elevenlabs": {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "ai-tools",
+    "summary": "ElevenLabs software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "play-ht": {
+    "slug": "play-ht",
+    "name": "Play.ht",
+    "category": "ai-tools",
+    "summary": "Play.ht software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "speechify": {
+    "slug": "speechify",
+    "name": "Speechify",
+    "category": "ai-tools",
+    "summary": "Speechify software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "suno": {
+    "slug": "suno",
+    "name": "Suno",
+    "category": "ai-tools",
+    "summary": "Suno software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "udio": {
+    "slug": "udio",
+    "name": "Udio",
+    "category": "ai-tools",
+    "summary": "Udio software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "jasper": {
+    "slug": "jasper",
+    "name": "Jasper",
+    "category": "ai-tools",
+    "summary": "Jasper software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "copy-ai": {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "category": "ai-tools",
+    "summary": "Copy.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "writesonic": {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "category": "ai-tools",
+    "summary": "Writesonic software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rytr": {
+    "slug": "rytr",
+    "name": "Rytr",
+    "category": "ai-tools",
+    "summary": "Rytr software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sudowrite": {
+    "slug": "sudowrite",
+    "name": "Sudowrite",
+    "category": "ai-tools",
+    "summary": "Sudowrite software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "novelai": {
+    "slug": "novelai",
+    "name": "NovelAI",
+    "category": "ai-tools",
+    "summary": "NovelAI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "quillbot": {
+    "slug": "quillbot",
+    "name": "QuillBot",
+    "category": "ai-tools",
+    "summary": "QuillBot software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "grammarly": {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "category": "ai-tools",
+    "summary": "Grammarly software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wordtune": {
+    "slug": "wordtune",
+    "name": "Wordtune",
+    "category": "ai-tools",
+    "summary": "Wordtune software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "prowritingaid": {
+    "slug": "prowritingaid",
+    "name": "ProWritingAid",
+    "category": "ai-tools",
+    "summary": "ProWritingAid software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sapling": {
+    "slug": "sapling",
+    "name": "Sapling",
+    "category": "ai-tools",
+    "summary": "Sapling software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "languagetool": {
+    "slug": "languagetool",
+    "name": "LanguageTool",
+    "category": "ai-tools",
+    "summary": "LanguageTool software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cursor": {
+    "slug": "cursor",
+    "name": "Cursor",
+    "category": "ai-tools",
+    "summary": "Cursor software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "windsurf": {
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "category": "ai-tools",
+    "summary": "Windsurf software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "github-copilot": {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "ai-tools",
+    "summary": "GitHub Copilot software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tabnine": {
+    "slug": "tabnine",
+    "name": "Tabnine",
+    "category": "ai-tools",
+    "summary": "Tabnine software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "codeium": {
+    "slug": "codeium",
+    "name": "Codeium",
+    "category": "ai-tools",
+    "summary": "Codeium software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cody": {
+    "slug": "cody",
+    "name": "Cody",
+    "category": "ai-tools",
+    "summary": "Cody software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "continue-dev": {
+    "slug": "continue-dev",
+    "name": "Continue.dev",
+    "category": "ai-tools",
+    "summary": "Continue.dev software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "aider": {
+    "slug": "aider",
+    "name": "Aider",
+    "category": "ai-tools",
+    "summary": "Aider software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bolt-new": {
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "category": "ai-tools",
+    "summary": "Bolt.new software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lovable": {
+    "slug": "lovable",
+    "name": "Lovable",
+    "category": "ai-tools",
+    "summary": "Lovable software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "v0-by-vercel": {
+    "slug": "v0-by-vercel",
+    "name": "v0 by Vercel",
+    "category": "ai-tools",
+    "summary": "v0 by Vercel software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "replit-agent": {
+    "slug": "replit-agent",
+    "name": "Replit Agent",
+    "category": "ai-tools",
+    "summary": "Replit Agent software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "devin": {
+    "slug": "devin",
+    "name": "Devin",
+    "category": "ai-tools",
+    "summary": "Devin software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cline": {
+    "slug": "cline",
+    "name": "Cline",
+    "category": "ai-tools",
+    "summary": "Cline software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "roo-code": {
+    "slug": "roo-code",
+    "name": "Roo Code",
+    "category": "ai-tools",
+    "summary": "Roo Code software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "openrouter": {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "category": "ai-tools",
+    "summary": "OpenRouter software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hugging-face": {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "category": "ai-tools",
+    "summary": "Hugging Face software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ollama": {
+    "slug": "ollama",
+    "name": "Ollama",
+    "category": "ai-tools",
+    "summary": "Ollama software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lm-studio": {
+    "slug": "lm-studio",
+    "name": "LM Studio",
+    "category": "ai-tools",
+    "summary": "LM Studio software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "groq": {
+    "slug": "groq",
+    "name": "Groq",
+    "category": "ai-tools",
+    "summary": "Groq software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "together-ai": {
+    "slug": "together-ai",
+    "name": "Together AI",
+    "category": "ai-tools",
+    "summary": "Together AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fireworks-ai": {
+    "slug": "fireworks-ai",
+    "name": "Fireworks AI",
+    "category": "ai-tools",
+    "summary": "Fireworks AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cohere": {
+    "slug": "cohere",
+    "name": "Cohere",
+    "category": "ai-tools",
+    "summary": "Cohere software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mistral-ai": {
+    "slug": "mistral-ai",
+    "name": "Mistral AI",
+    "category": "ai-tools",
+    "summary": "Mistral AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "deepseek": {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "category": "ai-tools",
+    "summary": "DeepSeek software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "xai-grok": {
+    "slug": "xai-grok",
+    "name": "xAI Grok",
+    "category": "ai-tools",
+    "summary": "xAI Grok software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "perplexity-pro": {
+    "slug": "perplexity-pro",
+    "name": "Perplexity Pro",
+    "category": "ai-tools",
+    "summary": "Perplexity Pro software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "notebooklm": {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "category": "ai-tools",
+    "summary": "NotebookLM software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "otter-ai": {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "category": "ai-tools",
+    "summary": "Otter.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fireflies-ai": {
+    "slug": "fireflies-ai",
+    "name": "Fireflies.ai",
+    "category": "ai-tools",
+    "summary": "Fireflies.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fathom": {
+    "slug": "fathom",
+    "name": "Fathom",
+    "category": "ai-tools",
+    "summary": "Fathom software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tl-dv": {
+    "slug": "tl-dv",
+    "name": "tl;dv",
+    "category": "ai-tools",
+    "summary": "tl;dv software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "grain": {
+    "slug": "grain",
+    "name": "Grain",
+    "category": "ai-tools",
+    "summary": "Grain software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tactiq": {
+    "slug": "tactiq",
+    "name": "Tactiq",
+    "category": "ai-tools",
+    "summary": "Tactiq software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "krisp": {
+    "slug": "krisp",
+    "name": "Krisp",
+    "category": "ai-tools",
+    "summary": "Krisp software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "descript-overdub": {
+    "slug": "descript-overdub",
+    "name": "Descript Overdub",
+    "category": "ai-tools",
+    "summary": "Descript Overdub software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cleanvoice": {
+    "slug": "cleanvoice",
+    "name": "Cleanvoice",
+    "category": "ai-tools",
+    "summary": "Cleanvoice software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-podcast": {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "category": "ai-tools",
+    "summary": "Adobe Podcast software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "photoroom": {
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "category": "ai-tools",
+    "summary": "Photoroom software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "remove-bg": {
+    "slug": "remove-bg",
+    "name": "Remove.bg",
+    "category": "ai-tools",
+    "summary": "Remove.bg software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clipdrop": {
+    "slug": "clipdrop",
+    "name": "Clipdrop",
+    "category": "ai-tools",
+    "summary": "Clipdrop software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "topaz-photo-ai": {
+    "slug": "topaz-photo-ai",
+    "name": "Topaz Photo AI",
+    "category": "ai-tools",
+    "summary": "Topaz Photo AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "topaz-video-ai": {
+    "slug": "topaz-video-ai",
+    "name": "Topaz Video AI",
+    "category": "ai-tools",
+    "summary": "Topaz Video AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gamma": {
+    "slug": "gamma",
+    "name": "Gamma",
+    "category": "ai-tools",
+    "summary": "Gamma software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tome": {
+    "slug": "tome",
+    "name": "Tome",
+    "category": "ai-tools",
+    "summary": "Tome software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "beautiful-ai": {
+    "slug": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "category": "ai-tools",
+    "summary": "Beautiful.ai software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pitch": {
+    "slug": "pitch",
+    "name": "Pitch",
+    "category": "ai-tools",
+    "summary": "Pitch software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "chronicle": {
+    "slug": "chronicle",
+    "name": "Chronicle",
+    "category": "ai-tools",
+    "summary": "Chronicle software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "napkin-ai": {
+    "slug": "napkin-ai",
+    "name": "Napkin AI",
+    "category": "ai-tools",
+    "summary": "Napkin AI software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "excalidraw": {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "ai-tools",
+    "summary": "Excalidraw software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mermaid": {
+    "slug": "mermaid",
+    "name": "Mermaid",
+    "category": "ai-tools",
+    "summary": "Mermaid software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "perplexity-pages": {
+    "slug": "perplexity-pages",
+    "name": "Perplexity Pages",
+    "category": "ai-tools",
+    "summary": "Perplexity Pages software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "consensus": {
+    "slug": "consensus",
+    "name": "Consensus",
+    "category": "ai-tools",
+    "summary": "Consensus software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "elicit": {
+    "slug": "elicit",
+    "name": "Elicit",
+    "category": "ai-tools",
+    "summary": "Elicit software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "scispace": {
+    "slug": "scispace",
+    "name": "SciSpace",
+    "category": "ai-tools",
+    "summary": "SciSpace software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "connected-papers": {
+    "slug": "connected-papers",
+    "name": "Connected Papers",
+    "category": "ai-tools",
+    "summary": "Connected Papers software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "semantic-scholar": {
+    "slug": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "category": "ai-tools",
+    "summary": "Semantic Scholar software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "you-com": {
+    "slug": "you-com",
+    "name": "You.com",
+    "category": "ai-tools",
+    "summary": "You.com software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "phind": {
+    "slug": "phind",
+    "name": "Phind",
+    "category": "ai-tools",
+    "summary": "Phind software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kagi": {
+    "slug": "kagi",
+    "name": "Kagi",
+    "category": "ai-tools",
+    "summary": "Kagi software profile in ai tools with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hubspot-crm": {
+    "slug": "hubspot-crm",
+    "name": "HubSpot CRM",
+    "category": "crm-sales",
+    "summary": "HubSpot CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "salesforce": {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "category": "crm-sales",
+    "summary": "Salesforce software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pipedrive": {
+    "slug": "pipedrive",
+    "name": "Pipedrive",
+    "category": "crm-sales",
+    "summary": "Pipedrive software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zoho-crm": {
+    "slug": "zoho-crm",
+    "name": "Zoho CRM",
+    "category": "crm-sales",
+    "summary": "Zoho CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "freshsales": {
+    "slug": "freshsales",
+    "name": "Freshsales",
+    "category": "crm-sales",
+    "summary": "Freshsales software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "close": {
+    "slug": "close",
+    "name": "Close",
+    "category": "crm-sales",
+    "summary": "Close software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "copper": {
+    "slug": "copper",
+    "name": "Copper",
+    "category": "crm-sales",
+    "summary": "Copper software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "keap": {
+    "slug": "keap",
+    "name": "Keap",
+    "category": "crm-sales",
+    "summary": "Keap software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "activecampaign": {
+    "slug": "activecampaign",
+    "name": "ActiveCampaign",
+    "category": "crm-sales",
+    "summary": "ActiveCampaign software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gohighlevel": {
+    "slug": "gohighlevel",
+    "name": "GoHighLevel",
+    "category": "crm-sales",
+    "summary": "GoHighLevel software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "monday-crm": {
+    "slug": "monday-crm",
+    "name": "Monday CRM",
+    "category": "crm-sales",
+    "summary": "Monday CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clickup-crm": {
+    "slug": "clickup-crm",
+    "name": "ClickUp CRM",
+    "category": "crm-sales",
+    "summary": "ClickUp CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bitrix24": {
+    "slug": "bitrix24",
+    "name": "Bitrix24",
+    "category": "crm-sales",
+    "summary": "Bitrix24 software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "insightly": {
+    "slug": "insightly",
+    "name": "Insightly",
+    "category": "crm-sales",
+    "summary": "Insightly software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nimble": {
+    "slug": "nimble",
+    "name": "Nimble",
+    "category": "crm-sales",
+    "summary": "Nimble software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sugarcrm": {
+    "slug": "sugarcrm",
+    "name": "SugarCRM",
+    "category": "crm-sales",
+    "summary": "SugarCRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "vtiger": {
+    "slug": "vtiger",
+    "name": "Vtiger",
+    "category": "crm-sales",
+    "summary": "Vtiger software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "capsule-crm": {
+    "slug": "capsule-crm",
+    "name": "Capsule CRM",
+    "category": "crm-sales",
+    "summary": "Capsule CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "less-annoying-crm": {
+    "slug": "less-annoying-crm",
+    "name": "Less Annoying CRM",
+    "category": "crm-sales",
+    "summary": "Less Annoying CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "streak-crm": {
+    "slug": "streak-crm",
+    "name": "Streak CRM",
+    "category": "crm-sales",
+    "summary": "Streak CRM software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "folk": {
+    "slug": "folk",
+    "name": "Folk",
+    "category": "crm-sales",
+    "summary": "Folk software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "attio": {
+    "slug": "attio",
+    "name": "Attio",
+    "category": "crm-sales",
+    "summary": "Attio software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clay": {
+    "slug": "clay",
+    "name": "Clay",
+    "category": "crm-sales",
+    "summary": "Clay software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "apollo-io": {
+    "slug": "apollo-io",
+    "name": "Apollo.io",
+    "category": "crm-sales",
+    "summary": "Apollo.io software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zoominfo": {
+    "slug": "zoominfo",
+    "name": "ZoomInfo",
+    "category": "crm-sales",
+    "summary": "ZoomInfo software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lusha": {
+    "slug": "lusha",
+    "name": "Lusha",
+    "category": "crm-sales",
+    "summary": "Lusha software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clearbit": {
+    "slug": "clearbit",
+    "name": "Clearbit",
+    "category": "crm-sales",
+    "summary": "Clearbit software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rocketreach": {
+    "slug": "rocketreach",
+    "name": "RocketReach",
+    "category": "crm-sales",
+    "summary": "RocketReach software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hunter-io": {
+    "slug": "hunter-io",
+    "name": "Hunter.io",
+    "category": "crm-sales",
+    "summary": "Hunter.io software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "snov-io": {
+    "slug": "snov-io",
+    "name": "Snov.io",
+    "category": "crm-sales",
+    "summary": "Snov.io software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lemlist": {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "crm-sales",
+    "summary": "Lemlist software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "instantly-ai": {
+    "slug": "instantly-ai",
+    "name": "Instantly.ai",
+    "category": "crm-sales",
+    "summary": "Instantly.ai software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "smartlead": {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "crm-sales",
+    "summary": "Smartlead software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "woodpecker": {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "crm-sales",
+    "summary": "Woodpecker software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mailshake": {
+    "slug": "mailshake",
+    "name": "Mailshake",
+    "category": "crm-sales",
+    "summary": "Mailshake software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "reply-io": {
+    "slug": "reply-io",
+    "name": "Reply.io",
+    "category": "crm-sales",
+    "summary": "Reply.io software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "outreach": {
+    "slug": "outreach",
+    "name": "Outreach",
+    "category": "crm-sales",
+    "summary": "Outreach software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "salesloft": {
+    "slug": "salesloft",
+    "name": "Salesloft",
+    "category": "crm-sales",
+    "summary": "Salesloft software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gong": {
+    "slug": "gong",
+    "name": "Gong",
+    "category": "crm-sales",
+    "summary": "Gong software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "chorus": {
+    "slug": "chorus",
+    "name": "Chorus",
+    "category": "crm-sales",
+    "summary": "Chorus software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wingman": {
+    "slug": "wingman",
+    "name": "Wingman",
+    "category": "crm-sales",
+    "summary": "Wingman software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clari": {
+    "slug": "clari",
+    "name": "Clari",
+    "category": "crm-sales",
+    "summary": "Clari software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pandadoc": {
+    "slug": "pandadoc",
+    "name": "PandaDoc",
+    "category": "crm-sales",
+    "summary": "PandaDoc software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "docusign": {
+    "slug": "docusign",
+    "name": "DocuSign",
+    "category": "crm-sales",
+    "summary": "DocuSign software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-sign": {
+    "slug": "adobe-sign",
+    "name": "Adobe Sign",
+    "category": "crm-sales",
+    "summary": "Adobe Sign software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "proposify": {
+    "slug": "proposify",
+    "name": "Proposify",
+    "category": "crm-sales",
+    "summary": "Proposify software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "better-proposals": {
+    "slug": "better-proposals",
+    "name": "Better Proposals",
+    "category": "crm-sales",
+    "summary": "Better Proposals software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "qwilr": {
+    "slug": "qwilr",
+    "name": "Qwilr",
+    "category": "crm-sales",
+    "summary": "Qwilr software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "calendly": {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "crm-sales",
+    "summary": "Calendly software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cal-com": {
+    "slug": "cal-com",
+    "name": "Cal.com",
+    "category": "crm-sales",
+    "summary": "Cal.com software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "savvycal": {
+    "slug": "savvycal",
+    "name": "SavvyCal",
+    "category": "crm-sales",
+    "summary": "SavvyCal software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tidycal": {
+    "slug": "tidycal",
+    "name": "TidyCal",
+    "category": "crm-sales",
+    "summary": "TidyCal software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "chili-piper": {
+    "slug": "chili-piper",
+    "name": "Chili Piper",
+    "category": "crm-sales",
+    "summary": "Chili Piper software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "oncehub": {
+    "slug": "oncehub",
+    "name": "OnceHub",
+    "category": "crm-sales",
+    "summary": "OnceHub software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "youcanbook-me": {
+    "slug": "youcanbook-me",
+    "name": "YouCanBook.me",
+    "category": "crm-sales",
+    "summary": "YouCanBook.me software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "drift": {
+    "slug": "drift",
+    "name": "Drift",
+    "category": "crm-sales",
+    "summary": "Drift software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "intercom": {
+    "slug": "intercom",
+    "name": "Intercom",
+    "category": "crm-sales",
+    "summary": "Intercom software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "crisp": {
+    "slug": "crisp",
+    "name": "Crisp",
+    "category": "crm-sales",
+    "summary": "Crisp software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tawk-to": {
+    "slug": "tawk-to",
+    "name": "Tawk.to",
+    "category": "crm-sales",
+    "summary": "Tawk.to software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "livechat": {
+    "slug": "livechat",
+    "name": "LiveChat",
+    "category": "crm-sales",
+    "summary": "LiveChat software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zendesk": {
+    "slug": "zendesk",
+    "name": "Zendesk",
+    "category": "crm-sales",
+    "summary": "Zendesk software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "freshdesk": {
+    "slug": "freshdesk",
+    "name": "Freshdesk",
+    "category": "crm-sales",
+    "summary": "Freshdesk software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "help-scout": {
+    "slug": "help-scout",
+    "name": "Help Scout",
+    "category": "crm-sales",
+    "summary": "Help Scout software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gorgias": {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "category": "crm-sales",
+    "summary": "Gorgias software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kustomer": {
+    "slug": "kustomer",
+    "name": "Kustomer",
+    "category": "crm-sales",
+    "summary": "Kustomer software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "front": {
+    "slug": "front",
+    "name": "Front",
+    "category": "crm-sales",
+    "summary": "Front software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "missive": {
+    "slug": "missive",
+    "name": "Missive",
+    "category": "crm-sales",
+    "summary": "Missive software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kayako": {
+    "slug": "kayako",
+    "name": "Kayako",
+    "category": "crm-sales",
+    "summary": "Kayako software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hiver": {
+    "slug": "hiver",
+    "name": "Hiver",
+    "category": "crm-sales",
+    "summary": "Hiver software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zoho-desk": {
+    "slug": "zoho-desk",
+    "name": "Zoho Desk",
+    "category": "crm-sales",
+    "summary": "Zoho Desk software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "jira-service-management": {
+    "slug": "jira-service-management",
+    "name": "Jira Service Management",
+    "category": "crm-sales",
+    "summary": "Jira Service Management software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "linear": {
+    "slug": "linear",
+    "name": "Linear",
+    "category": "crm-sales",
+    "summary": "Linear software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "shortcut": {
+    "slug": "shortcut",
+    "name": "Shortcut",
+    "category": "crm-sales",
+    "summary": "Shortcut software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "trello": {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "crm-sales",
+    "summary": "Trello software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "asana": {
+    "slug": "asana",
+    "name": "Asana",
+    "category": "crm-sales",
+    "summary": "Asana software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "monday-com": {
+    "slug": "monday-com",
+    "name": "Monday.com",
+    "category": "crm-sales",
+    "summary": "Monday.com software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clickup": {
+    "slug": "clickup",
+    "name": "ClickUp",
+    "category": "crm-sales",
+    "summary": "ClickUp software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "notion": {
+    "slug": "notion",
+    "name": "Notion",
+    "category": "crm-sales",
+    "summary": "Notion software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "coda": {
+    "slug": "coda",
+    "name": "Coda",
+    "category": "crm-sales",
+    "summary": "Coda software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "airtable": {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "crm-sales",
+    "summary": "Airtable software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "smartsheet": {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "category": "crm-sales",
+    "summary": "Smartsheet software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wrike": {
+    "slug": "wrike",
+    "name": "Wrike",
+    "category": "crm-sales",
+    "summary": "Wrike software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "basecamp": {
+    "slug": "basecamp",
+    "name": "Basecamp",
+    "category": "crm-sales",
+    "summary": "Basecamp software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "teamwork": {
+    "slug": "teamwork",
+    "name": "Teamwork",
+    "category": "crm-sales",
+    "summary": "Teamwork software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hive": {
+    "slug": "hive",
+    "name": "Hive",
+    "category": "crm-sales",
+    "summary": "Hive software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "paymo": {
+    "slug": "paymo",
+    "name": "Paymo",
+    "category": "crm-sales",
+    "summary": "Paymo software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "scoro": {
+    "slug": "scoro",
+    "name": "Scoro",
+    "category": "crm-sales",
+    "summary": "Scoro software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "harvest": {
+    "slug": "harvest",
+    "name": "Harvest",
+    "category": "crm-sales",
+    "summary": "Harvest software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "toggl-track": {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "category": "crm-sales",
+    "summary": "Toggl Track software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clockify": {
+    "slug": "clockify",
+    "name": "Clockify",
+    "category": "crm-sales",
+    "summary": "Clockify software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rescuetime": {
+    "slug": "rescuetime",
+    "name": "RescueTime",
+    "category": "crm-sales",
+    "summary": "RescueTime software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "time-doctor": {
+    "slug": "time-doctor",
+    "name": "Time Doctor",
+    "category": "crm-sales",
+    "summary": "Time Doctor software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hubstaff": {
+    "slug": "hubstaff",
+    "name": "Hubstaff",
+    "category": "crm-sales",
+    "summary": "Hubstaff software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "everhour": {
+    "slug": "everhour",
+    "name": "Everhour",
+    "category": "crm-sales",
+    "summary": "Everhour software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tempo": {
+    "slug": "tempo",
+    "name": "Tempo",
+    "category": "crm-sales",
+    "summary": "Tempo software profile in crm sales with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mailchimp": {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "category": "marketing-email",
+    "summary": "Mailchimp software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "klaviyo": {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "category": "marketing-email",
+    "summary": "Klaviyo software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "convertkit": {
+    "slug": "convertkit",
+    "name": "ConvertKit",
+    "category": "marketing-email",
+    "summary": "ConvertKit software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "activecampaign-email": {
+    "slug": "activecampaign-email",
+    "name": "ActiveCampaign Email",
+    "category": "marketing-email",
+    "summary": "ActiveCampaign Email software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mailerlite": {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "category": "marketing-email",
+    "summary": "MailerLite software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "brevo": {
+    "slug": "brevo",
+    "name": "Brevo",
+    "category": "marketing-email",
+    "summary": "Brevo software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "getresponse": {
+    "slug": "getresponse",
+    "name": "GetResponse",
+    "category": "marketing-email",
+    "summary": "GetResponse software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "campaign-monitor": {
+    "slug": "campaign-monitor",
+    "name": "Campaign Monitor",
+    "category": "marketing-email",
+    "summary": "Campaign Monitor software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "aweber": {
+    "slug": "aweber",
+    "name": "AWeber",
+    "category": "marketing-email",
+    "summary": "AWeber software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "constant-contact": {
+    "slug": "constant-contact",
+    "name": "Constant Contact",
+    "category": "marketing-email",
+    "summary": "Constant Contact software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "beehiiv": {
+    "slug": "beehiiv",
+    "name": "Beehiiv",
+    "category": "marketing-email",
+    "summary": "Beehiiv software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "substack": {
+    "slug": "substack",
+    "name": "Substack",
+    "category": "marketing-email",
+    "summary": "Substack software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ghost": {
+    "slug": "ghost",
+    "name": "Ghost",
+    "category": "marketing-email",
+    "summary": "Ghost software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "buttondown": {
+    "slug": "buttondown",
+    "name": "Buttondown",
+    "category": "marketing-email",
+    "summary": "Buttondown software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "customer-io": {
+    "slug": "customer-io",
+    "name": "Customer.io",
+    "category": "marketing-email",
+    "summary": "Customer.io software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "braze": {
+    "slug": "braze",
+    "name": "Braze",
+    "category": "marketing-email",
+    "summary": "Braze software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "iterable": {
+    "slug": "iterable",
+    "name": "Iterable",
+    "category": "marketing-email",
+    "summary": "Iterable software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "onesignal": {
+    "slug": "onesignal",
+    "name": "OneSignal",
+    "category": "marketing-email",
+    "summary": "OneSignal software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pusher-beams": {
+    "slug": "pusher-beams",
+    "name": "Pusher Beams",
+    "category": "marketing-email",
+    "summary": "Pusher Beams software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "moengage": {
+    "slug": "moengage",
+    "name": "MoEngage",
+    "category": "marketing-email",
+    "summary": "MoEngage software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "webengage": {
+    "slug": "webengage",
+    "name": "WebEngage",
+    "category": "marketing-email",
+    "summary": "WebEngage software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clevertap": {
+    "slug": "clevertap",
+    "name": "CleverTap",
+    "category": "marketing-email",
+    "summary": "CleverTap software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "optinmonster": {
+    "slug": "optinmonster",
+    "name": "OptinMonster",
+    "category": "marketing-email",
+    "summary": "OptinMonster software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sumo": {
+    "slug": "sumo",
+    "name": "Sumo",
+    "category": "marketing-email",
+    "summary": "Sumo software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wisepops": {
+    "slug": "wisepops",
+    "name": "Wisepops",
+    "category": "marketing-email",
+    "summary": "Wisepops software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sleeknote": {
+    "slug": "sleeknote",
+    "name": "Sleeknote",
+    "category": "marketing-email",
+    "summary": "Sleeknote software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "justuno": {
+    "slug": "justuno",
+    "name": "Justuno",
+    "category": "marketing-email",
+    "summary": "Justuno software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "privy": {
+    "slug": "privy",
+    "name": "Privy",
+    "category": "marketing-email",
+    "summary": "Privy software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "unbounce": {
+    "slug": "unbounce",
+    "name": "Unbounce",
+    "category": "marketing-email",
+    "summary": "Unbounce software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "instapage": {
+    "slug": "instapage",
+    "name": "Instapage",
+    "category": "marketing-email",
+    "summary": "Instapage software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "leadpages": {
+    "slug": "leadpages",
+    "name": "Leadpages",
+    "category": "marketing-email",
+    "summary": "Leadpages software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "carrd": {
+    "slug": "carrd",
+    "name": "Carrd",
+    "category": "marketing-email",
+    "summary": "Carrd software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "webflow": {
+    "slug": "webflow",
+    "name": "Webflow",
+    "category": "marketing-email",
+    "summary": "Webflow software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "framer": {
+    "slug": "framer",
+    "name": "Framer",
+    "category": "marketing-email",
+    "summary": "Framer software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wix": {
+    "slug": "wix",
+    "name": "Wix",
+    "category": "marketing-email",
+    "summary": "Wix software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "squarespace": {
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "category": "marketing-email",
+    "summary": "Squarespace software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "shopify": {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "marketing-email",
+    "summary": "Shopify software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "woocommerce": {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "category": "marketing-email",
+    "summary": "WooCommerce software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bigcommerce": {
+    "slug": "bigcommerce",
+    "name": "BigCommerce",
+    "category": "marketing-email",
+    "summary": "BigCommerce software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "magento": {
+    "slug": "magento",
+    "name": "Magento",
+    "category": "marketing-email",
+    "summary": "Magento software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "prestashop": {
+    "slug": "prestashop",
+    "name": "PrestaShop",
+    "category": "marketing-email",
+    "summary": "PrestaShop software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ecwid": {
+    "slug": "ecwid",
+    "name": "Ecwid",
+    "category": "marketing-email",
+    "summary": "Ecwid software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gumroad": {
+    "slug": "gumroad",
+    "name": "Gumroad",
+    "category": "marketing-email",
+    "summary": "Gumroad software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lemon-squeezy": {
+    "slug": "lemon-squeezy",
+    "name": "Lemon Squeezy",
+    "category": "marketing-email",
+    "summary": "Lemon Squeezy software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "paddle": {
+    "slug": "paddle",
+    "name": "Paddle",
+    "category": "marketing-email",
+    "summary": "Paddle software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "stripe": {
+    "slug": "stripe",
+    "name": "Stripe",
+    "category": "marketing-email",
+    "summary": "Stripe software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "paypal": {
+    "slug": "paypal",
+    "name": "PayPal",
+    "category": "marketing-email",
+    "summary": "PayPal software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "authorize-net": {
+    "slug": "authorize-net",
+    "name": "Authorize.Net",
+    "category": "marketing-email",
+    "summary": "Authorize.Net software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "chargebee": {
+    "slug": "chargebee",
+    "name": "Chargebee",
+    "category": "marketing-email",
+    "summary": "Chargebee software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "recurly": {
+    "slug": "recurly",
+    "name": "Recurly",
+    "category": "marketing-email",
+    "summary": "Recurly software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zuora": {
+    "slug": "zuora",
+    "name": "Zuora",
+    "category": "marketing-email",
+    "summary": "Zuora software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "memberstack": {
+    "slug": "memberstack",
+    "name": "Memberstack",
+    "category": "marketing-email",
+    "summary": "Memberstack software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "outseta": {
+    "slug": "outseta",
+    "name": "Outseta",
+    "category": "marketing-email",
+    "summary": "Outseta software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "circle": {
+    "slug": "circle",
+    "name": "Circle",
+    "category": "marketing-email",
+    "summary": "Circle software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "skool": {
+    "slug": "skool",
+    "name": "Skool",
+    "category": "marketing-email",
+    "summary": "Skool software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mighty-networks": {
+    "slug": "mighty-networks",
+    "name": "Mighty Networks",
+    "category": "marketing-email",
+    "summary": "Mighty Networks software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "teachable": {
+    "slug": "teachable",
+    "name": "Teachable",
+    "category": "marketing-email",
+    "summary": "Teachable software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "thinkific": {
+    "slug": "thinkific",
+    "name": "Thinkific",
+    "category": "marketing-email",
+    "summary": "Thinkific software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kajabi": {
+    "slug": "kajabi",
+    "name": "Kajabi",
+    "category": "marketing-email",
+    "summary": "Kajabi software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "podia": {
+    "slug": "podia",
+    "name": "Podia",
+    "category": "marketing-email",
+    "summary": "Podia software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "learnworlds": {
+    "slug": "learnworlds",
+    "name": "LearnWorlds",
+    "category": "marketing-email",
+    "summary": "LearnWorlds software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "samcart": {
+    "slug": "samcart",
+    "name": "SamCart",
+    "category": "marketing-email",
+    "summary": "SamCart software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "thrivecart": {
+    "slug": "thrivecart",
+    "name": "ThriveCart",
+    "category": "marketing-email",
+    "summary": "ThriveCart software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "systeme-io": {
+    "slug": "systeme-io",
+    "name": "Systeme.io",
+    "category": "marketing-email",
+    "summary": "Systeme.io software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "clickfunnels": {
+    "slug": "clickfunnels",
+    "name": "ClickFunnels",
+    "category": "marketing-email",
+    "summary": "ClickFunnels software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kartra": {
+    "slug": "kartra",
+    "name": "Kartra",
+    "category": "marketing-email",
+    "summary": "Kartra software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "builderall": {
+    "slug": "builderall",
+    "name": "Builderall",
+    "category": "marketing-email",
+    "summary": "Builderall software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "groove-cm": {
+    "slug": "groove-cm",
+    "name": "Groove.cm",
+    "category": "marketing-email",
+    "summary": "Groove.cm software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hotjar": {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "category": "marketing-email",
+    "summary": "Hotjar software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "microsoft-clarity": {
+    "slug": "microsoft-clarity",
+    "name": "Microsoft Clarity",
+    "category": "marketing-email",
+    "summary": "Microsoft Clarity software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fullstory": {
+    "slug": "fullstory",
+    "name": "FullStory",
+    "category": "marketing-email",
+    "summary": "FullStory software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "logrocket": {
+    "slug": "logrocket",
+    "name": "LogRocket",
+    "category": "marketing-email",
+    "summary": "LogRocket software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "posthog": {
+    "slug": "posthog",
+    "name": "PostHog",
+    "category": "marketing-email",
+    "summary": "PostHog software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mixpanel": {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "marketing-email",
+    "summary": "Mixpanel software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "amplitude": {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "category": "marketing-email",
+    "summary": "Amplitude software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "heap": {
+    "slug": "heap",
+    "name": "Heap",
+    "category": "marketing-email",
+    "summary": "Heap software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "segment": {
+    "slug": "segment",
+    "name": "Segment",
+    "category": "marketing-email",
+    "summary": "Segment software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rudderstack": {
+    "slug": "rudderstack",
+    "name": "RudderStack",
+    "category": "marketing-email",
+    "summary": "RudderStack software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "snowflake": {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "marketing-email",
+    "summary": "Snowflake software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bigquery": {
+    "slug": "bigquery",
+    "name": "BigQuery",
+    "category": "marketing-email",
+    "summary": "BigQuery software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "databricks": {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "marketing-email",
+    "summary": "Databricks software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "looker-studio": {
+    "slug": "looker-studio",
+    "name": "Looker Studio",
+    "category": "marketing-email",
+    "summary": "Looker Studio software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tableau": {
+    "slug": "tableau",
+    "name": "Tableau",
+    "category": "marketing-email",
+    "summary": "Tableau software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "power-bi": {
+    "slug": "power-bi",
+    "name": "Power BI",
+    "category": "marketing-email",
+    "summary": "Power BI software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "metabase": {
+    "slug": "metabase",
+    "name": "Metabase",
+    "category": "marketing-email",
+    "summary": "Metabase software profile in marketing email with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "figma": {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "productivity-design",
+    "summary": "Figma software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "figjam": {
+    "slug": "figjam",
+    "name": "FigJam",
+    "category": "productivity-design",
+    "summary": "FigJam software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "canva": {
+    "slug": "canva",
+    "name": "Canva",
+    "category": "productivity-design",
+    "summary": "Canva software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-photoshop": {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "productivity-design",
+    "summary": "Adobe Photoshop software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-illustrator": {
+    "slug": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "category": "productivity-design",
+    "summary": "Adobe Illustrator software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-premiere-pro": {
+    "slug": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "category": "productivity-design",
+    "summary": "Adobe Premiere Pro software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-after-effects": {
+    "slug": "adobe-after-effects",
+    "name": "Adobe After Effects",
+    "category": "productivity-design",
+    "summary": "Adobe After Effects software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-indesign": {
+    "slug": "adobe-indesign",
+    "name": "Adobe InDesign",
+    "category": "productivity-design",
+    "summary": "Adobe InDesign software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "adobe-xd": {
+    "slug": "adobe-xd",
+    "name": "Adobe XD",
+    "category": "productivity-design",
+    "summary": "Adobe XD software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sketch": {
+    "slug": "sketch",
+    "name": "Sketch",
+    "category": "productivity-design",
+    "summary": "Sketch software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "affinity-photo": {
+    "slug": "affinity-photo",
+    "name": "Affinity Photo",
+    "category": "productivity-design",
+    "summary": "Affinity Photo software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "affinity-designer": {
+    "slug": "affinity-designer",
+    "name": "Affinity Designer",
+    "category": "productivity-design",
+    "summary": "Affinity Designer software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "affinity-publisher": {
+    "slug": "affinity-publisher",
+    "name": "Affinity Publisher",
+    "category": "productivity-design",
+    "summary": "Affinity Publisher software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "davinci-resolve": {
+    "slug": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "category": "productivity-design",
+    "summary": "DaVinci Resolve software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "final-cut-pro": {
+    "slug": "final-cut-pro",
+    "name": "Final Cut Pro",
+    "category": "productivity-design",
+    "summary": "Final Cut Pro software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "capcut": {
+    "slug": "capcut",
+    "name": "CapCut",
+    "category": "productivity-design",
+    "summary": "CapCut software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lottiefiles": {
+    "slug": "lottiefiles",
+    "name": "LottieFiles",
+    "category": "productivity-design",
+    "summary": "LottieFiles software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "rive": {
+    "slug": "rive",
+    "name": "Rive",
+    "category": "productivity-design",
+    "summary": "Rive software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "spline": {
+    "slug": "spline",
+    "name": "Spline",
+    "category": "productivity-design",
+    "summary": "Spline software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "blender": {
+    "slug": "blender",
+    "name": "Blender",
+    "category": "productivity-design",
+    "summary": "Blender software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "cinema-4d": {
+    "slug": "cinema-4d",
+    "name": "Cinema 4D",
+    "category": "productivity-design",
+    "summary": "Cinema 4D software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "autocad": {
+    "slug": "autocad",
+    "name": "AutoCAD",
+    "category": "productivity-design",
+    "summary": "AutoCAD software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "fusion-360": {
+    "slug": "fusion-360",
+    "name": "Fusion 360",
+    "category": "productivity-design",
+    "summary": "Fusion 360 software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "miro": {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "productivity-design",
+    "summary": "Miro software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "whimsical": {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "productivity-design",
+    "summary": "Whimsical software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lucidchart": {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "category": "productivity-design",
+    "summary": "Lucidchart software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "draw-io": {
+    "slug": "draw-io",
+    "name": "Draw.io",
+    "category": "productivity-design",
+    "summary": "Draw.io software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "xmind": {
+    "slug": "xmind",
+    "name": "XMind",
+    "category": "productivity-design",
+    "summary": "XMind software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mindmeister": {
+    "slug": "mindmeister",
+    "name": "MindMeister",
+    "category": "productivity-design",
+    "summary": "MindMeister software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "obsidian": {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "productivity-design",
+    "summary": "Obsidian software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "logseq": {
+    "slug": "logseq",
+    "name": "Logseq",
+    "category": "productivity-design",
+    "summary": "Logseq software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "roam-research": {
+    "slug": "roam-research",
+    "name": "Roam Research",
+    "category": "productivity-design",
+    "summary": "Roam Research software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "craft": {
+    "slug": "craft",
+    "name": "Craft",
+    "category": "productivity-design",
+    "summary": "Craft software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "capacities": {
+    "slug": "capacities",
+    "name": "Capacities",
+    "category": "productivity-design",
+    "summary": "Capacities software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "anytype": {
+    "slug": "anytype",
+    "name": "Anytype",
+    "category": "productivity-design",
+    "summary": "Anytype software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "heptabase": {
+    "slug": "heptabase",
+    "name": "Heptabase",
+    "category": "productivity-design",
+    "summary": "Heptabase software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tana": {
+    "slug": "tana",
+    "name": "Tana",
+    "category": "productivity-design",
+    "summary": "Tana software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bear": {
+    "slug": "bear",
+    "name": "Bear",
+    "category": "productivity-design",
+    "summary": "Bear software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ulysses": {
+    "slug": "ulysses",
+    "name": "Ulysses",
+    "category": "productivity-design",
+    "summary": "Ulysses software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ia-writer": {
+    "slug": "ia-writer",
+    "name": "iA Writer",
+    "category": "productivity-design",
+    "summary": "iA Writer software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "scrivener": {
+    "slug": "scrivener",
+    "name": "Scrivener",
+    "category": "productivity-design",
+    "summary": "Scrivener software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "todoist": {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "productivity-design",
+    "summary": "Todoist software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "things-3": {
+    "slug": "things-3",
+    "name": "Things 3",
+    "category": "productivity-design",
+    "summary": "Things 3 software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "omnifocus": {
+    "slug": "omnifocus",
+    "name": "OmniFocus",
+    "category": "productivity-design",
+    "summary": "OmniFocus software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "ticktick": {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "productivity-design",
+    "summary": "TickTick software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "microsoft-to-do": {
+    "slug": "microsoft-to-do",
+    "name": "Microsoft To Do",
+    "category": "productivity-design",
+    "summary": "Microsoft To Do software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "google-keep": {
+    "slug": "google-keep",
+    "name": "Google Keep",
+    "category": "productivity-design",
+    "summary": "Google Keep software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "1password": {
+    "slug": "1password",
+    "name": "1Password",
+    "category": "productivity-design",
+    "summary": "1Password software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bitwarden": {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "category": "productivity-design",
+    "summary": "Bitwarden software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "dashlane": {
+    "slug": "dashlane",
+    "name": "Dashlane",
+    "category": "productivity-design",
+    "summary": "Dashlane software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "keeper": {
+    "slug": "keeper",
+    "name": "Keeper",
+    "category": "productivity-design",
+    "summary": "Keeper software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "lastpass": {
+    "slug": "lastpass",
+    "name": "LastPass",
+    "category": "productivity-design",
+    "summary": "LastPass software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nordpass": {
+    "slug": "nordpass",
+    "name": "NordPass",
+    "category": "productivity-design",
+    "summary": "NordPass software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "tailscale": {
+    "slug": "tailscale",
+    "name": "Tailscale",
+    "category": "productivity-design",
+    "summary": "Tailscale software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "zerotier": {
+    "slug": "zerotier",
+    "name": "ZeroTier",
+    "category": "productivity-design",
+    "summary": "ZeroTier software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "wireguard": {
+    "slug": "wireguard",
+    "name": "WireGuard",
+    "category": "productivity-design",
+    "summary": "WireGuard software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "proton-vpn": {
+    "slug": "proton-vpn",
+    "name": "Proton VPN",
+    "category": "productivity-design",
+    "summary": "Proton VPN software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "mullvad-vpn": {
+    "slug": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "category": "productivity-design",
+    "summary": "Mullvad VPN software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "expressvpn": {
+    "slug": "expressvpn",
+    "name": "ExpressVPN",
+    "category": "productivity-design",
+    "summary": "ExpressVPN software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "surfshark": {
+    "slug": "surfshark",
+    "name": "Surfshark",
+    "category": "productivity-design",
+    "summary": "Surfshark software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "nordvpn": {
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "category": "productivity-design",
+    "summary": "NordVPN software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "postman": {
+    "slug": "postman",
+    "name": "Postman",
+    "category": "productivity-design",
+    "summary": "Postman software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "insomnia": {
+    "slug": "insomnia",
+    "name": "Insomnia",
+    "category": "productivity-design",
+    "summary": "Insomnia software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "hoppscotch": {
+    "slug": "hoppscotch",
+    "name": "Hoppscotch",
+    "category": "productivity-design",
+    "summary": "Hoppscotch software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "docker": {
+    "slug": "docker",
+    "name": "Docker",
+    "category": "productivity-design",
+    "summary": "Docker software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "kubernetes": {
+    "slug": "kubernetes",
+    "name": "Kubernetes",
+    "category": "productivity-design",
+    "summary": "Kubernetes software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "github": {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "productivity-design",
+    "summary": "GitHub software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "gitlab": {
+    "slug": "gitlab",
+    "name": "GitLab",
+    "category": "productivity-design",
+    "summary": "GitLab software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "bitbucket": {
+    "slug": "bitbucket",
+    "name": "Bitbucket",
+    "category": "productivity-design",
+    "summary": "Bitbucket software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "jira": {
+    "slug": "jira",
+    "name": "Jira",
+    "category": "productivity-design",
+    "summary": "Jira software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "confluence": {
+    "slug": "confluence",
+    "name": "Confluence",
+    "category": "productivity-design",
+    "summary": "Confluence software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "sentry": {
+    "slug": "sentry",
+    "name": "Sentry",
+    "category": "productivity-design",
+    "summary": "Sentry software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "datadog": {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "productivity-design",
+    "summary": "Datadog software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "new-relic": {
+    "slug": "new-relic",
+    "name": "New Relic",
+    "category": "productivity-design",
+    "summary": "New Relic software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "grafana": {
+    "slug": "grafana",
+    "name": "Grafana",
+    "category": "productivity-design",
+    "summary": "Grafana software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "prometheus": {
+    "slug": "prometheus",
+    "name": "Prometheus",
+    "category": "productivity-design",
+    "summary": "Prometheus software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "uptimerobot": {
+    "slug": "uptimerobot",
+    "name": "UptimeRobot",
+    "category": "productivity-design",
+    "summary": "UptimeRobot software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "better-stack": {
+    "slug": "better-stack",
+    "name": "Better Stack",
+    "category": "productivity-design",
+    "summary": "Better Stack software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  },
+  "pingdom": {
+    "slug": "pingdom",
+    "name": "Pingdom",
+    "category": "productivity-design",
+    "summary": "Pingdom software profile in productivity design with pricing, seat/usage limit checks, and buyer trade-offs.",
+    "pricing_status": "queued_verification"
+  }
 }

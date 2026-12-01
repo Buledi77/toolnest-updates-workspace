@@ -54,8 +54,8 @@ def main():
 
     # Load all reports
     catalog = load_json("data/tools.json")
-    total_tools = len(catalog.get("tools", []))
-    tool_ids = sorted([t["id"] for t in catalog.get("tools", [])])
+    total_tools = len((catalog if isinstance(catalog,list) else catalog.get("tools", []))
+    tool_ids = sorted([t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])])
 
     quality = load_json("docs/internal/QUALITY-REPORT.json")
     evidence_gaps = load_json("docs/internal/EVIDENCE-GAP-REGISTRY.json")

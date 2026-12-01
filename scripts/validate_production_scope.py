@@ -45,7 +45,7 @@ def load_json(path: Path) -> Any:
 def get_production_tool_ids() -> Set[str]:
     """Get the set of 153 production tool IDs from tools-v1.json."""
     v1 = load_json(TOOLS_V1_PATH)
-    tools = v1.get("tools", []) if isinstance(v1, dict) else v1
+    tools = (v1 if isinstance(v1,list) else v1.get("tools", []) if isinstance(v1, dict) else v1
     return {t["id"] for t in tools}
 
 

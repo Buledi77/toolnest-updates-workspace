@@ -90,7 +90,7 @@ def get_evidence_claims(tool_id):
 
 def build_decision_engine_readiness():
     catalog = load_json("data/tools.json")
-    tools = {t["id"]: t for t in catalog.get("tools", [])}
+    tools = {t["id"]: t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])}
 
     # Load commercial data
     commercial = {}
