@@ -49,6 +49,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
 
+<style id="toolnest-layout-polish">header{position:sticky;top:0;z-index:50;background:var(--bg,#fff)}main,section,.grid,.card{position:relative;z-index:1}</style>
 <meta name="description" content="Search 633 AI and business tools by name, category or use case. Filter, sort and open a plain-English review that says who it is for and who should skip.">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/index.html">
 <meta property="og:title" content="Software Tools Directory: 633 Researched Tools | ToolNest">
@@ -839,12 +840,35 @@
  return scored.map(function (x) { return x.t; });
  }
  function currentList() {
- var list = TOOLS.filter(function (t) { return state.cat === "All" || t.cat === state.cat; });
- // Free plan filter
- if (state.freeOnly) {
- list = list.filter(function (t) {
- var fp = t.pricing && t.pricing.freePlan;
- return fp && fp.available === true;
+ var q = (state.q || "").trim().toLowerCase();
+ var filtered = TOOLS.filter(function (t) {
+ if (state.cat && state.cat !== "All" && t.cat !== state.cat) return false;
+ if (state.freeOnly && t.has_free_tier !== true) return false;
+ if (!q) return true;
+ var hay = [
+ t.name, t.id, t.cat, t.best, t.h, t.shortDescription, t.skipIf, t.skip_if
+ ].filter(Boolean).join(" ").toLowerCase();
+ return hay.indexOf(q) >= 0;
+ });
+ if (state.sort === "az") filtered.sort(function (a, b) { return a.name.localeCompare(b.name); });
+ else if (state.sort === "za") filtered.sort(function (a, b) { return b.name.localeCompare(a.name); });
+ else if (state.sort === "cat") filtered.sort(function (a, b) { return a.cat.localeCompare(b.cat) || a.name.localeCompare(b.name); });
+ else if (state.sort === "price") filtered.sort(function (a, b) {
+ var pa = typeof a.price_from === "number" ? a.price_from : 999999;
+ var pb = typeof b.price_from === "number" ? b.price_from : 999999;
+ return pa - pb || a.name.localeCompare(b.name);
+ });
+ return filtered;
+ });
+ if (state.sort === "az") filtered.sort(function (a, b) { return a.name.localeCompare(b.name); });
+ else if (state.sort === "za") filtered.sort(function (a, b) { return b.name.localeCompare(a.name); });
+ else if (state.sort === "cat") filtered.sort(function (a, b) { return a.cat.localeCompare(b.cat) || a.name.localeCompare(b.name); });
+ else if (state.sort === "price") filtered.sort(function (a, b) {
+ var pa = typeof a.price_from === "number" ? a.price_from : 999999;
+ var pb = typeof b.price_from === "number" ? b.price_from : 999999;
+ return pa - pb || a.name.localeCompare(b.name);
+ });
+ return filtered;
  });
  }
  list = search(list, state.q);
