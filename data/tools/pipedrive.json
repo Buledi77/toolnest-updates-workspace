@@ -56,12 +56,12 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       ""
     ],
     "currency": "USD",
-    "billingBasis": "monthly",
+    "billingBasis": "annual billing",
     "freePlan": false,
     "trial": "14 days",
     "plans": [

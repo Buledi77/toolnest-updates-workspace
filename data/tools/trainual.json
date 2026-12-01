@@ -75,12 +75,12 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.trainual.com/pricing"
     ],
     "currency": "USD",
-    "billingBasis": "monthly",
+    "billingBasis": "as listed on official pricing page",
     "freePlan": false,
     "freeLimits": null,
     "trial": "7-day free trial",
@@ -129,7 +129,7 @@
         "notes": "Custom domain, unlimited version history"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

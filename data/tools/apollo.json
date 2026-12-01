@@ -80,14 +80,14 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       ""
     ],
     "currency": "USD",
-    "billingBasis": "monthly",
+    "billingBasis": "annual billing",
     "freePlan": true,
-    "trial": null,
+    "trial": "Free trial available giving access to most features before committing. Free plan also available.",
     "plans": [
       {
         "name": "Free",

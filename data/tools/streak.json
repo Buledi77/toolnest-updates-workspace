@@ -81,7 +81,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.streak.com/pricing"
     ],
@@ -89,7 +89,7 @@
     "billingBasis": "monthly",
     "freePlan": true,
     "freeLimits": "50 mail merges/day, email tracking, snippets, thread splitter",
-    "trial": "14-day free trial of Pro+",
+    "trial": "14-day free trial of Pro+ plan available, including integrations, automation, unlimited contacts and CRM records, and 1,000 AI credits.",
     "plans": [
       {
         "name": "Free",
@@ -149,7 +149,7 @@
         "notes": "Per user per month"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

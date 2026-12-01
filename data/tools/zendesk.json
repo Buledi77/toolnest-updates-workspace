@@ -81,7 +81,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.zendesk.com/pricing"
     ],
@@ -89,7 +89,7 @@
     "billingBasis": "monthly",
     "freePlan": false,
     "freeLimits": null,
-    "trial": "14-day free trial",
+    "trial": "14-day free trial available on Suite Professional level features.",
     "plans": [
       {
         "name": "Support Team",
@@ -150,7 +150,7 @@
         "notes": "Quote-only, per agent per month"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

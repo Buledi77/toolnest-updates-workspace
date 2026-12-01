@@ -80,15 +80,15 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://clevertap.com/pricing"
     ],
     "currency": "USD",
     "billingBasis": "monthly",
-    "freePlan": false,
+    "freePlan": true,
     "freeLimits": null,
-    "trial": "30-day free trial",
+    "trial": "30-day free trial available for apps with MAUs less than 100K.",
     "plans": [
       {
         "name": "Essentials",
@@ -127,7 +127,7 @@
         "notes": "Custom quote"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

@@ -105,12 +105,12 @@
     "change_history_reference": null
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       ""
     ],
     "currency": "USD",
-    "billingBasis": "monthly",
+    "billingBasis": "annual billing",
     "freePlan": true,
     "trial": null,
     "plans": [

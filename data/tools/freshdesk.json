@@ -55,15 +55,15 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.freshworks.com/freshdesk/pricing"
     ],
     "currency": "USD",
     "billingBasis": "monthly",
-    "freePlan": false,
+    "freePlan": true,
     "freeLimits": null,
-    "trial": "14-day free trial",
+    "trial": "14-day free trial available with full feature access and no credit card required.",
     "plans": [
       {
         "name": "Growth",
@@ -109,7 +109,7 @@
         "notes": "Per agent per month"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

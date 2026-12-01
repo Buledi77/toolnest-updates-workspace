@@ -78,7 +78,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [],
     "currency": "USD",
     "billingBasis": "monthly",
@@ -86,6 +86,7 @@
     "plans": [],
     "billingCaveat": "Pricing not publicly available. Tool may have been acquired or discontinued.",
     "conflicts": [],
-    "changeLog": []
+    "changeLog": [],
+    "trial": "Free trial available ('Start free trial' on pricing page)."
   }
 }

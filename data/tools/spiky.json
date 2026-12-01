@@ -79,7 +79,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.spiky.ai/pricing"
     ],
@@ -87,7 +87,7 @@
     "billingBasis": "monthly",
     "freePlan": true,
     "freeLimits": "3 meetings/user/month",
-    "trial": null,
+    "trial": "Trial equivalent to Premium plan excluding CRM functionality. Free plan also available.",
     "plans": [
       {
         "name": "Free",
@@ -156,7 +156,7 @@
         "notes": "Custom quote"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

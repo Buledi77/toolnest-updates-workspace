@@ -80,7 +80,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://www.lusha.com/pricing"
     ],
@@ -88,7 +88,7 @@
     "billingBasis": "monthly",
     "freePlan": true,
     "freeLimits": "40 credits per month, 1 seat",
-    "trial": "7-day free trial on every plan",
+    "trial": "No separate trial — free plan serves as entry point with 40 credits/month permanently.",
     "plans": [
       {
         "name": "Free",
@@ -135,7 +135,7 @@
         "notes": "Advanced API, credit limits per user"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

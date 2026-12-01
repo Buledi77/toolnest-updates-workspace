@@ -3092,5 +3092,113 @@
     ],
     "facts_checked": "2026-11-23",
     "confidence": "medium"
+  },
+  "heygen": {
+    "tool_id": "heygen",
+    "source_claim_ids": [
+      "heygen-pricing-plans",
+      "heygen-free-plan",
+      "heygen-trial",
+      "heygen-credit-rates",
+      "heygen-plan-credit-rules",
+      "heygen-language-coverage",
+      "heygen-scorm",
+      "heygen-avatar-iv",
+      "heygen-duration-caps",
+      "heygen-pro-tiers",
+      "heygen-rollover",
+      "heygen-cancellation",
+      "heygen-limitations"
+    ],
+    "pricing": {
+      "plans": [
+        {
+          "name": "Free",
+          "monthly_usd": 0,
+          "videos_per_month": 3,
+          "max_video_minutes": 1,
+          "watermark": true,
+          "languages": "30+",
+          "custom_video_avatars": 1,
+          "stock_presenters": "500+"
+        },
+        {
+          "name": "Creator",
+          "monthly_usd": 29,
+          "annual_monthly_equivalent_usd": 24,
+          "annual_billed_usd": 288,
+          "credits_monthly": 600,
+          "max_video_minutes": 30,
+          "export_resolution": "1080p",
+          "languages": "175+ languages and dialects",
+          "custom_video_avatar": true,
+          "credit_rollover": "one additional billing cycle",
+          "one_time_credit_purchases": false
+        },
+        {
+          "name": "Pro",
+          "monthly_usd": 49,
+          "annual_monthly_equivalent_usd": 41,
+          "annual_billed_usd": 488,
+          "credits_monthly": 1000,
+          "max_video_minutes": 30,
+          "export_resolution": "4K",
+          "avatar_6_pro": true,
+          "professional_voice_clone": true,
+          "max_pro_tier_credits": 100000,
+          "max_pro_tier_monthly_usd": 4300
+        },
+        {
+          "name": "Business",
+          "first_seat_monthly_usd": 149,
+          "additional_seat_monthly_usd": 20,
+          "credits_monthly_shared": 1500,
+          "max_video_minutes": 60,
+          "export_resolution": "4K",
+          "custom_video_avatars": 5,
+          "saml_sso": true,
+          "scorm": true,
+          "lms_integrations": true,
+          "extra_credits_usd_per_100": 5,
+          "additional_seats_add_credits": false
+        },
+        {
+          "name": "Enterprise",
+          "pricing": "custom",
+          "max_video_duration": "no maximum",
+          "scim_user_provisioning": true,
+          "team_member_mfa": true
+        }
+      ],
+      "currency": "USD",
+      "billingBasis": "monthly and annual billing displayed",
+      "checkedOn": "2026-11-28"
+    },
+    "free_plan": {
+      "status": "permanent_free_plan",
+      "videos_per_month": 3,
+      "max_video_minutes": 1,
+      "watermark": true,
+      "credit_card_required": false,
+      "languages": "30+",
+      "custom_video_avatars": 1,
+      "stock_presenters": "500+",
+      "checkedOn": "2026-11-28"
+    },
+    "trial": {
+      "status": "free_trial",
+      "description": "No separate trial length is listed on the pricing page; the Free plan is the entry point and no credit card is required.",
+      "checkedOn": "2026-11-28"
+    },
+    "capabilities": [
+      "SCORM 1.2 and SCORM 2004 export on Business and Enterprise",
+      "LMS integration support on Business",
+      "Optional SCORM auto-update with video hosted on HeyGen",
+      "Avatar IV photo look costs 16 credits per minute",
+      "Avatar IV video look costs 31 credits per minute",
+      "Avatar IV always requires credits; no plan includes unlimited Avatar IV"
+    ],
+    "facts_checked": "2026-11-28",
+    "confidence": "medium"
   }
 }

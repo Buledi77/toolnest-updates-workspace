@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
-<head>
-<title>Choose the Right Software for Your Workflow | ToolNest</title>
+<head><title>Choose the Right Software for Your Workflow | ToolNest</title>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
@@ -73,6 +73,7 @@
 @media(max-width:900px){#trust .proof{grid-template-columns:1fr 1fr}#trust .proof li:nth-child(3){padding-left:0;border-left:0}}
 @media(max-width:560px){#trust .proof{grid-template-columns:1fr}#trust .proof li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
 </style>
+
 
 <meta name="description" content="Compare software and AI tools by price, fit and trade-offs. See who each tool suits, who should skip it, and what to choose instead before you buy.">
 <link rel="canonical" href="https://www.toolnestai.tech/">
@@ -278,29 +279,29 @@
 
 <script>
 (function(){
-  const goals = [
-    { id: "seo", label: "Research SEO & backlinks", tool: "Ahrefs", url: "/tools/ahrefs.html", why: "Strong backlink index and clear SEO workflows. Skip if you need low-cost extra seats or daily rank tracking on entry tiers." },
-    { id: "ai", label: "Write & edit with AI", tool: "Claude", url: "/tools/claude.html", why: "Strong for nuanced writing, editing, and long context. Skip if you hit tier usage caps at peak volume." },
-    { id: "email", label: "Grow newsletter & funnels", tool: "beehiiv", url: "/tools/beehiiv.html", why: "Built for newsletter growth and publishing. Skip if you need a complex multi-branch CRM." },
-    { id: "video", label: "Edit voice & video", tool: "Descript", url: "/tools/descript.html", why: "Edit video and podcasts like text docs. Skip if you need heavy cinema motion compositing." }
-  ];
-  const goalsWrap = document.getElementById("goals");
-  const stageBody = document.getElementById("stageBody");
-  if(goalsWrap && stageBody){
-    goalsWrap.innerHTML = goals.map((g, idx) => `<button type="button" class="g-btn ${idx===0?"active":""}" data-g="${g.id}">${g.label}</button>`).join("");
-    function showGoal(id){
-      const item = goals.find(x => x.id === id) || goals[0];
-      stageBody.innerHTML = `<h3 style="margin:0 0 8px">${item.tool}</h3><p class="s-why">${item.why}</p><p style="margin-top:12px"><a class="rlink" href="${item.url}">Open ${item.tool} profile &rarr;</a></p>`;
-    }
-    goalsWrap.querySelectorAll("button").forEach(btn => {
-      btn.addEventListener("click", () => {
-        goalsWrap.querySelectorAll("button").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        showGoal(btn.dataset.g);
-      });
-    });
-    showGoal(goals[0].id);
-  }
+ const goals = [
+ { id: "seo", label: "Research SEO & backlinks", tool: "Ahrefs", url: "/tools/ahrefs.html", why: "Strong backlink index and clear SEO workflows. Skip if you need low-cost extra seats or daily rank tracking on entry tiers." },
+ { id: "ai", label: "Write & edit with AI", tool: "Claude", url: "/tools/claude.html", why: "Strong for nuanced writing, editing, and long context. Skip if you hit tier usage caps at peak volume." },
+ { id: "email", label: "Grow newsletter & funnels", tool: "beehiiv", url: "/tools/beehiiv.html", why: "Built for newsletter growth and publishing. Skip if you need a complex multi-branch CRM." },
+ { id: "video", label: "Edit voice & video", tool: "Descript", url: "/tools/descript.html", why: "Edit video and podcasts like text docs. Skip if you need heavy cinema motion compositing." }
+ ];
+ const goalsWrap = document.getElementById("goals");
+ const stageBody = document.getElementById("stageBody");
+ if(goalsWrap && stageBody){
+ goalsWrap.innerHTML = goals.map((g, idx) => `<button type="button" class="g-btn ${idx===0?"active":""}" data-g="${g.id}">${g.label}</button>`).join("");
+ function showGoal(id){
+ const item = goals.find(x => x.id === id) || goals[0];
+ stageBody.innerHTML = `<h3 style="margin:0 0 8px">${item.tool}</h3><p class="s-why">${item.why}</p><p style="margin-top:12px"><a class="rlink" href="${item.url}">Open ${item.tool} profile &rarr;</a></p>`;
+ }
+ goalsWrap.querySelectorAll("button").forEach(btn => {
+ btn.addEventListener("click", () => {
+ goalsWrap.querySelectorAll("button").forEach(b => b.classList.remove("active"));
+ btn.classList.add("active");
+ showGoal(btn.dataset.g);
+ });
+ });
+ showGoal(goals[0].id);
+ }
 })();
 </script>
 </body>

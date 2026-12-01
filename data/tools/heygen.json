@@ -251,7 +251,7 @@
     "annualDiscount": null,
     "freePlan": true,
     "freeLimits": "3 videos per month, 1 minute max, watermarked",
-    "trial": "No separate trial length listed; Free plan is the entry point",
+    "trial": "No separate trial length is listed on the pricing page; the Free plan is the entry point and no credit card is required.",
     "plans": [
       {
         "name": "Free",

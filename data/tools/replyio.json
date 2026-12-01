@@ -79,7 +79,7 @@
     "updated_at": "2026-11-23T20:00:00Z"
   },
   "pricing": {
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-11-23",
     "sourceUrls": [
       "https://reply.io/pricing"
     ],
@@ -87,7 +87,7 @@
     "billingBasis": "monthly",
     "freePlan": false,
     "freeLimits": null,
-    "trial": "14-day free trial",
+    "trial": "14-day free trial available.",
     "plans": [
       {
         "name": "Email Volume (1K)",
@@ -141,7 +141,7 @@
         "notes": "Per month, unlimited users"
       }
     ],
-    "billingCaveat": "Pricing verified via web research. Prices may change \u2014 confirm on official website.",
+    "billingCaveat": "Pricing verified via web research. Prices may change — confirm on official website.",
     "conflicts": [],
     "changeLog": []
   }

@@ -12914,7 +12914,14 @@
         "label": "Voice & Video",
         "slug": "voice-video"
       },
-      "alternatives": []
+      "alternatives": [],
+      "pricing": {
+        "billingBasis": "monthly and annual billing displayed",
+        "currency": "USD",
+        "checkedOn": "2026-11-28",
+        "freePlan": true,
+        "trial": "No separate trial length is listed on the pricing page; the Free plan is the entry point and no credit card is required."
+      }
     },
     {
       "id": "ideogram",

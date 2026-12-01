@@ -2014,6 +2014,55 @@ def build_ads(config: dict) -> None:
         write_utf8(ads, f"google.com, {pub_id}, DIRECT, f08c47fec0942fa0\n")
 
 
+
+def add_decision_clarity_block(content: str, relative: str) -> str:
+    if 'id="tn-decision-clarity"' in content:
+        return content
+    rel = relative.replace("\\", "/")
+    parts = rel.split("/")
+    if len(parts) < 2 or parts[0] not in {"tools", "compare", "alternatives"}:
+        return content
+    stem = Path(rel).stem
+    if stem == "index":
+        return content
+
+    label = stem.replace("-", " ").title()
+    if parts[0] == "tools":
+        heading = f"{label}: Decision Check &amp; Limit Traps"
+        best_line = f"Best fit when {label} matches your core workflow and team size without forcing extra seats or unused suite features."
+        skip_line = f"Skip or check alternatives if you hit strict seat/credit caps, per-user add-ons, or need a lighter/cheaper setup than {label}."
+        links = f'<a href="/compare/index.html">Compare tools</a> &middot; <a href="/alternatives/{stem}.html">View {label} alternatives</a> &middot; <a href="/tools/index.html">All tools</a>'
+    elif parts[0] == "compare":
+        heading = f"{label}: Quick Decision &amp; Trade-Off Check"
+        best_line = "Choose the option that matches your primary workflow, team seat count, and budget predictability without paying for overlapping features."
+        skip_line = "Skip both if neither fits your core job-to-be-done, or compare cheaper/simpler alternatives before committing to annual billing."
+        links = '<a href="/compare/index.html">All comparisons</a> &middot; <a href="/tools/index.html">Browse tools</a> &middot; <a href="/alternatives/index.html">Alternatives</a>'
+    else:
+        heading = f"{label} Alternatives: How to Choose a Replacement"
+        best_line = "Pick an alternative based on the exact reason you are switching—lower cost, simpler workflow, better seat/credit limits, or different integrations."
+        skip_line = "Skip switching if the friction comes from setup/workflow habits rather than a real product limit or pricing cap."
+        links = '<a href="/alternatives/index.html">All alternatives</a> &middot; <a href="/compare/index.html">Compare side by side</a> &middot; <a href="/tools/index.html">All tools</a>'
+
+    block = (
+        f'<section id="tn-decision-clarity" aria-label="Decision clarity" '
+        f'style="margin:28px 0;padding:18px 20px;border:1px solid var(--line,#d8e2e0);'
+        f'border-radius:14px;background:var(--surface,#ffffff)">'
+        f'<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.05em;'
+        f'text-transform:uppercase;color:var(--brand,#0f6b5c)">ToolNest Decision Layer</p>'
+        f'<h2 style="margin:0 0 10px;font-size:20px">{heading}</h2>'
+        f'<p style="margin:0 0 8px"><strong>Best for:</strong> {best_line}</p>'
+        f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
+        f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip if:</strong> {skip_line}</p>'
+        f'<p style="margin:0;font-size:14px">{links}</p>'
+        f'</section>'
+    )
+
+    if "</main>" in content:
+        return content.replace("</main>", block + "\n</main>", 1)
+    if "</body>" in content:
+        return content.replace("</body>", block + "\n</body>", 1)
+    return content + "\n" + block
+
 def main() -> None:
     # Derive canonical facts from evidence ledger before any other build step
     # This ensures all downstream consumers read from canonical data
@@ -2098,6 +2147,7 @@ def main() -> None:
         content = add_best_guidance(content, relative)
         content = tool_internal_links(content, relative, indexable)
         content = add_footer_trust_links(content)
+        content = add_decision_clarity_block(content, relative)
         breadcrumb_items = page_breadcrumbs(relative, parser.h1_text or title)
         content = add_breadcrumbs(content, breadcrumb_items)
         content = add_breadcrumb_schema(content, breadcrumb_items, route)
