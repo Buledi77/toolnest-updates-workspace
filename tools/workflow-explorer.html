@@ -27,7 +27,7 @@
 .we-workflows{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:24px 0}
 .we-workflow-btn{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;text-align:left;transition:all .2s ease;font:500 15px var(--font-body);color:var(--ink)}
 .we-workflow-btn:hover,.we-workflow-btn:focus-visible{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,107,92,.12)}
-.we-workflow-btn[aria-checked="true"]{background:var(--soft);border-color:var(--brand);color:var(--brand)}
+.we-workflow-btnaria-checked=&quot;true{background:var(--soft);border-color:var(--brand);color:var(--brand)}
 .we-workflow-btn .we-icon{width:22px;height:22px;flex:none;color:var(--brand)}
 .we-workflow-btn .we-label{font-weight:600;font-size:15px}
 .we-workflow-btn .we-count{font-size:12px;color:var(--muted);margin-top:2px}
@@ -112,41 +112,36 @@
 </style>
 
 
-<style id="tn-decision-ui">
- .tn-eval-wrap { max-width: 960px; margin: 28px auto; padding: 20px; border: 1px solid #e2e8f0; border-radius: 14px; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }
- .tn-eval-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 14px 0 18px; }
- .tn-eval-box { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #f8fafc; }
- .tn-eval-box.skip { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
- .tn-eval-box h3 { margin: 0 0 6px; font-size: 0.92rem; }
- .tn-eval-box p { margin: 0; font-size: 0.88rem; line-height: 1.45; }
- .tn-note-form { display: grid; gap: 10px; margin-top: 12px; padding-top: 14px; border-top: 1px solid #e2e8f0; }
- .tn-note-form input, .tn-note-form textarea, .tn-note-form select { width: 100%; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; font-family: inherit; }
- .tn-note-btn { justify-self: start; background: #0f766e; color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 600; cursor: pointer; font-size: 0.88rem; }
- .tn-note-list { display: grid; gap: 10px; margin-top: 14px; }
- .tn-note-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; background: #f8fafc; font-size: 0.88rem; }
+<style id="tn-unique-g2-capterra">
+ .tn-shell { max-width: 1080px; margin: 22px auto; padding: 0 16px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: #0f172a; }
+ .tn-hero-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 22px; box-shadow: 0 6px 24px rgba(15,23,42,.05); }
+ .tn-top-flex { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+ .tn-brand-row { display: flex; align-items: center; gap: 14px; }
+ .tn-logo-box { position: relative; width: 48px; height: 48px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #0f766e; font-size: 1rem; overflow: hidden; flex-shrink: 0; }
+ .tn-logo-box img { width: 32px; height: 32px; object-fit: contain; }
+ .tn-pills { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+ .tn-pill-cat { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+ .tn-pill-price { background: #f8fafc; color: #0f172a; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+ .tn-cta-btn { background: #0f766e; color: #ffffff !important; padding: 9px 15px; border-radius: 9px; font-weight: 700; font-size: 0.88rem; text-decoration: none; display: inline-block; }
+ .tn-ghost-btn { background: #ffffff; color: #0f172a !important; border: 1px solid #cbd5e1; padding: 9px 14px; border-radius: 9px; font-weight: 600; font-size: 0.88rem; text-decoration: none; display: inline-block; }
+ .tn-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+ @media (max-width: 820px) { .tn-cols-3 { grid-template-columns: 1fr; } }
+ .tn-box { border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; background: #f8fafc; }
+ .tn-box.fit { background: #f0fdfa; border-color: #99f6e4; }
+ .tn-box.skip { background: #fef2f2; border-color: #fecaca; color: #7f1d1d; }
+ .tn-box h3 { margin: 0 0 6px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; }
+ .tn-box p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+ .tn-alt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+ .tn-alt-card { display: flex; align-items: center; gap: 10px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; text-decoration: none; color: inherit; background: #fff; }
+ .tn-alt-card:hover { border-color: #0f766e; }
+ .tn-mini-ico { width: 30px; height: 30px; border-radius: 8px; background: #f0fdfa; color: #0f766e; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.78rem; flex-shrink: 0; overflow: hidden; }
+ .tn-mini-ico img { width: 20px; height: 20px; object-fit: contain; }
+ .tn-review-panel { margin-top: 18px; padding-top: 16px; border-top: 1px solid #e2e8f0; }
+ .tn-review-form { display: grid; gap: 10px; margin-top: 10px; }
+ .tn-review-form input, .tn-review-form select, .tn-review-form textarea { width: 100%; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; font-family: inherit; }
+ .tn-review-list { display: grid; gap: 10px; margin-top: 12px; }
+ .tn-review-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; background: #f8fafc; font-size: 0.88rem; }
 </style>
-
-
-<style id="tn-codespace-pro">
- .tn-pro-card { max-width: 1060px; margin: 22px auto; padding: 20px; border: 1px solid #cbd5e1; border-radius: 14px; background: #fff; color: #0f172a; font-family: system-ui, -apple-system, sans-serif; }
- .tn-pro-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; }
- .tn-pro-tag { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
- .tn-pro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 14px 0; }
- @media (max-width: 820px) { .tn-pro-grid { grid-template-columns: 1fr; } }
- .tn-pro-box { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #f8fafc; }
- .tn-pro-box.fit { background: #f0fdfa; border-color: #99f6e4; }
- .tn-pro-box.skip { background: #fef2f2; border-color: #fecaca; color: #7f1d1d; }
- .tn-pro-box h3 { margin: 0 0 6px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
- .tn-pro-box p { margin: 0; font-size: 0.88rem; line-height: 1.48; }
- .tn-alt-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
- .tn-alt-chip { display: block; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; background: #fff; }
- .tn-alt-chip strong { display: block; font-size: 0.9rem; }
- .tn-alt-chip span { font-size: 0.78rem; color: #475569; }
- .tn-cmp-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.88rem; }
- .tn-cmp-table th, .tn-cmp-table td { border: 1px solid #e2e8f0; padding: 10px 12px; text-align: left; vertical-align: top; }
- .tn-cmp-table th { background: #f8fafc; font-weight: 700; }
-</style>
-
 
 <meta name="description" content="Follow a structured workflow to select the right tool. Each path shows stages, decision questions, candidate tools, comparisons, and evidence confidence.">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/workflow-explorer.html">
@@ -197,33 +192,96 @@
 
 <main id="top">
 
-<section class="tn-pro-card" id="tn-decision-matrix">
- <div class="tn-pro-head">
+<div class="tn-shell" id="tn-unified-tool-view" data-slug="workflow-explorer">
+ <section class="tn-hero-card">
+ <div class="tn-top-flex">
+ <div class="tn-brand-row">
+ <div class="tn-logo-box"><span>WE</span></div>
  <div>
- <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#0f766e">G2 + Capterra Decision View</div>
- <h2 style="margin:3px 0 0;font-size:1.22rem">Workflow Explorer: Fit, Skip-If &amp; Alternatives</h2>
+ <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#0f766e">ToolNest Decision Profile</div>
+ <h2 style="margin:2px 0 0;font-size:1.35rem">Workflow Explorer</h2>
  </div>
- <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
- <span class="tn-pro-tag">Software &middot; Check official pricing</span>
+ </div>
+ <div class="tn-pills">
+ <span class="tn-pill-cat">Software</span>
+ <span class="tn-pill-price">Check official pricing</span>
+ <a class="tn-ghost-btn" href="/tools/index.html?cat=Software">More in Software</a>
  
  </div>
  </div>
- <div class="tn-pro-grid">
- <div class="tn-pro-box fit">
- <h3>Best Fit</h3>
+
+ <div class="tn-cols-3">
+ <div class="tn-box fit">
+ <h3>Best Fit (Strengths)</h3>
  <p>Practical option for teams evaluating workflow fit and setup clarity.</p>
  </div>
- <div class="tn-pro-box skip">
- <h3>Skip If</h3>
- <p>Skip if current tools already solve the workflow without extra seat cost.</p>
+ <div class="tn-box skip">
+ <h3>Skip If (Trade-Offs &amp; Limits)</h3>
+ <p>Skip if your current workflow already covers this need without added complexity.</p>
  </div>
- <div class="tn-pro-box">
- <h3>Pricing &amp; Plan Check</h3>
- <p><strong>Check official pricing.</strong> Check seat minimums, usage tiers, and annual billing terms before buying.</p>
+ <div class="tn-box">
+ <h3>Pricing &amp; Buying Check</h3>
+ <p><strong>Check official pricing.</strong> Verify seat minimums, usage caps, and annual billing terms before purchasing.</p>
  </div>
  </div>
+
  
-</section>
+
+ <div class="tn-review-panel">
+ <h3 style="margin:0;font-size:1.05rem">Workflow Notes &amp; Practical Feedback</h3>
+ <p style="margin:3px 0 0;font-size:0.86rem;color:#475569">Share real setup notes, pricing observations, or when to pick an alternative.</p>
+ <form class="tn-review-form" data-tn-rev-form>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+ <input type="text" name="author" placeholder="Your name or role (e.g. Product marketer)">
+ <select name="verdict">
+ <option value="Strong fit">Strong fit</option>
+ <option value="Good with trade-offs">Good with trade-offs</option>
+ <option value="Skip / switched">Skip / switched</option>
+ </select>
+ </div>
+ <textarea name="note" rows="2" required placeholder="What is great, what feels clunky, or who should skip?"></textarea>
+ <button class="tn-cta-btn" style="border:0;cursor:pointer;justify-self:start" type="submit">Add workflow note</button>
+ </form>
+ <div class="tn-review-list" data-tn-rev-list></div>
+ </div>
+ </section>
+</div>
+<script>
+(function () {
+ var root = document.getElementById("tn-unified-tool-view");
+ if (!root) return;
+ var key = "tn_rev_" + (root.getAttribute("data-slug") || location.pathname);
+ var list = root.querySelector("[data-tn-rev-list]");
+ var form = root.querySelector("[data-tn-rev-form]");
+ function read() { try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; } }
+ function paint() {
+ var rows = read();
+ if (!rows.length) { list.innerHTML = ""; return; }
+ list.innerHTML = rows.map(function (r) {
+ return '<div class="tn-review-item"><strong>' + (r.author || "Reviewer") + '</strong> &middot; <span style="color:#0f766e;font-weight:700">' + r.verdict + '</span><p style="margin:5px 0 0">' + r.note + '</p></div>';
+ }).join("");
+ }
+ if (form) {
+ form.addEventListener("submit", function (e) {
+ e.preventDefault();
+ var fd = new FormData(form);
+ var txt = String(fd.get("note") || "").trim();
+ if (!txt) return;
+ var rows = read();
+ rows.unshift({
+ author: String(fd.get("author") || "").trim().replace(/[<>&"]/g, ""),
+ verdict: String(fd.get("verdict") || "Strong fit").replace(/[<>&"]/g, ""),
+ note: txt.replace(/[<>&"]/g, "")
+ });
+ try { localStorage.setItem(key, JSON.stringify(rows.slice(0, 25))); } catch (err) {}
+ form.reset();
+ paint();
+ });
+ }
+ paint();
+})();
+</script>
+
 
 <section class="hero phero">
 <div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">Workflow Explorer</li></ol></nav>
@@ -338,226 +396,39 @@
  {
  "goal_id": "write-better-english",
  "goal_label": "Write better English",
- "candidate_tools": [
- "grammarly",
- "quillbot",
- "prowritingaid",
- "hemingway",
- "writesonic"
- ],
- "decision_questions": [
- "Do you need grammar correction or full content generation?",
- "Is this for professional or personal use?",
- "Do you need a free option?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 5 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 5 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": grammarly • quillbot • prowritingaid • hemingway • writesonic,
+ "decision_questions": Do you need grammar correction or full content generation? • Is this for professional or personal use? • Do you need a free option?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 5 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 5 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
- "relevant_comparisons": [
- "/compare/hemingway-vs-prowritingaid.html",
- "/compare/prowritingaid-vs-writesonic.html",
- "/compare/hemingway-vs-quillbot.html",
- "/compare/grammarly-vs-hemingway.html",
- "/compare/prowritingaid-vs-quillbot.html",
- "/compare/quillbot-vs-writesonic.html",
- "/compare/grammarly-vs-quillbot.html",
- "/compare/grammarly-vs-prowritingaid.html",
- "/compare/grammarly-vs-writesonic.html"
- ],
- "relevant_alternatives": [
- "/alternatives/grammarly-alternatives.html",
- "/alternatives/quillbot-alternatives.html",
- "/alternatives/prowritingaid-alternatives.html",
- "/alternatives/hemingway-alternatives.html",
- "/alternatives/writesonic-alternatives.html"
- ]
+ "relevant_comparisons": /compare/hemingway-vs-prowritingaid.html • /compare/prowritingaid-vs-writesonic.html • /compare/hemingway-vs-quillbot.html • /compare/grammarly-vs-hemingway.html • /compare/prowritingaid-vs-quillbot.html • /compare/quillbot-vs-writesonic.html • /compare/grammarly-vs-quillbot.html • /compare/grammarly-vs-prowritingaid.html • /compare/grammarly-vs-writesonic.html,
+ "relevant_alternatives": /alternatives/grammarly-alternatives.html • /alternatives/quillbot-alternatives.html • /alternatives/prowritingaid-alternatives.html • /alternatives/hemingway-alternatives.html • /alternatives/writesonic-alternatives.html
  },
  {
  "goal_id": "organise-my-work",
  "goal_label": "Organise my work",
- "candidate_tools": [
- "notion",
- "otter",
- "fireflies",
- "clickup",
- "asana",
- "monday",
- "todoist"
- ],
- "decision_questions": [
- "Do you need team collaboration or solo use?",
- "Do you prefer notes-first or tasks-first?",
- "Do you need integrations with other tools?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 7 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 7 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": notion • otter • fireflies • clickup • asana • monday • todoist,
+ "decision_questions": Do you need team collaboration or solo use? • Do you prefer notes-first or tasks-first? • Do you need integrations with other tools?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 7 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 7 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
- "relevant_comparisons": [
- "/compare/asana-vs-notion.html",
- "/compare/clickup-vs-notion.html",
- "/compare/fireflies-vs-otter.html",
- "/compare/notion-vs-todoist.html",
- "/compare/monday-vs-notion.html"
- ],
- "relevant_alternatives": [
- "/alternatives/notion-alternatives.html",
- "/alternatives/otter-alternatives.html",
- "/alternatives/fireflies-alternatives.html",
- "/alternatives/clickup-alternatives.html",
- "/alternatives/asana-alternatives.html",
- "/alternatives/monday-alternatives.html",
- "/alternatives/todoist-alternatives.html"
- ]
+ "relevant_comparisons": /compare/asana-vs-notion.html • /compare/clickup-vs-notion.html • /compare/fireflies-vs-otter.html • /compare/notion-vs-todoist.html • /compare/monday-vs-notion.html,
+ "relevant_alternatives": /alternatives/notion-alternatives.html • /alternatives/otter-alternatives.html • /alternatives/fireflies-alternatives.html • /alternatives/clickup-alternatives.html • /alternatives/asana-alternatives.html • /alternatives/monday-alternatives.html • /alternatives/todoist-alternatives.html
  },
  {
  "goal_id": "add-voice-to-videos",
  "goal_label": "Add a voice to videos",
- "candidate_tools": [
- "jasper",
- "copyai",
- "elevenlabs",
- "descript",
- "runway",
- "synthesia",
- "invideo",
- "kapwing"
- ],
- "decision_questions": [
- "Do you need voice cloning or stock voices?",
- "Is this for YouTube, podcasts, or other media?",
- "Do you need editing capabilities?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 8 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 8 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": jasper • copyai • elevenlabs • descript • runway • synthesia • invideo • kapwing,
+ "decision_questions": Do you need voice cloning or stock voices? • Is this for YouTube, podcasts, or other media? • Do you need editing capabilities?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 8 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 8 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
- "relevant_comparisons": [
- "/compare/descript-vs-invideo.html",
- "/compare/descript-vs-synthesia.html",
- "/compare/kapwing-vs-runway.html",
- "/compare/elevenlabs-vs-descript.html",
- "/compare/descript-vs-kapwing.html",
- "/compare/descript-vs-runway.html",
- "/compare/invideo-vs-runway.html",
- "/compare/runway-vs-synthesia.html",
- "/compare/elevenlabs-vs-synthesia.html",
- "/compare/copyai-vs-jasper.html"
- ],
- "relevant_alternatives": [
- "/alternatives/jasper-alternatives.html",
- "/alternatives/copyai-alternatives.html",
- "/alternatives/elevenlabs-alternatives.html",
- "/alternatives/descript-alternatives.html",
- "/alternatives/runway-alternatives.html",
- "/alternatives/synthesia-alternatives.html",
- "/alternatives/invideo-alternatives.html",
- "/alternatives/kapwing-alternatives.html"
- ]
+ "relevant_comparisons": /compare/descript-vs-invideo.html • /compare/descript-vs-synthesia.html • /compare/kapwing-vs-runway.html • /compare/elevenlabs-vs-descript.html • /compare/descript-vs-kapwing.html • /compare/descript-vs-runway.html • /compare/invideo-vs-runway.html • /compare/runway-vs-synthesia.html • /compare/elevenlabs-vs-synthesia.html • /compare/copyai-vs-jasper.html,
+ "relevant_alternatives": /alternatives/jasper-alternatives.html • /alternatives/copyai-alternatives.html • /alternatives/elevenlabs-alternatives.html • /alternatives/descript-alternatives.html • /alternatives/runway-alternatives.html • /alternatives/synthesia-alternatives.html • /alternatives/invideo-alternatives.html • /alternatives/kapwing-alternatives.html
  },
  {
  "goal_id": "edit-video-podcasts",
  "goal_label": "Edit video or podcasts",
- "candidate_tools": [
- "notion",
- "otter",
- "fireflies",
- "clickup",
- "asana",
- "monday",
- "todoist",
- "elevenlabs",
- "descript",
- "runway",
- "synthesia",
- "invideo",
- "kapwing"
- ],
- "decision_questions": [
- "Do you need transcript-based editing or timeline editing?",
- "Do you need to remove filler words automatically?",
- "Do you need multi-track audio and video support?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 13 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 13 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": notion • otter • fireflies • clickup • asana • monday • todoist • elevenlabs • descript • runway • synthesia • invideo • kapwing,
+ "decision_questions": Do you need transcript-based editing or timeline editing? • Do you need to remove filler words automatically? • Do you need multi-track audio and video support?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 13 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 13 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
  "relevant_comparisons": [
  "/compare/descript-vs-invideo.html",
@@ -594,42 +465,9 @@
  {
  "goal_id": "write-ad-copy",
  "goal_label": "Write ad copy",
- "candidate_tools": [
- "jasper",
- "copyai",
- "grammarly",
- "quillbot",
- "prowritingaid",
- "hemingway",
- "writesonic"
- ],
- "decision_questions": [
- "Do you need platform-specific ad formats?",
- "Do you need A/B variant generation?",
- "Is this for social media ads or search ads?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 7 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 7 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": jasper • copyai • grammarly • quillbot • prowritingaid • hemingway • writesonic,
+ "decision_questions": Do you need platform-specific ad formats? • Do you need A/B variant generation? • Is this for social media ads or search ads?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 7 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 7 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
  "relevant_comparisons": [
  "/compare/copyai-vs-jasper.html",
@@ -645,181 +483,36 @@
  "/compare/grammarly-vs-prowritingaid.html",
  "/compare/grammarly-vs-writesonic.html"
  ],
- "relevant_alternatives": [
- "/alternatives/jasper-alternatives.html",
- "/alternatives/copyai-alternatives.html",
- "/alternatives/grammarly-alternatives.html",
- "/alternatives/quillbot-alternatives.html",
- "/alternatives/prowritingaid-alternatives.html",
- "/alternatives/hemingway-alternatives.html",
- "/alternatives/writesonic-alternatives.html"
- ]
+ "relevant_alternatives": /alternatives/jasper-alternatives.html • /alternatives/copyai-alternatives.html • /alternatives/grammarly-alternatives.html • /alternatives/quillbot-alternatives.html • /alternatives/prowritingaid-alternatives.html • /alternatives/hemingway-alternatives.html • /alternatives/writesonic-alternatives.html
  },
  {
  "goal_id": "get-search-traffic",
  "goal_label": "Get search traffic",
- "candidate_tools": [
- "semrush",
- "ahrefs",
- "mozpro",
- "surferseo",
- "screamingfrog"
- ],
- "decision_questions": [
- "Do you need keyword research, rank tracking, or both?",
- "Are you a beginner or experienced with SEO?",
- "Do you need agency-level features?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 5 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 5 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": semrush • ahrefs • mozpro • surferseo • screamingfrog,
+ "decision_questions": Do you need keyword research, rank tracking, or both? • Are you a beginner or experienced with SEO? • Do you need agency-level features?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 5 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 5 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
- "relevant_comparisons": [
- "/compare/ahrefs-vs-surferseo.html",
- "/compare/ahrefs-vs-mozpro.html",
- "/compare/mozpro-vs-surferseo.html",
- "/compare/ahrefs-vs-semrush.html",
- "/compare/mozpro-vs-screamingfrog.html",
- "/compare/semrush-vs-surferseo.html",
- "/compare/screamingfrog-vs-semrush.html",
- "/compare/ahrefs-vs-screamingfrog.html",
- "/compare/mozpro-vs-semrush.html"
- ],
- "relevant_alternatives": [
- "/alternatives/semrush-alternatives.html",
- "/alternatives/ahrefs-alternatives.html",
- "/alternatives/mozpro-alternatives.html",
- "/alternatives/surferseo-alternatives.html",
- "/alternatives/screamingfrog-alternatives.html"
- ]
+ "relevant_comparisons": /compare/ahrefs-vs-surferseo.html • /compare/ahrefs-vs-mozpro.html • /compare/mozpro-vs-surferseo.html • /compare/ahrefs-vs-semrush.html • /compare/mozpro-vs-screamingfrog.html • /compare/semrush-vs-surferseo.html • /compare/screamingfrog-vs-semrush.html • /compare/ahrefs-vs-screamingfrog.html • /compare/mozpro-vs-semrush.html,
+ "relevant_alternatives": /alternatives/semrush-alternatives.html • /alternatives/ahrefs-alternatives.html • /alternatives/mozpro-alternatives.html • /alternatives/surferseo-alternatives.html • /alternatives/screamingfrog-alternatives.html
  },
  {
  "goal_id": "sell-online",
  "goal_label": "Sell something online",
- "candidate_tools": [
- "jasper",
- "copyai",
- "systeme",
- "hubspot"
- ],
- "decision_questions": [
- "Do you need a website builder or e-commerce platform?",
- "Do you need hosting included?",
- "What is your expected traffic volume?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 4 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 4 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": jasper • copyai • systeme • hubspot,
+ "decision_questions": Do you need a website builder or e-commerce platform? • Do you need hosting included? • What is your expected traffic volume?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 4 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 4 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "medium",
- "relevant_comparisons": [
- "/compare/hubspot-vs-systeme.html",
- "/compare/copyai-vs-jasper.html"
- ],
- "relevant_alternatives": [
- "/alternatives/jasper-alternatives.html",
- "/alternatives/copyai-alternatives.html",
- "/alternatives/systeme-alternatives.html",
- "/alternatives/hubspot-alternatives.html"
- ]
+ "relevant_comparisons": /compare/hubspot-vs-systeme.html • /compare/copyai-vs-jasper.html,
+ "relevant_alternatives": /alternatives/jasper-alternatives.html • /alternatives/copyai-alternatives.html • /alternatives/systeme-alternatives.html • /alternatives/hubspot-alternatives.html
  },
  {
  "goal_id": "launch-online-course",
  "goal_label": "Launch an online course",
- "candidate_tools": [
- "beehiiv",
- "kit",
- "mailchimp",
- "brevo",
- "jasper",
- "copyai",
- "notion",
- "otter",
- "fireflies",
- "clickup",
- "asana",
- "monday",
- "todoist"
- ],
- "decision_questions": [
- "Do you need course hosting or just content creation?",
- "Do you need payment processing?",
- "Do you need student management?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 13 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 13 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": beehiiv • kit • mailchimp • brevo • jasper • copyai • notion • otter • fireflies • clickup • asana • monday • todoist,
+ "decision_questions": Do you need course hosting or just content creation? • Do you need payment processing? • Do you need student management?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 13 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 13 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "high",
- "relevant_comparisons": [
- "/compare/kit-vs-mailchimp.html",
- "/compare/beehiiv-vs-brevo.html",
- "/compare/asana-vs-notion.html",
- "/compare/beehiiv-vs-kit.html",
- "/compare/clickup-vs-notion.html",
- "/compare/brevo-vs-mailchimp.html",
- "/compare/brevo-vs-kit.html",
- "/compare/fireflies-vs-otter.html",
- "/compare/beehiiv-vs-mailchimp.html",
- "/compare/notion-vs-todoist.html",
- "/compare/copyai-vs-jasper.html",
- "/compare/monday-vs-notion.html"
- ],
+ "relevant_comparisons": /compare/kit-vs-mailchimp.html • /compare/beehiiv-vs-brevo.html • /compare/asana-vs-notion.html • /compare/beehiiv-vs-kit.html • /compare/clickup-vs-notion.html • /compare/brevo-vs-mailchimp.html • /compare/brevo-vs-kit.html • /compare/fireflies-vs-otter.html • /compare/beehiiv-vs-mailchimp.html • /compare/notion-vs-todoist.html • /compare/copyai-vs-jasper.html • /compare/monday-vs-notion.html,
  "relevant_alternatives": [
  "/alternatives/beehiiv-alternatives.html",
  "/alternatives/kit-alternatives.html",
@@ -839,51 +532,12 @@
  {
  "goal_id": "launch-a-website",
  "goal_label": "Launch a website",
- "candidate_tools": [
- "hostinger",
- "framer",
- "webflow",
- "squarespace"
- ],
- "decision_questions": [
- "Do you need managed hosting or self-hosted?",
- "Do you need a website builder or just a domain?",
- "What is your expected monthly traffic?"
- ],
- "stages": [
- {
- "step": 1,
- "name": "Identify requirements",
- "description": "Clarify your primary goal and constraints"
- },
- {
- "step": 2,
- "name": "Compare candidates",
- "description": "Review 4 candidate tools"
- },
- {
- "step": 3,
- "name": "Check alternatives",
- "description": "Explore 4 alternatives pages"
- },
- {
- "step": 4,
- "name": "Make decision",
- "description": "Choose based on verified evidence"
- }
- ],
+ "candidate_tools": hostinger • framer • webflow • squarespace,
+ "decision_questions": Do you need managed hosting or self-hosted? • Do you need a website builder or just a domain? • What is your expected monthly traffic?,
+ "stages": {'step': 1, 'name': 'Identify requirements', 'description': 'Clarify your primary goal and constraints'} • {'step': 2, 'name': 'Compare candidates', 'description': 'Review 4 candidate tools'} • {'step': 3, 'name': 'Check alternatives', 'description': 'Explore 4 alternatives pages'} • {'step': 4, 'name': 'Make decision', 'description': 'Choose based on verified evidence'},
  "evidence_confidence": "medium",
- "relevant_comparisons": [
- "/compare/framer-vs-webflow.html",
- "/compare/squarespace-vs-webflow.html",
- "/compare/framer-vs-squarespace.html"
- ],
- "relevant_alternatives": [
- "/alternatives/hostinger-alternatives.html",
- "/alternatives/framer-alternatives.html",
- "/alternatives/webflow-alternatives.html",
- "/alternatives/squarespace-alternatives.html"
- ]
+ "relevant_comparisons": /compare/framer-vs-webflow.html • /compare/squarespace-vs-webflow.html • /compare/framer-vs-squarespace.html,
+ "relevant_alternatives": /alternatives/hostinger-alternatives.html • /alternatives/framer-alternatives.html • /alternatives/webflow-alternatives.html • /alternatives/squarespace-alternatives.html
  }
  ];
 
@@ -898,7 +552,7 @@
  var curStage = 0;
 
  function esc(s) {
- return String(s).replace(/[&<>"]/g, function(c) {
+ return String(s).replace(/&amp;&lt;&gt;/g, function(c) {
  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':'&quot;'}[c];
  });
  }
@@ -1124,79 +778,6 @@
 })();
 </script>
 
-
-<section class="tn-eval-wrap" id="decision-summary" data-tool-slug="workflow-explorer">
- <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
- <h2 style="margin:0;font-size:1.2rem">Decision Snapshot: Workflow Explorer</h2>
- <span style="font-size:0.8rem;font-weight:700;color:#0f766e;background:#f0fdfa;padding:3px 10px;border-radius:999px">Software</span>
- </div>
- <div class="tn-eval-grid">
- <div class="tn-eval-box">
- <h3>Best Fit &amp; Workflow Role</h3>
- <p>Practical evaluation for teams comparing workflow fit and setup overhead.</p>
- </div>
- <div class="tn-eval-box skip">
- <h3>When to Skip</h3>
- <p>Avoid if your team already has a simpler tool covering this exact workflow without extra seats.</p>
- </div>
- <div class="tn-eval-box">
- <h3>Pricing &amp; Plan Transparency</h3>
- <p>Check official pricing page for current plan tiers &amp; seat limits. No invented scores or paid ranking bias.</p>
- </div>
- </div>
- <h3 style="margin:0 0 4px;font-size:1rem">Add Your Workflow Note or Experience</h3>
- <p style="margin:0;font-size:0.85rem;color:#475569">Share real setup notes, limitations, or team feedback (saved locally in your browser).</p>
- <form class="tn-note-form" data-tn-note-form>
- <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
- <input type="text" name="author" placeholder="Your name or role (optional)" aria-label="Your name or role">
- <select name="verdict" aria-label="Fit verdict">
- <option value="Good fit for workflow">Good fit for workflow</option>
- <option value="Mixed / watch pricing">Mixed / watch pricing</option>
- <option value="Skipped / switched">Skipped / switched</option>
- </select>
- </div>
- <textarea name="note" rows="3" required placeholder="What worked well, what felt slow, or who should skip this tool?" aria-label="Workflow note"></textarea>
- <button class="tn-note-btn" type="submit">Save workflow note</button>
- </form>
- <div class="tn-note-list" data-tn-note-list></div>
-</section>
-<script>
-(function () {
- var wrap = document.getElementById("decision-summary");
- if (!wrap) return;
- var key = "tn_notes_" + (wrap.getAttribute("data-tool-slug") || location.pathname);
- var listEl = wrap.querySelector("[data-tn-note-list]");
- var formEl = wrap.querySelector("[data-tn-note-form]");
- function readNotes() {
- try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; }
- }
- function renderNotes() {
- var notes = readNotes();
- if (!notes.length) { listEl.innerHTML = ""; return; }
- listEl.innerHTML = notes.map(function (n) {
- return '<div class="tn-note-item"><strong>' + (n.author || "Contributor") + '</strong> &middot; <span style="color:#0f766e;font-weight:600">' + n.verdict + '</span><p style="margin:6px 0 0">' + n.note + '</p></div>';
- }).join("");
- }
- if (formEl) {
- formEl.addEventListener("submit", function (ev) {
- ev.preventDefault();
- var fd = new FormData(formEl);
- var noteTxt = String(fd.get("note") || "").trim();
- if (!noteTxt) return;
- var notes = readNotes();
- notes.unshift({
- author: String(fd.get("author") || "").trim().replace(/[<>&"]/g, ""),
- verdict: String(fd.get("verdict") || "Good fit").replace(/[<>&"]/g, ""),
- note: noteTxt.replace(/[<>&"]/g, "")
- });
- try { localStorage.setItem(key, JSON.stringify(notes.slice(0, 20))); } catch (e) {}
- formEl.reset();
- renderNotes();
- });
- }
- renderNotes();
-})();
-</script>
 
 </body>
 </html>

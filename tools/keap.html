@@ -21,41 +21,36 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
 
-<style id="tn-decision-ui">
- .tn-eval-wrap { max-width: 960px; margin: 28px auto; padding: 20px; border: 1px solid #e2e8f0; border-radius: 14px; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }
- .tn-eval-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 14px 0 18px; }
- .tn-eval-box { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #f8fafc; }
- .tn-eval-box.skip { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
- .tn-eval-box h3 { margin: 0 0 6px; font-size: 0.92rem; }
- .tn-eval-box p { margin: 0; font-size: 0.88rem; line-height: 1.45; }
- .tn-note-form { display: grid; gap: 10px; margin-top: 12px; padding-top: 14px; border-top: 1px solid #e2e8f0; }
- .tn-note-form input, .tn-note-form textarea, .tn-note-form select { width: 100%; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; font-family: inherit; }
- .tn-note-btn { justify-self: start; background: #0f766e; color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 600; cursor: pointer; font-size: 0.88rem; }
- .tn-note-list { display: grid; gap: 10px; margin-top: 14px; }
- .tn-note-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; background: #f8fafc; font-size: 0.88rem; }
+<style id="tn-unique-g2-capterra">
+ .tn-shell { max-width: 1080px; margin: 22px auto; padding: 0 16px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: #0f172a; }
+ .tn-hero-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 22px; box-shadow: 0 6px 24px rgba(15,23,42,.05); }
+ .tn-top-flex { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+ .tn-brand-row { display: flex; align-items: center; gap: 14px; }
+ .tn-logo-box { position: relative; width: 48px; height: 48px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #0f766e; font-size: 1rem; overflow: hidden; flex-shrink: 0; }
+ .tn-logo-box img { width: 32px; height: 32px; object-fit: contain; }
+ .tn-pills { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+ .tn-pill-cat { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+ .tn-pill-price { background: #f8fafc; color: #0f172a; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+ .tn-cta-btn { background: #0f766e; color: #ffffff !important; padding: 9px 15px; border-radius: 9px; font-weight: 700; font-size: 0.88rem; text-decoration: none; display: inline-block; }
+ .tn-ghost-btn { background: #ffffff; color: #0f172a !important; border: 1px solid #cbd5e1; padding: 9px 14px; border-radius: 9px; font-weight: 600; font-size: 0.88rem; text-decoration: none; display: inline-block; }
+ .tn-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+ @media (max-width: 820px) { .tn-cols-3 { grid-template-columns: 1fr; } }
+ .tn-box { border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; background: #f8fafc; }
+ .tn-box.fit { background: #f0fdfa; border-color: #99f6e4; }
+ .tn-box.skip { background: #fef2f2; border-color: #fecaca; color: #7f1d1d; }
+ .tn-box h3 { margin: 0 0 6px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; }
+ .tn-box p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+ .tn-alt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+ .tn-alt-card { display: flex; align-items: center; gap: 10px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; text-decoration: none; color: inherit; background: #fff; }
+ .tn-alt-card:hover { border-color: #0f766e; }
+ .tn-mini-ico { width: 30px; height: 30px; border-radius: 8px; background: #f0fdfa; color: #0f766e; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.78rem; flex-shrink: 0; overflow: hidden; }
+ .tn-mini-ico img { width: 20px; height: 20px; object-fit: contain; }
+ .tn-review-panel { margin-top: 18px; padding-top: 16px; border-top: 1px solid #e2e8f0; }
+ .tn-review-form { display: grid; gap: 10px; margin-top: 10px; }
+ .tn-review-form input, .tn-review-form select, .tn-review-form textarea { width: 100%; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; font-family: inherit; }
+ .tn-review-list { display: grid; gap: 10px; margin-top: 12px; }
+ .tn-review-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; background: #f8fafc; font-size: 0.88rem; }
 </style>
-
-
-<style id="tn-codespace-pro">
- .tn-pro-card { max-width: 1060px; margin: 22px auto; padding: 20px; border: 1px solid #cbd5e1; border-radius: 14px; background: #fff; color: #0f172a; font-family: system-ui, -apple-system, sans-serif; }
- .tn-pro-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; }
- .tn-pro-tag { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
- .tn-pro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 14px 0; }
- @media (max-width: 820px) { .tn-pro-grid { grid-template-columns: 1fr; } }
- .tn-pro-box { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #f8fafc; }
- .tn-pro-box.fit { background: #f0fdfa; border-color: #99f6e4; }
- .tn-pro-box.skip { background: #fef2f2; border-color: #fecaca; color: #7f1d1d; }
- .tn-pro-box h3 { margin: 0 0 6px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
- .tn-pro-box p { margin: 0; font-size: 0.88rem; line-height: 1.48; }
- .tn-alt-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
- .tn-alt-chip { display: block; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; background: #fff; }
- .tn-alt-chip strong { display: block; font-size: 0.9rem; }
- .tn-alt-chip span { font-size: 0.78rem; color: #475569; }
- .tn-cmp-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.88rem; }
- .tn-cmp-table th, .tn-cmp-table td { border: 1px solid #e2e8f0; padding: 10px 12px; text-align: left; vertical-align: top; }
- .tn-cmp-table th { background: #f8fafc; font-weight: 700; }
-</style>
-
 
 <meta name="description" content="Keap (formerly Infusionsoft) review: who it is for and who should skip it: editorial review covering strengths, trade-offs, pricing, and who should choose">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/keap.html">
@@ -70,7 +65,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VS0TB85N2G"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VS0TB85N2G");</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolnestai.tech/"},{"@type":"ListItem","position":2,"name":"Sales","item":"https://www.toolnestai.tech/category/sales.html"},{"@type":"ListItem","position":3,"name":"Keap (formerly Infusionsoft) review: who it is for and who should skip it","item":"https://www.toolnestai.tech/tools/keap.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Keap (formerly Review: Features & Pricing | ToolNest","description":"Keap (formerly Infusionsoft) review: who it is for and who should skip it: editorial review covering strengths, trade-offs, pricing, and who should choose","url":"https://www.toolnestai.tech/tools/keap.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.toolnestai.tech/tools/keap.html"},"author":{"@type":"Organization","name":"ToolNest Editorial","url":"https://www.toolnestai.tech/editorial-policy.html"},"publisher":{"@type":"Organization","name":"ToolNest","url":"https://www.toolnestai.tech/","logo":{"@type":"ImageObject","url":"https://www.toolnestai.tech/assets/og-default.png"}},"image":"https://www.toolnestai.tech/assets/og-default.png"}</script>
-<meta name="robots" content="noindex, follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
 </head><body>
 
 <a class="skip" href="#top">Skip to content</a>
@@ -80,33 +75,96 @@
 <nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header>
 <main id="top" tabindex="-1">
 
-<section class="tn-pro-card" id="tn-decision-matrix">
- <div class="tn-pro-head">
+<div class="tn-shell" id="tn-unified-tool-view" data-slug="keap">
+ <section class="tn-hero-card">
+ <div class="tn-top-flex">
+ <div class="tn-brand-row">
+ <div class="tn-logo-box"><span>K</span></div>
  <div>
- <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#0f766e">G2 + Capterra Decision View</div>
- <h2 style="margin:3px 0 0;font-size:1.22rem">Keap: Fit, Skip-If &amp; Alternatives</h2>
+ <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#0f766e">ToolNest Decision Profile</div>
+ <h2 style="margin:2px 0 0;font-size:1.35rem">Keap</h2>
  </div>
- <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
- <span class="tn-pro-tag">crm-sales &middot; From $249/monthly_plan</span>
+ </div>
+ <div class="tn-pills">
+ <span class="tn-pill-cat">crm-sales</span>
+ <span class="tn-pill-price">From $249/monthly_plan</span>
+ <a class="tn-ghost-btn" href="/tools/index.html?cat=crm-sales">More in crm-sales</a>
  
  </div>
  </div>
- <div class="tn-pro-grid">
- <div class="tn-pro-box fit">
- <h3>Best Fit</h3>
- <p>Practical option in crm-sales for teams looking for clear workflow fit without unnecessary bloat.</p>
+
+ <div class="tn-cols-3">
+ <div class="tn-box fit">
+ <h3>Best Fit (Strengths)</h3>
+ <p>Practical option in crm-sales for clear workflow fit and predictable setup.</p>
  </div>
- <div class="tn-pro-box skip">
- <h3>Skip If</h3>
+ <div class="tn-box skip">
+ <h3>Skip If (Trade-Offs &amp; Limits)</h3>
  <p>Skip if entry pricing and onboarding fees exceed what a lighter CRM and email tool can provide.</p>
  </div>
- <div class="tn-pro-box">
- <h3>Pricing &amp; Plan Check</h3>
- <p><strong>From $249/monthly_plan.</strong> Check seat minimums, usage tiers, and annual billing terms before buying.</p>
+ <div class="tn-box">
+ <h3>Pricing &amp; Buying Check</h3>
+ <p><strong>From $249/monthly_plan.</strong> Verify seat minimums, usage caps, and annual billing terms before purchasing.</p>
  </div>
  </div>
- <div style="margin-top:14px"><strong style="font-size:0.9rem">Alternatives in crm-sales to cross-check:</strong><div class="tn-alt-row"><a class="tn-alt-chip" href="/tools/hubspot-crm.html"><strong>HubSpot CRM</strong><span>From $20/per_seat_monthly</span></a><a class="tn-alt-chip" href="/tools/salesforce.html"><strong>Salesforce</strong><span>From $25/per_user_monthly</span></a><a class="tn-alt-chip" href="/tools/pipedrive.html"><strong>Pipedrive</strong><span>From $14/per_seat_monthly</span></a><a class="tn-alt-chip" href="/tools/zoho-crm.html"><strong>Zoho CRM</strong><span>Free tier available</span></a></div></div>
-</section>
+
+ <div style="margin-top:16px"><strong style="font-size:0.9rem">Side-by-side alternatives in crm-sales:</strong><div class="tn-alt-grid"><a class="tn-alt-card" href="/tools/hubspot-crm.html"><span class="tn-mini-ico">HC</span><span><strong style="display:block;font-size:0.88rem">HubSpot CRM</strong><small style="color:#475569">From $20/per_seat_monthly</small></span></a><a class="tn-alt-card" href="/tools/salesforce.html"><span class="tn-mini-ico">S</span><span><strong style="display:block;font-size:0.88rem">Salesforce</strong><small style="color:#475569">From $25/per_user_monthly</small></span></a><a class="tn-alt-card" href="/tools/pipedrive.html"><span class="tn-mini-ico">P</span><span><strong style="display:block;font-size:0.88rem">Pipedrive</strong><small style="color:#475569">From $14/per_seat_monthly</small></span></a><a class="tn-alt-card" href="/tools/zoho-crm.html"><span class="tn-mini-ico">ZC</span><span><strong style="display:block;font-size:0.88rem">Zoho CRM</strong><small style="color:#475569">Free tier available</small></span></a></div></div>
+
+ <div class="tn-review-panel">
+ <h3 style="margin:0;font-size:1.05rem">Workflow Notes &amp; Practical Feedback</h3>
+ <p style="margin:3px 0 0;font-size:0.86rem;color:#475569">Share real setup notes, pricing observations, or when to pick an alternative.</p>
+ <form class="tn-review-form" data-tn-rev-form>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+ <input type="text" name="author" placeholder="Your name or role (e.g. Product marketer)">
+ <select name="verdict">
+ <option value="Strong fit">Strong fit</option>
+ <option value="Good with trade-offs">Good with trade-offs</option>
+ <option value="Skip / switched">Skip / switched</option>
+ </select>
+ </div>
+ <textarea name="note" rows="2" required placeholder="What is great, what feels clunky, or who should skip?"></textarea>
+ <button class="tn-cta-btn" style="border:0;cursor:pointer;justify-self:start" type="submit">Add workflow note</button>
+ </form>
+ <div class="tn-review-list" data-tn-rev-list></div>
+ </div>
+ </section>
+</div>
+<script>
+(function () {
+ var root = document.getElementById("tn-unified-tool-view");
+ if (!root) return;
+ var key = "tn_rev_" + (root.getAttribute("data-slug") || location.pathname);
+ var list = root.querySelector("[data-tn-rev-list]");
+ var form = root.querySelector("[data-tn-rev-form]");
+ function read() { try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; } }
+ function paint() {
+ var rows = read();
+ if (!rows.length) { list.innerHTML = ""; return; }
+ list.innerHTML = rows.map(function (r) {
+ return '<div class="tn-review-item"><strong>' + (r.author || "Reviewer") + '</strong> &middot; <span style="color:#0f766e;font-weight:700">' + r.verdict + '</span><p style="margin:5px 0 0">' + r.note + '</p></div>';
+ }).join("");
+ }
+ if (form) {
+ form.addEventListener("submit", function (e) {
+ e.preventDefault();
+ var fd = new FormData(form);
+ var txt = String(fd.get("note") || "").trim();
+ if (!txt) return;
+ var rows = read();
+ rows.unshift({
+ author: String(fd.get("author") || "").trim().replace(/[<>&"]/g, ""),
+ verdict: String(fd.get("verdict") || "Strong fit").replace(/[<>&"]/g, ""),
+ note: txt.replace(/[<>&"]/g, "")
+ });
+ try { localStorage.setItem(key, JSON.stringify(rows.slice(0, 25))); } catch (err) {}
+ form.reset();
+ paint();
+ });
+ }
+ paint();
+})();
+</script>
+
 
 <section class="hero phero"><div aria-hidden="true" class="hero-bg"><i class="blob b1"></i><i class="blob b2"></i><div class="gridlines"></div></div>
 <div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/category/sales.html">Sales</a></li><li aria-current="page">Keap (formerly Infusionsoft) review: who it is for and who should skip it</li></ol></nav>
@@ -199,78 +257,5 @@
 </nav></div><nav aria-label="ToolNest utilities" class="f-col" data-tn-utilities><h3>Decision tools</h3><a href="/tools/seo-cost-calculator.html">SEO cost calculator</a><a href="/tools/price-and-limit-changes.html">Price and limit changes</a><a href="/tools/state-of-seo-pricing-2026.html">State of SEO pricing 2026</a><a href="/tools/index.html">All tools</a><a href="/category/index.html">Categories</a><a href="/best/index.html">Best-of lists</a><a href="/compare/index.html">Comparisons</a><a href="/goals/index.html">Goals</a><a href="/alternatives/index.html">Alternatives</a><a href="/how-we-test.html">How we test</a></nav>
 <div class="f-base"><p><strong>Disclosure.</strong> Some links may be affiliate links. Product names belong to their owners. Verify current features and prices on the official site.</p>
 <div class="f-end"><p>© 2026 ToolNest</p><a class="totop" href="#top">Back to top</a></div></div></div>
-
-<section class="tn-eval-wrap" id="decision-summary" data-tool-slug="keap">
- <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
- <h2 style="margin:0;font-size:1.2rem">Decision Snapshot: Keap</h2>
- <span style="font-size:0.8rem;font-weight:700;color:#0f766e;background:#f0fdfa;padding:3px 10px;border-radius:999px">Software</span>
- </div>
- <div class="tn-eval-grid">
- <div class="tn-eval-box">
- <h3>Best Fit &amp; Workflow Role</h3>
- <p>Practical evaluation for teams comparing workflow fit and setup overhead.</p>
- </div>
- <div class="tn-eval-box skip">
- <h3>When to Skip</h3>
- <p>Skip if entry pricing and onboarding fees exceed what a lighter CRM and email tool can provide.</p>
- </div>
- <div class="tn-eval-box">
- <h3>Pricing &amp; Plan Transparency</h3>
- <p>Starts around $249/monthly_plan. No invented scores or paid ranking bias.</p>
- </div>
- </div>
- <h3 style="margin:0 0 4px;font-size:1rem">Add Your Workflow Note or Experience</h3>
- <p style="margin:0;font-size:0.85rem;color:#475569">Share real setup notes, limitations, or team feedback (saved locally in your browser).</p>
- <form class="tn-note-form" data-tn-note-form>
- <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
- <input type="text" name="author" placeholder="Your name or role (optional)" aria-label="Your name or role">
- <select name="verdict" aria-label="Fit verdict">
- <option value="Good fit for workflow">Good fit for workflow</option>
- <option value="Mixed / watch pricing">Mixed / watch pricing</option>
- <option value="Skipped / switched">Skipped / switched</option>
- </select>
- </div>
- <textarea name="note" rows="3" required placeholder="What worked well, what felt slow, or who should skip this tool?" aria-label="Workflow note"></textarea>
- <button class="tn-note-btn" type="submit">Save workflow note</button>
- </form>
- <div class="tn-note-list" data-tn-note-list></div>
-</section>
-<script>
-(function () {
- var wrap = document.getElementById("decision-summary");
- if (!wrap) return;
- var key = "tn_notes_" + (wrap.getAttribute("data-tool-slug") || location.pathname);
- var listEl = wrap.querySelector("[data-tn-note-list]");
- var formEl = wrap.querySelector("[data-tn-note-form]");
- function readNotes() {
- try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; }
- }
- function renderNotes() {
- var notes = readNotes();
- if (!notes.length) { listEl.innerHTML = ""; return; }
- listEl.innerHTML = notes.map(function (n) {
- return '<div class="tn-note-item"><strong>' + (n.author || "Contributor") + '</strong> &middot; <span style="color:#0f766e;font-weight:600">' + n.verdict + '</span><p style="margin:6px 0 0">' + n.note + '</p></div>';
- }).join("");
- }
- if (formEl) {
- formEl.addEventListener("submit", function (ev) {
- ev.preventDefault();
- var fd = new FormData(formEl);
- var noteTxt = String(fd.get("note") || "").trim();
- if (!noteTxt) return;
- var notes = readNotes();
- notes.unshift({
- author: String(fd.get("author") || "").trim().replace(/[<>&"]/g, ""),
- verdict: String(fd.get("verdict") || "Good fit").replace(/[<>&"]/g, ""),
- note: noteTxt.replace(/[<>&"]/g, "")
- });
- try { localStorage.setItem(key, JSON.stringify(notes.slice(0, 20))); } catch (e) {}
- formEl.reset();
- renderNotes();
- });
- }
- renderNotes();
-})();
-</script>
 
 </body></html>
