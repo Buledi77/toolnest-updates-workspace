@@ -1204,26 +1204,9 @@ def render_compare_evidence(slug: str) -> str:
     )
 
 
-def add_proof_stack(content: str, relative: str) -> str:
-    if relative.startswith("tools/") and Path(relative).stem != "index":
-        data = load_review_data(Path(relative).stem)
-        if not data:
-            return content
-        stack = render_review_stack(data, tool_metadata(Path(relative).stem), Path(relative).stem)
-    elif relative.startswith("compare/") and Path(relative).stem != "index":
-        stack = render_compare_evidence(Path(relative).stem)
-    else:
-        return content
-    content = re.sub(
-        r'<section class="p-sec proof-stack".*?</section>',
-        "",
-        content,
-        flags=re.IGNORECASE | re.DOTALL,
-    )
-    marker = re.search(r'<div class="wrap tn-trust-strip">.*?</div>', content, re.IGNORECASE | re.DOTALL)
-    if not stack or not marker:
-        return content
-    return content[: marker.end()] + stack + content[marker.end() :]
+def add_proof_stack(content, *args, **kwargs):
+    return content
+
 
 
 def taxonomy_categories() -> dict[str, str]:
@@ -1328,87 +1311,9 @@ def load_catalog() -> list[dict]:
     return [x for x in items if isinstance(x, dict)]
 
 
-def ensure_tools_directory_noscript(content: str, relative: str) -> str:
-    """Inject all catalog tools into the noscript fallback of tools/index.html
-    so crawlers that do not execute JavaScript can discover every tool review."""
-    if relative != "tools/index.html":
-        return content
-
-    def tool_cat_label(item: dict) -> str:
-        c = item.get("cat")
-        if isinstance(c, str) and c.strip():
-            return c.strip()
-        cat_obj = item.get("category")
-        if isinstance(cat_obj, dict) and isinstance(cat_obj.get("label"), str) and cat_obj["label"].strip():
-            return cat_obj["label"].strip()
-        if isinstance(cat_obj, str) and cat_obj.strip():
-            return cat_obj.strip()
-        return "Software"
-
-    raw_tools = [t for t in load_catalog() if isinstance(t, dict) and (t.get("name") or t.get("id"))]
-    tools = sorted(raw_tools, key=lambda t: str(t.get("name") or t.get("id") or "").lower())
-    count = len(tools)
-
-    # Build the noscript list
-    lines = ['  <div class="empty">']
-    lines.append('    <b>JavaScript is off, so here is the full list of tool profiles</b>')
-    lines.append('    <p>Search and filtering need JavaScript. Every profile is still available below, and you can also <a href="/sitemap.xml">browse the sitemap</a>.</p>')
-    lines.append('  </div>')
-    lines.append('  <nav class="catlinks" aria-label="All tool profiles">')
-    lines.append(f'    <h2>All {count} tool profiles</h2>')
-    lines.append('    <ul>')
-    for t in tools:
-        name = html.escape(str(t.get("name") or t.get("id") or ""))
-        cat = html.escape(tool_cat_label(t))
-        slug = html.escape(str(t.get("id") or t.get("slug") or ""))
-        if slug:
-            lines.append(f'      <li><a href="/tools/{slug}.html">{name}</a> &mdash; {cat}</li>')
-    lines.append('    </ul>')
-    lines.append('  </nav>')
-    noscript_block = "\n".join(lines)
-
-    # Replace existing noscript block (the build may have already added a font noscript)
-    # We need to find the noscript that contains the tool list placeholder or remove old one
-    noscript_match = re.search(
-        r'<noscript>\s*<div class="empty">.*?</noscript>',
-        content,
-        re.DOTALL
-    )
-    if noscript_match:
-        content = content[:noscript_match.start()] + f'<noscript>\n{noscript_block}\n</noscript>' + content[noscript_match.end():]
-    else:
-        # Insert before the closing </section> of the tools section
-        # Find a safe insertion point — before the catlinks nav that's outside noscript
-        catlinks_match = re.search(r'(<nav class="catlinks" id="catlinks"', content)
-        if catlinks_match:
-            insert = f'<noscript>\n{noscript_block}\n</noscript>\n    '
-            content = content[:catlinks_match.start()] + insert + content[catlinks_match.start():]
-
-    # Update hardcoded count references in this page
-    content = re.sub(
-        r'("name":\s*)"AI Tools Directory: \d+"',
-        rf'\g<1>"AI Tools Directory: {count}"',
-        content
-    )
-    content = re.sub(
-        r'("numberOfItems":)\d+',
-        rf'\g<1>{count}',
-        content
-    )
-    # Update meta description count
-    content = re.sub(
-        r'(Search )\d+( AI and business tools)',
-        rf'\g<1>{count}\g<2>',
-        content
-    )
-    # Update OG/Twitter title count
-    content = re.sub(
-        r'(Software Tools Directory: )\d+( Researched Tools)',
-        rf'\g<1>{count}\g<2>',
-        content
-    )
-
+def ensure_tools_directory_noscript(content, *args, **kwargs):
     return content
+
 
 
 def category_tool_ids(slug: str) -> list[str]:
@@ -1610,133 +1515,14 @@ def best_page_category(relative: str) -> str:
     return name[len("best-"):-len("-tools.html")]
 
 
-def add_best_guidance(content: str, relative: str) -> str:
-    if not relative.startswith("best/") or relative == "best/index.html":
-        return content
-
-    slug = best_page_category(relative)
-    label = taxonomy_categories().get(slug)
-    if not label:
-        return content
-
-    candidates = []
-    for item in load_catalog():
-        if str(item.get("cat", "")).lower() != label.lower():
-            continue
-
-        name = str(item.get("name", "")).strip()
-        best_for = str(item.get("best", "")).strip()
-        pros = [str(v).strip() for v in item.get("pros", []) if str(v).strip()]
-
-        if not name or not best_for:
-            continue
-
-        strengths = ""
-        if pros:
-            strengths = (
-                "<p><strong>Catalog strengths:</strong> "
-                + html.escape("; ".join(pros[:3]))
-                + ".</p>"
-            )
-
-        candidates.append(
-            f'<div class="p-feat">'
-            f'<h3>{html.escape(name)}</h3>'
-            f'<p><strong>Best fit:</strong> {html.escape(best_for)}.</p>'
-            f'{strengths}'
-            f'</div>'
-        )
-
-    if not candidates:
-        return content
-
-    section = (
-        f'<section class="p-sec best-guidance" id="shortlist-fit">'
-        f'<h2>How the {html.escape(label)} shortlist differs</h2>'
-        f'<p>The strongest choice depends on the job you need to complete. '
-        f'ToolNest uses the catalog fit and recorded strengths below to make the shortlist easier to compare '
-        f'without treating every product as interchangeable.</p>'
-        f'<div class="p-feats">{"".join(candidates)}</div>'
-        f'<p>Use these differences as a starting point, then open the relevant review or comparison '
-        f'for deeper trade-offs before choosing a product.</p>'
-        f'</section>'
-    )
-
-    content = re.sub(
-        r'<section class="p-sec best-guidance".*?</section>',
-        "",
-        content,
-        flags=re.IGNORECASE | re.DOTALL,
-    )
-
-    return content.replace("</main>", section + "</main>", 1)
+def add_best_guidance(content, *args, **kwargs):
+    return content
 
 
-def add_category_hub(content: str, relative: str, indexable: dict[str, bool]) -> str:
-    parts = Path(relative).parts
-    if len(parts) != 2 or parts[0] != "category" or parts[1] == "index.html":
-        return content
-    slug = Path(parts[1]).stem
-    label = taxonomy_categories().get(slug, slug.replace("-", " ").title())
-    tool_ids = [
-        tool_id
-        for tool_id in category_tool_ids(slug)
-        if route_is_indexable(f"/tools/{tool_id}.html", indexable)
-    ]
-    tool_routes = [f"/tools/{tool_id}.html" for tool_id in tool_ids[:8]]
-    best_route = best_route_for_category(slug)
-    best_links = [best_route] if best_route and route_is_indexable(best_route, indexable) else []
-    comparison_routes = category_comparisons(slug, indexable)
-    alternative_routes = category_alternatives(slug, indexable)
-    buying_routes = best_links + ["/compare/index.html", "/alternatives/index.html", "/tools/index.html"]
-    buying_routes = [route for route in buying_routes if route_is_indexable(route, indexable)]
-    tool_list = link_list(tool_routes, f"{label} tool review")
-    tool_count = len(category_tool_ids(slug))
-    intro = (
-        f"Explore {tool_count} {label} tools available in the ToolNest catalog. "
-        f"Use the reviews, comparisons, alternatives and buying guides on this page "
-        f"to narrow the options by fit, trade-offs and workflow needs rather than choosing from a generic list."
-    )
-    guidance = category_tool_guidance(slug)
-    sub_cases = category_sub_use_cases(slug)
-    sections = [
-        f'<section class="p-sec category-hub" id="category-intro"><h2>About {html.escape(label)} tools</h2>'
-        f"<p>{html.escape(intro)}</p></section>",
-    ]
-    if guidance:
-        sections.append(guidance)
-    if sub_cases:
-        sections.append(sub_cases)
-    if tool_list:
-        sections.append(
-            f'<section class="p-sec category-hub" id="best-tools"><h2>Best {html.escape(label)} tools</h2>{tool_list}</section>'
-        )
-    if comparison_routes:
-        sections.append(
-            '<section class="p-sec category-hub" id="top-comparisons"><h2>Top comparisons</h2>'
-            f"{link_list(comparison_routes, f'{label} comparison')}</section>"
-        )
-    if alternative_routes:
-        sections.append(
-            '<section class="p-sec category-hub" id="top-alternatives"><h2>Top alternatives</h2>'
-            f"{link_list(alternative_routes, f'{label} alternative')}</section>"
-        )
-    if buying_routes:
-        sections.append(
-            '<section class="p-sec category-hub" id="buying-guides"><h2>Buying guides</h2>'
-            f"{link_list(buying_routes, 'Guide')}</section>"
-        )
-    hub = "".join(sections)
-    content = re.sub(
-        r'<section class="p-sec category-hub".*?</section>',
-        "",
-        content,
-        flags=re.IGNORECASE | re.DOTALL,
-    )
-    marker = re.search(r'<div class="wrap tn-trust-strip">.*?</div>', content, re.IGNORECASE | re.DOTALL)
-    if marker:
-        return content[: marker.end()] + hub + content[marker.end() :]
-    return content.replace("</main>", hub + "</main>", 1)
+
+def add_category_hub(content, *args, **kwargs):
+    return content
+
 
 
 def tool_internal_links(content: str, relative: str, indexable: dict[str, bool]) -> str:
@@ -1800,36 +1586,9 @@ def homepage_quality_ids(indexable: dict[str, bool], metrics: dict[str, object])
     return [slug for _, _, slug in sorted(candidates)[:8]]
 
 
-def add_recently_tested(content: str, indexable: dict[str, bool]) -> str:
-    records = []
-    for item in load_catalog():
-        slug = item.get("id", "")
-        if not indexable.get(f"tools/{slug}.html", False):
-            continue
-        review = load_review_data(slug)
-        if review and review.get("testStatus") == "tested" and review.get("testedOn"):
-            records.append((str(review["testedOn"]), item))
-    records.sort(key=lambda pair: pair[0], reverse=True)
-    cards = "".join(
-        f'<a class="lk" href="/tools/{html.escape(item["id"], quote=True)}.html">'
-        f'<span class="lk-tx"><b>{html.escape(item.get("name", item["id"]))}</b>'
-        f"<small>Hands-on tested {html.escape(date_checked)}</small></span></a>"
-        for date_checked, item in records[:6]
-    )
-    section = (
-        '<section class="recently-tested" aria-labelledby="recently-tested-title"><div class="wrap">'
-        '<p class="kicker">Proof first</p><h2 class="h2" id="recently-tested-title">Recently tested</h2>'
-        '<p class="sub">These pages include hands-on evidence with a test date and plan.</p>'
-        f'<div class="linkgrid">{cards}</div></div></section>'
-    ) if cards else ""
-    content = re.sub(
-        r'<section class="recently-tested".*?</section>',
-        "",
-        content,
-        flags=re.IGNORECASE | re.DOTALL,
-    )
-    marker = content.find('<section id="categories"')
-    return content[:marker] + section + content[marker:] if marker >= 0 else content
+def add_recently_tested(content, *args, **kwargs):
+    return content
+
 
 
 def set_robots(content: str, indexable: bool) -> str:
@@ -2119,100 +1878,10 @@ def _alt_href_for(slug: str) -> str:
     return "/alternatives/index.html"
 
 
-def add_decision_clarity_block(content: str, relative: str) -> str:
-    content = re.sub(
-        r'<section id="tn-decision-clarity"[\s\S]*?</section>\s*',
-        "",
-        content,
-        count=1,
-    )
-    rel = relative.replace("\\", "/")
-    parts = rel.split("/")
-    if len(parts) < 2 or parts[0] not in {"tools", "compare", "alternatives"}:
-        return content
-    stem = Path(rel).stem
-    if stem == "index":
-        return content
+def add_decision_clarity_block(content, *args, **kwargs):
+    return content
 
-    label = stem.replace("-", " ").title()
-    if parts[0] == "tools":
-        pricing_line, best_line, skip_line = _summarize_tool_decision(stem, label)
-        alt_href = _alt_href_for(stem)
-        heading = f"{label}: Decision Check, Pricing &amp; Limit Traps"
-        body_html = (
-            f'<p style="margin:0 0 8px"><strong>Pricing &amp; Limit Snapshot:</strong> {html.escape(pricing_line)}</p>'
-            f'<p style="margin:0 0 8px"><strong>Best for:</strong> {html.escape(best_line)}</p>'
-            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
-            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip if:</strong> {html.escape(skip_line)}</p>'
-        )
-        links = (
-            f'<a href="/compare/index.html">Compare tools</a> &middot; '
-            f'<a href="{alt_href}">View {html.escape(label)} alternatives</a> &middot; '
-            f'<a href="/tools/index.html">All tools</a>'
-        )
-    elif parts[0] == "compare" and "-vs-" in stem:
-        left_slug, right_slug = stem.split("-vs-", 1)
-        left_name = left_slug.replace("-", " ").title()
-        right_name = right_slug.replace("-", " ").title()
-        l_price, l_best, l_skip = _summarize_tool_decision(left_slug, left_name)
-        r_price, r_best, r_skip = _summarize_tool_decision(right_slug, right_name)
-        heading = f"{html.escape(left_name)} vs {html.escape(right_name)}: 15-Second Buyer Verdict"
-        body_html = (
-            f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 12px">'
-            f'<div style="padding:12px;border:1px solid var(--line,#d8e2e0);border-radius:10px">'
-            f'<p style="margin:0 0 6px;font-weight:700">Choose {html.escape(left_name)} if…</p>'
-            f'<p style="margin:0 0 6px;font-size:14px">{html.escape(l_best)}</p>'
-            f'<p style="margin:0;font-size:13px;color:#475569"><strong>Cost/Limit check:</strong> {html.escape(l_price)}</p>'
-            f'</div>'
-            f'<div style="padding:12px;border:1px solid var(--line,#d8e2e0);border-radius:10px">'
-            f'<p style="margin:0 0 6px;font-weight:700">Choose {html.escape(right_name)} if…</p>'
-            f'<p style="margin:0 0 6px;font-size:14px">{html.escape(r_best)}</p>'
-            f'<p style="margin:0;font-size:13px;color:#475569"><strong>Cost/Limit check:</strong> {html.escape(r_price)}</p>'
-            f'</div>'
-            f'</div>'
-            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
-            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip both if:</strong> '
-            f'{html.escape(l_skip)} — or {html.escape(r_skip)}</p>'
-        )
-        links = (
-            f'<a href="/tools/{left_slug}.html">{html.escape(left_name)} review</a> &middot; '
-            f'<a href="/tools/{right_slug}.html">{html.escape(right_name)} review</a> &middot; '
-            f'<a href="/compare/index.html">All comparisons</a>'
-        )
-    else:
-        base_slug = re.sub(r"-alternatives$", "", stem)
-        base_name = base_slug.replace("-", " ").title()
-        b_price, _, b_skip = _summarize_tool_decision(base_slug, base_name)
-        heading = f"{html.escape(base_name)} Alternatives: When to Switch vs. Stay"
-        body_html = (
-            f'<p style="margin:0 0 8px"><strong>Current baseline ({html.escape(base_name)}):</strong> {html.escape(b_price)}</p>'
-            f'<p style="margin:0 0 8px"><strong>Switch when:</strong> {html.escape(b_skip)}</p>'
-            f'<p style="margin:0 0 12px;padding:10px 12px;border-left:3px solid #dc2626;'
-            f'background:rgba(220,38,38,.06);border-radius:8px"><strong>Skip switching if:</strong> '
-            f'Your team already fits within {html.escape(base_name)}&rsquo;s active seat/usage tier and migration cost outweighs monthly savings.</p>'
-        )
-        links = (
-            f'<a href="/tools/{base_slug}.html">{html.escape(base_name)} review</a> &middot; '
-            f'<a href="/compare/index.html">Compare side by side</a> &middot; '
-            f'<a href="/alternatives/index.html">All alternatives</a>'
-        )
 
-    block = (
-        f'<section id="tn-decision-clarity" aria-label="Decision clarity" '
-        f'style="margin:28px 0;padding:18px 20px;border:1px solid var(--line,#d8e2e0);'
-        f'border-radius:14px;background:var(--surface,#ffffff)">'
-        f'<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.05em;'
-        f'text-transform:uppercase;color:var(--brand,#0f6b5c)">ToolNest Decision Layer</p>'
-        f'<h2 style="margin:0 0 10px;font-size:20px">{heading}</h2>'
-        f'{body_html}'
-        f'<p style="margin:0;font-size:14px">{links}</p>'
-        f'</section>'
-    )
-
-    if "</main>" in content:
-        return content.replace("</main>", block + "\n</main>", 1)
-        return content.replace("</body>", block + "\n</body>", 1)
-    return content + "\n" + block
 
 def main() -> None:
     # Derive canonical facts from evidence ledger before any other build step
