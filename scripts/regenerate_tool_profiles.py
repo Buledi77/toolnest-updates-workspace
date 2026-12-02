@@ -690,7 +690,7 @@ def generate_page(data: dict) -> str:
     # Logo HTML
     logo_html = ""
     if logo:
-        logo_html = f'<img alt="{esc(name)}" class="wm" data-logo="{esc(slug)}" height="40" src="{esc(logo)}" style="height:40px" width="149" decoding="async"/ fetchpriority="high">'
+        logo_html = f'<span class="tile has-logo tn-logo-frame tn-logo-frame--lg"><img alt="{esc(name)} logo" class="wm" data-logo="{esc(slug)}" width="56" height="56" src="{esc(logo)}" decoding="async" fetchpriority="high"></span>'
 
     # CTA button
     cta_html = ""
