@@ -13768,7 +13768,8 @@
     "price_from": 189,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if solo publishing volume is too low to justify high monthly report minimums."
+    "skip_if": "Skip if solo publishing volume is too low to justify high monthly report minimums.",
+    "logo": "/assets/logos/clearscope.png"
   },
   {
     "slug": "scalenut",
@@ -13779,7 +13780,8 @@
     "price_from": 19,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need occasional blog drafts and prefer general AI chat or manual SERP research."
+    "skip_if": "Skip if you only need occasional blog drafts and prefer general AI chat or manual SERP research.",
+    "logo": "/assets/logos/scalenut.png"
   },
   {
     "slug": "frase",
@@ -13790,7 +13792,8 @@
     "price_from": 15,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run brief-driven SEO content workflows or already use another content optimization tool."
+    "skip_if": "Skip if you do not run brief-driven SEO content workflows or already use another content optimization tool.",
+    "logo": "/assets/logos/frase.png"
   },
   {
     "slug": "rank-math",
@@ -13801,7 +13804,8 @@
     "price_from": 0,
     "billing_basis": "freemium_annual",
     "has_free_tier": true,
-    "skip_if": "Skip if you are not on WordPress or the free Rank Math plugin already covers your on-page SEO needs."
+    "skip_if": "Skip if you are not on WordPress or the free Rank Math plugin already covers your on-page SEO needs.",
+    "logo": "/assets/logos/rank-math.png"
   },
   {
     "slug": "yoast-seo",
@@ -13812,7 +13816,8 @@
     "price_from": 0,
     "billing_basis": "freemium_annual",
     "has_free_tier": true,
-    "skip_if": "Skip if you are not on WordPress or prefer lighter/cheaper WordPress SEO plugins."
+    "skip_if": "Skip if you are not on WordPress or prefer lighter/cheaper WordPress SEO plugins.",
+    "logo": "/assets/logos/yoast-seo.png"
   },
   {
     "slug": "all-in-one-seo",
@@ -13823,7 +13828,8 @@
     "price_from": 0,
     "billing_basis": "freemium_annual",
     "has_free_tier": true,
-    "skip_if": "Skip if you are not on WordPress or already use another WordPress SEO plugin."
+    "skip_if": "Skip if you are not on WordPress or already use another WordPress SEO plugin.",
+    "logo": "/assets/logos/all-in-one-seo.png"
   },
   {
     "slug": "se-ranking",
@@ -13834,7 +13840,8 @@
     "price_from": 52,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need recurring rank tracking, site audits, and backlink monitoring together."
+    "skip_if": "Skip if you do not need recurring rank tracking, site audits, and backlink monitoring together.",
+    "logo": "/assets/logos/se-ranking.png"
   },
   {
     "slug": "spyfu",
@@ -13845,7 +13852,8 @@
     "price_from": 39,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if competitor PPC/organic keyword history is not a core part of your search marketing workflow."
+    "skip_if": "Skip if competitor PPC/organic keyword history is not a core part of your search marketing workflow.",
+    "logo": "/assets/logos/spyfu.png"
   },
   {
     "slug": "mangools",
@@ -13856,7 +13864,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you need heavy enterprise crawl depth, large-scale API exports, or broad all-in-one agency suites."
+    "skip_if": "Skip if you need heavy enterprise crawl depth, large-scale API exports, or broad all-in-one agency suites.",
+    "logo": "/assets/logos/mangools.png"
   },
   {
     "slug": "kwfinder",
@@ -13867,7 +13876,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run regular keyword difficulty and SERP checks or already use another keyword tool."
+    "skip_if": "Skip if you do not run regular keyword difficulty and SERP checks or already use another keyword tool.",
+    "logo": "/assets/logos/kwfinder.png"
   },
   {
     "slug": "serpwatcher",
@@ -13878,7 +13888,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need occasional rank checks rather than ongoing daily/weekly keyword position tracking."
+    "skip_if": "Skip if you only need occasional rank checks rather than ongoing daily/weekly keyword position tracking.",
+    "logo": "/assets/logos/serpwatcher.png"
   },
   {
     "slug": "linkminer",
@@ -13889,7 +13900,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not audit backlink profiles and referring domains regularly."
+    "skip_if": "Skip if you do not audit backlink profiles and referring domains regularly.",
+    "logo": "/assets/logos/linkminer.png"
   },
   {
     "slug": "majestic",
@@ -13900,7 +13912,8 @@
     "price_from": 49,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want full keyword research, site auditing, and content tools instead of a link-index specialist."
+    "skip_if": "Skip if you want full keyword research, site auditing, and content tools instead of a link-index specialist.",
+    "logo": "/assets/logos/majestic.png"
   },
   {
     "slug": "cognitiveseo",
@@ -13933,7 +13946,8 @@
     "price_from": 13,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want continuous cloud monitoring or automated daily crawls without running desktop audits."
+    "skip_if": "Skip if you want continuous cloud monitoring or automated daily crawls without running desktop audits.",
+    "logo": "/assets/logos/sitebulb.png"
   },
   {
     "slug": "botify",
@@ -13944,7 +13958,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small or mid-sized site that does not need enterprise log-file and crawl-budget scale."
+    "skip_if": "Skip if you are a small or mid-sized site that does not need enterprise log-file and crawl-budget scale.",
+    "logo": "/assets/logos/botify.png"
   },
   {
     "slug": "lumar",
@@ -13955,7 +13970,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if your website is small or you do not need enterprise technical SEO governance and crawl pipelines."
+    "skip_if": "Skip if your website is small or you do not need enterprise technical SEO governance and crawl pipelines.",
+    "logo": "/assets/logos/lumar.png"
   },
   {
     "slug": "conductor",
@@ -13966,7 +13982,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you lack an enterprise SEO team or budget for full-suite enterprise search management."
+    "skip_if": "Skip if you lack an enterprise SEO team or budget for full-suite enterprise search management.",
+    "logo": "/assets/logos/conductor.png"
   },
   {
     "slug": "brightedge",
@@ -13977,7 +13994,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you want self-serve transparent pricing or manage a smaller site without enterprise workflows."
+    "skip_if": "Skip if you want self-serve transparent pricing or manage a smaller site without enterprise workflows.",
+    "logo": "/assets/logos/brightedge.png"
   },
   {
     "slug": "stat-search-analytics",
@@ -13988,7 +14006,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not track massive daily SERP keyword sets across thousands of locations/devices."
+    "skip_if": "Skip if you do not track massive daily SERP keyword sets across thousands of locations/devices.",
+    "logo": "/assets/logos/stat-search-analytics.png"
   },
   {
     "slug": "accuranker",
@@ -13999,7 +14018,8 @@
     "price_from": 129,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only track a small set of keywords and lower-cost rank trackers fit your budget."
+    "skip_if": "Skip if you only track a small set of keywords and lower-cost rank trackers fit your budget.",
+    "logo": "/assets/logos/accuranker.png"
   },
   {
     "slug": "nightwatch",
@@ -14010,7 +14030,8 @@
     "price_from": 32,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need granular local/geo-targeted SERP tracking or already track rankings elsewhere."
+    "skip_if": "Skip if you do not need granular local/geo-targeted SERP tracking or already track rankings elsewhere.",
+    "logo": "/assets/logos/nightwatch.png"
   },
   {
     "slug": "wincher",
@@ -14021,7 +14042,8 @@
     "price_from": 39,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want deep technical site audits or backlink suites beyond clean keyword rank tracking."
+    "skip_if": "Skip if you want deep technical site audits or backlink suites beyond clean keyword rank tracking.",
+    "logo": "/assets/logos/wincher.png"
   },
   {
     "slug": "awr-cloud",
@@ -14032,7 +14054,8 @@
     "price_from": 99,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run multi-client or high-frequency rank reporting across search engines."
+    "skip_if": "Skip if you do not run multi-client or high-frequency rank reporting across search engines.",
+    "logo": "/assets/logos/awr-cloud.png"
   },
   {
     "slug": "raven-tools",
@@ -14043,7 +14066,8 @@
     "price_from": 49,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer more specialized backlink indexes, faster crawlers, or simpler reporting."
+    "skip_if": "Skip if you prefer more specialized backlink indexes, faster crawlers, or simpler reporting.",
+    "logo": "/assets/logos/raven-tools.png"
   },
   {
     "slug": "agencyanalytics",
@@ -14054,7 +14078,8 @@
     "price_from": 59,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you are an in-house team with no client reporting portals or automated agency dashboards to deliver."
+    "skip_if": "Skip if you are an in-house team with no client reporting portals or automated agency dashboards to deliver.",
+    "logo": "/assets/logos/agencyanalytics.png"
   },
   {
     "slug": "dashthis",
@@ -14065,7 +14090,8 @@
     "price_from": 45,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need a few internal KPI charts or build custom dashboards directly in Looker Studio/Sheets."
+    "skip_if": "Skip if you only need a few internal KPI charts or build custom dashboards directly in Looker Studio/Sheets.",
+    "logo": "/assets/logos/dashthis.png"
   },
   {
     "slug": "whatagraph",
@@ -14076,7 +14102,8 @@
     "price_from": 199,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need simple internal metrics or build custom reports directly in spreadsheets/BI tools."
+    "skip_if": "Skip if you only need simple internal metrics or build custom reports directly in spreadsheets/BI tools.",
+    "logo": "/assets/logos/whatagraph.png"
   },
   {
     "slug": "seoptimer",
@@ -14098,7 +14125,8 @@
     "price_from": 0,
     "billing_basis": "free_or_audit_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you need ongoing rank tracking or full site crawls rather than one-off quality checks."
+    "skip_if": "Skip if you need ongoing rank tracking or full site crawls rather than one-off quality checks.",
+    "logo": "/assets/logos/nibbler.png"
   },
   {
     "slug": "woorank",
@@ -14109,7 +14137,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you already use a comprehensive SEO/analytics suite or want deeper technical crawl controls."
+    "skip_if": "Skip if you already use a comprehensive SEO/analytics suite or want deeper technical crawl controls.",
+    "logo": "/assets/logos/woorank.png"
   },
   {
     "slug": "similarweb",
@@ -14120,7 +14149,8 @@
     "price_from": 125,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if your site traffic volume is too low for reliable estimates or free snapshots cover your needs."
+    "skip_if": "Skip if your site traffic volume is too low for reliable estimates or free snapshots cover your needs.",
+    "logo": "/assets/logos/similarweb.png"
   },
   {
     "slug": "semrush-sensor",
@@ -14131,7 +14161,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you need site-specific SERP tracking or historical keyword analytics beyond volatility checks."
+    "skip_if": "Skip if you need site-specific SERP tracking or historical keyword analytics beyond volatility checks.",
+    "logo": "/assets/logos/semrush-sensor.png"
   },
   {
     "slug": "google-search-console",
@@ -14142,7 +14173,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you need third-party competitor backlink/keyword estimates outside your own verified properties."
+    "skip_if": "Skip if you need third-party competitor backlink/keyword estimates outside your own verified properties.",
+    "logo": "/assets/logos/google-search-console.png"
   },
   {
     "slug": "google-analytics",
@@ -14153,7 +14185,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you need cookieless privacy-first analytics or a simpler dashboard without event-schema setup."
+    "skip_if": "Skip if you need cookieless privacy-first analytics or a simpler dashboard without event-schema setup.",
+    "logo": "/assets/logos/google-analytics.png"
   },
   {
     "slug": "google-tag-manager",
@@ -14164,7 +14197,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you hardcode lightweight tracking scripts directly and do not manage frequent tag changes."
+    "skip_if": "Skip if you hardcode lightweight tracking scripts directly and do not manage frequent tag changes.",
+    "logo": "/assets/logos/google-tag-manager.png"
   },
   {
     "slug": "screaming-frog-log-analyser",
@@ -14175,7 +14209,8 @@
     "price_from": 149,
     "billing_basis": "annual_license",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not analyze raw server access logs or the free log cap covers your file size."
+    "skip_if": "Skip if you do not analyze raw server access logs or the free log cap covers your file size.",
+    "logo": "/assets/logos/screaming-frog-log-analyser.png"
   },
   {
     "slug": "jetoctopus",
@@ -14186,7 +14221,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_usage",
     "has_free_tier": false,
-    "skip_if": "Skip if your site does not need large-scale cloud crawling and log-file analysis."
+    "skip_if": "Skip if your site does not need large-scale cloud crawling and log-file analysis.",
+    "logo": "/assets/logos/jetoctopus.png"
   },
   {
     "slug": "oncrawl",
@@ -14197,7 +14233,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you run a small website without complex enterprise technical SEO and log-analysis needs."
+    "skip_if": "Skip if you run a small website without complex enterprise technical SEO and log-analysis needs.",
+    "logo": "/assets/logos/oncrawl.png"
   },
   {
     "slug": "contentking",
@@ -14208,7 +14245,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if real-time 24/7 content/SEO change alerting is unnecessary for your update cadence."
+    "skip_if": "Skip if real-time 24/7 content/SEO change alerting is unnecessary for your update cadence.",
+    "logo": "/assets/logos/contentking.png"
   },
   {
     "slug": "marketmuse",
@@ -14219,7 +14257,8 @@
     "price_from": 99,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if your content volume is low or lighter topic/brief tools already fit your workflow."
+    "skip_if": "Skip if your content volume is low or lighter topic/brief tools already fit your workflow.",
+    "logo": "/assets/logos/marketmuse.png"
   },
   {
     "slug": "neuronwriter",
@@ -14230,7 +14269,8 @@
     "price_from": 19,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer manual SERP research or general AI writing tools over NLP content scoring."
+    "skip_if": "Skip if you prefer manual SERP research or general AI writing tools over NLP content scoring.",
+    "logo": "/assets/logos/neuronwriter.png"
   },
   {
     "slug": "outranking",
@@ -14252,7 +14292,8 @@
     "price_from": 19,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you already have a keyword clustering and content drafting workflow you prefer."
+    "skip_if": "Skip if you already have a keyword clustering and content drafting workflow you prefer.",
+    "logo": "/assets/logos/writerzen.png"
   },
   {
     "slug": "keysearch",
@@ -14263,7 +14304,8 @@
     "price_from": 17,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you need enterprise backlink indexes or heavy multi-user agency reporting."
+    "skip_if": "Skip if you need enterprise backlink indexes or heavy multi-user agency reporting.",
+    "logo": "/assets/logos/keysearch.png"
   },
   {
     "slug": "lowfruits",
@@ -14274,7 +14316,8 @@
     "price_from": 25,
     "billing_basis": "credit_or_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not target low-competition SERP weak spots or prefer broad keyword suites."
+    "skip_if": "Skip if you do not target low-competition SERP weak spots or prefer broad keyword suites.",
+    "logo": "/assets/logos/lowfruits.png"
   },
   {
     "slug": "ubersuggest",
@@ -14285,7 +14328,8 @@
     "price_from": 12,
     "billing_basis": "monthly_plan_or_lifetime",
     "has_free_tier": true,
-    "skip_if": "Skip if you need deeper backlink data or enterprise rank/audit accuracy beyond entry/lifetime limits."
+    "skip_if": "Skip if you need deeper backlink data or enterprise rank/audit accuracy beyond entry/lifetime limits.",
+    "logo": "/assets/logos/ubersuggest.png"
   },
   {
     "slug": "answerthepublic",
@@ -14296,7 +14340,8 @@
     "price_from": 5,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if daily search caps on lower plans limit your topic discovery or you prefer SERP/keyword volume metrics."
+    "skip_if": "Skip if daily search caps on lower plans limit your topic discovery or you prefer SERP/keyword volume metrics.",
+    "logo": "/assets/logos/answerthepublic.png"
   },
   {
     "slug": "alsoasked",
@@ -14307,7 +14352,8 @@
     "price_from": 15,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you only need occasional People Also Ask trees and free daily lookups cover your volume."
+    "skip_if": "Skip if you only need occasional People Also Ask trees and free daily lookups cover your volume.",
+    "logo": "/assets/logos/alsoasked.png"
   },
   {
     "slug": "keyword-cupid",
@@ -14318,7 +14364,8 @@
     "price_from": 39,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run regular keyword clustering and SERP similarity grouping at scale."
+    "skip_if": "Skip if you do not run regular keyword clustering and SERP similarity grouping at scale.",
+    "logo": "/assets/logos/keyword-cupid.png"
   },
   {
     "slug": "thruuu",
@@ -14329,7 +14376,8 @@
     "price_from": 19,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you rarely run SERP scraping, content briefs, or on-page outline extraction."
+    "skip_if": "Skip if you rarely run SERP scraping, content briefs, or on-page outline extraction.",
+    "logo": "/assets/logos/thruuu.png"
   },
   {
     "slug": "zimmwriter",
@@ -14340,7 +14388,8 @@
     "price_from": 0,
     "billing_basis": "license_or_usage",
     "has_free_tier": false,
-    "skip_if": "Skip if you run on macOS/cloud without Windows desktop access or prefer browser-native AI tools."
+    "skip_if": "Skip if you run on macOS/cloud without Windows desktop access or prefer browser-native AI tools.",
+    "logo": "/assets/logos/zimmwriter.png"
   },
   {
     "slug": "koalawriter",
@@ -14351,7 +14400,8 @@
     "price_from": 9,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if your existing LLM workflow or editorial process already produces higher-touch drafts."
+    "skip_if": "Skip if your existing LLM workflow or editorial process already produces higher-touch drafts.",
+    "logo": "/assets/logos/koalawriter.png"
   },
   {
     "slug": "byword",
@@ -14373,7 +14423,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not use your own OpenAI/Anthropic API keys or prefer all-in-one included credits."
+    "skip_if": "Skip if you do not use your own OpenAI/Anthropic API keys or prefer all-in-one included credits.",
+    "logo": "/assets/logos/cuppa.png"
   },
   {
     "slug": "agility-writer",
@@ -14384,7 +14435,8 @@
     "price_from": 25,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you publish low article volumes or prefer manual research over automated SEO article pipelines."
+    "skip_if": "Skip if you publish low article volumes or prefer manual research over automated SEO article pipelines.",
+    "logo": "/assets/logos/agility-writer.png"
   },
   {
     "slug": "seo-writing-ai",
@@ -14395,7 +14447,8 @@
     "price_from": 14,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you need deep brand voice nuance or custom editorial editing beyond fast SEO drafts."
+    "skip_if": "Skip if you need deep brand voice nuance or custom editorial editing beyond fast SEO drafts.",
+    "logo": "/assets/logos/seo-writing-ai.png"
   },
   {
     "slug": "indexmenow",
@@ -14428,7 +14481,8 @@
     "price_from": 0,
     "billing_basis": "credit_or_usage",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not use external indexing credits or prefer organic crawl discovery alone."
+    "skip_if": "Skip if you do not use external indexing credits or prefer organic crawl discovery alone.",
+    "logo": "/assets/logos/sinbyte.png"
   },
   {
     "slug": "speedyindex",
@@ -14461,7 +14515,8 @@
     "price_from": 79,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need simple rank tracking and lower-cost trackers fit your site count."
+    "skip_if": "Skip if you only need simple rank tracking and lower-cost trackers fit your site count.",
+    "logo": "/assets/logos/rank-ranger.png"
   },
   {
     "slug": "positionly",
@@ -14472,7 +14527,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you already track keyword positions in another SEO suite or need deeper site/link audits."
+    "skip_if": "Skip if you already track keyword positions in another SEO suite or need deeper site/link audits.",
+    "logo": "/assets/logos/positionly.png"
   },
   {
     "slug": "serpstat",
@@ -14483,7 +14539,8 @@
     "price_from": 59,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you need a larger backlink/keyword index or prefer a specialized crawler/rank tool."
+    "skip_if": "Skip if you need a larger backlink/keyword index or prefer a specialized crawler/rank tool.",
+    "logo": "/assets/logos/serpstat.png"
   },
   {
     "slug": "morningscore",
@@ -14494,7 +14551,8 @@
     "price_from": 49,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer traditional technical SEO tables and raw metrics over gamified health scores."
+    "skip_if": "Skip if you prefer traditional technical SEO tables and raw metrics over gamified health scores.",
+    "logo": "/assets/logos/morningscore.png"
   },
   {
     "slug": "diib",
@@ -14505,7 +14563,8 @@
     "price_from": 8,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you already pull diagnostics from Google Search Console and Analytics without third-party wrappers."
+    "skip_if": "Skip if you already pull diagnostics from Google Search Console and Analytics without third-party wrappers.",
+    "logo": "/assets/logos/diib.png"
   },
   {
     "slug": "sistrix",
@@ -14516,7 +14575,8 @@
     "price_from": 100,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if your target markets sit outside German/European visibility indices or lower-cost SEO suites already cover your needs."
+    "skip_if": "Skip if your target markets sit outside German/European visibility indices or lower-cost SEO suites already cover your needs.",
+    "logo": "/assets/logos/sistrix.png"
   },
   {
     "slug": "xovi",
@@ -14538,7 +14598,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you want self-serve entry pricing or a lightweight site crawler without enterprise content/quality workflows."
+    "skip_if": "Skip if you want self-serve entry pricing or a lightweight site crawler without enterprise content/quality workflows.",
+    "logo": "/assets/logos/ryte.png"
   },
   {
     "slug": "oncrawl-audit",
@@ -14549,7 +14610,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if your website is small or you do not run technical SEO log and crawl audits at scale."
+    "skip_if": "Skip if your website is small or you do not run technical SEO log and crawl audits at scale.",
+    "logo": "/assets/logos/oncrawl-audit.png"
   },
   {
     "slug": "prerender",
@@ -14560,7 +14622,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your site already uses SSR/SSG or static rendering and does not need dynamic JS pre-rendering for bots."
+    "skip_if": "Skip if your site already uses SSR/SSG or static rendering and does not need dynamic JS pre-rendering for bots.",
+    "logo": "/assets/logos/prerender.png"
   },
   {
     "slug": "cloudflare-zaraz",
@@ -14571,7 +14634,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run on Cloudflare or prefer client-side tag managers over edge-loaded third-party scripts."
+    "skip_if": "Skip if you do not run on Cloudflare or prefer client-side tag managers over edge-loaded third-party scripts.",
+    "logo": "/assets/logos/cloudflare-zaraz.png"
   },
   {
     "slug": "nitropack",
@@ -14582,7 +14646,8 @@
     "price_from": 18,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer granular cache/asset control or already hit fast Core Web Vitals with lightweight optimization."
+    "skip_if": "Skip if you prefer granular cache/asset control or already hit fast Core Web Vitals with lightweight optimization.",
+    "logo": "/assets/logos/nitropack.png"
   },
   {
     "slug": "wp-rocket",
@@ -14593,7 +14658,8 @@
     "price_from": 59,
     "billing_basis": "annual_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you are not on WordPress or your host/CDN already handles page caching and asset delivery well."
+    "skip_if": "Skip if you are not on WordPress or your host/CDN already handles page caching and asset delivery well.",
+    "logo": "/assets/logos/wp-rocket.png"
   },
   {
     "slug": "perfmatters",
@@ -14604,7 +14670,8 @@
     "price_from": 25,
     "billing_basis": "annual_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run WordPress or want an all-in-one caching suite rather than a script/bloat manager."
+    "skip_if": "Skip if you do not run WordPress or want an all-in-one caching suite rather than a script/bloat manager.",
+    "logo": "/assets/logos/perfmatters.png"
   },
   {
     "slug": "flyingpress",
@@ -14615,7 +14682,8 @@
     "price_from": 60,
     "billing_basis": "annual_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you are not on WordPress or already have page caching, CDN, and image optimization tuned."
+    "skip_if": "Skip if you are not on WordPress or already have page caching, CDN, and image optimization tuned.",
+    "logo": "/assets/logos/flyingpress.png"
   },
   {
     "slug": "asset-cleanup",
@@ -14626,7 +14694,8 @@
     "price_from": 0,
     "billing_basis": "freemium_annual",
     "has_free_tier": true,
-    "skip_if": "Skip if you are not on WordPress or prefer server/theme-level script loading without per-page asset rules."
+    "skip_if": "Skip if you are not on WordPress or prefer server/theme-level script loading without per-page asset rules.",
+    "logo": "/assets/logos/asset-cleanup.png"
   },
   {
     "slug": "shortpixel",
@@ -14637,7 +14706,8 @@
     "price_from": 0,
     "billing_basis": "credit_or_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your image volume fits free monthly credits or your CDN/build pipeline already compresses media."
+    "skip_if": "Skip if your image volume fits free monthly credits or your CDN/build pipeline already compresses media.",
+    "logo": "/assets/logos/shortpixel.png"
   },
   {
     "slug": "imagify",
@@ -14648,7 +14718,8 @@
     "price_from": 5,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use WordPress or occasional manual compression already covers your image size goals."
+    "skip_if": "Skip if you do not use WordPress or occasional manual compression already covers your image size goals.",
+    "logo": "/assets/logos/imagify.png"
   },
   {
     "slug": "tinypng",
@@ -14659,7 +14730,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you compress images in batch via local scripts/build tools or need lossless archival masters."
+    "skip_if": "Skip if you compress images in batch via local scripts/build tools or need lossless archival masters.",
+    "logo": "/assets/logos/tinypng.png"
   },
   {
     "slug": "smush",
@@ -14670,7 +14742,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you are not on WordPress or prefer build-time/CDN image optimization over plugin-based processing."
+    "skip_if": "Skip if you are not on WordPress or prefer build-time/CDN image optimization over plugin-based processing.",
+    "logo": "/assets/logos/smush.png"
   },
   {
     "slug": "ewww-image-optimizer",
@@ -14681,7 +14754,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run WordPress or already optimize images during asset builds or via your CDN."
+    "skip_if": "Skip if you do not run WordPress or already optimize images during asset builds or via your CDN.",
+    "logo": "/assets/logos/ewww-image-optimizer.png"
   },
   {
     "slug": "bunny-cdn",
@@ -14692,7 +14766,8 @@
     "price_from": 1,
     "billing_basis": "usage_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not serve static assets, media, or video globally or your origin/host CDN is already fast enough."
+    "skip_if": "Skip if you do not serve static assets, media, or video globally or your origin/host CDN is already fast enough.",
+    "logo": "/assets/logos/bunny-cdn.png"
   },
   {
     "slug": "fastly",
@@ -14703,7 +14778,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need programmable edge caching/compute or prefer simpler flat-rate CDN/hosting."
+    "skip_if": "Skip if you do not need programmable edge caching/compute or prefer simpler flat-rate CDN/hosting.",
+    "logo": "/assets/logos/fastly.png"
   },
   {
     "slug": "akamai",
@@ -14714,7 +14790,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you run a small or mid-sized property without enterprise edge security, media, or DDoS requirements."
+    "skip_if": "Skip if you run a small or mid-sized property without enterprise edge security, media, or DDoS requirements.",
+    "logo": "/assets/logos/akamai.png"
   },
   {
     "slug": "imperva",
@@ -14725,7 +14802,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need enterprise WAF, bot mitigation, or DDoS protection beyond standard edge security."
+    "skip_if": "Skip if you do not need enterprise WAF, bot mitigation, or DDoS protection beyond standard edge security.",
+    "logo": "/assets/logos/imperva.png"
   },
   {
     "slug": "stackpath",
@@ -14747,7 +14825,8 @@
     "price_from": 35,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not host WordPress or want low-cost shared/VPS hosting with hands-on server root access."
+    "skip_if": "Skip if you do not host WordPress or want low-cost shared/VPS hosting with hands-on server root access.",
+    "logo": "/assets/logos/kinsta.png"
   },
   {
     "slug": "wp-engine",
@@ -14758,7 +14837,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you are not on WordPress or prefer self-managed VPS/static hosting over managed WordPress tiers."
+    "skip_if": "Skip if you are not on WordPress or prefer self-managed VPS/static hosting over managed WordPress tiers.",
+    "logo": "/assets/logos/wp-engine.png"
   },
   {
     "slug": "cloudways",
@@ -14769,7 +14849,8 @@
     "price_from": 14,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer bare-metal/raw cloud console control or simple static hosting without managed server layers."
+    "skip_if": "Skip if you prefer bare-metal/raw cloud console control or simple static hosting without managed server layers.",
+    "logo": "/assets/logos/cloudways.png"
   },
   {
     "slug": "rocket-net",
@@ -14780,7 +14861,8 @@
     "price_from": 1,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not host WordPress sites or already have fast edge caching and origin performance."
+    "skip_if": "Skip if you do not host WordPress sites or already have fast edge caching and origin performance.",
+    "logo": "/assets/logos/rocket-net.png"
   },
   {
     "slug": "pressable",
@@ -14791,7 +14873,8 @@
     "price_from": 25,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you are not running WordPress or need full root SSH/custom server stack access."
+    "skip_if": "Skip if you are not running WordPress or need full root SSH/custom server stack access.",
+    "logo": "/assets/logos/pressable.png"
   },
   {
     "slug": "flywheel",
@@ -14802,7 +14885,8 @@
     "price_from": 15,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you are not on WordPress or do not need agency/client WordPress hosting workflows."
+    "skip_if": "Skip if you are not on WordPress or do not need agency/client WordPress hosting workflows.",
+    "logo": "/assets/logos/flywheel.png"
   },
   {
     "slug": "siteground",
@@ -14813,7 +14897,8 @@
     "price_from": 3,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if renewal pricing jumps past budget or you prefer cloud VPS/static hosts for higher scale."
+    "skip_if": "Skip if renewal pricing jumps past budget or you prefer cloud VPS/static hosts for higher scale.",
+    "logo": "/assets/logos/siteground.png"
   },
   {
     "slug": "bluehost",
@@ -14824,7 +14909,8 @@
     "price_from": 2,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if renewal rates increase significantly or you need high-performance VPS/cloud architecture."
+    "skip_if": "Skip if renewal rates increase significantly or you need high-performance VPS/cloud architecture.",
+    "logo": "/assets/logos/bluehost.png"
   },
   {
     "slug": "hostinger",
@@ -14847,7 +14933,8 @@
     "price_from": 1,
     "billing_basis": "annual_or_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not register domains, DNS, or entry web/email hosting there."
+    "skip_if": "Skip if you do not register domains, DNS, or entry web/email hosting there.",
+    "logo": "/assets/logos/namecheap.png"
   },
   {
     "slug": "porkbun",
@@ -14858,7 +14945,8 @@
     "price_from": 1,
     "billing_basis": "annual_domain",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not register domains or need full managed application/cloud hosting."
+    "skip_if": "Skip if you do not register domains or need full managed application/cloud hosting.",
+    "logo": "/assets/logos/porkbun.png"
   },
   {
     "slug": "cloudflare",
@@ -14869,7 +14957,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not proxy DNS/traffic through Cloudflare or need specialized origin compute elsewhere."
+    "skip_if": "Skip if you do not proxy DNS/traffic through Cloudflare or need specialized origin compute elsewhere.",
+    "logo": "/assets/logos/cloudflare.png"
   },
   {
     "slug": "vercel",
@@ -14880,7 +14969,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if build minutes, bandwidth, or serverless/edge usage spikes past free/Pro limits."
+    "skip_if": "Skip if build minutes, bandwidth, or serverless/edge usage spikes past free/Pro limits.",
+    "logo": "/assets/logos/vercel.png"
   },
   {
     "slug": "netlify",
@@ -14914,7 +15004,8 @@
     "price_from": 0,
     "billing_basis": "trial_or_usage",
     "has_free_tier": false,
-    "skip_if": "Skip if usage-based compute/memory billing grows unpredictably for steady 24/7 workloads."
+    "skip_if": "Skip if usage-based compute/memory billing grows unpredictably for steady 24/7 workloads.",
+    "logo": "/assets/logos/railway.png"
   },
   {
     "slug": "fly-io",
@@ -14925,7 +15016,8 @@
     "price_from": 0,
     "billing_basis": "freemium_usage",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not deploy containerized apps/databases near users or prefer simpler PaaS dashboards."
+    "skip_if": "Skip if you do not deploy containerized apps/databases near users or prefer simpler PaaS dashboards.",
+    "logo": "/assets/logos/fly-io.png"
   },
   {
     "slug": "digitalocean",
@@ -14936,7 +15028,8 @@
     "price_from": 4,
     "billing_basis": "droplet_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want zero-ops serverless/static hosting and do not want to manage Linux droplets or clusters."
+    "skip_if": "Skip if you want zero-ops serverless/static hosting and do not want to manage Linux droplets or clusters.",
+    "logo": "/assets/logos/digitalocean.png"
   },
   {
     "slug": "linode",
@@ -14947,7 +15040,8 @@
     "price_from": 5,
     "billing_basis": "instance_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer fully managed application hosting over configuring virtual servers yourself."
+    "skip_if": "Skip if you prefer fully managed application hosting over configuring virtual servers yourself.",
+    "logo": "/assets/logos/linode.png"
   },
   {
     "slug": "vultr",
@@ -14958,7 +15052,8 @@
     "price_from": 2,
     "billing_basis": "instance_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need cloud compute instances or prefer managed platform hosting."
+    "skip_if": "Skip if you do not need cloud compute instances or prefer managed platform hosting.",
+    "logo": "/assets/logos/vultr.png"
   },
   {
     "slug": "hetzner",
@@ -14969,7 +15064,8 @@
     "price_from": 4,
     "billing_basis": "server_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if your target users/latency require regions outside Hetzner's footprint or you want hands-off managed hosting."
+    "skip_if": "Skip if your target users/latency require regions outside Hetzner's footprint or you want hands-off managed hosting.",
+    "logo": "/assets/logos/hetzner.png"
   },
   {
     "slug": "aws",
@@ -14980,7 +15076,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want predictable flat-rate hosting or lack cloud billing/IAM management time for complex services."
+    "skip_if": "Skip if you want predictable flat-rate hosting or lack cloud billing/IAM management time for complex services.",
+    "logo": "/assets/logos/aws.png"
   },
   {
     "slug": "google-cloud",
@@ -14991,7 +15088,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer simpler PaaS/static hosting or do not need GCP compute, data, or API services."
+    "skip_if": "Skip if you prefer simpler PaaS/static hosting or do not need GCP compute, data, or API services.",
+    "logo": "/assets/logos/google-cloud.png"
   },
   {
     "slug": "microsoft-azure",
@@ -15002,7 +15100,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your stack is not centered on Microsoft/enterprise cloud services or you prefer simpler deployment tools."
+    "skip_if": "Skip if your stack is not centered on Microsoft/enterprise cloud services or you prefer simpler deployment tools.",
+    "logo": "/assets/logos/microsoft-azure.png"
   },
   {
     "slug": "chatgpt",
@@ -15037,7 +15136,8 @@
     "price_from": 20,
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use Google Workspace or need non-Google model routing in one interface."
+    "skip_if": "Skip if you do not use Google Workspace or need non-Google model routing in one interface.",
+    "logo": "/assets/logos/google-gemini.png"
   },
   {
     "slug": "perplexity-ai",
@@ -15048,7 +15148,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need cited web/research answers or your current search/LLM setup already covers lookups."
+    "skip_if": "Skip if you do not need cited web/research answers or your current search/LLM setup already covers lookups.",
+    "logo": "/assets/logos/perplexity-ai.png"
   },
   {
     "slug": "microsoft-copilot",
@@ -15059,7 +15160,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not work inside Microsoft 365/Windows/Edge apps or already rely on another AI assistant."
+    "skip_if": "Skip if you do not work inside Microsoft 365/Windows/Edge apps or already rely on another AI assistant.",
+    "logo": "/assets/logos/microsoft-copilot.png"
   },
   {
     "slug": "midjourney",
@@ -15082,7 +15184,8 @@
     "price_from": 0,
     "billing_basis": "credit_or_subscription",
     "has_free_tier": true,
-    "skip_if": "Skip if you need fine-grained photographic/stylistic control or already use a preferred image model."
+    "skip_if": "Skip if you need fine-grained photographic/stylistic control or already use a preferred image model.",
+    "logo": "/assets/logos/dall-e-3.png"
   },
   {
     "slug": "adobe-firefly",
@@ -15093,7 +15196,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_credit_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if generative credit limits run out quickly or you prefer non-Adobe image generators."
+    "skip_if": "Skip if generative credit limits run out quickly or you prefer non-Adobe image generators.",
+    "logo": "/assets/logos/adobe-firefly.png"
   },
   {
     "slug": "ideogram",
@@ -15127,7 +15231,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if token/credit quotas on lower tiers limit your batch image or motion experiments."
+    "skip_if": "Skip if token/credit quotas on lower tiers limit your batch image or motion experiments.",
+    "logo": "/assets/logos/leonardo-ai.png"
   },
   {
     "slug": "playground-ai",
@@ -15138,7 +15243,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if free export/generation caps do not cover your design/mock-up volume."
+    "skip_if": "Skip if free export/generation caps do not cover your design/mock-up volume.",
+    "logo": "/assets/logos/playground-ai.png"
   },
   {
     "slug": "krea-ai",
@@ -15149,7 +15255,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use real-time canvas generation, style training, or AI upscaling regularly."
+    "skip_if": "Skip if you do not use real-time canvas generation, style training, or AI upscaling regularly.",
+    "logo": "/assets/logos/krea-ai.png"
   },
   {
     "slug": "magnific-ai",
@@ -15160,7 +15267,8 @@
     "price_from": 39,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you rarely upscale low-res artwork/photos or free/cheaper upscalers already meet your quality bar."
+    "skip_if": "Skip if you rarely upscale low-res artwork/photos or free/cheaper upscalers already meet your quality bar.",
+    "logo": "/assets/logos/magnific-ai.png"
   },
   {
     "slug": "runway",
@@ -15183,7 +15291,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if credit burn on video generations/effects is high or you edit traditional video directly."
+    "skip_if": "Skip if credit burn on video generations/effects is high or you edit traditional video directly.",
+    "logo": "/assets/logos/pika.png"
   },
   {
     "slug": "luma-dream-machine",
@@ -15194,7 +15303,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if generation credits on lower tiers run out too fast for your video iterations."
+    "skip_if": "Skip if generation credits on lower tiers run out too fast for your video iterations.",
+    "logo": "/assets/logos/luma-dream-machine.png"
   },
   {
     "slug": "kling-ai",
@@ -15205,7 +15315,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if video generation queue times or credit limits bottleneck your production workflow."
+    "skip_if": "Skip if video generation queue times or credit limits bottleneck your production workflow.",
+    "logo": "/assets/logos/kling-ai.png"
   },
   {
     "slug": "hailuo-ai",
@@ -15251,7 +15362,8 @@
     "price_from": 5,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if talking-head/avatar video credits do not fit your script volume or you prefer live recording."
+    "skip_if": "Skip if talking-head/avatar video credits do not fit your script volume or you prefer live recording.",
+    "logo": "/assets/logos/d-id.png"
   },
   {
     "slug": "captions",
@@ -15262,7 +15374,8 @@
     "price_from": 10,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you already auto-caption and cut short-form videos inside your existing editor."
+    "skip_if": "Skip if you already auto-caption and cut short-form videos inside your existing editor.",
+    "logo": "/assets/logos/captions.png"
   },
   {
     "slug": "descript",
@@ -15285,7 +15398,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not repurpose long-form video into vertical clips or credit caps restrict exports."
+    "skip_if": "Skip if you do not repurpose long-form video into vertical clips or credit caps restrict exports.",
+    "logo": "/assets/logos/opusclip.png"
   },
   {
     "slug": "veed-io",
@@ -15296,7 +15410,8 @@
     "price_from": 12,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if export watermarks/limits on lower tiers get in the way or you use a desktop NLE."
+    "skip_if": "Skip if export watermarks/limits on lower tiers get in the way or you use a desktop NLE.",
+    "logo": "/assets/logos/veed-io.png"
   },
   {
     "slug": "kapwing",
@@ -15319,7 +15434,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if stock/AI video templates do not match your brand style or exported minute quotas run out too fast."
+    "skip_if": "Skip if stock/AI video templates do not match your brand style or exported minute quotas run out too fast.",
+    "logo": "/assets/logos/invideo-ai.png"
   },
   {
     "slug": "fliki",
@@ -15330,7 +15446,8 @@
     "price_from": 14,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer recording real voice/video or already edit scripts in another video/voice tool."
+    "skip_if": "Skip if you prefer recording real voice/video or already edit scripts in another video/voice tool.",
+    "logo": "/assets/logos/fliki.png"
   },
   {
     "slug": "murf-ai",
@@ -15341,7 +15458,8 @@
     "price_from": 19,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if your voiceover minute usage is low or free/local TTS tools already meet your needs."
+    "skip_if": "Skip if your voiceover minute usage is low or free/local TTS tools already meet your needs.",
+    "logo": "/assets/logos/murf-ai.png"
   },
   {
     "slug": "elevenlabs",
@@ -15364,7 +15482,8 @@
     "price_from": 31,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if character/minute allowances on lower plans limit your voiceover or API volume."
+    "skip_if": "Skip if character/minute allowances on lower plans limit your voiceover or API volume.",
+    "logo": "/assets/logos/play-ht.png"
   },
   {
     "slug": "speechify",
@@ -15375,7 +15494,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if built-in OS/browser text-to-speech or free reading tools already cover your listening workflow."
+    "skip_if": "Skip if built-in OS/browser text-to-speech or free reading tools already cover your listening workflow.",
+    "logo": "/assets/logos/speechify.png"
   },
   {
     "slug": "suno",
@@ -15386,7 +15506,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not generate AI music/vocals or monthly song credits run out during iteration."
+    "skip_if": "Skip if you do not generate AI music/vocals or monthly song credits run out during iteration.",
+    "logo": "/assets/logos/suno.png"
   },
   {
     "slug": "udio",
@@ -15397,7 +15518,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not create AI audio tracks or credit limits restrict your experimentation."
+    "skip_if": "Skip if you do not create AI audio tracks or credit limits restrict your experimentation.",
+    "logo": "/assets/logos/udio.png"
   },
   {
     "slug": "jasper",
@@ -15444,7 +15566,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if character caps on the free/entry tier feel restrictive or you use a fuller AI assistant."
+    "skip_if": "Skip if character caps on the free/entry tier feel restrictive or you use a fuller AI assistant.",
+    "logo": "/assets/logos/rytr.png"
   },
   {
     "slug": "sudowrite",
@@ -15455,7 +15578,8 @@
     "price_from": 10,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you write non-fiction/technical/marketing copy rather than fiction and creative narrative prose."
+    "skip_if": "Skip if you write non-fiction/technical/marketing copy rather than fiction and creative narrative prose.",
+    "logo": "/assets/logos/sudowrite.png"
   },
   {
     "slug": "novelai",
@@ -15466,7 +15590,8 @@
     "price_from": 10,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not focus on creative storytelling or stylized illustration generation."
+    "skip_if": "Skip if you do not focus on creative storytelling or stylized illustration generation.",
+    "logo": "/assets/logos/novelai.png"
   },
   {
     "slug": "quillbot",
@@ -15501,7 +15626,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your grammar/writing assistant or editor already handles rewriting and tone shifts."
+    "skip_if": "Skip if your grammar/writing assistant or editor already handles rewriting and tone shifts.",
+    "logo": "/assets/logos/wordtune.png"
   },
   {
     "slug": "prowritingaid",
@@ -15524,7 +15650,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not write customer-facing messages/support replies or already use a writing checker."
+    "skip_if": "Skip if you do not write customer-facing messages/support replies or already use a writing checker.",
+    "logo": "/assets/logos/sapling.png"
   },
   {
     "slug": "languagetool",
@@ -15535,7 +15662,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you only check basic English grammar or already rely on another spell/style checker."
+    "skip_if": "Skip if you only check basic English grammar or already rely on another spell/style checker.",
+    "logo": "/assets/logos/languagetool.png"
   },
   {
     "slug": "cursor",
@@ -15558,7 +15686,8 @@
     "price_from": 15,
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your team is standardized on JetBrains IDEs or strict local-only code policies."
+    "skip_if": "Skip if your team is standardized on JetBrains IDEs or strict local-only code policies.",
+    "logo": "/assets/logos/windsurf.png"
   },
   {
     "slug": "github-copilot",
@@ -15581,7 +15710,8 @@
     "price_from": 9,
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not write code regularly or your current editor/IDE completion setup works well."
+    "skip_if": "Skip if you do not write code regularly or your current editor/IDE completion setup works well.",
+    "logo": "/assets/logos/tabnine.png"
   },
   {
     "slug": "codeium",
@@ -15592,7 +15722,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not code or your existing IDE assistant already covers autocomplete and chat."
+    "skip_if": "Skip if you do not code or your existing IDE assistant already covers autocomplete and chat.",
+    "logo": "/assets/logos/codeium.png"
   },
   {
     "slug": "cody",
@@ -15603,7 +15734,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your codebase is small or you prefer a different editor/agent coding workflow."
+    "skip_if": "Skip if your codebase is small or you prefer a different editor/agent coding workflow.",
+    "logo": "/assets/logos/cody.png"
   },
   {
     "slug": "continue-dev",
@@ -15614,7 +15746,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want to configure model providers/API keys or prefer a turnkey hosted IDE assistant."
+    "skip_if": "Skip if you do not want to configure model providers/API keys or prefer a turnkey hosted IDE assistant.",
+    "logo": "/assets/logos/continue-dev.png"
   },
   {
     "slug": "aider",
@@ -15636,7 +15769,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if prompt/token credit usage on complex multi-file apps burns through your allowance quickly."
+    "skip_if": "Skip if prompt/token credit usage on complex multi-file apps burns through your allowance quickly.",
+    "logo": "/assets/logos/bolt-new.png"
   },
   {
     "slug": "lovable",
@@ -15659,7 +15793,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if message/credit limits run out on complex UI iterations or you prefer building full apps from scratch."
+    "skip_if": "Skip if message/credit limits run out on complex UI iterations or you prefer building full apps from scratch.",
+    "logo": "/assets/logos/v0-by-vercel.png"
   },
   {
     "slug": "replit-agent",
@@ -15670,7 +15805,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if agent/compute credit burn on multi-step builds exceeds your monthly budget."
+    "skip_if": "Skip if agent/compute credit burn on multi-step builds exceeds your monthly budget.",
+    "logo": "/assets/logos/replit-agent.png"
   },
   {
     "slug": "devin",
@@ -15681,7 +15817,8 @@
     "price_from": 0,
     "billing_basis": "seat_or_usage_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need autonomous software engineering agents or prefer hands-on IDE/PR workflows."
+    "skip_if": "Skip if you do not need autonomous software engineering agents or prefer hands-on IDE/PR workflows.",
+    "logo": "/assets/logos/devin.png"
   },
   {
     "slug": "cline",
@@ -15692,7 +15829,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_api",
     "has_free_tier": true,
-    "skip_if": "Skip if pay-per-token API costs on large repositories add up faster than a flat subscription."
+    "skip_if": "Skip if pay-per-token API costs on large repositories add up faster than a flat subscription.",
+    "logo": "/assets/logos/cline.png"
   },
   {
     "slug": "roo-code",
@@ -15703,7 +15841,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want to manage model API keys/budgets or prefer a single hosted coding tool."
+    "skip_if": "Skip if you do not want to manage model API keys/budgets or prefer a single hosted coding tool.",
+    "logo": "/assets/logos/roo-code.png"
   },
   {
     "slug": "openrouter",
@@ -15714,7 +15853,8 @@
     "price_from": 0,
     "billing_basis": "usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you only use one provider directly and do not need multi-model routing, fallbacks, or unified billing."
+    "skip_if": "Skip if you only use one provider directly and do not need multi-model routing, fallbacks, or unified billing.",
+    "logo": "/assets/logos/openrouter.png"
   },
   {
     "slug": "hugging-face",
@@ -15725,7 +15865,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_compute",
     "has_free_tier": true,
-    "skip_if": "Skip if you only need hosted frontier APIs and do not work with open models, datasets, or Spaces."
+    "skip_if": "Skip if you only need hosted frontier APIs and do not work with open models, datasets, or Spaces.",
+    "logo": "/assets/logos/hugging-face.png"
   },
   {
     "slug": "ollama",
@@ -15736,7 +15877,8 @@
     "price_from": 0,
     "billing_basis": "free_local",
     "has_free_tier": true,
-    "skip_if": "Skip if your machine lacks sufficient RAM/VRAM for local weights or you need fast cloud-scale reasoning."
+    "skip_if": "Skip if your machine lacks sufficient RAM/VRAM for local weights or you need fast cloud-scale reasoning.",
+    "logo": "/assets/logos/ollama.png"
   },
   {
     "slug": "lm-studio",
@@ -15747,7 +15889,8 @@
     "price_from": 0,
     "billing_basis": "free_local",
     "has_free_tier": true,
-    "skip_if": "Skip if your hardware cannot comfortably run local quantized models or you prefer cloud APIs."
+    "skip_if": "Skip if your hardware cannot comfortably run local quantized models or you prefer cloud APIs.",
+    "logo": "/assets/logos/lm-studio.png"
   },
   {
     "slug": "groq",
@@ -15758,7 +15901,8 @@
     "price_from": 0,
     "billing_basis": "usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if the specific model family or context/rate limits you need are not supported on its inference stack."
+    "skip_if": "Skip if the specific model family or context/rate limits you need are not supported on its inference stack.",
+    "logo": "/assets/logos/groq.png"
   },
   {
     "slug": "together-ai",
@@ -15769,7 +15913,8 @@
     "price_from": 0,
     "billing_basis": "usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need hosted open-weights inference, fine-tuning, or serverless/dedicated endpoints."
+    "skip_if": "Skip if you do not need hosted open-weights inference, fine-tuning, or serverless/dedicated endpoints.",
+    "logo": "/assets/logos/together-ai.png"
   },
   {
     "slug": "fireworks-ai",
@@ -15780,7 +15925,8 @@
     "price_from": 0,
     "billing_basis": "usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if your current model provider already satisfies your latency, throughput, and pricing needs."
+    "skip_if": "Skip if your current model provider already satisfies your latency, throughput, and pricing needs.",
+    "logo": "/assets/logos/fireworks-ai.png"
   },
   {
     "slug": "cohere",
@@ -15791,7 +15937,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if your stack does not focus on enterprise RAG, embeddings, or reranking APIs."
+    "skip_if": "Skip if your stack does not focus on enterprise RAG, embeddings, or reranking APIs.",
+    "logo": "/assets/logos/cohere.png"
   },
   {
     "slug": "mistral-ai",
@@ -15802,7 +15949,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need Mistral models/APIs or your current LLM setup already fits your workload."
+    "skip_if": "Skip if you do not need Mistral models/APIs or your current LLM setup already fits your workload.",
+    "logo": "/assets/logos/mistral-ai.png"
   },
   {
     "slug": "deepseek",
@@ -15813,7 +15961,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_usage_api",
     "has_free_tier": true,
-    "skip_if": "Skip if data residency/compliance rules or reliability/rate limits do not fit your production requirements."
+    "skip_if": "Skip if data residency/compliance rules or reliability/rate limits do not fit your production requirements.",
+    "logo": "/assets/logos/deepseek.png"
   },
   {
     "slug": "xai-grok",
@@ -15824,7 +15973,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_subscription",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need Grok models/X integration or your existing AI tools already cover your workflow."
+    "skip_if": "Skip if you do not need Grok models/X integration or your existing AI tools already cover your workflow.",
+    "logo": "/assets/logos/xai-grok.png"
   },
   {
     "slug": "perplexity-pro",
@@ -15835,7 +15985,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if free web search and your current AI assistant already handle research and citations."
+    "skip_if": "Skip if free web search and your current AI assistant already handle research and citations.",
+    "logo": "/assets/logos/perplexity-pro.png"
   },
   {
     "slug": "notebooklm",
@@ -15858,7 +16009,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if monthly transcription minute caps on lower tiers are too tight or you do not record meetings."
+    "skip_if": "Skip if monthly transcription minute caps on lower tiers are too tight or you do not record meetings.",
+    "logo": "/assets/logos/otter-ai.png"
   },
   {
     "slug": "fireflies-ai",
@@ -15869,7 +16021,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if free credit/storage caps limit your meeting history or you prefer manual call notes."
+    "skip_if": "Skip if free credit/storage caps limit your meeting history or you prefer manual call notes.",
+    "logo": "/assets/logos/fireflies-ai.png"
   },
   {
     "slug": "fathom",
@@ -15880,7 +16033,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run regular video calls or prefer keeping meetings unrecorded."
+    "skip_if": "Skip if you do not run regular video calls or prefer keeping meetings unrecorded.",
+    "logo": "/assets/logos/fathom.png"
   },
   {
     "slug": "tl-dv",
@@ -15891,7 +16045,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not record meetings/calls or free recording/AI note caps already cover your sessions."
+    "skip_if": "Skip if you do not record meetings/calls or free recording/AI note caps already cover your sessions.",
+    "logo": "/assets/logos/tl-dv.png"
   },
   {
     "slug": "grain",
@@ -15902,7 +16057,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you only need simple transcripts rather than call highlights, clips, and CRM sync."
+    "skip_if": "Skip if you only need simple transcripts rather than call highlights, clips, and CRM sync.",
+    "logo": "/assets/logos/grain.png"
   },
   {
     "slug": "tactiq",
@@ -15913,7 +16069,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use Chrome/Meet/Zoom/Teams live captions or free monthly transcript limits suffice."
+    "skip_if": "Skip if you do not use Chrome/Meet/Zoom/Teams live captions or free monthly transcript limits suffice.",
+    "logo": "/assets/logos/tactiq.png"
   },
   {
     "slug": "krisp",
@@ -15924,7 +16081,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your environment is already quiet or your OS/headset noise cancellation works well."
+    "skip_if": "Skip if your environment is already quiet or your OS/headset noise cancellation works well.",
+    "logo": "/assets/logos/krisp.png"
   },
   {
     "slug": "descript-overdub",
@@ -15935,7 +16093,8 @@
     "price_from": 12,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer recording your own voice retakes or do not need synthetic voice cloning/corrections."
+    "skip_if": "Skip if you prefer recording your own voice retakes or do not need synthetic voice cloning/corrections.",
+    "logo": "/assets/logos/descript-overdub.png"
   },
   {
     "slug": "cleanvoice",
@@ -15946,7 +16105,8 @@
     "price_from": 0,
     "billing_basis": "credit_or_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you edit filler words/breaths manually in your DAW/editor or have low audio volume."
+    "skip_if": "Skip if you edit filler words/breaths manually in your DAW/editor or have low audio volume.",
+    "logo": "/assets/logos/cleanvoice.png"
   },
   {
     "slug": "adobe-podcast",
@@ -15957,7 +16117,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your recorded audio is already clean or you need granular multitrack mixing controls."
+    "skip_if": "Skip if your recorded audio is already clean or you need granular multitrack mixing controls.",
+    "logo": "/assets/logos/adobe-podcast.png"
   },
   {
     "slug": "photoroom",
@@ -15968,7 +16129,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you rarely batch-cut product backgrounds or your existing photo editor already covers cutouts."
+    "skip_if": "Skip if you rarely batch-cut product backgrounds or your existing photo editor already covers cutouts.",
+    "logo": "/assets/logos/photoroom.png"
   },
   {
     "slug": "remove-bg",
@@ -15991,7 +16153,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if credit caps on visual cleanup/relit/upscale tools run out too fast for your design workflow."
+    "skip_if": "Skip if credit caps on visual cleanup/relit/upscale tools run out too fast for your design workflow.",
+    "logo": "/assets/logos/clipdrop.png"
   },
   {
     "slug": "topaz-photo-ai",
@@ -16002,7 +16165,8 @@
     "price_from": 0,
     "billing_basis": "license_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run heavy photo denoising/sharpening/upscaling or prefer subscription/cloud tools."
+    "skip_if": "Skip if you do not run heavy photo denoising/sharpening/upscaling or prefer subscription/cloud tools.",
+    "logo": "/assets/logos/topaz-photo-ai.png"
   },
   {
     "slug": "topaz-video-ai",
@@ -16013,7 +16177,8 @@
     "price_from": 0,
     "billing_basis": "license_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if your GPU lacks video-upscaling/frame-interpolation speed or you rarely restore/upscale video."
+    "skip_if": "Skip if your GPU lacks video-upscaling/frame-interpolation speed or you rarely restore/upscale video.",
+    "logo": "/assets/logos/topaz-video-ai.png"
   },
   {
     "slug": "gamma",
@@ -16036,7 +16201,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer standard slide decks/docs or structured design control over AI narrative layouts."
+    "skip_if": "Skip if you prefer standard slide decks/docs or structured design control over AI narrative layouts.",
+    "logo": "/assets/logos/tome.png"
   },
   {
     "slug": "beautiful-ai",
@@ -16059,7 +16225,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not collaborate on slide decks or your current presentation tool already fits."
+    "skip_if": "Skip if you do not collaborate on slide decks or your current presentation tool already fits.",
+    "logo": "/assets/logos/pitch.png"
   },
   {
     "slug": "chronicle",
@@ -16081,7 +16248,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you rarely turn text/ideas into diagrams or prefer custom vector/flowchart editors."
+    "skip_if": "Skip if you rarely turn text/ideas into diagrams or prefer custom vector/flowchart editors.",
+    "logo": "/assets/logos/napkin-ai.png"
   },
   {
     "slug": "excalidraw",
@@ -16092,7 +16260,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you need heavy diagramming templates, strict alignment constraints, or complex enterprise data flows."
+    "skip_if": "Skip if you need heavy diagramming templates, strict alignment constraints, or complex enterprise data flows.",
+    "logo": "/assets/logos/excalidraw.png"
   },
   {
     "slug": "mermaid",
@@ -16103,7 +16272,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_freemium",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer visual drag-and-drop canvas tools over text-based diagram syntax."
+    "skip_if": "Skip if you prefer visual drag-and-drop canvas tools over text-based diagram syntax.",
+    "logo": "/assets/logos/mermaid.png"
   },
   {
     "slug": "perplexity-pages",
@@ -16114,7 +16284,8 @@
     "price_from": 0,
     "billing_basis": "freemium_subscription",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not publish research articles/guides from search threads or prefer your own CMS/docs."
+    "skip_if": "Skip if you do not publish research articles/guides from search threads or prefer your own CMS/docs.",
+    "logo": "/assets/logos/perplexity-pages.png"
   },
   {
     "slug": "consensus",
@@ -16137,7 +16308,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run systematic literature reviews or paper synthesis and free/reference managers already fit."
+    "skip_if": "Skip if you do not run systematic literature reviews or paper synthesis and free/reference managers already fit.",
+    "logo": "/assets/logos/elicit.png"
   },
   {
     "slug": "scispace",
@@ -16148,7 +16320,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you rarely read dense academic PDFs or prefer manual citation/note workflows."
+    "skip_if": "Skip if you rarely read dense academic PDFs or prefer manual citation/note workflows.",
+    "logo": "/assets/logos/scispace.png"
   },
   {
     "slug": "connected-papers",
@@ -16159,7 +16332,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not map academic citation graphs or prefer standard keyword/reference searches."
+    "skip_if": "Skip if you do not map academic citation graphs or prefer standard keyword/reference searches.",
+    "logo": "/assets/logos/connected-papers.png"
   },
   {
     "slug": "semantic-scholar",
@@ -16170,7 +16344,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if your research domain is outside academic literature or your current paper search workflow works well."
+    "skip_if": "Skip if your research domain is outside academic literature or your current paper search workflow works well.",
+    "logo": "/assets/logos/semantic-scholar.png"
   },
   {
     "slug": "you-com",
@@ -16181,7 +16356,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your current search engine and AI assistant already handle web lookup and synthesis."
+    "skip_if": "Skip if your current search engine and AI assistant already handle web lookup and synthesis.",
+    "logo": "/assets/logos/you-com.png"
   },
   {
     "slug": "phind",
@@ -16203,7 +16379,8 @@
     "price_from": 5,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not want a paid ad-free search subscription or rely on free search engines."
+    "skip_if": "Skip if you do not want a paid ad-free search subscription or rely on free search engines.",
+    "logo": "/assets/logos/kagi.png"
   },
   {
     "slug": "hubspot-crm",
@@ -16214,7 +16391,8 @@
     "price_from": 20,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want flat predictable pricing without steep tier jumps."
+    "skip_if": "Skip if you want flat predictable pricing without steep tier jumps.",
+    "logo": "/assets/logos/hubspot-crm.png"
   },
   {
     "slug": "salesforce",
@@ -16225,7 +16403,8 @@
     "price_from": 25,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team that does not need deep enterprise CRM customization, workflows, or admin overhead."
+    "skip_if": "Skip if you are a small team that does not need deep enterprise CRM customization, workflows, or admin overhead.",
+    "logo": "/assets/logos/salesforce.png"
   },
   {
     "slug": "pipedrive",
@@ -16248,7 +16427,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a simpler UI with less configuration or already run CRM inside another suite."
+    "skip_if": "Skip if you want a simpler UI with less configuration or already run CRM inside another suite.",
+    "logo": "/assets/logos/zoho-crm.png"
   },
   {
     "slug": "freshsales",
@@ -16259,7 +16439,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need sales pipeline/email/phone CRM or prefer a lightweight contact tracker."
+    "skip_if": "Skip if you do not need sales pipeline/email/phone CRM or prefer a lightweight contact tracker.",
+    "logo": "/assets/logos/freshsales.png"
   },
   {
     "slug": "close",
@@ -16282,7 +16463,8 @@
     "price_from": 9,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not live inside Google Workspace or need heavy non-Google sales automation."
+    "skip_if": "Skip if you do not live inside Google Workspace or need heavy non-Google sales automation.",
+    "logo": "/assets/logos/copper.png"
   },
   {
     "slug": "keap",
@@ -16317,7 +16499,8 @@
     "price_from": 97,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run agency funnels, SMS/email sequences, and client sub-accounts at scale."
+    "skip_if": "Skip if you do not run agency funnels, SMS/email sequences, and client sub-accounts at scale.",
+    "logo": "/assets/logos/gohighlevel.png"
   },
   {
     "slug": "monday-crm",
@@ -16328,7 +16511,8 @@
     "price_from": 12,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need visual board-based deal tracking or already manage pipelines elsewhere."
+    "skip_if": "Skip if you do not need visual board-based deal tracking or already manage pipelines elsewhere.",
+    "logo": "/assets/logos/monday-crm.png"
   },
   {
     "slug": "clickup-crm",
@@ -16339,7 +16523,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a dedicated sales CRM rather than task-list/custom-field deal tracking."
+    "skip_if": "Skip if you want a dedicated sales CRM rather than task-list/custom-field deal tracking.",
+    "logo": "/assets/logos/clickup-crm.png"
   },
   {
     "slug": "bitrix24",
@@ -16350,7 +16535,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if the dense all-in-one suite feels cluttered or you prefer focused tools for CRM, chat, and tasks."
+    "skip_if": "Skip if the dense all-in-one suite feels cluttered or you prefer focused tools for CRM, chat, and tasks.",
+    "logo": "/assets/logos/bitrix24.png"
   },
   {
     "slug": "insightly",
@@ -16361,7 +16547,8 @@
     "price_from": 29,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if a simpler deal/project tracker or free CRM tier already covers your pipeline."
+    "skip_if": "Skip if a simpler deal/project tracker or free CRM tier already covers your pipeline.",
+    "logo": "/assets/logos/insightly.png"
   },
   {
     "slug": "nimble",
@@ -16372,7 +16559,8 @@
     "price_from": 25,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not rely on social/relationship enrichment around contacts or need complex sales ops."
+    "skip_if": "Skip if you do not rely on social/relationship enrichment around contacts or need complex sales ops.",
+    "logo": "/assets/logos/nimble.png"
   },
   {
     "slug": "sugarcrm",
@@ -16383,7 +16571,8 @@
     "price_from": 19,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want self-serve low-touch setup or do not need Sugar's CRM/marketing/service stack."
+    "skip_if": "Skip if you want self-serve low-touch setup or do not need Sugar's CRM/marketing/service stack.",
+    "logo": "/assets/logos/sugarcrm.png"
   },
   {
     "slug": "vtiger",
@@ -16394,7 +16583,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer a modern cloud-native UI or simpler CRM over Vtiger's multi-module setup."
+    "skip_if": "Skip if you prefer a modern cloud-native UI or simpler CRM over Vtiger's multi-module setup.",
+    "logo": "/assets/logos/vtiger.png"
   },
   {
     "slug": "capsule-crm",
@@ -16405,7 +16595,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you need heavy marketing automation or complex enterprise sales reporting beyond clean contact/deal tracking."
+    "skip_if": "Skip if you need heavy marketing automation or complex enterprise sales reporting beyond clean contact/deal tracking.",
+    "logo": "/assets/logos/capsule-crm.png"
   },
   {
     "slug": "less-annoying-crm",
@@ -16416,7 +16607,8 @@
     "price_from": 15,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you need deep sales automation, custom enterprise permissions, or heavy multi-channel pipelines."
+    "skip_if": "Skip if you need deep sales automation, custom enterprise permissions, or heavy multi-channel pipelines.",
+    "logo": "/assets/logos/less-annoying-crm.png"
   },
   {
     "slug": "streak-crm",
@@ -16427,7 +16619,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not work inside Gmail or prefer a standalone CRM outside your inbox."
+    "skip_if": "Skip if you do not work inside Gmail or prefer a standalone CRM outside your inbox.",
+    "logo": "/assets/logos/streak-crm.png"
   },
   {
     "slug": "folk",
@@ -16438,7 +16631,8 @@
     "price_from": 20,
     "billing_basis": "per_member_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you need heavy enterprise sales/marketing automation or already track relationships cleanly elsewhere."
+    "skip_if": "Skip if you need heavy enterprise sales/marketing automation or already track relationships cleanly elsewhere.",
+    "logo": "/assets/logos/folk.png"
   },
   {
     "slug": "attio",
@@ -16449,7 +16643,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a rigid out-of-the-box CRM setup rather than customizing custom objects and workflows."
+    "skip_if": "Skip if you want a rigid out-of-the-box CRM setup rather than customizing custom objects and workflows.",
+    "logo": "/assets/logos/attio.png"
   },
   {
     "slug": "clay",
@@ -16460,7 +16655,8 @@
     "price_from": 0,
     "billing_basis": "freemium_credit_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if enrichment credit burn on large lists gets costly or you do not run outbound data workflows."
+    "skip_if": "Skip if enrichment credit burn on large lists gets costly or you do not run outbound data workflows.",
+    "logo": "/assets/logos/clay.png"
   },
   {
     "slug": "apollo-io",
@@ -16471,7 +16667,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if credit caps on free/entry tiers limit your lead exports or you already source contacts elsewhere."
+    "skip_if": "Skip if credit caps on free/entry tiers limit your lead exports or you already source contacts elsewhere.",
+    "logo": "/assets/logos/apollo-io.png"
   },
   {
     "slug": "zoominfo",
@@ -16482,7 +16679,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_annual",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team or solo operator that does not need enterprise B2B contact/intent contracts."
+    "skip_if": "Skip if you are a small team or solo operator that does not need enterprise B2B contact/intent contracts.",
+    "logo": "/assets/logos/zoominfo.png"
   },
   {
     "slug": "lusha",
@@ -16505,7 +16703,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run real-time B2B lead enrichment or prefer self-serve contact lookup tools."
+    "skip_if": "Skip if you do not run real-time B2B lead enrichment or prefer self-serve contact lookup tools.",
+    "logo": "/assets/logos/clearbit.png"
   },
   {
     "slug": "rocketreach",
@@ -16516,7 +16715,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if monthly lookup limits run out quickly or your current prospecting tool already covers accuracy."
+    "skip_if": "Skip if monthly lookup limits run out quickly or your current prospecting tool already covers accuracy.",
+    "logo": "/assets/logos/rocketreach.png"
   },
   {
     "slug": "hunter-io",
@@ -16527,7 +16727,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you rarely verify or find domain emails or free monthly credits cover your volume."
+    "skip_if": "Skip if you rarely verify or find domain emails or free monthly credits cover your volume.",
+    "logo": "/assets/logos/hunter-io.png"
   },
   {
     "slug": "snov-io",
@@ -16538,7 +16739,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if credit caps on lower tiers limit your prospecting/drip campaigns or you use another outreach stack."
+    "skip_if": "Skip if credit caps on lower tiers limit your prospecting/drip campaigns or you use another outreach stack.",
+    "logo": "/assets/logos/snov-io.png"
   },
   {
     "slug": "lemlist",
@@ -16561,7 +16763,8 @@
     "price_from": 30,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run cold email outreach campaigns or already manage deliverability and sending elsewhere."
+    "skip_if": "Skip if you do not run cold email outreach campaigns or already manage deliverability and sending elsewhere.",
+    "logo": "/assets/logos/instantly-ai.png"
   },
   {
     "slug": "smartlead",
@@ -16584,7 +16787,8 @@
     "price_from": 20,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not send cold email sequences or need an all-in-one CRM/enrichment database."
+    "skip_if": "Skip if you do not send cold email sequences or need an all-in-one CRM/enrichment database.",
+    "logo": "/assets/logos/woodpecker.png"
   },
   {
     "slug": "mailshake",
@@ -16595,7 +16799,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if your outreach volume is small or you already send sequences from another sales engagement tool."
+    "skip_if": "Skip if your outreach volume is small or you already send sequences from another sales engagement tool.",
+    "logo": "/assets/logos/mailshake.png"
   },
   {
     "slug": "reply-io",
@@ -16618,7 +16823,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team that does not need heavy enterprise sales engagement and governance."
+    "skip_if": "Skip if you are a small team that does not need heavy enterprise sales engagement and governance.",
+    "logo": "/assets/logos/outreach.png"
   },
   {
     "slug": "salesloft",
@@ -16629,7 +16835,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you lack a dedicated enterprise revenue/sales ops team or want transparent self-serve pricing."
+    "skip_if": "Skip if you lack a dedicated enterprise revenue/sales ops team or want transparent self-serve pricing.",
+    "logo": "/assets/logos/salesloft.png"
   },
   {
     "slug": "gong",
@@ -16640,7 +16847,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run high-volume sales call recording/coaching or want self-serve pricing."
+    "skip_if": "Skip if you do not run high-volume sales call recording/coaching or want self-serve pricing.",
+    "logo": "/assets/logos/gong.png"
   },
   {
     "slug": "chorus",
@@ -16651,7 +16859,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need conversation intelligence/call analytics or already use another revenue platform."
+    "skip_if": "Skip if you do not need conversation intelligence/call analytics or already use another revenue platform.",
+    "logo": "/assets/logos/chorus.png"
   },
   {
     "slug": "wingman",
@@ -16673,7 +16882,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run enterprise revenue forecasting/pipeline intelligence or prefer a simpler CRM."
+    "skip_if": "Skip if you do not run enterprise revenue forecasting/pipeline intelligence or prefer a simpler CRM.",
+    "logo": "/assets/logos/clari.png"
   },
   {
     "slug": "pandadoc",
@@ -16696,7 +16906,8 @@
     "price_from": 10,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only sign occasional agreements or free/lighter e-signature tools already cover your volume."
+    "skip_if": "Skip if you only sign occasional agreements or free/lighter e-signature tools already cover your volume.",
+    "logo": "/assets/logos/docusign.png"
   },
   {
     "slug": "adobe-sign",
@@ -16707,7 +16918,8 @@
     "price_from": 0,
     "billing_basis": "seat_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need enterprise/Acrobat document workflows or prefer simpler e-sign options."
+    "skip_if": "Skip if you do not need enterprise/Acrobat document workflows or prefer simpler e-sign options.",
+    "logo": "/assets/logos/adobe-sign.png"
   },
   {
     "slug": "proposify",
@@ -16718,7 +16930,8 @@
     "price_from": 19,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you send simple quotes/invoices from your billing/CRM tool and do not need proposal templates."
+    "skip_if": "Skip if you send simple quotes/invoices from your billing/CRM tool and do not need proposal templates.",
+    "logo": "/assets/logos/proposify.png"
   },
   {
     "slug": "better-proposals",
@@ -16729,7 +16942,8 @@
     "price_from": 13,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you rarely send formal client proposals or already use docs/invoices for agreements."
+    "skip_if": "Skip if you rarely send formal client proposals or already use docs/invoices for agreements.",
+    "logo": "/assets/logos/better-proposals.png"
   },
   {
     "slug": "qwilr",
@@ -16740,7 +16954,8 @@
     "price_from": 35,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if interactive web quotes/proposals are overkill for your sales process or budget."
+    "skip_if": "Skip if interactive web quotes/proposals are overkill for your sales process or budget.",
+    "logo": "/assets/logos/qwilr.png"
   },
   {
     "slug": "calendly",
@@ -16751,7 +16966,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if basic scheduling links or free calendar booking already cover your meeting volume."
+    "skip_if": "Skip if basic scheduling links or free calendar booking already cover your meeting volume.",
+    "logo": "/assets/logos/calendly.png"
   },
   {
     "slug": "cal-com",
@@ -16762,7 +16978,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need custom routing/workflows or prefer a hosted single-link scheduler."
+    "skip_if": "Skip if you do not need custom routing/workflows or prefer a hosted single-link scheduler.",
+    "logo": "/assets/logos/cal-com.png"
   },
   {
     "slug": "savvycal",
@@ -16773,7 +16990,8 @@
     "price_from": 12,
     "billing_basis": "monthly_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not share calendar overlays/recipient-first booking links or prefer a free scheduler."
+    "skip_if": "Skip if you do not share calendar overlays/recipient-first booking links or prefer a free scheduler.",
+    "logo": "/assets/logos/savvycal.png"
   },
   {
     "slug": "tidycal",
@@ -16784,7 +17002,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_lifetime",
     "has_free_tier": true,
-    "skip_if": "Skip if you need complex round-robin team routing or heavy CRM/enterprise integrations."
+    "skip_if": "Skip if you need complex round-robin team routing or heavy CRM/enterprise integrations.",
+    "logo": "/assets/logos/tidycal.png"
   },
   {
     "slug": "chili-piper",
@@ -16795,7 +17014,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run high-volume inbound lead routing/instant booking workflows."
+    "skip_if": "Skip if you do not run high-volume inbound lead routing/instant booking workflows.",
+    "logo": "/assets/logos/chili-piper.png"
   },
   {
     "slug": "oncehub",
@@ -16806,7 +17026,8 @@
     "price_from": 10,
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if a simpler calendar booking link or free scheduling tier already meets your needs."
+    "skip_if": "Skip if a simpler calendar booking link or free scheduling tier already meets your needs.",
+    "logo": "/assets/logos/oncehub.png"
   },
   {
     "slug": "youcanbook-me",
@@ -16817,7 +17038,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need custom booking forms/reminders or free scheduling covers your calls."
+    "skip_if": "Skip if you do not need custom booking forms/reminders or free scheduling covers your calls.",
+    "logo": "/assets/logos/youcanbook-me.png"
   },
   {
     "slug": "drift",
@@ -16828,7 +17050,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need enterprise conversational marketing/routing or want transparent entry pricing."
+    "skip_if": "Skip if you do not need enterprise conversational marketing/routing or want transparent entry pricing.",
+    "logo": "/assets/logos/drift.png"
   },
   {
     "slug": "intercom",
@@ -16851,7 +17074,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need live chat/shared inbox/helpdesk features or prefer a simpler widget."
+    "skip_if": "Skip if you do not need live chat/shared inbox/helpdesk features or prefer a simpler widget.",
+    "logo": "/assets/logos/crisp.png"
   },
   {
     "slug": "tawk-to",
@@ -16862,7 +17086,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you want white-label branding removal without add-ons or prefer a full CRM/helpdesk suite."
+    "skip_if": "Skip if you want white-label branding removal without add-ons or prefer a full CRM/helpdesk suite.",
+    "logo": "/assets/logos/tawk-to.png"
   },
   {
     "slug": "livechat",
@@ -16873,7 +17098,8 @@
     "price_from": 20,
     "billing_basis": "per_agent_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if a free chat widget or email/helpdesk inbox already handles your visitor questions."
+    "skip_if": "Skip if a free chat widget or email/helpdesk inbox already handles your visitor questions.",
+    "logo": "/assets/logos/livechat.png"
   },
   {
     "slug": "zendesk",
@@ -16932,7 +17158,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team that does not need enterprise omnichannel CX/CRM orchestration."
+    "skip_if": "Skip if you are a small team that does not need enterprise omnichannel CX/CRM orchestration.",
+    "logo": "/assets/logos/kustomer.png"
   },
   {
     "slug": "front",
@@ -16943,7 +17170,8 @@
     "price_from": 19,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not manage shared team inboxes/assignments across email, chat, and channels."
+    "skip_if": "Skip if you do not manage shared team inboxes/assignments across email, chat, and channels.",
+    "logo": "/assets/logos/front.png"
   },
   {
     "slug": "missive",
@@ -16954,7 +17182,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not collaborate inside shared email/SMS/social inboxes with internal chat threads."
+    "skip_if": "Skip if you do not collaborate inside shared email/SMS/social inboxes with internal chat threads.",
+    "logo": "/assets/logos/missive.png"
   },
   {
     "slug": "kayako",
@@ -16965,7 +17194,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_seat",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer transparent self-serve pricing or a lighter helpdesk/shared inbox tool."
+    "skip_if": "Skip if you prefer transparent self-serve pricing or a lighter helpdesk/shared inbox tool.",
+    "logo": "/assets/logos/kayako.png"
   },
   {
     "slug": "hiver",
@@ -16976,7 +17206,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use Gmail for customer support or prefer a standalone helpdesk outside your inbox."
+    "skip_if": "Skip if you do not use Gmail for customer support or prefer a standalone helpdesk outside your inbox.",
+    "logo": "/assets/logos/hiver.png"
   },
   {
     "slug": "zoho-desk",
@@ -16987,7 +17218,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you only handle light support volume or already run ticketing in another platform."
+    "skip_if": "Skip if you only handle light support volume or already run ticketing in another platform.",
+    "logo": "/assets/logos/zoho-desk.png"
   },
   {
     "slug": "jira-service-management",
@@ -16998,7 +17230,8 @@
     "price_from": 0,
     "billing_basis": "freemium_agent_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need ITSM/incident/change workflows or your team already uses a simpler ticketing tool."
+    "skip_if": "Skip if you do not need ITSM/incident/change workflows or your team already uses a simpler ticketing tool.",
+    "logo": "/assets/logos/jira-service-management.png"
   },
   {
     "slug": "linear",
@@ -17009,7 +17242,8 @@
     "price_from": 8,
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if non-technical teams need heavy forms, Gantt charts, or complex billing."
+    "skip_if": "Skip if non-technical teams need heavy forms, Gantt charts, or complex billing.",
+    "logo": "/assets/logos/linear.png"
   },
   {
     "slug": "shortcut",
@@ -17020,7 +17254,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run software sprint/issue roadmaps or already track engineering work cleanly elsewhere."
+    "skip_if": "Skip if you do not run software sprint/issue roadmaps or already track engineering work cleanly elsewhere.",
+    "logo": "/assets/logos/shortcut.png"
   },
   {
     "slug": "trello",
@@ -17031,7 +17266,8 @@
     "price_from": 0,
     "billing_basis": "freemium_board_or_seat",
     "has_free_tier": true,
-    "skip_if": "Skip if you need complex dependencies, timelines, or heavy project reporting beyond Kanban cards."
+    "skip_if": "Skip if you need complex dependencies, timelines, or heavy project reporting beyond Kanban cards.",
+    "logo": "/assets/logos/trello.png"
   },
   {
     "slug": "asana",
@@ -17054,7 +17290,8 @@
     "price_from": 9,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a simpler task list or free tier and do not need customizable work-management boards."
+    "skip_if": "Skip if you want a simpler task list or free tier and do not need customizable work-management boards.",
+    "logo": "/assets/logos/monday-com.png"
   },
   {
     "slug": "clickup",
@@ -17089,7 +17326,8 @@
     "price_from": 0,
     "billing_basis": "freemium_doc_or_maker",
     "has_free_tier": true,
-    "skip_if": "Skip if standard docs, spreadsheets, or lightweight task boards already fit your workflow."
+    "skip_if": "Skip if standard docs, spreadsheets, or lightweight task boards already fit your workflow.",
+    "logo": "/assets/logos/coda.png"
   },
   {
     "slug": "airtable",
@@ -17100,7 +17338,8 @@
     "price_from": 20,
     "billing_basis": "per_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if row and automation record caps force expensive tier jumps at scale."
+    "skip_if": "Skip if row and automation record caps force expensive tier jumps at scale.",
+    "logo": "/assets/logos/airtable.png"
   },
   {
     "slug": "smartsheet",
@@ -17111,7 +17350,8 @@
     "price_from": 9,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not rely on spreadsheet-style project grids, Gantt views, or enterprise sheet automations."
+    "skip_if": "Skip if you do not rely on spreadsheet-style project grids, Gantt views, or enterprise sheet automations.",
+    "logo": "/assets/logos/smartsheet.png"
   },
   {
     "slug": "wrike",
@@ -17134,7 +17374,8 @@
     "price_from": 15,
     "billing_basis": "per_user_or_flat",
     "has_free_tier": false,
-    "skip_if": "Skip if you need granular Kanban/Gantt/time-tracking tools rather than Basecamp's opinionated project rooms."
+    "skip_if": "Skip if you need granular Kanban/Gantt/time-tracking tools rather than Basecamp's opinionated project rooms.",
+    "logo": "/assets/logos/basecamp.png"
   },
   {
     "slug": "teamwork",
@@ -17157,7 +17398,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if a simpler task board or existing project/chat stack already covers team coordination."
+    "skip_if": "Skip if a simpler task board or existing project/chat stack already covers team coordination.",
+    "logo": "/assets/logos/hive.png"
   },
   {
     "slug": "paymo",
@@ -17168,7 +17410,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not combine client time tracking, task boards, and invoicing in one place."
+    "skip_if": "Skip if you do not combine client time tracking, task boards, and invoicing in one place.",
+    "logo": "/assets/logos/paymo.png"
   },
   {
     "slug": "scoro",
@@ -17179,7 +17422,8 @@
     "price_from": 26,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team or solo operator that does not need end-to-end agency/PSA billing and resource ERP."
+    "skip_if": "Skip if you are a small team or solo operator that does not need end-to-end agency/PSA billing and resource ERP.",
+    "logo": "/assets/logos/scoro.png"
   },
   {
     "slug": "harvest",
@@ -17190,7 +17434,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not track billable client hours or already invoice/track time inside another tool."
+    "skip_if": "Skip if you do not track billable client hours or already invoice/track time inside another tool.",
+    "logo": "/assets/logos/harvest.png"
   },
   {
     "slug": "toggl-track",
@@ -17201,7 +17446,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not track time across tasks/projects or free basic timers already meet your needs."
+    "skip_if": "Skip if you do not track time across tasks/projects or free basic timers already meet your needs.",
+    "logo": "/assets/logos/toggl-track.png"
   },
   {
     "slug": "clockify",
@@ -17212,7 +17458,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need multi-user time sheets/attendance tracking or prefer a simpler timer."
+    "skip_if": "Skip if you do not need multi-user time sheets/attendance tracking or prefer a simpler timer.",
+    "logo": "/assets/logos/clockify.png"
   },
   {
     "slug": "rescuetime",
@@ -17223,7 +17470,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want automatic background activity/distraction tracking on your devices."
+    "skip_if": "Skip if you do not want automatic background activity/distraction tracking on your devices.",
+    "logo": "/assets/logos/rescuetime.png"
   },
   {
     "slug": "time-doctor",
@@ -17246,7 +17494,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need field/remote workforce time tracking, GPS, or payroll/timesheets."
+    "skip_if": "Skip if you do not need field/remote workforce time tracking, GPS, or payroll/timesheets.",
+    "logo": "/assets/logos/hubstaff.png"
   },
   {
     "slug": "everhour",
@@ -17257,7 +17506,8 @@
     "price_from": 9,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not embed time tracking inside existing project boards or need standalone timers."
+    "skip_if": "Skip if you do not embed time tracking inside existing project boards or need standalone timers.",
+    "logo": "/assets/logos/everhour.png"
   },
   {
     "slug": "tempo",
@@ -17268,7 +17518,8 @@
     "price_from": 0,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not work inside Jira/Atlassian workflows or need simple lightweight time tracking."
+    "skip_if": "Skip if you do not work inside Jira/Atlassian workflows or need simple lightweight time tracking.",
+    "logo": "/assets/logos/tempo.png"
   },
   {
     "slug": "mailchimp",
@@ -17291,7 +17542,8 @@
     "price_from": 0,
     "billing_basis": "freemium_contact_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run ecommerce email/SMS retention flows or your subscriber list is small and basic."
+    "skip_if": "Skip if you do not run ecommerce email/SMS retention flows or your subscriber list is small and basic.",
+    "logo": "/assets/logos/klaviyo.png"
   },
   {
     "slug": "convertkit",
@@ -17302,7 +17554,8 @@
     "price_from": 0,
     "billing_basis": "freemium_subscriber_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run creator newsletters, sequences, or digital product funnels."
+    "skip_if": "Skip if you do not run creator newsletters, sequences, or digital product funnels.",
+    "logo": "/assets/logos/convertkit.png"
   },
   {
     "slug": "activecampaign-email",
@@ -17313,7 +17566,8 @@
     "price_from": 15,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free starter tier or do not need multi-step behavioral email automation."
+    "skip_if": "Skip if you want a free starter tier or do not need multi-step behavioral email automation.",
+    "logo": "/assets/logos/activecampaign-email.png"
   },
   {
     "slug": "mailerlite",
@@ -17324,7 +17578,8 @@
     "price_from": 0,
     "billing_basis": "freemium_subscriber_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you need deep ecommerce automation or advanced CRM pipelines beyond clean email campaigns."
+    "skip_if": "Skip if you need deep ecommerce automation or advanced CRM pipelines beyond clean email campaigns.",
+    "logo": "/assets/logos/mailerlite.png"
   },
   {
     "slug": "brevo",
@@ -17371,7 +17626,8 @@
     "price_from": 0,
     "billing_basis": "freemium_subscriber_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you already have an email ESP or prefer a more modern visual automation builder."
+    "skip_if": "Skip if you already have an email ESP or prefer a more modern visual automation builder.",
+    "logo": "/assets/logos/aweber.png"
   },
   {
     "slug": "constant-contact",
@@ -17382,7 +17638,8 @@
     "price_from": 12,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier or prefer lower-cost/developer-friendly email tools."
+    "skip_if": "Skip if you want a free tier or prefer lower-cost/developer-friendly email tools.",
+    "logo": "/assets/logos/constant-contact.png"
   },
   {
     "slug": "beehiiv",
@@ -17405,7 +17662,8 @@
     "price_from": 0,
     "billing_basis": "free_or_revenue_share",
     "has_free_tier": true,
-    "skip_if": "Skip if you want custom domain control without platform fees/cuts or full marketing automation."
+    "skip_if": "Skip if you want custom domain control without platform fees/cuts or full marketing automation.",
+    "logo": "/assets/logos/substack.png"
   },
   {
     "slug": "ghost",
@@ -17416,7 +17674,8 @@
     "price_from": 0,
     "billing_basis": "self_hosted_or_pro_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want to host/maintain a publication stack or only need simple static pages."
+    "skip_if": "Skip if you do not want to host/maintain a publication stack or only need simple static pages.",
+    "logo": "/assets/logos/ghost.png"
   },
   {
     "slug": "buttondown",
@@ -17427,7 +17686,8 @@
     "price_from": 0,
     "billing_basis": "freemium_subscriber_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want heavy visual drag-and-drop email templates over clean markdown/plain-text newsletters."
+    "skip_if": "Skip if you want heavy visual drag-and-drop email templates over clean markdown/plain-text newsletters.",
+    "logo": "/assets/logos/buttondown.png"
   },
   {
     "slug": "customer-io",
@@ -17438,7 +17698,8 @@
     "price_from": 100,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you are an early/small project that does not need event-triggered cross-channel lifecycle messaging."
+    "skip_if": "Skip if you are an early/small project that does not need event-triggered cross-channel lifecycle messaging.",
+    "logo": "/assets/logos/customer-io.png"
   },
   {
     "slug": "braze",
@@ -17449,7 +17710,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_or_custom",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run high-volume mobile/web customer engagement at enterprise scale."
+    "skip_if": "Skip if you do not run high-volume mobile/web customer engagement at enterprise scale.",
+    "logo": "/assets/logos/braze.png"
   },
   {
     "slug": "iterable",
@@ -17460,7 +17722,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_or_custom",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small team or solo builder that does not need enterprise cross-channel orchestration."
+    "skip_if": "Skip if you are a small team or solo builder that does not need enterprise cross-channel orchestration.",
+    "logo": "/assets/logos/iterable.png"
   },
   {
     "slug": "onesignal",
@@ -17471,7 +17734,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not send web/mobile push notifications, in-app messages, or email/SMS alerts."
+    "skip_if": "Skip if you do not send web/mobile push notifications, in-app messages, or email/SMS alerts.",
+    "logo": "/assets/logos/onesignal.png"
   },
   {
     "slug": "pusher-beams",
@@ -17482,7 +17746,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not build mobile push notifications or prefer an all-in-one engagement suite."
+    "skip_if": "Skip if you do not build mobile push notifications or prefer an all-in-one engagement suite.",
+    "logo": "/assets/logos/pusher-beams.png"
   },
   {
     "slug": "moengage",
@@ -17493,7 +17758,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run consumer app/web retention analytics and multi-channel journeys at scale."
+    "skip_if": "Skip if you do not run consumer app/web retention analytics and multi-channel journeys at scale.",
+    "logo": "/assets/logos/moengage.png"
   },
   {
     "slug": "webengage",
@@ -17504,7 +17770,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you want transparent self-serve pricing or do not need full-stack marketing automation."
+    "skip_if": "Skip if you want transparent self-serve pricing or do not need full-stack marketing automation.",
+    "logo": "/assets/logos/webengage.png"
   },
   {
     "slug": "clevertap",
@@ -17527,7 +17794,8 @@
     "price_from": 9,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run conversion popups/lead-capture bars or build forms natively on your site."
+    "skip_if": "Skip if you do not run conversion popups/lead-capture bars or build forms natively on your site.",
+    "logo": "/assets/logos/optinmonster.png"
   },
   {
     "slug": "sumo",
@@ -17538,7 +17806,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need site popups/email capture bars or your form/email tool already handles opt-ins."
+    "skip_if": "Skip if you do not need site popups/email capture bars or your form/email tool already handles opt-ins.",
+    "logo": "/assets/logos/sumo.png"
   },
   {
     "slug": "wisepops",
@@ -17549,7 +17818,8 @@
     "price_from": 49,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if your site traffic/conversion testing budget does not justify dedicated onsite campaign tooling."
+    "skip_if": "Skip if your site traffic/conversion testing budget does not justify dedicated onsite campaign tooling.",
+    "logo": "/assets/logos/wisepops.png"
   },
   {
     "slug": "sleeknote",
@@ -17560,7 +17830,8 @@
     "price_from": 49,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you only need simple lead forms or prefer a lower-cost popup/banner tool."
+    "skip_if": "Skip if you only need simple lead forms or prefer a lower-cost popup/banner tool.",
+    "logo": "/assets/logos/sleeknote.png"
   },
   {
     "slug": "justuno",
@@ -17571,7 +17842,8 @@
     "price_from": 25,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run ecommerce onsite promotions/segmentation or already have CRO tooling."
+    "skip_if": "Skip if you do not run ecommerce onsite promotions/segmentation or already have CRO tooling.",
+    "logo": "/assets/logos/justuno.png"
   },
   {
     "slug": "privy",
@@ -17582,7 +17854,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run ecommerce email/SMS/popup campaigns or your store platform covers basic capture."
+    "skip_if": "Skip if you do not run ecommerce email/SMS/popup campaigns or your store platform covers basic capture.",
+    "logo": "/assets/logos/privy.png"
   },
   {
     "slug": "unbounce",
@@ -17617,7 +17890,8 @@
     "price_from": 37,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you already build landing pages in your site builder, CMS, or code without dedicated funnel pages."
+    "skip_if": "Skip if you already build landing pages in your site builder, CMS, or code without dedicated funnel pages.",
+    "logo": "/assets/logos/leadpages.png"
   },
   {
     "slug": "carrd",
@@ -17628,7 +17902,8 @@
     "price_from": 0,
     "billing_basis": "freemium_annual",
     "has_free_tier": true,
-    "skip_if": "Skip if you need multi-page sites, complex CMS collections, or heavy ecommerce/backend features."
+    "skip_if": "Skip if you need multi-page sites, complex CMS collections, or heavy ecommerce/backend features.",
+    "logo": "/assets/logos/carrd.png"
   },
   {
     "slug": "webflow",
@@ -17663,7 +17938,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want raw code control, low-cost static hosting, or full ownership outside Wix's ecosystem."
+    "skip_if": "Skip if you want raw code control, low-cost static hosting, or full ownership outside Wix's ecosystem.",
+    "logo": "/assets/logos/wix.png"
   },
   {
     "slug": "squarespace",
@@ -17686,7 +17962,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run an online store or want lower fixed overhead than monthly commerce plans."
+    "skip_if": "Skip if you do not run an online store or want lower fixed overhead than monthly commerce plans.",
+    "logo": "/assets/logos/shopify.png"
   },
   {
     "slug": "woocommerce",
@@ -17697,7 +17974,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_hosting",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want to maintain a WordPress stack or prefer hosted commerce out of the box."
+    "skip_if": "Skip if you do not want to maintain a WordPress stack or prefer hosted commerce out of the box.",
+    "logo": "/assets/logos/woocommerce.png"
   },
   {
     "slug": "bigcommerce",
@@ -17708,7 +17986,8 @@
     "price_from": 29,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need hosted multi-channel/B2B commerce features or prefer a simpler setup."
+    "skip_if": "Skip if you do not need hosted multi-channel/B2B commerce features or prefer a simpler setup.",
+    "logo": "/assets/logos/bigcommerce.png"
   },
   {
     "slug": "magento",
@@ -17719,7 +17998,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_enterprise",
     "has_free_tier": true,
-    "skip_if": "Skip if you lack dedicated PHP/hosting engineering capacity for heavy storefront maintenance."
+    "skip_if": "Skip if you lack dedicated PHP/hosting engineering capacity for heavy storefront maintenance.",
+    "logo": "/assets/logos/magento.png"
   },
   {
     "slug": "prestashop",
@@ -17730,7 +18010,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_addon",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer a fully hosted storefront or do not want to manage self-hosted commerce modules."
+    "skip_if": "Skip if you prefer a fully hosted storefront or do not want to manage self-hosted commerce modules.",
+    "logo": "/assets/logos/prestashop.png"
   },
   {
     "slug": "ecwid",
@@ -17741,7 +18022,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a standalone full-featured store platform rather than an embeddable storefront widget."
+    "skip_if": "Skip if you want a standalone full-featured store platform rather than an embeddable storefront widget.",
+    "logo": "/assets/logos/ecwid.png"
   },
   {
     "slug": "gumroad",
@@ -17752,7 +18034,8 @@
     "price_from": 0,
     "billing_basis": "sales_fee_or_free",
     "has_free_tier": true,
-    "skip_if": "Skip if you want lower per-sale fee cuts at higher volume or full custom checkout/subscription control."
+    "skip_if": "Skip if you want lower per-sale fee cuts at higher volume or full custom checkout/subscription control.",
+    "logo": "/assets/logos/gumroad.png"
   },
   {
     "slug": "lemon-squeezy",
@@ -17763,7 +18046,8 @@
     "price_from": 0,
     "billing_basis": "merchant_of_record_fee",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not sell digital products/SaaS globally or prefer direct payment processor rates."
+    "skip_if": "Skip if you do not sell digital products/SaaS globally or prefer direct payment processor rates.",
+    "logo": "/assets/logos/lemon-squeezy.png"
   },
   {
     "slug": "paddle",
@@ -17774,7 +18058,8 @@
     "price_from": 0,
     "billing_basis": "merchant_of_record_fee",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer direct gateway billing over merchant-of-record tax/compliance fee structures."
+    "skip_if": "Skip if you prefer direct gateway billing over merchant-of-record tax/compliance fee structures.",
+    "logo": "/assets/logos/paddle.png"
   },
   {
     "slug": "stripe",
@@ -17785,7 +18070,8 @@
     "price_from": 0,
     "billing_basis": "transaction_fee",
     "has_free_tier": true,
-    "skip_if": "Skip if Stripe is unsupported in your target payout setup or you need a turnkey no-code storefront."
+    "skip_if": "Skip if Stripe is unsupported in your target payout setup or you need a turnkey no-code storefront.",
+    "logo": "/assets/logos/stripe.png"
   },
   {
     "slug": "paypal",
@@ -17796,7 +18082,8 @@
     "price_from": 0,
     "billing_basis": "transaction_fee",
     "has_free_tier": true,
-    "skip_if": "Skip if buyer dispute/hold policies or checkout flows do not fit your payment setup."
+    "skip_if": "Skip if buyer dispute/hold policies or checkout flows do not fit your payment setup.",
+    "logo": "/assets/logos/paypal.png"
   },
   {
     "slug": "authorize-net",
@@ -17807,7 +18094,8 @@
     "price_from": 25,
     "billing_basis": "monthly_plus_fee",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need traditional merchant-account gateway routing or prefer modern developer APIs."
+    "skip_if": "Skip if you do not need traditional merchant-account gateway routing or prefer modern developer APIs.",
+    "logo": "/assets/logos/authorize-net.png"
   },
   {
     "slug": "chargebee",
@@ -17818,7 +18106,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_revenue_tier",
     "has_free_tier": true,
-    "skip_if": "Skip if your subscription logic is simple enough for Stripe Billing alone or you want zero billing-layer overhead."
+    "skip_if": "Skip if your subscription logic is simple enough for Stripe Billing alone or you want zero billing-layer overhead.",
+    "logo": "/assets/logos/chargebee.png"
   },
   {
     "slug": "recurly",
@@ -17829,7 +18118,8 @@
     "price_from": 0,
     "billing_basis": "tier_or_custom",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need complex recurring billing/dunning workflows or prefer a simpler payment stack."
+    "skip_if": "Skip if you do not need complex recurring billing/dunning workflows or prefer a simpler payment stack.",
+    "logo": "/assets/logos/recurly.png"
   },
   {
     "slug": "zuora",
@@ -17840,7 +18130,8 @@
     "price_from": 0,
     "billing_basis": "enterprise_quote",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small or mid-sized team that does not need enterprise order-to-revenue ERP."
+    "skip_if": "Skip if you are a small or mid-sized team that does not need enterprise order-to-revenue ERP.",
+    "logo": "/assets/logos/zuora.png"
   },
   {
     "slug": "memberstack",
@@ -17851,7 +18142,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need gated memberships/auth on Webflow or custom sites, or prefer full-stack auth."
+    "skip_if": "Skip if you do not need gated memberships/auth on Webflow or custom sites, or prefer full-stack auth.",
+    "logo": "/assets/logos/memberstack.png"
   },
   {
     "slug": "outseta",
@@ -17862,7 +18154,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer separate best-of-breed tools for auth, billing, CRM, and helpdesk rather than an all-in-one."
+    "skip_if": "Skip if you prefer separate best-of-breed tools for auth, billing, CRM, and helpdesk rather than an all-in-one.",
+    "logo": "/assets/logos/outseta.png"
   },
   {
     "slug": "circle",
@@ -17885,7 +18178,8 @@
     "price_from": 99,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want full white-label branding, custom domains, or deep LMS/course structure outside community feeds."
+    "skip_if": "Skip if you want full white-label branding, custom domains, or deep LMS/course structure outside community feeds.",
+    "logo": "/assets/logos/skool.png"
   },
   {
     "slug": "mighty-networks",
@@ -17896,7 +18190,8 @@
     "price_from": 41,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not run a community/course/membership app or want lower entry costs."
+    "skip_if": "Skip if you do not run a community/course/membership app or want lower entry costs.",
+    "logo": "/assets/logos/mighty-networks.png"
   },
   {
     "slug": "teachable",
@@ -17919,7 +18214,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not host structured courses or prefer a lighter digital-product checkout."
+    "skip_if": "Skip if you do not host structured courses or prefer a lighter digital-product checkout.",
+    "logo": "/assets/logos/thinkific.png"
   },
   {
     "slug": "kajabi",
@@ -17930,7 +18226,8 @@
     "price_from": 89,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need an all-in-one course, email, website, and funnel suite or want a lower starting price."
+    "skip_if": "Skip if you do not need an all-in-one course, email, website, and funnel suite or want a lower starting price.",
+    "logo": "/assets/logos/kajabi.png"
   },
   {
     "slug": "podia",
@@ -17941,7 +18238,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you need heavy course/community customization or prefer dedicated email/commerce tools."
+    "skip_if": "Skip if you need heavy course/community customization or prefer dedicated email/commerce tools.",
+    "logo": "/assets/logos/podia.png"
   },
   {
     "slug": "learnworlds",
@@ -17964,7 +18262,8 @@
     "price_from": 59,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not sell digital products/offers via checkout upsell pages or already have checkout flows."
+    "skip_if": "Skip if you do not sell digital products/offers via checkout upsell pages or already have checkout flows.",
+    "logo": "/assets/logos/samcart.png"
   },
   {
     "slug": "thrivecart",
@@ -17975,7 +18274,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer recurring SaaS maintenance/updates or do not run checkout funnels."
+    "skip_if": "Skip if you prefer recurring SaaS maintenance/updates or do not run checkout funnels.",
+    "logo": "/assets/logos/thrivecart.png"
   },
   {
     "slug": "systeme-io",
@@ -17986,7 +18286,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you need advanced design/custom code freedom or heavy multi-channel marketing automation beyond funnels/email."
+    "skip_if": "Skip if you need advanced design/custom code freedom or heavy multi-channel marketing automation beyond funnels/email.",
+    "logo": "/assets/logos/systeme-io.png"
   },
   {
     "slug": "clickfunnels",
@@ -17997,7 +18298,8 @@
     "price_from": 97,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you build pages/funnels in your own site stack or want lower monthly funnel costs."
+    "skip_if": "Skip if you build pages/funnels in your own site stack or want lower monthly funnel costs.",
+    "logo": "/assets/logos/clickfunnels.png"
   },
   {
     "slug": "kartra",
@@ -18008,7 +18310,8 @@
     "price_from": 119,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not need an all-in-one funnel, email, membership, and helpdesk suite."
+    "skip_if": "Skip if you do not need an all-in-one funnel, email, membership, and helpdesk suite.",
+    "logo": "/assets/logos/kartra.png"
   },
   {
     "slug": "builderall",
@@ -18019,7 +18322,8 @@
     "price_from": 0,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer focused, modern tools over a broad bundle of website, funnel, and marketing apps."
+    "skip_if": "Skip if you prefer focused, modern tools over a broad bundle of website, funnel, and marketing apps.",
+    "logo": "/assets/logos/builderall.png"
   },
   {
     "slug": "groove-cm",
@@ -18030,7 +18334,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer a single dedicated funnel/site/email platform over a multi-app suite."
+    "skip_if": "Skip if you prefer a single dedicated funnel/site/email platform over a multi-app suite.",
+    "logo": "/assets/logos/groove-cm.png"
   },
   {
     "slug": "hotjar",
@@ -18041,7 +18346,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if session/heatmap quotas on lower tiers are too tight or you already use product analytics/replays."
+    "skip_if": "Skip if session/heatmap quotas on lower tiers are too tight or you already use product analytics/replays.",
+    "logo": "/assets/logos/hotjar.png"
   },
   {
     "slug": "microsoft-clarity",
@@ -18052,7 +18358,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not analyze user heatmaps/session recordings or prefer privacy-minimal aggregate metrics."
+    "skip_if": "Skip if you do not analyze user heatmaps/session recordings or prefer privacy-minimal aggregate metrics.",
+    "logo": "/assets/logos/microsoft-clarity.png"
   },
   {
     "slug": "fullstory",
@@ -18063,7 +18370,8 @@
     "price_from": 0,
     "billing_basis": "custom_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you are a small site/app that does not need enterprise session replay, frustration signals, and product analytics."
+    "skip_if": "Skip if you are a small site/app that does not need enterprise session replay, frustration signals, and product analytics.",
+    "logo": "/assets/logos/fullstory.png"
   },
   {
     "slug": "logrocket",
@@ -18074,7 +18382,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if session/error replay quotas on lower tiers fill up fast or you already debug logs/telemetry elsewhere."
+    "skip_if": "Skip if session/error replay quotas on lower tiers fill up fast or you already debug logs/telemetry elsewhere.",
+    "logo": "/assets/logos/logrocket.png"
   },
   {
     "slug": "posthog",
@@ -18085,7 +18394,8 @@
     "price_from": 0,
     "billing_basis": "usage_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if unthrottled event tracking spikes past free event thresholds without caps."
+    "skip_if": "Skip if unthrottled event tracking spikes past free event thresholds without caps.",
+    "logo": "/assets/logos/posthog.png"
   },
   {
     "slug": "mixpanel",
@@ -18120,7 +18430,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_custom",
     "has_free_tier": true,
-    "skip_if": "Skip if autocapture event volume grows costly or you prefer explicit event tracking in your analytics stack."
+    "skip_if": "Skip if autocapture event volume grows costly or you prefer explicit event tracking in your analytics stack.",
+    "logo": "/assets/logos/heap.png"
   },
   {
     "slug": "segment",
@@ -18131,7 +18442,8 @@
     "price_from": 0,
     "billing_basis": "freemium_mtu_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you only send events to one or two destinations and do not need a central CDP router."
+    "skip_if": "Skip if you only send events to one or two destinations and do not need a central CDP router.",
+    "logo": "/assets/logos/segment.png"
   },
   {
     "slug": "rudderstack",
@@ -18142,7 +18454,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need customer data event pipelines/routing or prefer a single direct analytics SDK."
+    "skip_if": "Skip if you do not need customer data event pipelines/routing or prefer a single direct analytics SDK.",
+    "logo": "/assets/logos/rudderstack.png"
   },
   {
     "slug": "snowflake",
@@ -18153,7 +18466,8 @@
     "price_from": 0,
     "billing_basis": "usage_credit",
     "has_free_tier": true,
-    "skip_if": "Skip if your data volume is small or you do not need cloud data warehousing and SQL/data pipelines."
+    "skip_if": "Skip if your data volume is small or you do not need cloud data warehousing and SQL/data pipelines.",
+    "logo": "/assets/logos/snowflake.png"
   },
   {
     "slug": "bigquery",
@@ -18164,7 +18478,8 @@
     "price_from": 0,
     "billing_basis": "usage_query_storage",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run SQL analytics/warehousing on large datasets or prefer simpler app databases."
+    "skip_if": "Skip if you do not run SQL analytics/warehousing on large datasets or prefer simpler app databases.",
+    "logo": "/assets/logos/bigquery.png"
   },
   {
     "slug": "databricks",
@@ -18175,7 +18490,8 @@
     "price_from": 0,
     "billing_basis": "usage_dbu",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not run heavy data engineering, lakehouse pipelines, or ML/Spark workloads."
+    "skip_if": "Skip if you do not run heavy data engineering, lakehouse pipelines, or ML/Spark workloads.",
+    "logo": "/assets/logos/databricks.png"
   },
   {
     "slug": "looker-studio",
@@ -18197,7 +18513,8 @@
     "price_from": 15,
     "billing_basis": "per_user_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free BI tool or do not need rich interactive visual analytics and dashboards."
+    "skip_if": "Skip if you want a free BI tool or do not need rich interactive visual analytics and dashboards.",
+    "logo": "/assets/logos/tableau.png"
   },
   {
     "slug": "power-bi",
@@ -18208,7 +18525,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your data/reporting lives outside Microsoft's ecosystem or you prefer lightweight dashboards."
+    "skip_if": "Skip if your data/reporting lives outside Microsoft's ecosystem or you prefer lightweight dashboards.",
+    "logo": "/assets/logos/power-bi.png"
   },
   {
     "slug": "metabase",
@@ -18219,7 +18537,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not want to host or configure a BI/SQL dashboard layer over your database."
+    "skip_if": "Skip if you do not want to host or configure a BI/SQL dashboard layer over your database.",
+    "logo": "/assets/logos/metabase.png"
   },
   {
     "slug": "figma",
@@ -18242,7 +18561,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your team already whiteboards/brainstorms in another canvas or does not use Figma."
+    "skip_if": "Skip if your team already whiteboards/brainstorms in another canvas or does not use Figma.",
+    "logo": "/assets/logos/figjam.png"
   },
   {
     "slug": "canva",
@@ -18265,7 +18585,8 @@
     "price_from": 23,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if lightweight editors, web design tools, or local scripts already cover your raster editing needs."
+    "skip_if": "Skip if lightweight editors, web design tools, or local scripts already cover your raster editing needs.",
+    "logo": "/assets/logos/adobe-photoshop.png"
   },
   {
     "slug": "adobe-illustrator",
@@ -18276,7 +18597,8 @@
     "price_from": 23,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you rarely create scalable vector artwork/logos or already use a vector editor."
+    "skip_if": "Skip if you rarely create scalable vector artwork/logos or already use a vector editor.",
+    "logo": "/assets/logos/adobe-illustrator.png"
   },
   {
     "slug": "adobe-premiere-pro",
@@ -18287,7 +18609,8 @@
     "price_from": 23,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if short-form/browser editors or lightweight NLEs already fit your video editing workflow."
+    "skip_if": "Skip if short-form/browser editors or lightweight NLEs already fit your video editing workflow.",
+    "logo": "/assets/logos/adobe-premiere-pro.png"
   },
   {
     "slug": "adobe-after-effects",
@@ -18298,7 +18621,8 @@
     "price_from": 23,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not create motion graphics, compositing, or VFX animations."
+    "skip_if": "Skip if you do not create motion graphics, compositing, or VFX animations.",
+    "logo": "/assets/logos/adobe-after-effects.png"
   },
   {
     "slug": "adobe-indesign",
@@ -18309,7 +18633,8 @@
     "price_from": 23,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not layout multi-page print/editorial documents, catalogs, or books."
+    "skip_if": "Skip if you do not layout multi-page print/editorial documents, catalogs, or books.",
+    "logo": "/assets/logos/adobe-indesign.png"
   },
   {
     "slug": "adobe-xd",
@@ -18320,7 +18645,8 @@
     "price_from": 0,
     "billing_basis": "legacy_or_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you design UI/prototypes in Figma or active tools rather than maintaining legacy XD files."
+    "skip_if": "Skip if you design UI/prototypes in Figma or active tools rather than maintaining legacy XD files.",
+    "logo": "/assets/logos/adobe-xd.png"
   },
   {
     "slug": "sketch",
@@ -18331,7 +18657,8 @@
     "price_from": 10,
     "billing_basis": "per_editor_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you work outside macOS or your design team already standardizes on Figma."
+    "skip_if": "Skip if you work outside macOS or your design team already standardizes on Figma.",
+    "logo": "/assets/logos/sketch.png"
   },
   {
     "slug": "affinity-photo",
@@ -18342,7 +18669,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer cloud/subscription collaboration or already cover photo edits with lighter tools."
+    "skip_if": "Skip if you prefer cloud/subscription collaboration or already cover photo edits with lighter tools.",
+    "logo": "/assets/logos/affinity-photo.png"
   },
   {
     "slug": "affinity-designer",
@@ -18353,7 +18681,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you need cloud team co-editing or already cover vector/UI design elsewhere."
+    "skip_if": "Skip if you need cloud team co-editing or already cover vector/UI design elsewhere.",
+    "logo": "/assets/logos/affinity-designer.png"
   },
   {
     "slug": "affinity-publisher",
@@ -18364,7 +18693,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you rarely lay out multi-page print/editorial documents or do not need desktop publishing."
+    "skip_if": "Skip if you rarely lay out multi-page print/editorial documents or do not need desktop publishing.",
+    "logo": "/assets/logos/affinity-publisher.png"
   },
   {
     "slug": "davinci-resolve",
@@ -18375,7 +18705,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_license",
     "has_free_tier": true,
-    "skip_if": "Skip if your hardware struggles with heavy timeline/Fusion/color workloads or a lighter editor suffices."
+    "skip_if": "Skip if your hardware struggles with heavy timeline/Fusion/color workloads or a lighter editor suffices.",
+    "logo": "/assets/logos/davinci-resolve.png"
   },
   {
     "slug": "final-cut-pro",
@@ -18386,7 +18717,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you work on Windows/Linux or prefer cross-platform/cloud video editing workflows."
+    "skip_if": "Skip if you work on Windows/Linux or prefer cross-platform/cloud video editing workflows.",
+    "logo": "/assets/logos/final-cut-pro.png"
   },
   {
     "slug": "capcut",
@@ -18397,7 +18729,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if pro/export paywalls block key features or you edit long-form/desktop projects in a fuller NLE."
+    "skip_if": "Skip if pro/export paywalls block key features or you edit long-form/desktop projects in a fuller NLE.",
+    "logo": "/assets/logos/capcut.png"
   },
   {
     "slug": "lottiefiles",
@@ -18408,7 +18741,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not embed lightweight JSON/Lottie animations on web or mobile apps."
+    "skip_if": "Skip if you do not embed lightweight JSON/Lottie animations on web or mobile apps.",
+    "logo": "/assets/logos/lottiefiles.png"
   },
   {
     "slug": "rive",
@@ -18419,7 +18753,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need interactive state-machine animations in apps/games or prefer static graphics."
+    "skip_if": "Skip if you do not need interactive state-machine animations in apps/games or prefer static graphics.",
+    "logo": "/assets/logos/rive.png"
   },
   {
     "slug": "spline",
@@ -18430,7 +18765,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not embed interactive 3D web scenes or prefer traditional 2D/code graphics."
+    "skip_if": "Skip if you do not embed interactive 3D web scenes or prefer traditional 2D/code graphics.",
+    "logo": "/assets/logos/spline.png"
   },
   {
     "slug": "blender",
@@ -18441,7 +18777,8 @@
     "price_from": 0,
     "billing_basis": "open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not work with 3D modeling, animation, or rendering or lack GPU/CPU rendering headroom."
+    "skip_if": "Skip if you do not work with 3D modeling, animation, or rendering or lack GPU/CPU rendering headroom.",
+    "logo": "/assets/logos/blender.png"
   },
   {
     "slug": "cinema-4d",
@@ -18452,7 +18789,8 @@
     "price_from": 0,
     "billing_basis": "subscription_or_tier",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not do commercial 3D motion graphics/C4D pipelines or prefer free/lower-cost 3D tools."
+    "skip_if": "Skip if you do not do commercial 3D motion graphics/C4D pipelines or prefer free/lower-cost 3D tools.",
+    "logo": "/assets/logos/cinema-4d.png"
   },
   {
     "slug": "autocad",
@@ -18463,7 +18801,8 @@
     "price_from": 0,
     "billing_basis": "subscription_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not work with 2D/3D CAD drafting, architectural/engineering drawings, or DWG workflows."
+    "skip_if": "Skip if you do not work with 2D/3D CAD drafting, architectural/engineering drawings, or DWG workflows.",
+    "logo": "/assets/logos/autocad.png"
   },
   {
     "slug": "fusion-360",
@@ -18474,7 +18813,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_subscription",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not design mechanical parts, 3D-printable models, or CAD/CAM assemblies."
+    "skip_if": "Skip if you do not design mechanical parts, 3D-printable models, or CAD/CAM assemblies.",
+    "logo": "/assets/logos/fusion-360.png"
   },
   {
     "slug": "miro",
@@ -18485,7 +18825,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your team already collaborates on another whiteboard/canvas or free board limits fit."
+    "skip_if": "Skip if your team already collaborates on another whiteboard/canvas or free board limits fit.",
+    "logo": "/assets/logos/miro.png"
   },
   {
     "slug": "whimsical",
@@ -18496,7 +18837,8 @@
     "price_from": 0,
     "billing_basis": "freemium_editor_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer heavy enterprise diagramming or already sketch flows in another canvas."
+    "skip_if": "Skip if you prefer heavy enterprise diagramming or already sketch flows in another canvas.",
+    "logo": "/assets/logos/whimsical.png"
   },
   {
     "slug": "lucidchart",
@@ -18507,7 +18849,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if free/simpler diagramming tools already cover your flowcharts, org charts, and system diagrams."
+    "skip_if": "Skip if free/simpler diagramming tools already cover your flowcharts, org charts, and system diagrams.",
+    "logo": "/assets/logos/lucidchart.png"
   },
   {
     "slug": "draw-io",
@@ -18518,7 +18861,8 @@
     "price_from": 0,
     "billing_basis": "free_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you want AI-generated diagrams or polished marketing visuals over clean technical diagrams."
+    "skip_if": "Skip if you want AI-generated diagrams or polished marketing visuals over clean technical diagrams.",
+    "logo": "/assets/logos/draw-io.png"
   },
   {
     "slug": "xmind",
@@ -18529,7 +18873,8 @@
     "price_from": 0,
     "billing_basis": "freemium_plan",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use mind maps for brainstorming/outlining or prefer plain docs/notes."
+    "skip_if": "Skip if you do not use mind maps for brainstorming/outlining or prefer plain docs/notes.",
+    "logo": "/assets/logos/xmind.png"
   },
   {
     "slug": "mindmeister",
@@ -18540,7 +18885,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need collaborative mind mapping or already organize ideas in notes/boards."
+    "skip_if": "Skip if you do not need collaborative mind mapping or already organize ideas in notes/boards.",
+    "logo": "/assets/logos/mindmeister.png"
   },
   {
     "slug": "obsidian",
@@ -18551,7 +18897,8 @@
     "price_from": 0,
     "billing_basis": "free_local_or_addon",
     "has_free_tier": true,
-    "skip_if": "Skip if you want zero local vault/plugin setup or prefer cloud-native collaborative docs."
+    "skip_if": "Skip if you want zero local vault/plugin setup or prefer cloud-native collaborative docs.",
+    "logo": "/assets/logos/obsidian.png"
   },
   {
     "slug": "logseq",
@@ -18562,7 +18909,8 @@
     "price_from": 0,
     "billing_basis": "open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer linear/folder-based notes over block-outliner and graph-linked note workflows."
+    "skip_if": "Skip if you prefer linear/folder-based notes over block-outliner and graph-linked note workflows.",
+    "logo": "/assets/logos/logseq.png"
   },
   {
     "slug": "roam-research",
@@ -18573,7 +18921,8 @@
     "price_from": 15,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier or prefer local files/simpler notes over a paid networked outliner."
+    "skip_if": "Skip if you want a free tier or prefer local files/simpler notes over a paid networked outliner.",
+    "logo": "/assets/logos/roam-research.png"
   },
   {
     "slug": "craft",
@@ -18584,7 +18933,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need rich formatted docs/notes or free block limits constrain your documents."
+    "skip_if": "Skip if you do not need rich formatted docs/notes or free block limits constrain your documents.",
+    "logo": "/assets/logos/craft.png"
   },
   {
     "slug": "capacities",
@@ -18595,7 +18945,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if object-based note modeling feels heavy or your current notes/tasks setup already works."
+    "skip_if": "Skip if object-based note modeling feels heavy or your current notes/tasks setup already works.",
+    "logo": "/assets/logos/capacities.png"
   },
   {
     "slug": "anytype",
@@ -18606,7 +18957,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_local",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer straightforward cloud/markdown notes over local-first object graphs and sync."
+    "skip_if": "Skip if you prefer straightforward cloud/markdown notes over local-first object graphs and sync.",
+    "logo": "/assets/logos/anytype.png"
   },
   {
     "slug": "heptabase",
@@ -18617,7 +18969,8 @@
     "price_from": 0,
     "billing_basis": "trial_or_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not organize research visually on whiteboards/cards or prefer linear notes."
+    "skip_if": "Skip if you do not organize research visually on whiteboards/cards or prefer linear notes.",
+    "logo": "/assets/logos/heptabase.png"
   },
   {
     "slug": "tana",
@@ -18628,7 +18981,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a low-friction note/task app rather than supertags, nodes, and structured outlines."
+    "skip_if": "Skip if you want a low-friction note/task app rather than supertags, nodes, and structured outlines.",
+    "logo": "/assets/logos/tana.png"
   },
   {
     "slug": "bear",
@@ -18639,7 +18993,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you work on Windows/Android/web or do not need Apple-ecosystem markdown notes."
+    "skip_if": "Skip if you work on Windows/Android/web or do not need Apple-ecosystem markdown notes.",
+    "logo": "/assets/logos/bear.png"
   },
   {
     "slug": "ulysses",
@@ -18650,7 +19005,8 @@
     "price_from": 0,
     "billing_basis": "subscription_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not write long-form drafts/books in a subscription editor or prefer free/one-time tools."
+    "skip_if": "Skip if you do not write long-form drafts/books in a subscription editor or prefer free/one-time tools.",
+    "logo": "/assets/logos/ulysses.png"
   },
   {
     "slug": "ia-writer",
@@ -18661,7 +19017,8 @@
     "price_from": 0,
     "billing_basis": "license_or_subscription",
     "has_free_tier": false,
-    "skip_if": "Skip if you prefer rich formatting/WYSIWYG tools over distraction-free plain-text markdown writing."
+    "skip_if": "Skip if you prefer rich formatting/WYSIWYG tools over distraction-free plain-text markdown writing.",
+    "logo": "/assets/logos/ia-writer.png"
   },
   {
     "slug": "scrivener",
@@ -18672,7 +19029,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you write short articles/docs/code rather than complex novels, scripts, or research manuscripts."
+    "skip_if": "Skip if you write short articles/docs/code rather than complex novels, scripts, or research manuscripts.",
+    "logo": "/assets/logos/scrivener.png"
   },
   {
     "slug": "todoist",
@@ -18695,7 +19053,8 @@
     "price_from": 0,
     "billing_basis": "one_time_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you need cross-platform Windows/Android/web access or team collaboration features."
+    "skip_if": "Skip if you need cross-platform Windows/Android/web access or team collaboration features.",
+    "logo": "/assets/logos/things-3.png"
   },
   {
     "slug": "omnifocus",
@@ -18706,7 +19065,8 @@
     "price_from": 0,
     "billing_basis": "subscription_or_license",
     "has_free_tier": false,
-    "skip_if": "Skip if you do not use Apple devices or want a lighter task manager than full GTD project/perspective setups."
+    "skip_if": "Skip if you do not use Apple devices or want a lighter task manager than full GTD project/perspective setups.",
+    "logo": "/assets/logos/omnifocus.png"
   },
   {
     "slug": "ticktick",
@@ -18717,7 +19077,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if free task/habit/pomodoro limits fit your routine or your calendar/task app already suffices."
+    "skip_if": "Skip if free task/habit/pomodoro limits fit your routine or your calendar/task app already suffices.",
+    "logo": "/assets/logos/ticktick.png"
   },
   {
     "slug": "microsoft-to-do",
@@ -18728,7 +19089,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you need complex dependencies, subtasks, or project timelines beyond clean daily lists."
+    "skip_if": "Skip if you need complex dependencies, subtasks, or project timelines beyond clean daily lists.",
+    "logo": "/assets/logos/microsoft-to-do.png"
   },
   {
     "slug": "google-keep",
@@ -18739,7 +19101,8 @@
     "price_from": 0,
     "billing_basis": "free_tool",
     "has_free_tier": true,
-    "skip_if": "Skip if you need structured long-form documents, rich formatting, or deep project organization."
+    "skip_if": "Skip if you need structured long-form documents, rich formatting, or deep project organization.",
+    "logo": "/assets/logos/google-keep.png"
   },
   {
     "slug": "1password",
@@ -18750,7 +19113,8 @@
     "price_from": 0,
     "billing_basis": "trial_or_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free open-source vault or your browser/OS password manager already fits."
+    "skip_if": "Skip if you want a free open-source vault or your browser/OS password manager already fits.",
+    "logo": "/assets/logos/1password.png"
   },
   {
     "slug": "bitwarden",
@@ -18761,7 +19125,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer a built-in browser/OS manager and do not need cross-device vault sync or TOTP."
+    "skip_if": "Skip if you prefer a built-in browser/OS manager and do not need cross-device vault sync or TOTP.",
+    "logo": "/assets/logos/bitwarden.png"
   },
   {
     "slug": "dashlane",
@@ -18772,7 +19137,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if paid plan features like VPN/monitoring are unneeded or another password manager fits better."
+    "skip_if": "Skip if paid plan features like VPN/monitoring are unneeded or another password manager fits better.",
+    "logo": "/assets/logos/dashlane.png"
   },
   {
     "slug": "keeper",
@@ -18783,7 +19149,8 @@
     "price_from": 0,
     "billing_basis": "trial_or_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free personal tier or already manage credentials in another vault."
+    "skip_if": "Skip if you want a free personal tier or already manage credentials in another vault.",
+    "logo": "/assets/logos/keeper.png"
   },
   {
     "slug": "lastpass",
@@ -18794,7 +19161,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if single-device free restrictions or past security concerns push you toward another vault."
+    "skip_if": "Skip if single-device free restrictions or past security concerns push you toward another vault.",
+    "logo": "/assets/logos/lastpass.png"
   },
   {
     "slug": "nordpass",
@@ -18805,7 +19173,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you want a free open-source vault or your current password manager already covers your devices."
+    "skip_if": "Skip if you want a free open-source vault or your current password manager already covers your devices.",
+    "logo": "/assets/logos/nordpass.png"
   },
   {
     "slug": "tailscale",
@@ -18816,7 +19185,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need mesh private networking/VPN between devices or prefer public/managed endpoints."
+    "skip_if": "Skip if you do not need mesh private networking/VPN between devices or prefer public/managed endpoints.",
+    "logo": "/assets/logos/tailscale.png"
   },
   {
     "slug": "zerotier",
@@ -18827,7 +19197,8 @@
     "price_from": 0,
     "billing_basis": "freemium_node_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need virtual Ethernet/SD-WAN networking across devices or already use another mesh VPN."
+    "skip_if": "Skip if you do not need virtual Ethernet/SD-WAN networking across devices or already use another mesh VPN.",
+    "logo": "/assets/logos/zerotier.png"
   },
   {
     "slug": "wireguard",
@@ -18838,7 +19209,8 @@
     "price_from": 0,
     "billing_basis": "open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer managed mesh UIs or zero-config apps over setting up/maintaining WireGuard keys and peers."
+    "skip_if": "Skip if you prefer managed mesh UIs or zero-config apps over setting up/maintaining WireGuard keys and peers.",
+    "logo": "/assets/logos/wireguard.png"
   },
   {
     "slug": "proton-vpn",
@@ -18849,7 +19221,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need VPN privacy/routing or your current VPN/network setup already meets your needs."
+    "skip_if": "Skip if you do not need VPN privacy/routing or your current VPN/network setup already meets your needs.",
+    "logo": "/assets/logos/proton-vpn.png"
   },
   {
     "slug": "mullvad-vpn",
@@ -18860,7 +19233,8 @@
     "price_from": 5,
     "billing_basis": "monthly_flat",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier, port forwarding, or multi-year discounts over flat monthly privacy VPN pricing."
+    "skip_if": "Skip if you want a free tier, port forwarding, or multi-year discounts over flat monthly privacy VPN pricing.",
+    "logo": "/assets/logos/mullvad-vpn.png"
   },
   {
     "slug": "expressvpn",
@@ -18871,7 +19245,8 @@
     "price_from": 0,
     "billing_basis": "subscription_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier or lower-cost VPN plans and do not need ExpressVPN's specific servers/apps."
+    "skip_if": "Skip if you want a free tier or lower-cost VPN plans and do not need ExpressVPN's specific servers/apps.",
+    "logo": "/assets/logos/expressvpn.png"
   },
   {
     "slug": "surfshark",
@@ -18882,7 +19257,8 @@
     "price_from": 0,
     "billing_basis": "subscription_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier or prefer a simpler VPN client without extra bundle features."
+    "skip_if": "Skip if you want a free tier or prefer a simpler VPN client without extra bundle features.",
+    "logo": "/assets/logos/surfshark.png"
   },
   {
     "slug": "nordvpn",
@@ -18893,7 +19269,8 @@
     "price_from": 0,
     "billing_basis": "subscription_monthly",
     "has_free_tier": false,
-    "skip_if": "Skip if you want a free tier or already get sufficient speed/privacy from another VPN."
+    "skip_if": "Skip if you want a free tier or already get sufficient speed/privacy from another VPN.",
+    "logo": "/assets/logos/nordvpn.png"
   },
   {
     "slug": "postman",
@@ -18904,7 +19281,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer lightweight CLI/HTTP clients or Git-friendly API collections without cloud workspace limits."
+    "skip_if": "Skip if you prefer lightweight CLI/HTTP clients or Git-friendly API collections without cloud workspace limits.",
+    "logo": "/assets/logos/postman.png"
   },
   {
     "slug": "insomnia",
@@ -18915,7 +19293,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not test REST/GraphQL/gRPC APIs regularly or prefer another API client."
+    "skip_if": "Skip if you do not test REST/GraphQL/gRPC APIs regularly or prefer another API client.",
+    "logo": "/assets/logos/insomnia.png"
   },
   {
     "slug": "hoppscotch",
@@ -18926,7 +19305,8 @@
     "price_from": 0,
     "billing_basis": "free_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you need heavy enterprise API testing/mocking/monitoring suites beyond fast browser/CLI requests."
+    "skip_if": "Skip if you need heavy enterprise API testing/mocking/monitoring suites beyond fast browser/CLI requests.",
+    "logo": "/assets/logos/hoppscotch.png"
   },
   {
     "slug": "docker",
@@ -18937,7 +19317,8 @@
     "price_from": 0,
     "billing_basis": "freemium_or_open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if your apps do not benefit from containerization or your host machine lacks resources/need for containers."
+    "skip_if": "Skip if your apps do not benefit from containerization or your host machine lacks resources/need for containers.",
+    "logo": "/assets/logos/docker.png"
   },
   {
     "slug": "kubernetes",
@@ -18948,7 +19329,8 @@
     "price_from": 0,
     "billing_basis": "open_source_or_managed",
     "has_free_tier": true,
-    "skip_if": "Skip if your workload is small or straightforward enough for a single server, PaaS, or simple containers."
+    "skip_if": "Skip if your workload is small or straightforward enough for a single server, PaaS, or simple containers.",
+    "logo": "/assets/logos/kubernetes.png"
   },
   {
     "slug": "github",
@@ -18959,7 +19341,8 @@
     "price_from": 0,
     "billing_basis": "freemium_seat_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not use Git version control/repos or prefer another Git host or local workflow."
+    "skip_if": "Skip if you do not use Git version control/repos or prefer another Git host or local workflow.",
+    "logo": "/assets/logos/github.png"
   },
   {
     "slug": "gitlab",
@@ -18970,7 +19353,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your team already standardizes on GitHub or does not need integrated GitLab CI/CD and DevSecOps."
+    "skip_if": "Skip if your team already standardizes on GitHub or does not need integrated GitLab CI/CD and DevSecOps.",
+    "logo": "/assets/logos/gitlab.png"
   },
   {
     "slug": "bitbucket",
@@ -18981,7 +19365,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your code/workflows already live on GitHub or GitLab without Jira/Atlassian tie-ins."
+    "skip_if": "Skip if your code/workflows already live on GitHub or GitLab without Jira/Atlassian tie-ins.",
+    "logo": "/assets/logos/bitbucket.png"
   },
   {
     "slug": "jira",
@@ -18992,7 +19377,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if heavy issue/sprint configuration slows down your team and a lighter board or doc fits better."
+    "skip_if": "Skip if heavy issue/sprint configuration slows down your team and a lighter board or doc fits better.",
+    "logo": "/assets/logos/jira.png"
   },
   {
     "slug": "confluence",
@@ -19003,7 +19389,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if your team documentation lives outside Atlassian or a simpler wiki/doc tool works better."
+    "skip_if": "Skip if your team documentation lives outside Atlassian or a simpler wiki/doc tool works better.",
+    "logo": "/assets/logos/confluence.png"
   },
   {
     "slug": "sentry",
@@ -19014,7 +19401,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not monitor production app errors/performance or free event quotas cover your volume."
+    "skip_if": "Skip if you do not monitor production app errors/performance or free event quotas cover your volume.",
+    "logo": "/assets/logos/sentry.png"
   },
   {
     "slug": "datadog",
@@ -19025,7 +19413,8 @@
     "price_from": 0,
     "billing_basis": "freemium_host_or_usage",
     "has_free_tier": true,
-    "skip_if": "Skip if high host/custom-metric/log billing at scale exceeds your budget or a lighter observability stack fits."
+    "skip_if": "Skip if high host/custom-metric/log billing at scale exceeds your budget or a lighter observability stack fits.",
+    "logo": "/assets/logos/datadog.png"
   },
   {
     "slug": "new-relic",
@@ -19036,7 +19425,8 @@
     "price_from": 0,
     "billing_basis": "freemium_user_and_ingest",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not need full-stack APM/logs/infrastructure telemetry or your current monitoring suffices."
+    "skip_if": "Skip if you do not need full-stack APM/logs/infrastructure telemetry or your current monitoring suffices.",
+    "logo": "/assets/logos/new-relic.png"
   },
   {
     "slug": "grafana",
@@ -19058,7 +19448,8 @@
     "price_from": 0,
     "billing_basis": "open_source",
     "has_free_tier": true,
-    "skip_if": "Skip if you prefer hosted/managed time-series monitoring over operating Prometheus scraping, storage, and retention."
+    "skip_if": "Skip if you prefer hosted/managed time-series monitoring over operating Prometheus scraping, storage, and retention.",
+    "logo": "/assets/logos/prometheus.png"
   },
   {
     "slug": "uptimerobot",
@@ -19069,7 +19460,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not monitor HTTP/port/heartbeat uptime or free monitor/check intervals already cover your sites."
+    "skip_if": "Skip if you do not monitor HTTP/port/heartbeat uptime or free monitor/check intervals already cover your sites.",
+    "logo": "/assets/logos/uptimerobot.png"
   },
   {
     "slug": "better-stack",
@@ -19080,7 +19472,8 @@
     "price_from": 0,
     "billing_basis": "freemium_monthly",
     "has_free_tier": true,
-    "skip_if": "Skip if you do not combine uptime monitoring, incident alerting, and log management or prefer a simpler checker."
+    "skip_if": "Skip if you do not combine uptime monitoring, incident alerting, and log management or prefer a simpler checker.",
+    "logo": "/assets/logos/better-stack.png"
   },
   {
     "slug": "pingdom",
@@ -19091,6 +19484,7 @@
     "price_from": 10,
     "billing_basis": "monthly_plan",
     "has_free_tier": false,
-    "skip_if": "Skip if free uptime monitors or synthetic checks in your existing observability stack already cover your endpoints."
+    "skip_if": "Skip if free uptime monitors or synthetic checks in your existing observability stack already cover your endpoints.",
+    "logo": "/assets/logos/pingdom.png"
   }
 ]

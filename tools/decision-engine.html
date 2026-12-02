@@ -280,7 +280,7 @@
  <h3>Best Fit</h3>
  <p>Practical option for teams evaluating workflow fit and setup clarity.</p>
  </div>
- <div class="tn-pro-box skip">
+ <div class="tn-pro-box avoid">
  <h3>Skip If</h3>
  <p>Skip if your current stack already covers this need without added complexity.</p>
  </div>
@@ -762,7 +762,12 @@ function renderFilters(){
 
  // Platforms
  elPlatforms.innerHTML = "";
- var plats = web • iOS • Android;
+ var plats = [];
+ for(var pi=0;pi<tools.length;pi++){
+ var tp = tools[pi].platforms || [];
+ for(var pj=0;pj<tp.length;pj++){ if(tp[pj] && plats.indexOf(tp[pj]) === -1) plats.push(tp[pj]); }
+ }
+ plats.sort();
  for(var i=0;i<plats.length;i++){
  (function(plat){
  var chip = document.createElement("span");

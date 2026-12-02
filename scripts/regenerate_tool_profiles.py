@@ -20,7 +20,8 @@ import re
 import sys
 from pathlib import Path
 
-from tool_page_ux import alternative_info, ensure_tool_page_ux, render_review_section
+from tool_page_ux import alternative_info, ensure_tool_page_ux, render_decision_summary, render_review_section
+import profile_sections as ps
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_JSON_DIR = ROOT / "data" / "tools"
@@ -701,24 +702,25 @@ def generate_page(data: dict) -> str:
         cta_html = f'<a class="btn big" data-page="tool" data-pos="hero" data-tool="{esc(slug)}" href="{esc(cta_url)}" rel="sponsored nofollow noopener" target="_blank">Visit {esc(name)}</a>'
 
     # Build main content sections
+    cat_href = f"/category/{category_slug(cat)}.html"
     sections = []
+    sections.append(render_decision_summary(slug))
     sections.append(render_identity_section(data))
-    sections.append(render_best_for_section(data))
-    sections.append(render_pricing_section(data))
-    sections.append(render_capabilities_section(data))
-    sections.append(render_limitations_section(data))
-    sections.append(render_who_sections(data))
-    sections.append(render_alternatives_section(data))
+    sections.append(ps.render_pricing_cards(data))
+    sections.append(ps.render_features(data))
+    sections.append(ps.render_pros_cons(data))
+    sections.append(ps.render_who_uses(data))
+    sections.append(ps.render_alternative_cards(data, slug))
     sections.append(render_comparisons_section(data))
-    sections.append(render_evidence_section(data))
-    sections.append(render_faq_section(data))
-    sections.append(render_affiliate_disclosure(data))
     sections.append(render_review_section(slug, name))
+    sections.append(ps.render_faq(data, slug))
+    sections.append(render_evidence_section(data))
+    sections.append(render_affiliate_disclosure(data))
 
     main_content = "\n".join(s for s in sections if s)
 
     # Build aside
-    aside_html = render_aside(data)
+    aside_html = ps.render_snapshot(data, slug, cat, cat_href, cta_url)
 
     # Structured data
     breadcrumb_json = json.dumps({
@@ -800,12 +802,12 @@ def generate_page(data: dict) -> str:
     html_parts.append(f'<script type="application/ld+json">{breadcrumb_json}</script>')
     html_parts.append(f'<script type="application/ld+json">{article_json}</script>')
     html_parts.append('<meta name="robots" content="index,follow,max-image-preview:large">')
-    html_parts.append('</head><body>')
+    html_parts.append('</head><body class="tn-profile">')
     html_parts.append('')
     html_parts.append('<a class="skip" href="#top">Skip to content</a>')
 
     # Header
-    html_parts.append('<header class="top"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a>')
+    html_parts.append('<header class="top light"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a>')
     html_parts.append('<nav aria-label="Main"><a href="/tools/index.html" aria-current="page">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav>')
     html_parts.append('<button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div>')
     html_parts.append('<nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header>')
@@ -815,25 +817,13 @@ def generate_page(data: dict) -> str:
 
     # Hero
     cat_slug = category_slug(cat)
-    html_parts.append(f'<section class="hero phero"><div aria-hidden="true" class="hero-bg"><i class="blob b1"></i><i class="blob b2"></i><div class="gridlines"></div></div>')
-    html_parts.append(f'<div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/category/{esc(cat_slug)}.html">{esc(cat)}</a></li><li aria-current="page">{h1}</li></ol></nav>')
-    html_parts.append(f'<div class="p-plate"><div class="plate">{logo_html}</div><span class="badge">{esc(cat)}</span></div>')
-    html_parts.append(f'<p class="eyebrow">Tool review   {esc(cat)}</p>')
-    html_parts.append(f'<h1>{h1}</h1>')
-    # Hero lede — proper decision summary using use_cases
-    if use_cases:
-        if len(use_cases) == 1:
-            hero_text = use_cases[0]
-        elif len(use_cases) == 2:
-            hero_text = f"{use_cases[0]} and {use_cases[1]}"
-        else:
-            hero_text = ", ".join(use_cases[:-1]) + f", and {use_cases[-1]}"
-        html_parts.append(f'<p class="lede">{esc(name)} is a {esc(cat).lower()} tool that helps you {esc(hero_text)}. This review covers verified pricing, real limitations, and who should choose or skip it.</p>')
-    fit_link = '<a class="lnk" href="#best-for">Who it is for</a>' if any('id="best-for"' in section for section in sections) else ""
-    html_parts.append(f'<div class="s-cta">{cta_html}{fit_link}</div>')
+    html_parts.append('<section class="hero phero pp-hero">')
+    html_parts.append(f'<div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/category/{esc(cat_slug)}.html">{esc(cat)}</a></li><li aria-current="page">{esc(name)}</li></ol></nav>')
+    html_parts.append(ps.render_product_header(data, slug, cat, cat_href, cta_url))
     if reviewed_month:
-        html_parts.append(f'<div class="pmeta"><span>{esc(reviewed_month)}</span><a href="/about.html">How we research and choose tools</a></div>')
+        html_parts.append(f'<div class="pmeta"><span>{esc(reviewed_month)}</span><a href="/how-we-test.html">How we research and verify tools</a></div>')
     html_parts.append("</div></section>")
+    html_parts.append(ps.render_tab_nav(sections))
 
     # Trust strip
     html_parts.append('<div class="wrap tn-trust-strip"><p class="tn-research-line">ToolNest Research &middot; <a href="/how-we-test.html">Research-based profile</a></p><p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p></div>')

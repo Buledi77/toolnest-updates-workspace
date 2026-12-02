@@ -914,7 +914,7 @@ def add_editorial_strip(content: str, path: Path, config: dict) -> str:
         '<p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>'
         "</div>"
     )
-    marker = content.find("</section>", content.find('<section class="hero phero"'))
+    marker = content.find("</section>", content.find('<section class="hero phero'))
     if marker == -1:
         return content
     return content[: marker + len("</section>")] + strip + content[marker + len("</section>") :]
@@ -1285,14 +1285,14 @@ def add_breadcrumbs(content: str, items: list[tuple[str, str | None]]) -> str:
         else:
             links.append(f'<li aria-current="page">{escaped}</li>')
     nav = '<nav aria-label="Breadcrumb" class="crumbs"><ol>' + "".join(links) + "</ol></nav>"
-    hero = re.search(r'<section class="hero phero"[^>]*>', content, re.IGNORECASE)
+    hero = re.search(r'<section class="hero phero(?: [^"]*)?"[^>]*>', content, re.IGNORECASE)
     if hero:
         wrap = re.search(r'<div class="wrap">', content[hero.end() :], re.IGNORECASE)
         if wrap:
             insert_at = hero.end() + wrap.end()
             return content[:insert_at] + nav + content[insert_at:]
         return content[: hero.end()] + nav + content[hero.end() :]
-    return content.replace("<main", f"<main>{nav}", 1)
+    return re.sub(r"<main\b([^>]*)>", lambda m: f"<main{m.group(1)}>{nav}", content, count=1)
 
 
 def add_breadcrumb_schema(

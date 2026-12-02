@@ -18,9 +18,33 @@
     return "★".repeat(filled) + "☆".repeat(5 - filled);
   }
 
+  var headerRating = document.querySelector("[data-tn-header-rating]");
+
+  function renderHeaderRating(stats) {
+    if (!headerRating) return;
+    var starsEl = document.createElement("span");
+    starsEl.className = "pp-stars";
+    starsEl.setAttribute("aria-hidden", "true");
+    var label = document.createElement("span");
+    var link = document.createElement("a");
+    link.href = "#user-reviews";
+    if (stats.count > 0) {
+      starsEl.textContent = stars(stats.averageRating);
+      label.textContent = stats.averageRating.toFixed(1) + " / 5 from " + stats.count + " " +
+        (stats.count === 1 ? "review" : "reviews") + (stats.source === "local" ? " (this browser)" : "");
+      link.textContent = "Read reviews";
+    } else {
+      starsEl.textContent = stars(0);
+      label.textContent = "No published ratings yet";
+      link.textContent = "Be the first to review";
+    }
+    headerRating.replaceChildren(starsEl, label, link);
+  }
+
   function renderSummary() {
-    if (!summary) return;
     var stats = api.getStats(toolSlug);
+    renderHeaderRating(stats);
+    if (!summary) return;
     if (stats.count > 0) {
       summary.textContent = stars(stats.averageRating) + " " +
         stats.averageRating.toFixed(1) + " / 5 · " + stats.count + " " +

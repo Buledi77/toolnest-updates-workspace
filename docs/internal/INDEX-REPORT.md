@@ -20,7 +20,7 @@ Current allowlist overrides: /, /about.html, /affiliate-disclosure.html, /altern
 | `data` | 0 | 1 | 1 |
 | `goals` | 10 | 0 | 10 |
 | `root` | 9 | 0 | 9 |
-| `tools` | 116 | 46 | 162 |
+| `tools` | 135 | 27 | 162 |
 
 ## Noindex pages
 
@@ -139,56 +139,37 @@ Current allowlist overrides: /, /about.html, /affiliate-disclosure.html, /altern
 - None
 
 ### `tools`
-- `/tools/activecampaign.html` (274 words; below the configured minimum word threshold)
-- `/tools/beautifulai.html` (273 words; below the configured minimum word threshold)
-- `/tools/bill.html` (412 words; below the configured minimum word threshold)
-- `/tools/browseai.html` (405 words; below the configured minimum word threshold)
-- `/tools/callrail.html` (415 words; below the configured minimum word threshold)
-- `/tools/campaignmonitor.html` (425 words; below the configured minimum word threshold)
-- `/tools/capsule.html` (434 words; below the configured minimum word threshold)
-- `/tools/circle.html` (335 words; below the configured minimum word threshold)
-- `/tools/clevertap.html` (442 words; below the configured minimum word threshold)
-- `/tools/close.html` (354 words; below the configured minimum word threshold)
-- `/tools/closely.html` (400 words; below the configured minimum word threshold)
-- `/tools/confetti.html` (417 words; below the configured minimum word threshold)
-- `/tools/connecteam.html` (442 words; below the configured minimum word threshold)
-- `/tools/consensus.html` (340 words; below the configured minimum word threshold)
+- `/tools/activecampaign.html` (325 words; below the configured minimum word threshold)
+- `/tools/beautifulai.html` (323 words; below the configured minimum word threshold)
+- `/tools/bill.html` (436 words; below the configured minimum word threshold)
+- `/tools/circle.html` (394 words; below the configured minimum word threshold)
+- `/tools/close.html` (395 words; below the configured minimum word threshold)
+- `/tools/closely.html` (420 words; below the configured minimum word threshold)
+- `/tools/consensus.html` (420 words; below the configured minimum word threshold)
 - `/tools/decision-engine.html` (595 words; no unique marked section)
-- `/tools/deel.html` (324 words; below the configured minimum word threshold)
-- `/tools/dext.html` (408 words; below the configured minimum word threshold)
-- `/tools/freshbooks.html` (426 words; below the configured minimum word threshold)
-- `/tools/freshdesk.html` (331 words; below the configured minimum word threshold)
-- `/tools/gamma.html` (345 words; below the configured minimum word threshold)
-- `/tools/getresponse.html` (273 words; below the configured minimum word threshold)
-- `/tools/gorgias.html` (322 words; below the configured minimum word threshold)
-- `/tools/hibob.html` (444 words; below the configured minimum word threshold)
-- `/tools/instapage.html` (337 words; below the configured minimum word threshold)
-- `/tools/keap.html` (388 words; below the configured minimum word threshold)
-- `/tools/lemlist.html` (337 words; below the configured minimum word threshold)
-- `/tools/manychat.html` (357 words; below the configured minimum word threshold)
-- `/tools/meetgeek.html` (440 words; below the configured minimum word threshold)
-- `/tools/moosend.html` (351 words; below the configured minimum word threshold)
-- `/tools/murf.html` (353 words; below the configured minimum word threshold)
-- `/tools/netlify.html` (296 words; below the configured minimum word threshold)
-- `/tools/nutshell.html` (368 words; below the configured minimum word threshold)
-- `/tools/pandadoc.html` (429 words; below the configured minimum word threshold)
-- `/tools/pipedrive.html` (270 words; below the configured minimum word threshold)
-- `/tools/quickbooks.html` (411 words; below the configured minimum word threshold)
-- `/tools/quillbot.html` (441 words; below the configured minimum word threshold)
-- `/tools/quo.html` (315 words; below the configured minimum word threshold)
-- `/tools/shoeboxed.html` (434 words; below the configured minimum word threshold)
+- `/tools/deel.html` (360 words; below the configured minimum word threshold)
+- `/tools/freshdesk.html` (435 words; below the configured minimum word threshold)
+- `/tools/gamma.html` (434 words; below the configured minimum word threshold)
+- `/tools/getresponse.html` (356 words; below the configured minimum word threshold)
+- `/tools/gorgias.html` (374 words; below the configured minimum word threshold)
+- `/tools/instapage.html` (395 words; below the configured minimum word threshold)
+- `/tools/lemlist.html` (403 words; below the configured minimum word threshold)
+- `/tools/manychat.html` (446 words; below the configured minimum word threshold)
+- `/tools/moosend.html` (414 words; below the configured minimum word threshold)
+- `/tools/murf.html` (419 words; below the configured minimum word threshold)
+- `/tools/netlify.html` (358 words; below the configured minimum word threshold)
+- `/tools/nutshell.html` (426 words; below the configured minimum word threshold)
+- `/tools/pipedrive.html` (343 words; below the configured minimum word threshold)
+- `/tools/quickbooks.html` (444 words; below the configured minimum word threshold)
+- `/tools/quo.html` (365 words; below the configured minimum word threshold)
 - `/tools/stack-analyzer.html` (328 words; below the configured minimum word threshold)
-- `/tools/survicate.html` (328 words; below the configured minimum word threshold)
-- `/tools/thetop.html` (448 words; below the configured minimum word threshold)
-- `/tools/tidio.html` (326 words; below the configured minimum word threshold)
-- `/tools/timedoctor.html` (444 words; below the configured minimum word threshold)
-- `/tools/todoist.html` (432 words; below the configured minimum word threshold)
-- `/tools/writesonic.html` (449 words; below the configured minimum word threshold)
-- `/tools/xero.html` (411 words; below the configured minimum word threshold)
+- `/tools/survicate.html` (401 words; below the configured minimum word threshold)
+- `/tools/thetop.html` (433 words; below the configured minimum word threshold)
+- `/tools/tidio.html` (404 words; below the configured minimum word threshold)
 
 ## Comparison canonicalization
 
 - No reverse comparison page pairs are present; existing Vercel redirects were retained and verified.
 
 The sitemap contains only indexable pages and excludes redirect sources.
-Current sitemap URL count: 293.
+Current sitemap URL count: 312.

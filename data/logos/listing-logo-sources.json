@@ -1,0 +1,2072 @@
+{
+  "1password": {
+    "domain": "1password.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "accuranker": {
+    "domain": "accuranker.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "activecampaign-email": {
+    "domain": "activecampaign.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-after-effects": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-firefly": {
+    "domain": "firefly.adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-illustrator": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-indesign": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-photoshop": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-podcast": {
+    "domain": "podcast.adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-premiere-pro": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-sign": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "adobe-xd": {
+    "domain": "adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "affinity-designer": {
+    "domain": "affinity.serif.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "affinity-photo": {
+    "domain": "affinity.serif.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "affinity-publisher": {
+    "domain": "affinity.serif.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "agencyanalytics": {
+    "domain": "agencyanalytics.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "agility-writer": {
+    "domain": "agilitywriter.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "aider": {
+    "domain": "aider.chat",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "airtable": {
+    "domain": "airtable.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "akamai": {
+    "domain": "akamai.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "all-in-one-seo": {
+    "domain": "aioseo.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "alsoasked": {
+    "domain": "alsoasked.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "answerthepublic": {
+    "domain": "answerthepublic.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "anytype": {
+    "domain": "anytype.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "apollo-io": {
+    "domain": "apollo.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "asset-cleanup": {
+    "domain": "gabelivan.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "attio": {
+    "domain": "attio.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "authorize-net": {
+    "domain": "authorize.net",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "autocad": {
+    "domain": "autodesk.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "aweber": {
+    "domain": "aweber.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "awr-cloud": {
+    "domain": "advancedwebranking.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "aws": {
+    "domain": "aws.amazon.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "basecamp": {
+    "domain": "basecamp.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bear": {
+    "domain": "bear.app",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "better-proposals": {
+    "domain": "betterproposals.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "better-stack": {
+    "domain": "betterstack.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bigcommerce": {
+    "domain": "bigcommerce.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bigquery": {
+    "domain": "cloud.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "bitbucket": {
+    "domain": "bitbucket.org",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bitrix24": {
+    "domain": "bitrix24.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bitwarden": {
+    "domain": "bitwarden.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "blender": {
+    "domain": "blender.org",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "bluehost": {
+    "domain": "bluehost.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bolt-new": {
+    "domain": "bolt.new",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "botify": {
+    "domain": "botify.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "braze": {
+    "domain": "braze.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "brightedge": {
+    "domain": "brightedge.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "builderall": {
+    "domain": "builderall.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "bunny-cdn": {
+    "domain": "bunny.net",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "buttondown": {
+    "domain": "buttondown.email",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "byword": {
+    "domain": "bywordapp.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "cal-com": {
+    "domain": "cal.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "calendly": {
+    "domain": "calendly.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "capacities": {
+    "domain": "capacities.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "capcut": {
+    "domain": "capcut.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "capsule-crm": {
+    "domain": "capsulecrm.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "captions": {
+    "domain": "captions.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "carrd": {
+    "domain": "carrd.co",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "chargebee": {
+    "domain": "chargebee.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "chili-piper": {
+    "domain": "chilipiper.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "chorus": {
+    "domain": "chorus.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "chronicle": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cinema-4d": {
+    "domain": "maxon.net",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "clari": {
+    "domain": "clari.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "clay": {
+    "domain": "clay.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "cleanvoice": {
+    "domain": "cleanvoice.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "clearbit": {
+    "domain": "clearbit.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "clearscope": {
+    "domain": "clearscope.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "clickfunnels": {
+    "domain": "clickfunnels.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "clickup-crm": {
+    "domain": "clickup.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cline": {
+    "domain": "cline.bot",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "clipdrop": {
+    "domain": "clipdrop.co",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "clockify": {
+    "domain": "clockify.me",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cloudflare": {
+    "domain": "cloudflare.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cloudflare-zaraz": {
+    "domain": "cloudflare.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "cloudways": {
+    "domain": "cloudways.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "coda": {
+    "domain": "coda.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "codeium": {
+    "domain": "codeium.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cody": {
+    "domain": "sourcegraph.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "cognitiveseo": {
+    "domain": "cognitiveseo.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "cohere": {
+    "domain": "cohere.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "conductor": {
+    "domain": "conductor.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "confluence": {
+    "domain": "atlassian.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "connected-papers": {
+    "domain": "connectedpapers.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "constant-contact": {
+    "domain": "constantcontact.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "contentking": {
+    "domain": "contentkingapp.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "continue-dev": {
+    "domain": "continue.dev",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "convertkit": {
+    "domain": "convertkit.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "copper": {
+    "domain": "copper.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "craft": {
+    "domain": "craft.do",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "crisp": {
+    "domain": "crisp.chat",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "cuppa": {
+    "domain": "cuppa.so",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "customer-io": {
+    "domain": "customer.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "d-id": {
+    "domain": "d-id.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "dall-e-3": {
+    "domain": "openai.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "dashlane": {
+    "domain": "dashlane.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "dashthis": {
+    "domain": "dashthis.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "databricks": {
+    "domain": "databricks.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "datadog": {
+    "domain": "datadoghq.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "davinci-resolve": {
+    "domain": "blackmagicdesign.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "deepseek": {
+    "domain": "deepseek.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "descript-overdub": {
+    "domain": "descript.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "devin": {
+    "domain": "devin.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "digitalocean": {
+    "domain": "digitalocean.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "diib": {
+    "domain": "diib.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "docker": {
+    "domain": "docker.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "docusign": {
+    "domain": "docusign.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "draw-io": {
+    "domain": "drawio.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "drift": {
+    "domain": "drift.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ecwid": {
+    "domain": "ecwid.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "elicit": {
+    "domain": "elicit.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "everhour": {
+    "domain": "everhour.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ewww-image-optimizer": {
+    "domain": "ewww.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "excalidraw": {
+    "domain": "excalidraw.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "expressvpn": {
+    "domain": "expressvpn.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "fastly": {
+    "domain": "fastly.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "fathom": {
+    "domain": "fathom.video",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "figjam": {
+    "domain": "figma.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "final-cut-pro": {
+    "domain": "apple.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "fireflies-ai": {
+    "domain": "fireflies.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "fireworks-ai": {
+    "domain": "fireworks.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "fliki": {
+    "domain": "fliki.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "flux-ai": {
+    "domain": null,
+    "status": "ambiguous brand; monogram kept",
+    "method": "manual review"
+  },
+  "fly-io": {
+    "domain": "fly.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "flyingpress": {
+    "domain": "flyingpress.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "flywheel": {
+    "domain": "getflywheel.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "folk": {
+    "domain": "folk.app",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "frase": {
+    "domain": "frase.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "freshsales": {
+    "domain": "freshworks.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "front": {
+    "domain": "front.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "fullstory": {
+    "domain": "fullstory.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "fusion-360": {
+    "domain": "autodesk.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "ghost": {
+    "domain": "ghost.org",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "github": {
+    "domain": "github.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "gitlab": {
+    "domain": "gitlab.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "gohighlevel": {
+    "domain": "gohighlevel.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "gong": {
+    "domain": "gong.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "google-analytics": {
+    "domain": "analytics.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "google-cloud": {
+    "domain": "cloud.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "google-gemini": {
+    "domain": "gemini.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "google-keep": {
+    "domain": "keep.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "google-search-console": {
+    "domain": "search.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "google-tag-manager": {
+    "domain": "tagmanager.google.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "grafana": {
+    "domain": "grafana.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "grain": {
+    "domain": "grain.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "groove-cm": {
+    "domain": "groove.cm",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "groq": {
+    "domain": "groq.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "gsc-guardian": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "gumroad": {
+    "domain": "gumroad.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hailuo-ai": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "harvest": {
+    "domain": "getharvest.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "heap": {
+    "domain": "heap.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "heptabase": {
+    "domain": "heptabase.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hetzner": {
+    "domain": "hetzner.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hive": {
+    "domain": "hive.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hiver": {
+    "domain": "hiverhq.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hoppscotch": {
+    "domain": "hoppscotch.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hotjar": {
+    "domain": "hotjar.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hubspot-crm": {
+    "domain": "hubspot.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hubstaff": {
+    "domain": "hubstaff.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hugging-face": {
+    "domain": "huggingface.co",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "hunter-io": {
+    "domain": "hunter.io",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "ia-writer": {
+    "domain": "ia.net",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "imagify": {
+    "domain": "imagify.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "imperva": {
+    "domain": "imperva.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "indexmenow": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "insightly": {
+    "domain": "insightly.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "insomnia": {
+    "domain": "insomnia.rest",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "instantly-ai": {
+    "domain": "instantly.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "invideo-ai": {
+    "domain": "invideo.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "iterable": {
+    "domain": "iterable.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "jetoctopus": {
+    "domain": "jetoctopus.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "jira": {
+    "domain": "atlassian.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "jira-service-management": {
+    "domain": "atlassian.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "justuno": {
+    "domain": "justuno.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kagi": {
+    "domain": "kagi.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "kajabi": {
+    "domain": "kajabi.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "kartra": {
+    "domain": "kartra.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "kayako": {
+    "domain": "kayako.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "keeper": {
+    "domain": "keepersecurity.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "keysearch": {
+    "domain": "keysearch.co",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "keyword-cupid": {
+    "domain": "keywordcupid.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kinsta": {
+    "domain": "kinsta.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "klaviyo": {
+    "domain": "klaviyo.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kling-ai": {
+    "domain": "klingai.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "koalawriter": {
+    "domain": "koala.sh",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "krea-ai": {
+    "domain": "krea.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "krisp": {
+    "domain": "krisp.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kubernetes": {
+    "domain": "kubernetes.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kustomer": {
+    "domain": "kustomer.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "kwfinder": {
+    "domain": "mangools.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "languagetool": {
+    "domain": "languagetool.org",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "lastpass": {
+    "domain": "lastpass.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "leadpages": {
+    "domain": "leadpages.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "lemon-squeezy": {
+    "domain": "lemonsqueezy.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "leonardo-ai": {
+    "domain": "leonardo.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "less-annoying-crm": {
+    "domain": "lessannoyingcrm.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "linear": {
+    "domain": "linear.app",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "linkminer": {
+    "domain": "mangools.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "linode": {
+    "domain": "linode.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "livechat": {
+    "domain": "livechat.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "lm-studio": {
+    "domain": "lmstudio.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "logrocket": {
+    "domain": "logrocket.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "logseq": {
+    "domain": "logseq.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "looker-studio": {
+    "domain": "lookerstudio.google.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "lottiefiles": {
+    "domain": "lottiefiles.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "lowfruits": {
+    "domain": "lowfruits.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "lucidchart": {
+    "domain": "lucidchart.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "luma-dream-machine": {
+    "domain": "lumalabs.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "lumar": {
+    "domain": "lumar.io",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "magento": {
+    "domain": "business.adobe.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "magnific-ai": {
+    "domain": "magnific.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "mailerlite": {
+    "domain": "mailerlite.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mailshake": {
+    "domain": "mailshake.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "majestic": {
+    "domain": "majestic.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mangools": {
+    "domain": "mangools.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "marketmuse": {
+    "domain": "marketmuse.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "memberstack": {
+    "domain": "memberstack.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mermaid": {
+    "domain": "mermaid.js.org",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "metabase": {
+    "domain": "metabase.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "microsoft-azure": {
+    "domain": "azure.microsoft.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "microsoft-clarity": {
+    "domain": "clarity.microsoft.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "microsoft-copilot": {
+    "domain": "copilot.microsoft.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "microsoft-to-do": {
+    "domain": "to-do.office.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "mighty-networks": {
+    "domain": "mightynetworks.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mindmeister": {
+    "domain": "mindmeister.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "miro": {
+    "domain": "miro.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "missive": {
+    "domain": "missiveapp.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mistral-ai": {
+    "domain": "mistral.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "moengage": {
+    "domain": "moengage.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "monday-com": {
+    "domain": "monday.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "monday-crm": {
+    "domain": "monday.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "morningscore": {
+    "domain": "morningscore.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "mullvad-vpn": {
+    "domain": "mullvad.net",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "murf-ai": {
+    "domain": "murf.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "namecheap": {
+    "domain": "namecheap.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "napkin-ai": {
+    "domain": "napkin.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "neuronwriter": {
+    "domain": "neuronwriter.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "new-relic": {
+    "domain": "newrelic.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "nibbler": {
+    "domain": "nibbler.ca",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "nightwatch": {
+    "domain": "nightwatch.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "nimble": {
+    "domain": "nimble.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "nitropack": {
+    "domain": "nitropack.io",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "nordpass": {
+    "domain": "nordpass.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "nordvpn": {
+    "domain": "nordvpn.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "novelai": {
+    "domain": "novelai.net",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "obsidian": {
+    "domain": "obsidian.md",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ollama": {
+    "domain": "ollama.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "omega-indexer": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "omnifocus": {
+    "domain": "omnigroup.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "oncehub": {
+    "domain": "oncehub.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "oncrawl": {
+    "domain": "oncrawl.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "oncrawl-audit": {
+    "domain": "oncrawl.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "onesignal": {
+    "domain": "onesignal.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "openrouter": {
+    "domain": "openrouter.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "optinmonster": {
+    "domain": "optinmonster.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "opusclip": {
+    "domain": "opus.pro",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "otter-ai": {
+    "domain": "otter.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "outranking": {
+    "domain": "outranking.io",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "outreach": {
+    "domain": "outreach.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "outseta": {
+    "domain": "outseta.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "paddle": {
+    "domain": "paddle.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "paymo": {
+    "domain": "paymoapp.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "paypal": {
+    "domain": "paypal.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "perfmatters": {
+    "domain": "perfmatters.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "perplexity-ai": {
+    "domain": "perplexity.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "perplexity-pages": {
+    "domain": "perplexity.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "perplexity-pro": {
+    "domain": "perplexity.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "phind": {
+    "domain": "phind.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "photoroom": {
+    "domain": "photoroom.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "pika": {
+    "domain": "pika.art",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "pingdom": {
+    "domain": "pingdom.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "pitch": {
+    "domain": "pitch.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "play-ht": {
+    "domain": "play.ht",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "playground-ai": {
+    "domain": "playground.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "podia": {
+    "domain": "podia.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "porkbun": {
+    "domain": "porkbun.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "positionly": {
+    "domain": "positionly.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon (apple-touch-icon fallback)"
+  },
+  "posthog": {
+    "domain": "posthog.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "postman": {
+    "domain": "postman.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "power-bi": {
+    "domain": "powerbi.microsoft.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "prerender": {
+    "domain": "prerender.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "pressable": {
+    "domain": "pressable.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "prestashop": {
+    "domain": "prestashop.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "privy": {
+    "domain": "privy.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "prometheus": {
+    "domain": "prometheus.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "proposify": {
+    "domain": "proposify.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "proton-vpn": {
+    "domain": "protonvpn.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "pusher-beams": {
+    "domain": "pusher.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "qwilr": {
+    "domain": "qwilr.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "railway": {
+    "domain": "railway.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "rank-math": {
+    "domain": "rankmath.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "rank-ranger": {
+    "domain": "rankranger.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "raven-tools": {
+    "domain": "raventools.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "recurly": {
+    "domain": "recurly.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "render": {
+    "domain": "render.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "replit-agent": {
+    "domain": "replit.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "rescuetime": {
+    "domain": "rescuetime.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "rive": {
+    "domain": "rive.app",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "roam-research": {
+    "domain": "roamresearch.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "rocket-net": {
+    "domain": "rocket.net",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "rocketreach": {
+    "domain": "rocketreach.co",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "roo-code": {
+    "domain": "roocode.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "rudderstack": {
+    "domain": "rudderstack.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ryte": {
+    "domain": "ryte.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "rytr": {
+    "domain": "rytr.me",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "salesforce": {
+    "domain": "salesforce.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "salesloft": {
+    "domain": "salesloft.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "samcart": {
+    "domain": "samcart.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sapling": {
+    "domain": "sapling.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "savvycal": {
+    "domain": "savvycal.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "scalenut": {
+    "domain": "scalenut.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "scispace": {
+    "domain": "scispace.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "scoro": {
+    "domain": "scoro.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "screaming-frog-log-analyser": {
+    "domain": "screamingfrog.co.uk",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "scrivener": {
+    "domain": "literatureandlatte.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "se-ranking": {
+    "domain": "seranking.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "segment": {
+    "domain": "segment.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "semantic-scholar": {
+    "domain": "semanticscholar.org",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "semrush-sensor": {
+    "domain": "semrush.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "sentry": {
+    "domain": "sentry.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "seo-powersuite": {
+    "domain": "link-assistant.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "seo-writing-ai": {
+    "domain": "seowriting.ai",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "seoptimer": {
+    "domain": "seoptimer.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "serpstat": {
+    "domain": "serpstat.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "serpwatcher": {
+    "domain": "mangools.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "shopify": {
+    "domain": "shopify.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "shortcut": {
+    "domain": "shortcut.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "shortpixel": {
+    "domain": "shortpixel.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "similarweb": {
+    "domain": "similarweb.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sinbyte": {
+    "domain": "sinbyte.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sistrix": {
+    "domain": "sistrix.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sitebulb": {
+    "domain": "sitebulb.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "siteground": {
+    "domain": "siteground.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sketch": {
+    "domain": "sketch.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "skool": {
+    "domain": "skool.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sleeknote": {
+    "domain": "sleeknote.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "smartsheet": {
+    "domain": "smartsheet.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "smush": {
+    "domain": "wpmudev.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "snov-io": {
+    "domain": "snov.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "snowflake": {
+    "domain": "snowflake.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "speechify": {
+    "domain": "speechify.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "speedyindex": {
+    "domain": null,
+    "status": "no exact domain match",
+    "method": "exact-name domain match + site favicon"
+  },
+  "spline": {
+    "domain": "spline.design",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "spyfu": {
+    "domain": "spyfu.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "stackpath": {
+    "domain": "stackpath.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "stat-search-analytics": {
+    "domain": "getstat.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "streak-crm": {
+    "domain": "streak.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "stripe": {
+    "domain": "stripe.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "substack": {
+    "domain": "substack.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sudowrite": {
+    "domain": "sudowrite.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sugarcrm": {
+    "domain": "sugarcrm.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "sumo": {
+    "domain": "sumo.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "suno": {
+    "domain": "suno.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "surfshark": {
+    "domain": "surfshark.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "systeme-io": {
+    "domain": "systeme.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "tableau": {
+    "domain": "tableau.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "tabnine": {
+    "domain": "tabnine.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "tactiq": {
+    "domain": "tactiq.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "tailscale": {
+    "domain": "tailscale.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tana": {
+    "domain": "tana.inc",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tawk-to": {
+    "domain": "tawk.to",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "tempo": {
+    "domain": "tempo.io",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "things-3": {
+    "domain": "culturedcode.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "thinkific": {
+    "domain": "thinkific.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "thrivecart": {
+    "domain": "thrivecart.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "thruuu": {
+    "domain": "thruuu.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ticktick": {
+    "domain": "ticktick.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tidycal": {
+    "domain": "tidycal.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tinypng": {
+    "domain": "tinypng.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tl-dv": {
+    "domain": "tldv.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "together-ai": {
+    "domain": "together.ai",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "toggl-track": {
+    "domain": "toggl.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "tome": {
+    "domain": "tome.app",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "topaz-photo-ai": {
+    "domain": "topazlabs.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "topaz-video-ai": {
+    "domain": "topazlabs.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "trello": {
+    "domain": "trello.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "ubersuggest": {
+    "domain": "ubersuggest.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "udio": {
+    "domain": "udio.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "ulysses": {
+    "domain": "ulysses.app",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "uptimerobot": {
+    "domain": "uptimerobot.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "v0-by-vercel": {
+    "domain": "v0.dev",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "veed-io": {
+    "domain": "veed.io",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "vercel": {
+    "domain": "vercel.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "vtiger": {
+    "domain": "vtiger.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "vultr": {
+    "domain": "vultr.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "webengage": {
+    "domain": "webengage.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "whatagraph": {
+    "domain": "whatagraph.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "whimsical": {
+    "domain": "whimsical.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "wincher": {
+    "domain": "wincher.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "windsurf": {
+    "domain": "windsurf.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "wingman": {
+    "domain": null,
+    "status": "ambiguous brand; monogram kept",
+    "method": "manual review"
+  },
+  "wireguard": {
+    "domain": "wireguard.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "wisepops": {
+    "domain": "wisepops.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "wix": {
+    "domain": "wix.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "woocommerce": {
+    "domain": "woocommerce.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "woodpecker": {
+    "domain": "woodpecker.co",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "woorank": {
+    "domain": "woorank.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "wordtune": {
+    "domain": "wordtune.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "wp-engine": {
+    "domain": "wpengine.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "wp-rocket": {
+    "domain": "wp-rocket.me",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "writerzen": {
+    "domain": "writerzen.net",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "xai-grok": {
+    "domain": "grok.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "xmind": {
+    "domain": "xmind.cn",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "xovi": {
+    "domain": "xovi.com",
+    "status": "no usable icon",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "yoast-seo": {
+    "domain": "yoast.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "you-com": {
+    "domain": "you.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "youcanbook-me": {
+    "domain": "youcanbook.me",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "zerotier": {
+    "domain": "zerotier.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "zimmwriter": {
+    "domain": "rankingtactics.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "zoho-crm": {
+    "domain": "zohocorp.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  },
+  "zoho-desk": {
+    "domain": "zoho.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon"
+  },
+  "zoominfo": {
+    "domain": "zoominfo.com",
+    "status": "ok",
+    "method": "editor-curated official domain + site favicon (apple-touch-icon fallback)"
+  },
+  "zuora": {
+    "domain": "zuora.com",
+    "status": "ok",
+    "method": "exact-name domain match + site favicon"
+  }
+}

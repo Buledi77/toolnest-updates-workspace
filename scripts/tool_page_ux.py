@@ -301,7 +301,7 @@ def _refresh_decision_summary(content: str, page_slug: str) -> str:
             flags=re.DOTALL,
         )
 
-    for box_class, items in (("fit", best_for), ("skip", skip_if)):
+    for box_class, items in (("fit", best_for), ("avoid", skip_if)):
         if not isinstance(items, list) or not items:
             continue
         value = next((str(item).strip() for item in items if str(item).strip()), "")
@@ -398,7 +398,7 @@ def render_decision_summary(page_slug: str) -> str:
         '<div class="tn-pro-grid3">'
         '<div class="tn-pro-box fit"><h3>Best fit</h3>'
         f'<p>{html.escape(best_for)}</p></div>'
-        '<div class="tn-pro-box skip"><h3>Skip if</h3>'
+        '<div class="tn-pro-box avoid"><h3>Skip if</h3>'
         f'<p>{html.escape(skip_if)}</p></div>'
         '<div class="tn-pro-box"><h3>Pricing &amp; Plan Check</h3>'
         f'<p><strong>{html.escape(pricing)}</strong> Check the plan limits and billing terms before buying.</p></div>'
