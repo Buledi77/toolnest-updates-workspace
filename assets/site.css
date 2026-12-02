@@ -2293,12 +2293,12 @@ section{scroll-margin-top:82px}
 #view-inner .p-main .grid{grid-template-columns:repeat(auto-fill,minmax(245px,1fr))!important}
 @media(max-width:760px){#view-inner .p-main .grid{grid-template-columns:1fr!important}}
 
-#tools .card .c-top h3{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;min-height:0!important}#tools .card .tile.has-logo img{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:inherit!important}#tools .count{font-weight:700}.tools-head .sub{max-width:72ch}
+#tools .card .c-top h3{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;min-height:0!important}#tools .card .tile.has-logo img{width:100%!important;height:100%!important;object-fit:contain!important;border-radius:6px!important}#tools .count{font-weight:700}.tools-head .sub{max-width:72ch}
 
 /* Brand repair: recognizable product favicons, consistent square icon slots, readable names. */
-#tools .card .c-top{display:grid!important;grid-template-columns:38px minmax(0,1fr) auto!important;align-items:center!important;gap:8px!important;min-height:44px!important}
+#tools .card .c-top{display:grid!important;grid-template-columns:48px minmax(0,1fr) auto!important;align-items:center!important;gap:10px!important;min-height:48px!important}
 #tools .card .c-top>div:not(.tile){min-width:0!important;overflow:visible!important}
-#tools .card .tile{position:relative!important;display:grid!important;place-items:center!important;width:38px!important;height:38px!important;min-width:38px!important;padding:5px!important;border:1px solid var(--line)!important;border-radius:11px!important;background:#fff!important;overflow:hidden!important;box-shadow:none!important}
+#tools .card .tile{position:relative!important;display:grid!important;place-items:center!important;width:48px!important;height:48px!important;min-width:48px!important;padding:6px!important;border:1px solid var(--line)!important;border-radius:12px!important;background:#fff!important;overflow:hidden!important;box-shadow:none!important}
 #tools .card .tile img{position:relative!important;z-index:2!important;display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;border-radius:6px!important}
 #tools .card .logo-fallback{position:absolute!important;inset:0!important;display:grid!important;place-items:center!important;font-weight:800!important;color:var(--brand)!important;background:var(--soft)!important}
 #tools .card .c-top h3{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:14px!important;line-height:1.12!important;min-height:0!important;margin:0!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
@@ -2715,5 +2715,27 @@ img.wm[data-logo] {
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+  display: block;
+}
+
+/* Final clean logo frame & fit across all pages */
+.tile,
+.tile.has-logo,
+.p-plate .tile {
+  background: #fff;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.tile img,
+.tile.has-logo img,
+.p-plate .tile img,
+img.wm[data-logo] {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
   display: block;
 }
