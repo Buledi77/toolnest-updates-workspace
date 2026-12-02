@@ -521,7 +521,15 @@ def ensure_tool_page_ux(content: str, slug: str, name: str = "") -> str:
 
     if "data-tn-live-reviews" not in content:
         section = render_review_section(slug, name or slug.replace("-", " ").title())
-        if re.search(r"</main\s*>", content, re.IGNORECASE):
+        if re.search(r'(<div[^>]*class=["\x27][^"\x27]*\bp-main\b[^"\x27]*["\x27][^>]*>.*?)(</div>)', content, re.IGNORECASE | re.DOTALL):
+            content = re.sub(
+                r'(<div[^>]*class=["\x27][^"\x27]*\bp-main\b[^"\x27]*["\x27][^>]*>.*?)(</div>)',
+                lambda m: m.group(1) + "\n" + section + "\n" + m.group(2),
+                content,
+                count=1,
+                flags=re.IGNORECASE | re.DOTALL,
+            )
+        elif re.search(r"</main\s*>", content, re.IGNORECASE):
             content = re.sub(r"</main\s*>", section + "\n</main>", content, count=1, flags=re.IGNORECASE)
         else:
             content = re.sub(r"</body\s*>", section + "\n</body>", content, count=1, flags=re.IGNORECASE)

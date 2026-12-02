@@ -440,15 +440,15 @@
   max-width: 1080px;
   margin: 24px auto;
   padding: 0 16px;
-  color: var(--tn-ux-ink, #0f172a);
+  color: var(--ink, #1A1D21);
 }
 
 .tn-pro-panel {
-  background: var(--tn-ux-surface, #ffffff);
-  border: 1px solid var(--tn-ux-border, #cbd5e1);
+  background: var(--surface, #FFFFFF);
+  border: 1px solid var(--line, #E2E6EB);
   border-radius: 16px;
   padding: 22px;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, .05);
+  box-shadow: var(--shadow, 0 1px 2px rgba(26,29,33,.06), 0 14px 34px -18px rgba(26,29,33,.28));
 }
 
 .tn-pro-top {
@@ -469,13 +469,13 @@
   width: 50px;
   height: 50px;
   border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  background: #f8fafc;
+  border: 1px solid var(--line, #E2E6EB);
+  background: var(--bg, #F4F5F7);
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  color: #0f766e;
+  color: var(--brand, #1B5E4B);
   font-size: 1rem;
   overflow: hidden;
   flex-shrink: 0;
@@ -495,9 +495,9 @@
 }
 
 .tn-b-cat {
-  background: #f0fdfa;
-  color: #0f766e;
-  border: 1px solid #99f6e4;
+  background: color-mix(in srgb, var(--brand, #1B5E4B) 8%, transparent);
+  color: var(--brand, #1B5E4B);
+  border: 1px solid color-mix(in srgb, var(--brand, #1B5E4B) 24%, var(--line, #E2E6EB));
   padding: 4px 10px;
   border-radius: 999px;
   font-size: 0.78rem;
@@ -505,9 +505,9 @@
 }
 
 .tn-b-price {
-  background: #f8fafc;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
+  background: var(--bg, #F4F5F7);
+  color: var(--ink, #1A1D21);
+  border: 1px solid var(--line, #E2E6EB);
   padding: 4px 10px;
   border-radius: 999px;
   font-size: 0.78rem;
@@ -515,7 +515,7 @@
 }
 
 .tn-b-cta {
-  background: #0f766e;
+  background: var(--brand, #1B5E4B);
   color: #fff !important;
   padding: 9px 15px;
   border-radius: 9px;
@@ -525,9 +525,9 @@
 }
 
 .tn-b-ghost {
-  background: #fff;
+  background: var(--surface, #FFFFFF);
   color: #0f172a !important;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--line, #E2E6EB);
   padding: 9px 14px;
   border-radius: 9px;
   font-weight: 600;
@@ -549,14 +549,14 @@
 }
 
 .tn-pro-box {
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--line, #E2E6EB);
   border-radius: 12px;
   padding: 14px;
-  background: #f8fafc;
+  background: var(--bg, #F4F5F7);
 }
 
 .tn-pro-box.fit {
-  background: #f0fdfa;
+  background: color-mix(in srgb, var(--brand, #1B5E4B) 8%, transparent);
   border-color: #99f6e4;
 }
 
@@ -590,24 +590,24 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--line, #E2E6EB);
   border-radius: 10px;
   padding: 10px;
   text-decoration: none;
   color: inherit;
-  background: #fff;
+  background: var(--surface, #FFFFFF);
 }
 
 .tn-pro-alt:hover {
-  border-color: #0f766e;
+  border-color: var(--brand, #1B5E4B);
 }
 
 .tn-pro-mini {
   width: 30px;
   height: 30px;
   border-radius: 8px;
-  background: #f0fdfa;
-  color: #0f766e;
+  background: color-mix(in srgb, var(--brand, #1B5E4B) 8%, transparent);
+  color: var(--brand, #1B5E4B);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -626,7 +626,7 @@
 .tn-pro-notes {
   margin-top: 18px;
   padding-top: 16px;
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid var(--line, #E2E6EB);
 }
 
 .tn-pro-form {
@@ -640,7 +640,7 @@
 .tn-pro-form textarea {
   width: 100%;
   padding: 9px 11px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--line, #E2E6EB);
   border-radius: 8px;
   font-size: 0.9rem;
   font-family: inherit;
@@ -653,9 +653,9 @@
 }
 
 .tn-pro-note {
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--line, #E2E6EB);
   border-radius: 10px;
   padding: 12px;
-  background: #f8fafc;
+  background: var(--bg, #F4F5F7);
   font-size: 0.88rem;
 }

@@ -81,7 +81,7 @@ def directory_rows(rows, authoritative):
             "has_free_tier": record.get("has_free_tier") is True,
             "site": str(record.get("site") or "") if is_profile else "",
             "affiliateUrl": str(record.get("affiliateUrl") or "") if is_profile else "",
-            "logo": str(record.get("logo") or "") if is_profile else "",
+            "logo": str(record.get("logo") or "").strip(),
             "initials": initials(name),
             "legacy": legacy,
         })
