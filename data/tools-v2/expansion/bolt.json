@@ -108,11 +108,45 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "bolt-pricing-verified"
+        "claim_id": "pricing-refresh-2026-12-02-0"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-1"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-2"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-3"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-4"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-5"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-6"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-7"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-8"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-9"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-10"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-11"
       }
     ],
     "source_ids": [
-      "bolt-pricing"
+      "bolt-pricing",
+      "pricing-page"
     ],
     "handsOn": false,
     "evidenceStatus": "Research-based, not a ToolNest hands-on test"
@@ -134,13 +168,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/bolt.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "ready"
   },
   "freshness": {
     "created_at": "2026-11-14T22:03:16Z",
-    "updated_at": "2026-11-23T00:00:00Z",
-    "last_verified_at": "2026-11-22T23:52:00Z",
+    "updated_at": "2026-12-02T01:51:46.593712+00:00",
+    "last_verified_at": "2026-12-02T01:51:46.593712+00:00",
     "next_review_at": null,
     "stale_fields": [],
     "change_history_reference": null

@@ -35,7 +35,9 @@
   },
   "evidence": {
     "claim_refs": [],
-    "source_ids": [],
+    "source_ids": [
+      "pricing-page"
+    ],
     "confidence": "unverified",
     "test_status": "research_only"
   },
@@ -46,9 +48,12 @@
     "indexability": "index",
     "canonical_url": "https://www.toolnestai.tech/tools/murf.html",
     "sitemap_eligible": true,
-    "content_quality_status": "assessed"
+    "content_quality_status": "reviewed"
   },
-  "freshness": {},
+  "freshness": {
+    "last_verified_at": "2026-12-02T01:49:45.258647+00:00",
+    "updated_at": "2026-12-02T01:49:45.258647+00:00"
+  },
   "decision_readiness": {
     "state": "INSUFFICIENT_OFFICIAL_INFORMATION",
     "verified_fields": 0,

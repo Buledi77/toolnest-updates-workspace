@@ -48,26 +48,45 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "beautifulai-pricing-verified"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "beautifulai-capability-0"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       },
       {
-        "claim_id": "beautifulai-capability-1"
+        "claim_id": "pricing-refresh-2026-12-02-2"
       },
       {
-        "claim_id": "beautifulai-capability-2"
+        "claim_id": "pricing-refresh-2026-12-02-3"
       },
       {
-        "claim_id": "beautifulai-limitation-0"
+        "claim_id": "pricing-refresh-2026-12-02-4"
       },
       {
-        "claim_id": "beautifulai-limitation-1"
+        "claim_id": "pricing-refresh-2026-12-02-5"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-6"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-7"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-8"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-9"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-10"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-11"
       }
     ],
     "source_ids": [
-      "beautifulai-pricing"
+      "beautifulai-pricing",
+      "pricing-page"
     ],
     "confidence": "unverified",
     "test_status": "research_only"
@@ -79,9 +98,12 @@
     "indexability": "index",
     "canonical_url": "https://www.toolnestai.tech/tools/beautifulai.html",
     "sitemap_eligible": true,
-    "content_quality_status": "assessed"
+    "content_quality_status": "reviewed"
   },
-  "freshness": {},
+  "freshness": {
+    "last_verified_at": "2026-12-02T01:47:53.396730+00:00",
+    "updated_at": "2026-12-02T01:47:53.396730+00:00"
+  },
   "decision_readiness": {
     "state": "PARTIALLY_VERIFIED",
     "verified_fields": 2,

@@ -77,8 +77,41 @@
     "replaced_by": []
   },
   "evidence": {
-    "claim_refs": [],
-    "source_ids": []
+    "claim_refs": [
+      {
+        "claim_id": "pricing-refresh-2026-12-02-0"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-1"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-2"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-3"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-4"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-5"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-6"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-7"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-8"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-9"
+      }
+    ],
+    "source_ids": [
+      "pricing-page"
+    ]
   },
   "monetization": {
     "affiliate_status": "unknown",
@@ -97,13 +130,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/n8n.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "published"
   },
   "freshness": {
     "created_at": "2026-11-20T15:27:01Z",
-    "updated_at": "2026-11-20T15:27:01Z",
-    "last_verified_at": null,
+    "updated_at": "2026-12-02T01:49:46.462355+00:00",
+    "last_verified_at": "2026-12-02T01:49:46.462355+00:00",
     "next_review_at": null,
     "stale_fields": [],
     "change_history_reference": null

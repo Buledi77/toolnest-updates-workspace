@@ -73,37 +73,10 @@
     "replaced_by": []
   },
   "evidence": {
-    "claim_refs": [
-      {
-        "claim_id": "hubspot-pricing-verified"
-      },
-      {
-        "claim_id": "hubspot-free-plan"
-      },
-      {
-        "claim_id": "hubspot-capabilities"
-      },
-      {
-        "claim_id": "hubspot-core-use-case"
-      },
-      {
-        "claim_id": "hubspot-limitations"
-      },
-      {
-        "claim_id": "hubspot-platforms"
-      },
-      {
-        "claim_id": "hubspot-pricing-model"
-      },
-      {
-        "claim_id": "hubspot-target-user"
-      },
-      {
-        "claim_id": "hubspot-trial"
-      }
-    ],
+    "claim_refs": [],
     "source_ids": [
-      "hubspot-pricing"
+      "hubspot-pricing",
+      "pricing-page"
     ]
   },
   "monetization": {
@@ -123,13 +96,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/hubspot.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "published"
   },
   "freshness": {
     "created_at": "2026-11-20T15:27:01Z",
-    "updated_at": "2026-11-20T15:27:01Z",
-    "last_verified_at": null,
+    "updated_at": "2026-12-02T01:49:04.676167+00:00",
+    "last_verified_at": "2026-12-02T01:49:04.676167+00:00",
     "next_review_at": null,
     "stale_fields": [],
     "change_history_reference": null

@@ -57,31 +57,57 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "learnworlds-capabilities"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "learnworlds-core-use-case"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       },
       {
-        "claim_id": "learnworlds-free-plan"
+        "claim_id": "pricing-refresh-2026-12-02-2"
       },
       {
-        "claim_id": "learnworlds-free-trial"
+        "claim_id": "pricing-refresh-2026-12-02-3"
       },
       {
-        "claim_id": "learnworlds-limitations"
+        "claim_id": "pricing-refresh-2026-12-02-4"
       },
       {
-        "claim_id": "learnworlds-platforms"
+        "claim_id": "pricing-refresh-2026-12-02-5"
       },
       {
-        "claim_id": "learnworlds-pricing-model"
+        "claim_id": "pricing-refresh-2026-12-02-6"
       },
       {
-        "claim_id": "learnworlds-target-user"
+        "claim_id": "pricing-refresh-2026-12-02-7"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-8"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-9"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-10"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-11"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-12"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-13"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-14"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-15"
       }
     ],
-    "source_ids": [],
+    "source_ids": [
+      "pricing-page"
+    ],
     "confidence": "unverified",
     "test_status": "research_only"
   },
@@ -92,9 +118,12 @@
     "indexability": "index",
     "canonical_url": "https://www.toolnestai.tech/tools/learnworlds.html",
     "sitemap_eligible": true,
-    "content_quality_status": "assessed"
+    "content_quality_status": "reviewed"
   },
-  "freshness": {},
+  "freshness": {
+    "last_verified_at": "2026-12-02T01:49:24.926998+00:00",
+    "updated_at": "2026-12-02T01:49:24.926998+00:00"
+  },
   "decision_readiness": {
     "state": "DECISION_READY",
     "verified_fields": 9,
