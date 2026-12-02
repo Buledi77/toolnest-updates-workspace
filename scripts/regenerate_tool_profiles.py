@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-from tool_page_ux import alternative_info, ensure_tool_page_ux
+from tool_page_ux import alternative_info, ensure_tool_page_ux, render_review_section
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_JSON_DIR = ROOT / "data" / "tools"
@@ -73,8 +73,11 @@ def category_label(data: dict) -> str:
 
 def category_slug(cat: str) -> str:
     """Convert category name to URL slug."""
-    slug = cat.lower().replace(" & ", "-and-").replace(" ", "-")
-    return slug
+    category_routes = {
+        "Voice & Video": "voice-video",
+        "Website Builder": "website-builders",
+    }
+    return category_routes.get(cat, cat.lower().replace(" & ", "-").replace(" ", "-"))
 
 
 def tool_slug_for_id(tool_id: str) -> str:
@@ -480,7 +483,7 @@ def render_evidence_section(data: dict) -> str:
     # Build evidence items
     evidence_items = []
     if checked_on and source_urls:
-        evidence_items.append(f"Pricing verified from official source on {esc(checked_on)}")
+        evidence_items.append(f"Pricing reviewed against the listed sources on {esc(checked_on)}")
     elif checked_on:
         evidence_items.append(f"Information last checked {esc(checked_on)}")
 
@@ -575,7 +578,7 @@ def render_aside(data: dict) -> str:
     official_url = esc(identity.get("official_url", ""))
     monetization = data.get("monetization", {})
     cta_url = esc(monetization.get("official_non_affiliate_url", official_url))
-    cat = esc(category_label(data))
+    cat = category_label(data)
     pricing = data.get("pricing", {})
     factual = data.get("factual_profile", {})
 
@@ -695,7 +698,7 @@ def generate_page(data: dict) -> str:
     # CTA button
     cta_html = ""
     if cta_url:
-        cta_html = f'<a class="btn big" data-page="tool" data-pos="hero" data-tool="{esc(slug)}" href="{esc(cta_url)}" rel="sponsored nofollow noopener" target="_blank"><span class="sr">Visit {esc(name)}</a>'
+        cta_html = f'<a class="btn big" data-page="tool" data-pos="hero" data-tool="{esc(slug)}" href="{esc(cta_url)}" rel="sponsored nofollow noopener" target="_blank">Visit {esc(name)}</a>'
 
     # Build main content sections
     sections = []
@@ -710,6 +713,7 @@ def generate_page(data: dict) -> str:
     sections.append(render_evidence_section(data))
     sections.append(render_faq_section(data))
     sections.append(render_affiliate_disclosure(data))
+    sections.append(render_review_section(slug, name))
 
     main_content = "\n".join(s for s in sections if s)
 
@@ -722,7 +726,7 @@ def generate_page(data: dict) -> str:
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": str(PUBLIC_HOST)},
-            {"@type": "ListItem", "position": 2, "name": esc(cat), "item": f"{PUBLIC_HOST}/category/{cat.lower().replace(' ', '-')}.html"},
+            {"@type": "ListItem", "position": 2, "name": cat, "item": f"{PUBLIC_HOST}/category/{category_slug(cat)}.html"},
             {"@type": "ListItem", "position": 3, "name": h1, "item": canonical}
         ]
     }, separators=(",", ":"))
@@ -825,7 +829,8 @@ def generate_page(data: dict) -> str:
         else:
             hero_text = ", ".join(use_cases[:-1]) + f", and {use_cases[-1]}"
         html_parts.append(f'<p class="lede">{esc(name)} is a {esc(cat).lower()} tool that helps you {esc(hero_text)}. This review covers verified pricing, real limitations, and who should choose or skip it.</p>')
-    html_parts.append(f'<div class="s-cta">{cta_html}<a class="lnk" href="#best-for">Who it is for</a></div>')
+    fit_link = '<a class="lnk" href="#best-for">Who it is for</a>' if any('id="best-for"' in section for section in sections) else ""
+    html_parts.append(f'<div class="s-cta">{cta_html}{fit_link}</div>')
     if reviewed_month:
         html_parts.append(f'<div class="pmeta"><span>{esc(reviewed_month)}</span><a href="/about.html">How we research and choose tools</a></div>')
     html_parts.append("</div></section>")

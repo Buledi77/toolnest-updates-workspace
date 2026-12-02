@@ -268,6 +268,10 @@ def _refresh_decision_summary(content: str, page_slug: str) -> str:
     data = _tool_page_data(page_slug)
     if not data:
         return content
+    if 'id="tn-decision-summary"' not in content:
+        summary = render_decision_summary(page_slug)
+        if summary:
+            content = _insert_after_hero(content, summary)
     discovery = data.get("discovery", {})
     categories = discovery.get("categories", [])
     category = categories[0] if categories else ""
@@ -333,6 +337,78 @@ def _refresh_decision_summary(content: str, page_slug: str) -> str:
             flags=re.DOTALL,
         )
     return content
+
+
+def render_decision_summary(page_slug: str) -> str:
+    data = _tool_page_data(page_slug)
+    if not data:
+        return ""
+    identity = data.get("identity", {})
+    discovery = data.get("discovery", {})
+    editorial = data.get("editorial", {})
+    monetization = data.get("monetization", {})
+    name = str(identity.get("name") or page_slug.replace("-", " ").title())
+    logo = str(identity.get("logo") or "")
+    category = next(iter(discovery.get("categories", []) or []), "Software")
+    best_for = next(
+        (str(item).strip() for item in editorial.get("best_for", []) if str(item).strip()),
+        "Teams that match the product's core workflow.",
+    )
+    skip_if = next(
+        (
+            str(item).strip()
+            for item in editorial.get("not_recommended_for", [])
+            if str(item).strip()
+        ),
+        "Buyers who need a different workflow or pricing model.",
+    )
+    pricing = _summary_pricing(data, page_slug) or "Pricing requires a current vendor check"
+    cta_url = str(
+        monetization.get("official_non_affiliate_url")
+        or identity.get("official_url")
+        or ""
+    )
+    safe_name = html.escape(name)
+    logo_markup = (
+        f'<img src="{html.escape(logo, quote=True)}" alt="" width="32" height="32" '
+        'loading="eager" decoding="async">'
+        if logo
+        else f"<span>{html.escape(name[:2].upper())}</span>"
+    )
+    free_badge = (
+        '<span class="tn-b-free">Free tier</span>'
+        if tool_has_free_tier(page_slug)
+        else ""
+    )
+    cta = (
+        f'<a class="tn-b-cta" href="{html.escape(cta_url, quote=True)}" '
+        f'rel="sponsored nofollow noopener" target="_blank">Visit {safe_name}</a>'
+        if cta_url
+        else ""
+    )
+    return (
+        '<div class="tn-pro-wrap" id="tn-decision-summary">'
+        '<section class="tn-pro-panel" aria-labelledby="tn-decision-title">'
+        '<div class="tn-pro-top"><div class="tn-pro-id">'
+        f'<span class="tn-pro-logo">{logo_markup}</span>'
+        '<div><p class="tn-pro-kicker">ToolNest decision brief</p>'
+        f'<h2 id="tn-decision-title">{safe_name} at a glance</h2></div></div>'
+        '<div class="tn-pro-badges">'
+        f'<span class="tn-b-cat">{html.escape(str(category))}</span>{free_badge}{cta}</div></div>'
+        '<div class="tn-pro-grid3">'
+        '<div class="tn-pro-box fit"><h3>Best fit</h3>'
+        f'<p>{html.escape(best_for)}</p></div>'
+        '<div class="tn-pro-box skip"><h3>Skip if</h3>'
+        f'<p>{html.escape(skip_if)}</p></div>'
+        '<div class="tn-pro-box"><h3>Pricing &amp; Plan Check</h3>'
+        f'<p><strong>{html.escape(pricing)}</strong> Check the plan limits and billing terms before buying.</p></div>'
+        '</div>'
+        f'{render_related_alternatives(page_slug)}'
+        '<div class="tn-pro-actions">'
+        f'<a class="tn-b-ghost" href="/tools/index.html?cat={quote(str(category), safe="")}">'
+        f'More in {html.escape(str(category))}</a></div>'
+        '</section></div>'
+    )
 
 
 def render_review_section(slug: str, name: str) -> str:
@@ -469,6 +545,37 @@ def _move_decision_summary_after_hero(content: str) -> str:
     return content
 
 
+def _insert_after_hero(content: str, block: str) -> str:
+    hero = re.search(
+        r'<section\b(?=[^>]*\bclass=["\'][^"\']*\bhero\b[^"\']*\bphero\b[^"\']*["\'])[^>]*>.*?</section>',
+        content,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if not hero:
+        return content
+    return content[:hero.end()] + "\n" + block + content[hero.end():]
+
+
+def _insert_before_div_close(content: str, class_name: str, block: str) -> str:
+    opening = re.search(
+        rf'<div\b(?=[^>]*\bclass=["\'][^"\']*\b{re.escape(class_name)}\b[^"\']*["\'])[^>]*>',
+        content,
+        re.IGNORECASE,
+    )
+    if not opening:
+        return content
+    tokens = re.compile(r"</?div\b[^>]*>", re.IGNORECASE)
+    depth = 0
+    for token in tokens.finditer(content, opening.start()):
+        if token.group(0).startswith("</"):
+            depth -= 1
+            if depth == 0:
+                return content[:token.start()] + "\n" + block + "\n" + content[token.start():]
+        elif not token.group(0).rstrip().endswith("/>"):
+            depth += 1
+    return content
+
+
 def ensure_tool_page_ux(content: str, slug: str, name: str = "") -> str:
     """Apply the shared review module and remove the unsupported local-only widget."""
     content = remove_legacy_decision_clarity(content)
@@ -493,6 +600,10 @@ def ensure_tool_page_ux(content: str, slug: str, name: str = "") -> str:
         flags=re.DOTALL,
     )
     content = content.replace('id="tn-g2-capterra-view"', 'id="tn-decision-summary"')
+    if 'id="tn-decision-summary"' not in content:
+        summary = render_decision_summary(slug)
+        if summary:
+            content = _insert_after_hero(content, summary)
     content = _ensure_related_alternatives(content, slug)
     content = _refresh_decision_summary(content, slug)
     content = _repair_missing_tool_links(content)
@@ -521,14 +632,8 @@ def ensure_tool_page_ux(content: str, slug: str, name: str = "") -> str:
 
     if "data-tn-live-reviews" not in content:
         section = render_review_section(slug, name or slug.replace("-", " ").title())
-        if re.search(r'(<div[^>]*class=["\x27][^"\x27]*\bp-main\b[^"\x27]*["\x27][^>]*>.*?)(</div>)', content, re.IGNORECASE | re.DOTALL):
-            content = re.sub(
-                r'(<div[^>]*class=["\x27][^"\x27]*\bp-main\b[^"\x27]*["\x27][^>]*>.*?)(</div>)',
-                lambda m: m.group(1) + "\n" + section + "\n" + m.group(2),
-                content,
-                count=1,
-                flags=re.IGNORECASE | re.DOTALL,
-            )
+        if re.search(r'<div[^>]*class=["\x27][^"\x27]*\bp-main\b', content, re.IGNORECASE):
+            content = _insert_before_div_close(content, "p-main", section)
         elif re.search(r"</main\s*>", content, re.IGNORECASE):
             content = re.sub(r"</main\s*>", section + "\n</main>", content, count=1, flags=re.IGNORECASE)
         else:

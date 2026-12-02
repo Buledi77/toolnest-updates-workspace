@@ -31,8 +31,10 @@ class FirebaseReviewsContractTests(unittest.TestCase):
 
     def test_local_config_cannot_be_committed_by_default(self):
         ignore = (ROOT / ".gitignore").read_text(encoding="utf-8")
+        module = (ROOT / "assets" / "js" / "firebase-reviews.js").read_text(encoding="utf-8")
         self.assertIn("assets/js/firebase-config.js", ignore)
         self.assertTrue((ROOT / "assets" / "js" / "firebase-config.example.js").is_file())
+        self.assertIn('meta[name="toolnest-firebase-enabled"][content="true"]', module)
 
     def test_tool_pages_use_shared_review_module_instead_of_local_note_storage(self):
         source = """<html><head></head><body><main>
@@ -115,6 +117,15 @@ class FirebaseReviewsContractTests(unittest.TestCase):
         self.assertIn('/tools/index.html?q=Windsurf', section)
         self.assertIn("Find directory listing", section)
         self.assertNotIn('/tools/windsurf.html', section)
+
+    def test_profile_generator_emits_valid_routes_ctas_and_decision_summary(self):
+        heygen_data = json.loads((ROOT / "data" / "tools" / "heygen.json").read_text(encoding="utf-8"))
+        page = regenerate_tool_profiles.generate_page(heygen_data)
+        self.assertIn('/category/voice-video.html', page)
+        self.assertNotIn('/category/voice-and-video.html', page)
+        self.assertIn('id="tn-decision-summary"', page)
+        self.assertIn('data-tn-live-reviews data-tool-slug="heygen"', page)
+        self.assertNotIn('<span class="sr">Visit HeyGen</a>', page)
 
     def test_missing_alternative_routes_are_repaired_or_searchable(self):
         source = '<a href="/tools/replit.html"><b>Replit</b></a>'

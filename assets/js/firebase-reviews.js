@@ -300,6 +300,13 @@
   }
 
   async function initializeFirebase() {
+    var firebaseEnabled = document.querySelector(
+      'meta[name="toolnest-firebase-enabled"][content="true"]'
+    );
+    if (!firebaseEnabled) {
+      setStatus("local", "Reviews are saved only in this browser until Firebase is configured.");
+      return;
+    }
     try {
       var configModule;
       try {

@@ -125,7 +125,7 @@ def replace_jsonld_itemlist(html, rows):
 
 
 def update_metadata(html, count, profile_count):
-    title = f"Software Tools Directory: {count} Listings, {profile_count} Researched Profiles | ToolNest"
+    title = f"Software Tools: {count} Listings, {profile_count} Researched | ToolNest"
     description = (
         f"Browse {count} software listings, including {profile_count} researched ToolNest profiles. "
         "Legacy listings are identified separately and may need vendor verification."
