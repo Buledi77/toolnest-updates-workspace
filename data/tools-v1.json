@@ -13632,7 +13632,7 @@
     "badge": "",
     "featured": false,
     "best": "AI code completions and chat in VS Code, JetBrains, and other editors",
-    "logo": "/assets/logos/github-copilot.png",
+    "logo": "",
     "affiliateUrl": "",
     "category": {
       "label": "Developer Tools",
@@ -15699,7 +15699,7 @@
     "billing_basis": "per_user_monthly",
     "has_free_tier": true,
     "skip_if": "Skip if you want multi-model agent workflows outside GitHub seat add-ons.",
-    "logo": "/assets/logos/github-copilot.png"
+    "logo": ""
   },
   {
     "slug": "tabnine",

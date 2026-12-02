@@ -2739,3 +2739,28 @@ img.wm[data-logo] {
   object-position: center;
   display: block;
 }
+
+/* Keep shared cards calm, keyboard-visible, and consistent across directories. */
+.card:focus-within,
+.comparison-card:focus-within,
+.goal-card:focus-within {
+  outline: 3px solid color-mix(in srgb, var(--brand) 32%, transparent);
+  outline-offset: 3px;
+}
+
+.tile.has-logo {
+  padding: 5px;
+  background: #fff;
+}
+
+.tile.has-logo img {
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .comparison-card,
+  .goal-card {
+    transition: none;
+  }
+}

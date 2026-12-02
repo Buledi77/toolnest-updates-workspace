@@ -156,6 +156,128 @@
   color: var(--tn-ux-warning-ink);
 }
 
+.tn-directory .card {
+  gap: 14px;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(26, 29, 33, .05);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.tn-directory .card:hover {
+  transform: translateY(-2px);
+  border-color: #b7d3ca;
+  box-shadow: 0 12px 26px rgba(26, 29, 33, .09);
+}
+
+.tn-directory .card:focus-within {
+  outline: 3px solid rgba(27, 94, 75, .2);
+  outline-offset: 3px;
+}
+
+.tn-directory .tool-heading {
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.tn-directory .tool-heading h2 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.tn-directory .tool-heading h2 a:hover {
+  color: var(--tn-ux-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tn-directory .tool-logo {
+  width: 48px;
+  height: 48px;
+  flex-basis: 48px;
+  padding: 6px;
+  border-radius: 13px;
+  background: #fff;
+  color: var(--tn-ux-brand);
+  font-size: .82rem;
+  box-shadow: 0 2px 6px rgba(26, 29, 33, .06);
+}
+
+.tn-directory .tool-logo img {
+  border-radius: 7px;
+  object-fit: contain;
+}
+
+.tn-directory .price {
+  margin-top: 10px;
+  color: var(--tn-ux-ink);
+  font-size: .84rem;
+  font-weight: 700;
+}
+
+.tn-directory .best,
+.tn-directory .legacy-note {
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+.tn-directory .foot {
+  gap: 10px;
+  padding-top: 12px;
+  border-color: var(--tn-ux-border);
+}
+
+.tn-directory .foot a,
+.tn-directory .foot .profile-pending {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  font-size: .84rem;
+}
+
+.tn-directory .foot .primary-a {
+  color: var(--tn-ux-brand);
+  font-weight: 750;
+}
+
+.tn-directory .foot .sec-a {
+  color: var(--tn-ux-muted);
+}
+
+.tn-pro-mini {
+  position: relative;
+  border: 1px solid var(--tn-ux-border);
+  background: #fff;
+}
+
+.tn-pro-mini img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 5px;
+  border-radius: inherit;
+  background: #fff;
+}
+
+.tn-pro-mini img + span {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .tn-directory .card {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tn-directory .card {
+    transition: none;
+  }
+}
+
 #tn-decision-summary {
   max-width: 1120px;
   margin: clamp(18px, 4vw, 36px) auto;

@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from validate_logos import validate  # noqa: E402
+from qa_logo_audit import audit_html_pages  # noqa: E402
+from tool_page_ux import ensure_tool_page_ux  # noqa: E402
 
 
 def png_bytes(width: int, height: int) -> bytes:
@@ -27,6 +29,28 @@ class LogoValidationTests(unittest.TestCase):
     def test_real_site_has_no_logo_errors(self):
         errors, _warnings = validate(ROOT)
         self.assertEqual(errors, [])
+
+    def test_researched_profiles_render_their_catalog_logos(self):
+        self.assertEqual(audit_html_pages(), [])
+
+    def test_profile_header_uses_configured_logo_instead_of_initials(self):
+        source = (
+            '<span class="pp-logo"><span aria-hidden="true">BO</span></span>'
+            '<div id="tn-decision-summary"><span class="tn-pro-logo"><span>BO</span></span></div>'
+        )
+        result = ensure_tool_page_ux(source, "bolt")
+        self.assertEqual(result.count('src="/assets/logos/bolt.png"'), 2)
+        self.assertNotIn(">BO</span>", result)
+
+    def test_unverified_product_mark_uses_initials_fallback(self):
+        source = (
+            '<span class="pp-logo"><img src="/assets/logos/github-copilot.png"></span>'
+            '<div id="tn-decision-summary"><span class="tn-pro-logo">'
+            '<img src="/assets/logos/github-copilot.png"></span></div>'
+        )
+        result = ensure_tool_page_ux(source, "github-copilot")
+        self.assertNotIn("github-copilot.png", result)
+        self.assertEqual(result.count(">GC</span>"), 2)
 
     def test_missing_logo_is_reported(self):
         with tempfile.TemporaryDirectory() as tmp:

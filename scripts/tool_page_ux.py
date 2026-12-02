@@ -98,6 +98,36 @@ def _tool_page_data(page_slug: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _tool_initials(name: str) -> str:
+    return "".join(word[0] for word in name.split()[:2]).upper() or "?"
+
+
+def _ensure_profile_header_logo(content: str, page_slug: str) -> str:
+    identity = _tool_page_data(page_slug).get("identity", {})
+    logo = identity.get("logo")
+    name = str(identity.get("name") or page_slug.replace("-", " ").title())
+    initials = _tool_initials(name)
+    if not logo:
+        fallback = f'<span aria-hidden="true">{html.escape(initials)}</span>'
+        return re.sub(
+            r'(<span class="pp-logo">)\s*<img\b[^>]*>(</span>)',
+            lambda match: match.group(1) + fallback + match.group(2),
+            content,
+            count=1,
+        )
+
+    image = (
+        f'<img src="{html.escape(str(logo), quote=True)}" '
+        f'alt="{html.escape(name, quote=True)} logo" '
+        'width="72" height="72" decoding="async" fetchpriority="high">'
+    )
+    fallback = re.compile(
+        r'(<span class="pp-logo">)\s*'
+        r'<span(?:\s+aria-hidden="true")?>[^<]*</span>(</span>)'
+    )
+    return fallback.sub(r"\1" + image + r"\2", content, count=1)
+
+
 def alternative_info(alt_id: str) -> tuple[str, str, str, str]:
     target_id = ALTERNATIVE_SLUG_ALIASES.get(alt_id, alt_id)
     target_page = PAGE_SLUG_ALIASES.get(target_id, target_id)
@@ -272,6 +302,29 @@ def _refresh_decision_summary(content: str, page_slug: str) -> str:
         summary = render_decision_summary(page_slug)
         if summary:
             content = _insert_after_hero(content, summary)
+    identity = data.get("identity", {})
+    logo = identity.get("logo")
+    name = str(identity.get("name") or page_slug.replace("-", " ").title())
+    initials = _tool_initials(name)
+    if logo:
+        logo_markup = (
+            f'<img src="{html.escape(str(logo), quote=True)}" alt="" '
+            'width="32" height="32" loading="eager" decoding="async">'
+        )
+        content = re.sub(
+            r'(<span class="tn-pro-logo">)\s*<span>[^<]*</span>(</span>)',
+            lambda match: match.group(1) + logo_markup + match.group(2),
+            content,
+            count=1,
+        )
+    else:
+        fallback_markup = f"<span>{html.escape(initials)}</span>"
+        content = re.sub(
+            r'(<span class="tn-pro-logo">)\s*<img\b[^>]*>(</span>)',
+            lambda match: match.group(1) + fallback_markup + match.group(2),
+            content,
+            count=1,
+        )
     discovery = data.get("discovery", {})
     categories = discovery.get("categories", [])
     category = categories[0] if categories else ""
@@ -373,7 +426,7 @@ def render_decision_summary(page_slug: str) -> str:
         f'<img src="{html.escape(logo, quote=True)}" alt="" width="32" height="32" '
         'loading="eager" decoding="async">'
         if logo
-        else f"<span>{html.escape(name[:2].upper())}</span>"
+        else f"<span>{html.escape(_tool_initials(name))}</span>"
     )
     free_badge = (
         '<span class="tn-b-free">Free tier</span>'
@@ -578,6 +631,7 @@ def _insert_before_div_close(content: str, class_name: str, block: str) -> str:
 
 def ensure_tool_page_ux(content: str, slug: str, name: str = "") -> str:
     """Apply the shared review module and remove the unsupported local-only widget."""
+    content = _ensure_profile_header_logo(content, slug)
     content = remove_legacy_decision_clarity(content)
     content = remove_unverified_editorial_date(content)
     content = re.sub(

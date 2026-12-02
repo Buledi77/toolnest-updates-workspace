@@ -22,17 +22,16 @@ The previous files were generated letter tiles (commits `0bede64`, `57585a3`, `3
 SVG sources were rasterized in a browser canvas from an inert data-URL image (no script or external loading), after
 checking they contain no `<script>`, `foreignObject`, event handlers or external references.
 
-## Unresolved
+## Intentional initials fallback
 
 | Tool | File | Status |
 |---|---|---|
-| GitHub Copilot | `assets/logos/github-copilot.png` | Still a generated placeholder (letter tile). No official standalone Copilot logo exists to use. |
+| GitHub Copilot | No verified standalone product mark | The generated placeholder is no longer rendered; tool cards and profile pages use “GC” initials instead. |
 
 GitHub's brand guidelines (https://brand.github.com/foundations/logo) state: "Beginning in 2025, GitHub Copilot no
 longer has a standalone logo that heros the Copilot icon." Copilot is branded through GitHub product lockups, and
 https://github.com/features/copilot publishes only the GitHub (Octocat) mark as its favicon and app icons, which is
-another product's mark. To resolve it, either take the official lockup from the GitHub brand toolkit
-(https://brand.github.com/GitHub_Logos.zip) or decide explicitly that the GitHub mark should represent Copilot.
+another product's mark. The existing generated placeholder is retained as an unused asset, not shown as a vendor logo.
 
 ## Spot-checked against the vendor's own icons on 2026-11-27 (visual comparison, no change needed)
 
@@ -51,4 +50,15 @@ These looked like they might be the wrong mark, so each was compared with what t
 - Eleven logos are low resolution (48-64 px, shown up to 88 px): asana, chatgpt, grammarly, hemingway, hostinger,
   n8n, quillbot, replyio, surferseo, systeme, todoist. They are square and undistorted, only soft.
 - The existing logo audit (`scripts/qa_logo_audit.py`) checks that a file exists and is a valid PNG/SVG. It cannot tell
-  whether the artwork is the right brand, which is how the placeholders above passed it.
+  whether the artwork is the right brand, which is how generated placeholders previously passed it.
+
+## Directory coverage checked on 2026-12-02
+
+- 152 of 153 researched tools have valid logo assets. GitHub Copilot intentionally uses a “GC” initials fallback
+  because no standalone product mark is published. Profile pages are checked for a rendered logo or this fallback.
+- 611 of 633 directory entries have a logo asset. The other 22 are two GitHub Copilot catalog entries, which use “GC”
+  because no standalone product mark is published, and 20 legacy listings without a verified vendor domain. Those
+  legacy entries use initials rather than an invented brand mark: aider, byword, chronicle, cognitiveseo, flux-ai,
+  grafana, gsc-guardian, hailuo-ai, indexmenow, looker-studio, omega-indexer, outranking, phind, render,
+  seo-powersuite, seoptimer, speedyindex, stackpath, wingman, and xovi.
+- Bolt's profile now uses its existing official local logo instead of a text-only initials tile.

@@ -7,7 +7,7 @@
     "slug": "bolt",
     "official_url": "https://bolt.new",
     "status": "active",
-    "logo": null,
+    "logo": "/assets/logos/bolt.png",
     "aliases": []
   },
   "discovery": {

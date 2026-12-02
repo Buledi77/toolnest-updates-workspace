@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "tools-v1.json"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-REQUIRED_FIELDS = ("id", "name", "cat", "site", "best", "logo", "category")
+REQUIRED_FIELDS = ("id", "name", "cat", "site", "best", "category")
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 
@@ -100,12 +100,18 @@ class CatalogRenderingContractTests(unittest.TestCase):
             for field in REQUIRED_FIELDS:
                 if not tool.get(field):
                     problems.append("%s: missing %s" % (tool.get("id"), field))
+            if not isinstance(tool.get("logo"), str):
+                problems.append("%s: logo must be a string" % tool.get("id"))
             category = tool.get("category") or {}
             if category and not (category.get("label") and category.get("slug")):
                 problems.append("%s: category needs a label and a slug" % tool.get("id"))
             elif category and tool.get("cat") != category.get("label"):
                 problems.append("%s: cat %r != category.label %r" % (tool.get("id"), tool.get("cat"), category.get("label")))
         self.assertNoProblems(problems, "records the directory and homepage cannot render")
+
+    def test_only_copilot_uses_an_intentional_empty_logo_fallback(self):
+        missing_logos = [tool["id"] for tool in self.authoritative if not tool["logo"]]
+        self.assertEqual(["github-copilot"], missing_logos)
 
     def test_category_slugs_are_consistent_and_have_a_page(self):
         slugs_by_label = {}

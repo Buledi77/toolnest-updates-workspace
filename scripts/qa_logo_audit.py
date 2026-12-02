@@ -155,10 +155,14 @@ def audit_html_pages():
 
         logo_path = tool_info.get("logo", "")
         if logo_path:
-            logo_filename = Path(logo_path).name
-            # Check if logo is rendered in the page
-            if logo_filename not in html:
-                issues.append(f"{slug}.html: logo '{logo_filename}' defined but not rendered in page")
+            logo_stem = Path(logo_path).stem
+            logo_ref = re.compile(
+                rf'/assets/logos/{re.escape(logo_stem)}\.(?:png|svg)(?=["\'\s>])'
+            )
+            if not logo_ref.search(html):
+                issues.append(
+                    f"{slug}.html: logo asset for '{logo_stem}' is not rendered in page"
+                )
 
     return issues
 
