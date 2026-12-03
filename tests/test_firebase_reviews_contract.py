@@ -111,12 +111,12 @@ class FirebaseReviewsContractTests(unittest.TestCase):
         self.assertIn('/tools/synthesia.html', panel)
         self.assertNotIn("ChatGPT", panel)
 
-    def test_profile_generator_uses_listing_fallback_for_legacy_alternatives(self):
+    def test_profile_generator_links_legacy_alternatives_to_unverified_profiles(self):
         cursor_data = json.loads((ROOT / "data" / "tools" / "cursor.json").read_text(encoding="utf-8"))
         section = regenerate_tool_profiles.render_alternatives_section(cursor_data)
-        self.assertIn('/tools/index.html?q=Windsurf', section)
-        self.assertIn("Find directory listing", section)
-        self.assertNotIn('/tools/windsurf.html', section)
+        self.assertIn('href="/tools/windsurf.html"', section)
+        self.assertIn("View unverified listing", section)
+        self.assertNotIn('/tools/index.html?q=Windsurf', section)
 
     def test_profile_generator_emits_valid_routes_ctas_and_decision_summary(self):
         heygen_data = json.loads((ROOT / "data" / "tools" / "heygen.json").read_text(encoding="utf-8"))
@@ -131,7 +131,7 @@ class FirebaseReviewsContractTests(unittest.TestCase):
         source = '<a href="/tools/replit.html"><b>Replit</b></a>'
         repaired = tool_page_ux._repair_missing_tool_links(source)
         self.assertNotIn('/tools/replit.html', repaired)
-        self.assertIn('/tools/index.html?q=', repaired)
+        self.assertIn('/tools/replit-agent.html', repaired)
 
         alias = '<a href="/tools/moz-pro.html">Moz Pro</a>'
         self.assertIn(

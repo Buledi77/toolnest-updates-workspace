@@ -16,6 +16,7 @@ authoritative catalog. They remain in v2/expansion/ without being forced into v1
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -83,22 +84,40 @@ def categorize_v2_tools(v2_tools: Dict[str, Tuple[Dict, Path]]) -> Dict[str, Lis
     return categories
 
 
-def check_sitemap_coverage(v1_ids: Set[str]) -> Dict[str, Any]:
-    """Check that sitemap includes all v1 catalog tools."""
+def check_sitemap_coverage(v1_records: List[Dict]) -> Dict[str, Any]:
+    """Check that sitemap includes catalog profiles that are eligible for indexing."""
     if not SITEMAP_PATH.exists():
         return {"status": "SKIP", "reason": "sitemap.xml not found"}
     
     content = SITEMAP_PATH.read_text(encoding="utf-8")
     missing = []
-    for tid in sorted(v1_ids):
-        # Check for tool page in sitemap
-        if f"tools/{tid}" not in content and f"/tools/{tid}" not in content:
-            missing.append(tid)
+    expected = set()
+    for tool in v1_records:
+        tool_id = tool.get("id")
+        if not isinstance(tool_id, str) or not tool_id:
+            continue
+        page_path = tool.get("contentStatus", {}).get("pagePath") or f"/tools/{tool_id}.html"
+        page_file = ROOT / page_path.lstrip("/")
+        if not page_file.is_file():
+            expected.add(page_path)
+            continue
+        page_html = page_file.read_text(encoding="utf-8")
+        noindex = re.search(
+            r"<meta\b(?=[^>]*\bname\s*=\s*['\"]robots['\"])(?=[^>]*\bcontent\s*=\s*['\"][^'\"]*\bnoindex\b)[^>]*>",
+            page_html,
+            re.IGNORECASE,
+        )
+        if not noindex:
+            expected.add(page_path)
+
+    for page_path in sorted(expected):
+        if page_path not in content:
+            missing.append(page_path)
     
     return {
         "status": "PASS" if not missing else "FAIL",
-        "total_v1_tools": len(v1_ids),
-        "tools_in_sitemap": len(v1_ids) - len(missing),
+        "indexable_catalog_profiles": len(expected),
+        "profiles_in_sitemap": len(expected) - len(missing),
         "missing_from_sitemap": missing
     }
 
@@ -166,7 +185,7 @@ def validate_catalog_counts() -> Dict[str, Any]:
         print(f"    {tid}: {name} ({path.relative_to(ROOT)})")
     
     # Check sitemap
-    sitemap_result = check_sitemap_coverage(v1_ids)
+    sitemap_result = check_sitemap_coverage(v1_records)
     print(f"\n  Sitemap coverage: {sitemap_result.get('status', 'SKIP')}")
     
     # Check for conflicting IDs between v1 and v2

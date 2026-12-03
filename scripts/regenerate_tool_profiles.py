@@ -9,6 +9,7 @@ following the ToolNest information hierarchy:
 
 Usage:
     python3 scripts/regenerate_tool_profiles.py [--dry-run] [--tool slug]
+    python3 scripts/regenerate_tool_profiles.py --all-catalog [--dry-run]
 """
 
 from __future__ import annotations
@@ -18,15 +19,301 @@ import html
 import json
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
+from urllib.parse import urlparse
 
-from tool_page_ux import alternative_info, ensure_tool_page_ux, render_decision_summary, render_review_section
+from tool_page_ux import (
+    alternative_info,
+    catalog_rows,
+    ensure_tool_page_ux,
+    profile_page_slug,
+    render_decision_summary,
+    render_review_section,
+)
 import profile_sections as ps
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_JSON_DIR = ROOT / "data" / "tools"
 TOOLS_HTML_DIR = ROOT / "tools"
 PUBLIC_HOST = "https://www.toolnestai.tech"
+LOGO_SOURCES_PATH = ROOT / "data" / "logos" / "listing-logo-sources.json"
+
+
+def valid_official_url(value: object) -> str:
+    url = str(value or "").strip()
+    parsed = urlparse(url)
+    return url if parsed.scheme == "https" and parsed.netloc else ""
+
+
+@lru_cache(maxsize=1)
+def supplemental_catalog_records() -> dict[str, dict]:
+    records = {}
+    for base in (ROOT / "data" / "tools-v2", ROOT / "data" / "catalog" / "tools"):
+        if not base.is_dir():
+            continue
+        for path in base.rglob("*.json"):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(data, dict):
+                raise ValueError(f"Expected a JSON object in {path}")
+            identity = data.get("identity", {})
+            for key in (path.stem, identity.get("id"), identity.get("slug"), data.get("slug")):
+                if isinstance(key, str) and key:
+                    records.setdefault(key, data)
+    return records
+
+
+@lru_cache(maxsize=1)
+def logo_sources() -> dict[str, dict]:
+    if not LOGO_SOURCES_PATH.is_file():
+        return {}
+    data = json.loads(LOGO_SOURCES_PATH.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"Expected a JSON object in {LOGO_SOURCES_PATH}")
+    return data
+
+
+@lru_cache(maxsize=1)
+def catalog_category_labels() -> dict[str, str]:
+    labels = {}
+    for row in catalog_rows():
+        category = row.get("category")
+        if isinstance(category, dict) and category.get("slug") and category.get("label"):
+            labels[str(category["slug"]).lower()] = str(category["label"])
+        elif row.get("cat"):
+            labels[str(row["cat"]).lower()] = str(row["cat"])
+    return labels
+
+
+def legacy_official_url(record: dict, slug: str) -> str:
+    direct_url = valid_official_url(record.get("site"))
+    if direct_url:
+        return direct_url
+
+    supplemental = supplemental_catalog_records()
+    candidates = (slug, record.get("id"), record.get("slug"))
+    for key in candidates:
+        if not isinstance(key, str) or not key or key not in supplemental:
+            continue
+        identity = supplemental[key].get("identity", {})
+        url = valid_official_url(identity.get("official_url") or supplemental[key].get("official_url"))
+        if url:
+            return url
+
+    source = logo_sources().get(slug, {})
+    method = str(source.get("method") or "")
+    domain = str(source.get("domain") or "").strip()
+    if (
+        source.get("status") == "ok"
+        and "editor-curated official domain" in method
+        and re.fullmatch(
+            r"(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}",
+            domain,
+        )
+    ):
+        return f"https://{domain}"
+    return ""
+
+
+def legacy_category_label(record: dict) -> str:
+    category = record.get("category")
+    if isinstance(category, dict) and category.get("label"):
+        return str(category["label"])
+    if record.get("cat"):
+        return str(record["cat"])
+    raw = str(category or "Software")
+    aliases = {
+        "ai-tools": "AI Tools",
+        "crm-sales": "CRM & Sales",
+        "marketing-email": "Email Marketing",
+        "productivity-design": "Productivity & Design",
+        "seo": "SEO",
+        "voice-video": "Voice & Video",
+    }
+    return aliases.get(
+        raw.lower(),
+        catalog_category_labels().get(raw.lower(), raw.replace("-", " ").title()),
+    )
+
+
+def legacy_category_route(record: dict, category: str) -> str:
+    category_data = record.get("category")
+    if isinstance(category_data, dict):
+        slug = category_data.get("slug")
+    else:
+        raw = str(category_data or "")
+        slug = raw if (ROOT / "category" / f"{raw}.html").is_file() else ""
+    if not slug:
+        slug = next(
+            (
+                str(row["category"]["slug"])
+                for row in catalog_rows()
+                if isinstance(row.get("category"), dict)
+                and str(row["category"].get("label") or "").casefold() == category.casefold()
+            ),
+            category_slug(category),
+        )
+    route = f"/category/{slug}.html"
+    return route if (ROOT / route.lstrip("/")).is_file() else "/tools/index.html"
+
+
+def render_legacy_catalog_profile(record: dict, slug: str) -> str:
+    name = str(record.get("name") or slug.replace("-", " ").title())
+    category = legacy_category_label(record)
+    official_url = legacy_official_url(record, slug)
+    logo = str(record.get("logo") or "").strip()
+    logo_path = ROOT / logo.lstrip("/") if logo.startswith("/") else None
+    if logo_path and logo_path.is_file():
+        logo_html = (
+            f'<img src="{esc(logo)}" alt="{esc(name)} logo" width="72" height="72" '
+            'decoding="async" fetchpriority="high">'
+        )
+    else:
+        initials = "".join(word[0] for word in name.split()[:2]).upper() or "?"
+        logo_html = f'<span aria-hidden="true">{esc(initials)}</span>'
+
+    alternatives_route = f"/alternatives/{slug}-alternatives.html"
+    compare_href = (
+        alternatives_route
+        if (ROOT / alternatives_route.lstrip("/")).is_file()
+        else "/compare/index.html"
+    )
+    canonical = f"{PUBLIC_HOST}/tools/{slug}.html"
+    description = (
+        f"{name} is a ToolNest legacy software listing in {category}. "
+        "Catalog details are unverified; confirm information with the vendor."
+    )
+    escaped_name = esc(name)
+    escaped_category = esc(category)
+    breadcrumb = (
+        '<nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li>'
+        f'<li><a href="{esc(legacy_category_route(record, category))}">{escaped_category}</a></li>'
+        f'<li aria-current="page">{escaped_name}</li></ol></nav>'
+    )
+    review = render_review_section(slug, name)
+    return "\n".join(
+        [
+            "<!-- TOOLNEST_GENERATED_LEGACY_PROFILE -->",
+            "<!doctype html><html lang=\"en\"><head>",
+            f"<title>{escaped_name} software profile | ToolNest</title>",
+            '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+            '<meta name="author" content="ToolNest Editorial"><link rel="author" href="/about.html">',
+            '<link rel="stylesheet" href="/assets/site.min.css">',
+            '<link rel="stylesheet" href="/assets/mobile-nav.min.css">',
+            '<link rel="stylesheet" href="/assets/tool-experience.css">',
+            '<script src="/assets/mobile-nav.min.js" defer></script>',
+            '<script src="/assets/js/firebase-reviews.js" defer></script>',
+            '<script src="/assets/js/tool-page-reviews.js" defer></script>',
+            f'<meta name="description" content="{esc(description)}">',
+            f'<link rel="canonical" href="{esc(canonical)}">',
+            f'<meta property="og:title" content="{escaped_name} software profile | ToolNest">',
+            f'<meta property="og:description" content="{esc(description)}">',
+            f'<meta property="og:url" content="{esc(canonical)}">',
+            '<meta name="robots" content="index,follow,max-image-preview:large">',
+            "</head><body class=\"tn-profile\">",
+            '<a class="skip" href="#top">Skip to content</a>',
+            '<header class="top light"><div class="bar">'
+            '<a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a>'
+            '<nav aria-label="Main"><a href="/tools/index.html" aria-current="page">Tools</a>'
+            '<a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a>'
+            '<a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav>'
+            '<button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" '
+            'aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div>'
+            '<nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a>'
+            '<a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a>'
+            '<a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a>'
+            '<a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header>',
+            '<main id="top" tabindex="-1">',
+            '<section class="hero phero pp-hero"><div class="wrap">',
+            breadcrumb,
+            ps.render_catalog_profile_header(
+                record, slug, category, logo_html, official_url, compare_href
+            ),
+            "</div></section>",
+            '<nav class="pp-tabs" aria-label="Profile sections"><div class="wrap">'
+            '<a href="#overview">Overview</a><a href="#pricing">Pricing</a>'
+            '<a href="#user-reviews">Reviews</a></div></nav>',
+            '<div class="wrap p-layout"><div class="p-main">',
+            f'<section class="p-sec" id="overview"><h2>{escaped_name} catalog listing</h2>'
+            f'<p>{escaped_name} appears in the ToolNest directory as a legacy listing. '
+            "Its catalog details have not been independently researched or verified.</p></section>",
+            f'<section class="p-sec" id="pricing"><h2>{escaped_name} pricing</h2>'
+            '<p>No source-checked pricing is available for this legacy listing. '
+            "Confirm current plans, prices, and limits with the vendor.</p></section>",
+            review,
+            "</div></div></main>",
+            '<footer><div class="wrap"><div class="f-grid"><nav aria-label="About this site" class="f-col">'
+            "<h2>About</h2><a href=\"/about.html\">How we research and choose tools</a>"
+            '<a href="/affiliate-disclosure.html">Disclosure</a><a href="/privacy.html">Privacy policy</a>'
+            '<a href="/terms.html">Terms of use</a><a href="/contact.html">Contact</a>'
+            '<a href="/how-we-test.html">How we test</a><a href="/editorial-policy.html">Editorial policy</a>'
+            '</nav></div><div class="f-base"><p><strong>Disclosure.</strong> Some links may be affiliate links. '
+            'Product names belong to their owners. Confirm current features and prices with the vendor.</p>'
+            '<div class="f-end"><p>© 2026 ToolNest</p><a class="totop" href="#top">Back to top</a></div>'
+            '</div></div></footer>',
+            "</body></html>",
+        ]
+    )
+
+
+def generate_all_catalog_profile_pages(dry_run: bool = False) -> dict[str, int]:
+    rows = catalog_rows()
+    researched = {path.stem: path for path in TOOLS_JSON_DIR.glob("*.json")}
+    route_records: dict[str, dict] = {}
+    for record in rows:
+        slug = profile_page_slug(record)
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            raise ValueError(f"Invalid profile route for catalog row {record.get('name')!r}: {slug!r}")
+        route_records.setdefault(slug, record)
+
+    generated = refreshed = reused = 0
+    for slug, record in sorted(route_records.items()):
+        output = TOOLS_HTML_DIR / f"{slug}.html"
+        data_path = researched.get(str(record.get("id") or ""))
+        if output.is_file():
+            if data_path:
+                reused += 1
+                continue
+            existing = output.read_text(encoding="utf-8")
+            is_generated_legacy = (
+                "<!-- TOOLNEST_GENERATED_LEGACY_PROFILE -->" in existing
+                or (
+                    'class="tn-profile"' in existing
+                    and "pp-trust-panel--legacy" in existing
+                    and "Legacy catalog listing" in existing
+                )
+            )
+            if not is_generated_legacy:
+                reused += 1
+                continue
+            content = render_legacy_catalog_profile(record, slug)
+            if not dry_run:
+                output.write_text(content, encoding="utf-8", newline="\n")
+            refreshed += 1
+            continue
+        if data_path:
+            data = load_tool(data_path.stem)
+            content = generate_page(data)
+        else:
+            content = render_legacy_catalog_profile(record, slug)
+        if not dry_run:
+            output.write_text(content, encoding="utf-8", newline="\n")
+        generated += 1
+
+    missing = [
+        slug for slug in route_records
+        if not (TOOLS_HTML_DIR / f"{slug}.html").is_file() and not dry_run
+    ]
+    if missing:
+        raise RuntimeError(f"Profile generation left {len(missing)} routes missing: {missing[:20]}")
+    return {
+        "catalog_rows": len(rows),
+        "unique_routes": len(route_records),
+        "generated": generated,
+        "refreshed": refreshed,
+        "reused": reused,
+        "missing": len(missing),
+    }
 
 
 def load_tool(slug: str) -> dict:
@@ -427,7 +714,15 @@ def render_alternatives_section(data: dict) -> str:
         lines.append(f'<div class="p-alt-card">')
         lines.append(f'<a href="{alt_route}" class="p-alt-link">')
         lines.append(f"<b>{esc(alt_name)}</b>")
-        action = "View researched profile →" if profile_type == "Researched profile" else "Find directory listing →"
+        action = (
+            "View researched profile →"
+            if profile_type == "Researched profile"
+            else (
+                "View unverified listing →"
+                if profile_type == "Legacy listing — unverified"
+                else "Find directory listing →"
+            )
+        )
         lines.append(f'<span class="p-alt-action">{action}</span>')
         lines.append("</a></div>")
 
@@ -856,7 +1151,18 @@ def main():
     parser = argparse.ArgumentParser(description="Regenerate tool profile HTML pages")
     parser.add_argument("--dry-run", action="store_true", help="Show what would be generated without writing")
     parser.add_argument("--tool", type=str, help="Regenerate only a specific tool by slug")
+    parser.add_argument("--all-catalog", action="store_true", help="Generate missing profiles for all catalog listings")
     args = parser.parse_args()
+
+    if args.all_catalog:
+        if args.tool:
+            parser.error("--all-catalog cannot be combined with --tool")
+        report = generate_all_catalog_profile_pages(dry_run=args.dry_run)
+        print(
+            "Catalog profiles: {catalog_rows} listings, {unique_routes} unique routes, "
+            "{generated} generated, {reused} already present, {missing} missing.".format(**report)
+        )
+        return
 
     # Get all tool JSON files
     json_files = sorted(TOOLS_JSON_DIR.glob("*.json"))

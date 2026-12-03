@@ -208,6 +208,9 @@
 </style>
 
 
+<link rel="stylesheet" href="/assets/toolnest-design-system.css">
+
+
 <meta name="description" content="Software Decision Engine: editorial review covering strengths, trade-offs, pricing, and who should choose or skip this tool for your workflow. Check.">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/decision-engine.html">
 <meta property="og:title" content="Software Decision Review: Features &amp; Pricing | ToolNest">
@@ -228,10 +231,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="top">
 <div class="bar">
-<a aria-label="ToolNest home" class="logo" href="/">
-<span>Tool<i>Nest</i>
-</span>
-</a>
+<a aria-label="ToolNest home" class="logo" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a>
 <nav aria-label="Main">
 <a href="/tools/index.html" aria-current="page">Tools</a>
 <a href="/category/index.html">Categories</a>
@@ -558,7 +558,7 @@
 </main>
 
 <footer class="site-footer"
-<div class="wrap">
+<div class="wrap"><div class="tn-footer-brand"><a class="tn-brand-link" href="/" aria-label="ToolNest home"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a><span>Independent software research and decision guides</span></div>
 <p>© 2026 ToolNest. All rights reserved.</p>
 <nav>
 <a href="/about.html">About</a>
@@ -1329,7 +1329,7 @@ function renderFilters(){
  html += '<div class="de-card">';
  html += '<div class="de-card-header">';
  if(t.logo){
- html += '<img class="de-card-logo" src="' + escapeHtml(t.logo) + '" alt="' + escapeHtml(t.name) + ' logo" width="128" height="128" decoding="async" fetchpriority="high">';
+ html += '<img class="de-card-logo" src="' + escapeHtml(t.logo) + '" alt="' + escapeHtml(t.name) + ' logo" width="128" height="128" decoding="async" fetchpriority="high" loading="lazy">';
  } else {
  html += '<span class="de-card-logo-fallback" aria-hidden="true">' + escapeHtml(t.name.charAt(0).toUpperCase()) + '</span>';
  }
@@ -1494,6 +1494,9 @@ function renderFilters(){
 
 })();
 </script>
+
+
+</footer>
 
 
 </body>

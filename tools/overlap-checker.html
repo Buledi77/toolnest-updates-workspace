@@ -166,6 +166,9 @@
 </style>
 
 
+<link rel="stylesheet" href="/assets/toolnest-design-system.css">
+
+
 <meta name="description" content="Select two tools and see whether they overlap in function, what jobs they share, and where to read a side-by-side comparison before you buy.">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/overlap-checker.html">
 <meta property="og:title" content="Tool Overlap Checker Review: Features &amp; Pricing | ToolNest">
@@ -186,10 +189,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="top">
 <div class="bar">
-<a aria-label="ToolNest home" class="logo" href="/">
-<span>Tool<i>Nest</i>
-</span>
-</a>
+<a aria-label="ToolNest home" class="logo" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a>
 <nav aria-label="Main">
 <a href="/tools/index.html" aria-current="page">Tools</a>
 <a href="/category/index.html">Categories</a>
@@ -429,7 +429,7 @@
 </main>
 
 <footer class="site-footer"
-<div class="wrap">
+<div class="wrap"><div class="tn-footer-brand"><a class="tn-brand-link" href="/" aria-label="ToolNest home"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a><span>Independent software research and decision guides</span></div>
 <p>© 2026 ToolNest. All rights reserved.</p>
 <nav>
 <a href="/about.html">About</a>
@@ -942,7 +942,7 @@
  }
  var t = D.tools[toolId];
  var html = '';
- if(t.logo) html += '<img src="' + escapeHtml(t.logo) + '" alt="' + escapeHtml(t.name) + ' logo" width="28" height="28" decoding="async" fetchpriority="high">';
+ if(t.logo) html += '<img src="' + escapeHtml(t.logo) + '" alt="' + escapeHtml(t.name) + ' logo" width="28" height="28" decoding="async" fetchpriority="high" loading="lazy">';
  html += '<div><span class="ov-preview-name">' + escapeHtml(t.name) + '</span> <span class="ov-preview-cat">· ' + escapeHtml(t.cat) + '</span></div>';
  previewEl.innerHTML = html;
  }
@@ -988,6 +988,9 @@
  init();
 })();
 </script>
+
+
+</footer>
 
 
 </body>

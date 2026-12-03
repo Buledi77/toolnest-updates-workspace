@@ -12,11 +12,15 @@ import functools
 import json
 import re
 import struct
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "tools-v1.json"
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from tool_page_ux import profile_page_slug
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 REQUIRED_FIELDS = ("id", "name", "cat", "site", "best", "category")
@@ -229,6 +233,106 @@ class CatalogRenderingContractTests(unittest.TestCase):
             problems.append("Merge-marker artifact remains in tools/index.html")
         self.assertNoProblems(problems, "static counts on tools/index.html")
 
+    def test_every_catalog_listing_links_to_an_existing_profile_route(self):
+        html = read_page("tools/index.html")
+        embedded = re.search(
+            r'<script id="toolnest-inline-catalog" type="application/json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(embedded, "Directory catalog data is missing")
+        directory = json.loads(embedded.group(1))
+        problems = []
+        expected = [profile_page_slug(tool) for tool in self.tools]
+        if len(expected) != 633:
+            problems.append(f"expected 633 catalog routes, found {len(expected)}")
+        if len(set(expected)) != 575:
+            problems.append(f"expected 575 unique profile routes, found {len(set(expected))}")
+        if len(directory) != 633:
+            problems.append(f"directory embeds {len(directory)} rows, expected 633")
+        for row, slug in zip(directory, expected):
+            route = row.get("profileId")
+            if route != slug:
+                problems.append(f"{row.get('name')}: directory route {route!r} != {slug!r}")
+            if not exists_exact_case(f"tools/{slug}.html"):
+                problems.append(f"{row.get('name')}: missing profile route tools/{slug}.html")
+
+        itemlist = re.search(
+            r'<script id="tn-tools-itemlist" type="application/ld\+json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+        if not itemlist:
+            problems.append("ItemList JSON-LD is missing")
+        else:
+            entries = json.loads(itemlist.group(1)).get("itemListElement", [])
+            itemlist_urls = [entry.get("url") for entry in entries]
+            expected_urls = [
+                f"https://www.toolnestai.tech/tools/{slug}.html" for slug in expected
+            ]
+            if itemlist_urls != expected_urls:
+                problems.append("ItemList JSON-LD does not link all 633 listings to profile routes")
+        self.assertNoProblems(problems, "catalog profile routes")
+
+    def test_every_catalog_record_has_explicit_honest_trust_metadata(self):
+        required = (
+            "researchStatus",
+            "verificationStatus",
+            "lastChecked",
+            "sourceCount",
+            "pricingStatus",
+            "officialSiteStatus",
+            "confidence",
+            "officialSiteUrl",
+        )
+        problems = []
+        statuses = set()
+        for row in self.tools:
+            trust = row.get("toolnestTrust")
+            if not isinstance(trust, dict):
+                problems.append(f"{row.get('name')}: missing toolnestTrust metadata")
+                continue
+            missing = [field for field in required if field not in trust]
+            if missing:
+                problems.append(f"{row.get('name')}: missing trust fields {missing}")
+                continue
+            statuses.add(trust["verificationStatus"])
+            if not isinstance(trust["sourceCount"], int) or trust["sourceCount"] < 0:
+                problems.append(f"{row.get('name')}: invalid evidence source count")
+            if not str(trust["lastChecked"]).strip():
+                problems.append(f"{row.get('name')}: missing last-checked value")
+            url = trust["officialSiteUrl"]
+            if url and not re.match(r"^https://[^/\s]+", url):
+                problems.append(f"{row.get('name')}: official-site URL is not HTTPS")
+            if bool(url) != (trust["officialSiteStatus"] == "Confirmed source URL available"):
+                problems.append(f"{row.get('name')}: official URL status contradicts URL value")
+            if not row.get("id") and row.get("slug") not in {
+                tool.get("id") for tool in self.authoritative
+            } and trust["verificationStatus"] != "Legacy listing — unverified":
+                problems.append(f"{row.get('name')}: legacy listing has a contradictory verification status")
+        self.assertNoProblems(problems, "catalog trust metadata")
+        self.assertEqual(633, len(self.tools))
+        self.assertIn("Legacy listing — unverified", statuses)
+
+    def test_sitewide_design_system_and_canonical_brand_are_present(self):
+        problems = []
+        routes = {profile_page_slug(row) for row in self.tools}
+        pages = [
+            ROOT / "index.html",
+            ROOT / "tools" / "index.html",
+            ROOT / "category" / "seo.html",
+            ROOT / "compare" / "chatgpt-vs-claude.html",
+        ] + [ROOT / "tools" / f"{slug}.html" for slug in routes]
+        for page_path in pages:
+            html = page_path.read_text(encoding="utf-8")
+            if '/assets/toolnest-design-system.css' not in html:
+                problems.append(f"{page_path.relative_to(ROOT)}: shared design system not loaded")
+            if '/assets/toolnest-mark.svg' not in html:
+                problems.append(f"{page_path.relative_to(ROOT)}: canonical ToolNest brand mark missing")
+        if not (ROOT / "assets" / "toolnest-mark.svg").is_file():
+            problems.append("canonical ToolNest SVG mark is missing")
+        self.assertNoProblems(problems, "sitewide brand consistency")
+
     def test_category_pages_do_not_misstate_how_many_tools_exist(self):
         label_by_slug = {}
         for tool in self.authoritative:
@@ -309,8 +413,12 @@ class CatalogRenderingContractTests(unittest.TestCase):
             profile_id = row.get("profileId")
             if profile_id and not exists_exact_case(f"tools/{profile_id}.html"):
                 problems.append(f"{row.get('listingId')}: missing profile page {profile_id}")
-            if not row.get("authoritative") and row.get("best"):
-                problems.append(f"{row.get('listingId')}: legacy row exposes researched fit copy")
+            if not row.get("researchBacked") and row.get("best"):
+                problems.append(f"{row.get('listingId')}: unverified row exposes researched fit copy")
+            if row.get("researchBacked") and row.get("verificationStatus") == "Legacy listing — unverified":
+                problems.append(f"{row.get('listingId')}: researched route has a contradictory legacy status")
+            if not row.get("researchBacked") and row.get("verificationStatus") != "Legacy listing — unverified":
+                problems.append(f"{row.get('listingId')}: unresearched route lacks an explicit unverified status")
         self.assertNoProblems(problems, "directory profile actions")
 
     def test_unearned_verified_reader_label_is_absent(self):

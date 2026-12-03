@@ -34,6 +34,20 @@ def catalog_rows() -> list[dict]:
     return data if isinstance(data, list) else data.get("tools", [])
 
 
+def profile_page_slug(record: dict) -> str:
+    """Return the public profile route for a researched tool or a legacy listing."""
+    identifier = record.get("id") or record.get("slug") or ""
+    return PAGE_SLUG_ALIASES.get(str(identifier), str(identifier))
+
+
+def catalog_profile_page_slugs() -> set[str]:
+    return {
+        profile_page_slug(row)
+        for row in catalog_rows()
+        if profile_page_slug(row)
+    }
+
+
 def researched_tool_ids() -> set[str]:
     return {
         row["id"]
@@ -51,7 +65,7 @@ def tool_has_free_tier(page_slug: str) -> bool:
         (
             row for row in catalog_rows()
             if isinstance(row, dict)
-            and PAGE_SLUG_ALIASES.get(row.get("id"), row.get("id")) == page_slug
+            and profile_page_slug(row) == page_slug
             and "has_free_tier" in row
         ),
         None,
@@ -72,7 +86,7 @@ def tool_has_free_tier(page_slug: str) -> bool:
         return True
     return any(
         isinstance(row, dict)
-        and PAGE_SLUG_ALIASES.get(row.get("id"), row.get("id")) == page_slug
+        and profile_page_slug(row) == page_slug
         and row.get("has_free_tier") is True
         for row in catalog_rows()
     )
@@ -134,13 +148,19 @@ def alternative_info(alt_id: str) -> tuple[str, str, str, str]:
     record = next(
         (
             row for row in catalog_rows()
-            if isinstance(row, dict) and row.get("id") == target_id
+            if isinstance(row, dict)
+            and (row.get("id") == target_id or row.get("slug") == target_id)
         ),
         None,
     )
     if (TOOLS_DIR / f"{target_page}.html").is_file():
         profile_data = _tool_page_data(target_page)
         identity = profile_data.get("identity", {})
+        profile_status = (
+            "Researched profile"
+            if target_page in researched_tool_page_slugs()
+            else "Legacy listing — unverified"
+        )
         return (
             str(
                 (record or {}).get("name")
@@ -149,14 +169,14 @@ def alternative_info(alt_id: str) -> tuple[str, str, str, str]:
             ),
             f"/tools/{target_page}.html",
             str((record or {}).get("logo") or identity.get("logo") or ""),
-            "Researched profile",
+            profile_status,
         )
 
     record = next(
         (
             row for row in catalog_rows()
             if isinstance(row, dict)
-            and row.get("id") == target_id
+            and (row.get("id") == target_id or row.get("slug") == target_id)
         ),
         None,
     )
@@ -434,8 +454,8 @@ def render_decision_summary(page_slug: str) -> str:
         else ""
     )
     cta = (
-        f'<a class="tn-b-cta" href="{html.escape(cta_url, quote=True)}" '
-        f'rel="sponsored nofollow noopener" target="_blank">Visit {safe_name}</a>'
+        f'<a aria-label="Visit {html.escape(name, quote=True)} official site (opens in a new tab)" class="tn-b-cta" href="{html.escape(cta_url, quote=True)}" '
+        f'rel="sponsored nofollow noopener" target="_blank">Visit Official Site</a>'
         if cta_url
         else ""
     )

@@ -9,13 +9,19 @@ import re
 import shutil
 import subprocess
 from datetime import date
+from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
 from content_metrics import measure, section_name, unique_marked_sections
+from profile_sections import ensure_profile_header
+from regenerate_tool_profiles import generate_all_catalog_profile_pages
+from regenerate_tools_index import regenerate_directory
 from tool_page_ux import (
+    catalog_profile_page_slugs,
     ensure_tool_page_ux,
+    profile_page_slug,
     remove_legacy_decision_clarity,
     researched_tool_page_slugs,
 )
@@ -317,38 +323,48 @@ def make_title(parser: PageParser, path: Path, used: set[str]) -> str:
     if relative in overrides:
         return overrides[relative]
 
-    # Prefer H1 as the clean base; fall back to title with boilerplate removed
-    raw = parser.h1_text or parser.title or path.stem
-    base = " ".join(raw.split())
-    # Strip site suffix
-    base = re.sub(r"(?:\s*\|\s*ToolNest)+$", "", base).strip(" |:-")
-    # Remove boilerplate padding words that add no value
-    boilerplate = [
-        r"\bGuide Review\b",
-        r"\bOverview Explained\b",
-        r"\bOverview\b",
-        r"\bExplained\b",
-        r"\bGuide\b",
-        r"\bReview\b",
-    ]
-    for pat in boilerplate:
-        base = re.sub(pat, "", base, flags=re.IGNORECASE).strip(" |:-")
-    # Clean up double spaces and punctuation
-    base = re.sub(r"\s{2,}", " ", base).strip(" |:-,")
-    # Clean up stray punctuation around colons (e.g., "Notion : who" -> "Notion: who")
-    base = re.sub(r"\s*:\s*", ": ", base)
-    base = re.sub(
-        r":\s*who it is for and who should skip it$",
-        "",
-        base,
-        flags=re.IGNORECASE,
-    ).strip(" |:-")
-    # If base starts with a colon after stripping, remove it
-    base = base.lstrip(": ")
+    legacy_tool = (
+        relative.startswith("tools/")
+        and Path(relative).stem in catalog_profile_page_slugs()
+        and not (ROOT / "data" / "tools" / f"{Path(relative).stem}.json").is_file()
+    )
+    if legacy_tool:
+        base = str(tool_metadata(Path(relative).stem).get("name") or path.stem).strip()
+    else:
+        # Prefer H1 as the clean base; fall back to title with boilerplate removed
+        raw = parser.h1_text or parser.title or path.stem
+        base = " ".join(raw.split())
+        # Strip site suffix
+        base = re.sub(r"(?:\s*\|\s*ToolNest)+$", "", base).strip(" |:-")
+        # Remove boilerplate padding words that add no value
+        boilerplate = [
+            r"\bGuide Review\b",
+            r"\bOverview Explained\b",
+            r"\bOverview\b",
+            r"\bExplained\b",
+            r"\bGuide\b",
+            r"\bReview\b",
+        ]
+        for pat in boilerplate:
+            base = re.sub(pat, "", base, flags=re.IGNORECASE).strip(" |:-")
+        # Clean up double spaces and punctuation
+        base = re.sub(r"\s{2,}", " ", base).strip(" |:-,")
+        # Clean up stray punctuation around colons (e.g., "Notion : who" -> "Notion: who")
+        base = re.sub(r"\s*:\s*", ": ", base)
+        base = re.sub(
+            r":\s*who it is for and who should skip it$",
+            "",
+            base,
+            flags=re.IGNORECASE,
+        ).strip(" |:-")
+        # If base starts with a colon after stripping, remove it
+        base = base.lstrip(": ")
 
     # Build a meaningful suffix for each page type
     suffix = ""
-    if relative.startswith("tools/"):
+    if legacy_tool:
+        suffix = " Software Listing"
+    elif relative.startswith("tools/"):
         if not re.search(r"\breview\b", base, re.IGNORECASE):
             suffix = " Review: Features & Pricing"
     elif relative.startswith("compare/"):
@@ -703,6 +719,61 @@ def ensure_favicon(content: str) -> str:
     )
 
 
+def canonical_brand_markup() -> str:
+    return (
+        '<img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" '
+        'alt="" aria-hidden="true">'
+        '<span class="tn-wordmark"><span>Tool</span><i>Nest</i></span>'
+    )
+
+
+def normalize_brand_marks(content: str) -> str:
+    pattern = re.compile(
+        r'(<a\b(?=[^>]*\bclass="[^"]*\b(?:logo|brand|tn-brand)\b[^"]*")'
+        r'(?=[^>]*\bhref="/")[^>]*>)(.*?)(</a>)',
+        re.IGNORECASE | re.DOTALL,
+    )
+
+    def replace(match: re.Match) -> str:
+        badges = re.findall(
+            r'<span\b[^>]*\bclass="[^"]*\btn-pill\b[^"]*"[^>]*>.*?</span>',
+            match.group(2),
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        return match.group(1) + canonical_brand_markup() + "".join(badges) + match.group(3)
+
+    content = pattern.sub(replace, content)
+
+    def add_footer_brand(match: re.Match) -> str:
+        footer = match.group(0)
+        if "/assets/toolnest-mark.svg" in footer:
+            return footer
+        opening = re.match(r"<footer\b[^>]*>", footer, flags=re.IGNORECASE)
+        if not opening:
+            return footer
+        brand = (
+            '<div class="tn-footer-brand"><a class="tn-brand-link" href="/" '
+            'aria-label="ToolNest home">'
+            + canonical_brand_markup()
+            + '</a><span>Independent software research and decision guides</span></div>'
+        )
+        return footer[:opening.end()] + brand + footer[opening.end():]
+
+    return re.sub(
+        r"<footer\b.*?</footer>",
+        add_footer_brand,
+        content,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+
+
+def ensure_design_system_stylesheet(content: str) -> str:
+    link = '<link rel="stylesheet" href="/assets/toolnest-design-system.css">'
+    if link in content or "</head>" not in content:
+        return content
+    return content.replace("</head>", link + "\n</head>", 1)
+
+
 def ensure_control_names(content: str) -> str:
     for control_id, label in (
         ("quiz-cat", "Tool category"),
@@ -863,6 +934,78 @@ def add_structured_data(
     return content
 
 
+def ensure_compare_cta_markup(content: str) -> str:
+    """Normalize generated comparison CTAs and preserve one primary Visit action per target."""
+    content = re.sub(r'target="(_blank)"\s*<', r'target="\1">', content, flags=re.IGNORECASE)
+
+    def ensure_outbound_rel(attributes: str) -> str:
+        rel_match = re.search(r'rel="([^"]*)"', attributes, flags=re.IGNORECASE)
+        if not rel_match:
+            return f"<a{attributes} rel=\"sponsored nofollow noopener\">"
+        rel_values = dict.fromkeys((rel_match.group(1) + " noopener").split())
+        if "noopener" not in rel_match.group(1).lower().split():
+            attributes = re.sub(
+                r'rel="[^"]*"',
+                f'rel="{" ".join(rel_values)}"',
+                attributes,
+                count=1,
+                flags=re.IGNORECASE,
+            )
+        return f"<a{attributes}>"
+
+    content = re.sub(
+        r'<a\b([^>]*target="_blank"[^>]*)>',
+        lambda match: ensure_outbound_rel(match.group(1)),
+        content,
+        flags=re.IGNORECASE,
+    )
+
+    visit_pattern = re.compile(
+        r'<a\b(?=[^>]*class="[^"]*\b(?:btn|pp-btn|tn-b-cta)\b[^"]*")[^>]*href="([^"]*)"[^>]*>\s*Visit\b.*?</a>',
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    seen: set[str] = set()
+
+    def remove_duplicates(match: re.Match[str]) -> str:
+        href = match.group(1)
+        if href in seen:
+            return ""
+        seen.add(href)
+        return match.group(0)
+
+    content = visit_pattern.sub(remove_duplicates, content)
+    return content
+
+
+def ensure_footer_markup(content: str) -> str:
+    """Normalize generated footer openings and ensure a matching closing tag."""
+    content = re.sub(r"<footer\s*<div\b", "<footer><div", content, flags=re.IGNORECASE)
+    content = re.sub(r"<footer\s*\n\s*(?=<div\b)", "<footer>\n", content, flags=re.IGNORECASE)
+    content = re.sub(r"</main>\s*<footer(?![\s/>])", "</main>\n<footer", content, flags=re.IGNORECASE)
+
+    open_count = len(re.findall(r"<footer\b[^>]*>", content, flags=re.IGNORECASE))
+    close_count = len(re.findall(r"</footer\s*>", content, flags=re.IGNORECASE))
+    if open_count == 0:
+        return content
+
+    while close_count > open_count:
+        last = content.rfind("</footer>")
+        if last < 0:
+            break
+        content = content[:last] + content[last + len("</footer>"):]
+        close_count -= 1
+
+    if close_count < open_count:
+        content = re.sub(
+            r"(\s*)</body\s*>",
+            r"\1</footer>\1</body>",
+            content,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+    return content
+
+
 def add_footer_trust_links(content: str) -> str:
     pattern = re.compile(
         r'(<nav\b[^>]*aria-label="About this site"[^>]*>)(.*?)(</nav>)',
@@ -901,16 +1044,26 @@ def add_editorial_strip(content: str, path: Path, config: dict) -> str:
         count=1,
         flags=re.IGNORECASE | re.DOTALL,
     )
-    status = (
-        "Hands-on tested"
-        if re.search(r"(?<!not )hands-on tested", content, re.IGNORECASE)
-        else "Research-based profile"
+    legacy_tool = (
+        relative_parts[0] == "tools"
+        and path.stem in catalog_profile_page_slugs()
+        and not (ROOT / "data" / "tools" / f"{path.stem}.json").is_file()
     )
-    name = "ToolNest Research"
+    status = (
+        "Legacy listing — unverified"
+        if legacy_tool
+        else (
+            "Hands-on tested"
+            if re.search(r"(?<!not )hands-on tested", content, re.IGNORECASE)
+            else "Research-based profile"
+        )
+    )
+    name = "ToolNest Catalog" if legacy_tool else "ToolNest Research"
+    status_link = f"<span>{status}</span>" if legacy_tool else f'<a href="/how-we-test.html">{status}</a>'
     strip = (
         '<div class="wrap tn-trust-strip">'
         f'<p class="tn-research-line">{name} &middot; '
-        f'<a href="/how-we-test.html">{status}</a></p>'
+        f'{status_link}</p>'
         '<p class="tn-trust-links"><a href="/how-we-test.html">Methodology</a><a href="/editorial-policy.html">Editorial policy</a><a href="/contact.html">Corrections</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>'
         "</div>"
     )
@@ -992,13 +1145,25 @@ def tool_metadata(slug: str) -> dict:
             "alternatives": relationships.get("alternatives", []),
             "comparisons": relationships.get("meaningful_comparisons", []),
         }
-    legacy = json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
-    item = next((tool for tool in legacy.get("tools", []) if tool.get("id") == slug), {})
+    item = next(
+        (tool for tool in load_catalog() if profile_page_slug(tool) == slug),
+        {},
+    )
+    category_value = item.get("category", "")
+    if isinstance(category_value, dict):
+        category = category_value.get("label", "")
+    elif item.get("cat"):
+        category = item["cat"]
+    else:
+        category = taxonomy_categories().get(
+            str(category_value),
+            str(category_value),
+        )
     return {
         "name": item.get("name", slug.replace("-", " ").title()),
         "url": item.get("site", ""),
         "logo": item.get("logo", ""),
-        "category": item.get("cat", ""),
+        "category": category,
         "best": [item.get("best")] if item.get("best") else [],
         "skip": [],
         "alternatives": [],
@@ -1321,6 +1486,7 @@ def add_breadcrumb_schema(
     )
 
 
+@lru_cache(maxsize=1)
 def load_catalog() -> list[dict]:
     v1_path = ROOT / "data" / "tools-v1.json"
     if v1_path.exists():
@@ -1339,11 +1505,35 @@ def ensure_tools_directory_noscript(content, *args, **kwargs):
 
 
 def category_tool_ids(slug: str) -> list[str]:
-    label = taxonomy_categories().get(slug, "").lower()
+    labels = taxonomy_categories()
+    label = labels.get(slug, "").lower()
+    aliases = {
+        "ai-tools": "ai tools",
+        "crm-sales": "crm & sales",
+        "marketing-email": "email marketing",
+        "productivity-design": "productivity & design",
+        "seo": "seo",
+        "voice-video": "voice & video",
+    }
+    if not label:
+        label = aliases.get(slug, "")
     return [
-        item["id"]
+        profile_page_slug(item)
         for item in load_catalog()
-        if str(item.get("cat", "")).lower() == label
+        if (
+            str(item.get("cat") or "").lower() == label
+            or (
+                isinstance(item.get("category"), dict)
+                and str(item["category"].get("label") or "").lower() == label
+            )
+            or (
+                isinstance(item.get("category"), str)
+                and (
+                    item["category"].lower() == slug
+                    or item["category"].lower() == label
+                )
+            )
+        )
     ]
 
 
@@ -1352,7 +1542,7 @@ def category_sub_use_cases(slug: str) -> str:
     label = taxonomy_categories().get(slug, slug.replace("-", " ").title())
     tool_ids = category_tool_ids(slug)
     catalog = load_catalog()
-    tools = [t for t in catalog if t.get("id") in set(tool_ids)]
+    tools = [t for t in catalog if profile_page_slug(t) in set(tool_ids)]
 
     # Define sub-use-cases per category
     sub_use_cases = {
@@ -1427,7 +1617,7 @@ def category_tool_guidance(slug: str) -> str:
     rows = []
 
     for item in load_catalog():
-        if item.get("id") not in category_ids:
+        if profile_page_slug(item) not in category_ids:
             continue
 
         name = str(item.get("name", "")).strip()
@@ -1913,6 +2103,14 @@ def main() -> None:
         derive_main()
     except Exception as e:
         print(f"  Warning: canonical facts derivation failed: {e}")
+    profile_report = generate_all_catalog_profile_pages()
+    listing_count, researched_count = regenerate_directory()
+    print(
+        f"  Profile coverage: {profile_report['catalog_rows']} listings map to "
+        f"{profile_report['unique_routes']} routes ({profile_report['generated']} generated, "
+        f"{profile_report['refreshed']} refreshed, {profile_report['reused']} already present); directory refreshed "
+        f"({listing_count} listings, {researched_count} researched)."
+    )
     strip_boms()
     build_minified_assets()
     config = json.loads(SITE_CONFIG.read_text(encoding="utf-8"))
@@ -1944,6 +2142,7 @@ def main() -> None:
         relative = path.relative_to(ROOT).as_posix()
         if relative.startswith("tools/") and path.stem in researched_tool_slugs:
             content = ensure_tool_page_ux(content, path.stem)
+            content = ensure_profile_header(content, path.stem)
         parser = parse_page(content)
         title = make_title(parser, path, used_titles)
         description = make_description(parser, path, used_descriptions)
@@ -1993,6 +2192,9 @@ def main() -> None:
         content = add_best_guidance(content, relative)
         content = tool_internal_links(content, relative, indexable)
         content = add_footer_trust_links(content)
+        content = ensure_footer_markup(content)
+        if relative.startswith("compare/"):
+            content = ensure_compare_cta_markup(content)
         content = add_decision_clarity_block(content, relative)
         breadcrumb_items = page_breadcrumbs(relative, parser.h1_text or title)
         content = add_breadcrumbs(content, breadcrumb_items)
@@ -2005,6 +2207,8 @@ def main() -> None:
             content = filter_homepage_featured(content, indexable, featured_ids)
             content = add_recently_tested(content, indexable)
         content = ensure_tools_directory_noscript(content, relative)
+        content = normalize_brand_marks(content)
+        content = ensure_design_system_stylesheet(content)
         # Fix dollar sign corruption ($0 -> /bin/bash from bash variable expansion)
         content = fix_dollar_signs(content)
         # Fix AI capitalization
@@ -2020,6 +2224,11 @@ def main() -> None:
     build_index_report(metrics, unique, indexable, allowlist, sitemap_routes)
     build_ads(config)
     strip_boms()
+    subprocess.run(
+        ["python3", str(ROOT / "scripts" / "validate_compare_ctas.py")],
+        cwd=ROOT,
+        check=True,
+    )
 
 
 if __name__ == "__main__":

@@ -138,6 +138,9 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
 
+<link rel="stylesheet" href="/assets/toolnest-design-system.css">
+
+
 <meta name="description" content="Browse 633 software listings, including 153 researched profiles, with clear fit guidance, comparisons, and moderated user reviews.">
 <link rel="canonical" href="https://www.toolnestai.tech/">
 <meta property="og:title" content="Choose the Right Software for Your Workflow | ToolNest">
@@ -155,7 +158,7 @@
 <body>
  <header class="hd">
  <div class="wrap hd-in">
- <a class="brand" href="/"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0f172a"/><path d="M8 11.5C8 10.1193 9.11929 9 10.5 9H23.5C24.8807 9 26 10.1193 26 11.5C26 12.8807 24.8807 14 23.5 14H19.5V24.5C19.5 25.8807 18.3807 27 17 27C15.6193 27 14.5 25.8807 14.5 24.5V14H10.5C9.11929 14 8 12.8807 8 11.5Z" fill="#10b981"/><circle cx="23.5" cy="22.5" r="3.5" fill="#f59e0b"/></svg><span>ToolNest</span></a>
+ <a class="brand" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a>
  <nav class="nav" aria-label="Primary">
  <a href="/tools/index.html">Directory</a>
  <a href="/compare/index.html">Comparisons</a>
@@ -283,7 +286,7 @@
  </div>
  </div>
  </section>
- <footer class="ft">
+ <footer class="ft"><div class="tn-footer-brand"><a class="tn-brand-link" href="/" aria-label="ToolNest home"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a><span>Independent software research and decision guides</span></div>
  <div class="wrap ft-in">
  <div><strong>ToolNest</strong> &middot; 633 software listings, including 153 researched profiles.</div>
  <nav class="ft-links" aria-label="Footer">
@@ -382,7 +385,7 @@
  var display=profile||t;
  var href=profile?'/tools/'+encodeURIComponent(t.slug)+'.html':'/tools/index.html?q='+encodeURIComponent(t.name);
  var cmpHref='/compare/index.html?q='+encodeURIComponent(t.name);
- var imgTag=display.logo?'<img src="'+esc(display.logo)+'" alt="" data-fallback="'+esc(display.initials||t.initials)+'" width="128" height="128" decoding="async" fetchpriority="high">':'';
+ var imgTag=display.logo?'<img src="'+esc(display.logo)+'" alt="" data-fallback="'+esc(display.initials||t.initials)+'" width="128" height="128" decoding="async" fetchpriority="high" loading="lazy">':'';
  var initials=esc(display.initials||t.initials||'?');
  var title=profile?'<a href="'+href+'">'+esc(display.name)+'</a>':esc(t.name);
  var summary=profile?display.best:'Legacy directory listing; ToolNest profile not yet researched.';

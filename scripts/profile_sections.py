@@ -104,6 +104,31 @@ def first_text(value) -> str:
     return values[0] if values and values[0] else ""
 
 
+def official_site_cta(name: str, slug: str, url: str) -> str:
+    safe_name = esc(name)
+    safe_url = str(url or "").strip()
+    if not re.match(r"^https://[^/\s]+", safe_url, re.IGNORECASE):
+        return (
+            '<button type="button" disabled '
+            f'aria-label="Visit {safe_name} official site unavailable; no confirmed URL is listed" '
+            'class="pp-btn pp-btn--primary pp-btn--unavailable" '
+            'title="No confirmed official-site URL is available">Visit Official Site</button>'
+        )
+    return (
+        f'<a aria-label="Visit {safe_name} official site (opens in a new tab)" '
+        f'class="pp-btn pp-btn--primary" data-page="tool" data-pos="hero" '
+        f'data-tool="{esc(slug)}" href="{esc(safe_url)}" '
+        'rel="sponsored nofollow noopener" target="_blank">Visit Official Site</a>'
+    )
+
+
+def alternatives_href(data: dict, slug: str) -> str:
+    if items(data.get("relationships", {}).get("alternatives")):
+        return "#alternatives"
+    route = f"/alternatives/{slug}-alternatives.html"
+    return route if (ROOT / route.lstrip("/")).is_file() else "/compare/index.html"
+
+
 def render_product_header(data: dict, slug: str, category: str, category_href: str, cta_url: str) -> str:
     identity = data.get("identity", {})
     name = str(identity.get("name", ""))
@@ -125,10 +150,7 @@ def render_product_header(data: dict, slug: str, category: str, category_href: s
         chips.append(f'<span class="pp-chip">From {esc(price)}</span>')
     if label and ready.get("verification_percentage"):
         chips.append(f'<a class="pp-chip pp-chip--{tone}" href="#evidence" title="Share of decision fields backed by official sources">{esc(label)} · {ready.get("verification_percentage", 0)}% verified</a>')
-    visit = (
-        f'<a class="pp-btn pp-btn--primary" data-page="tool" data-pos="hero" data-tool="{esc(slug)}" href="{esc(cta_url)}" rel="sponsored nofollow noopener" target="_blank">Visit {esc(name)}</a>'
-        if cta_url else ""
-    )
+    visit = official_site_cta(name, slug, cta_url)
     return (
         '<div class="pp-head">'
         f'<span class="pp-logo">{logo_html}</span>'
@@ -139,9 +161,272 @@ def render_product_header(data: dict, slug: str, category: str, category_href: s
         '<div class="pp-rating" data-tn-header-rating aria-live="polite"><span class="pp-stars" aria-hidden="true">☆☆☆☆☆</span><span>No published ratings yet</span><a href="#user-reviews">Be the first to review</a></div>'
         f'<div class="pp-chips">{"".join(chips)}</div>'
         '</div>'
-        f'<div class="pp-actions">{visit}<a class="pp-btn" href="#alternatives">Compare alternatives</a><a class="pp-btn pp-btn--ghost" href="#user-reviews">Write a review</a></div>'
+        f'<div class="pp-actions">{visit}<a class="pp-btn" href="{esc(alternatives_href(data, slug))}">Compare Alternatives</a><a class="pp-btn pp-btn--ghost" href="#user-reviews">Write Review</a></div>'
         '</div>'
+        f'{render_trust_panel(data, slug)}'
     )
+
+
+def profile_trust_metadata(data: dict, slug: str) -> dict[str, str | int]:
+    evidence = data.get("evidence", {})
+    pricing = data.get("pricing", {})
+    readiness_data = readiness(slug)
+    readiness_label, _ = READINESS_LABELS.get(
+        readiness_data.get("state", ""), ("Not yet assessed", "low")
+    )
+    percentage = readiness_data.get("verification_percentage")
+    confidence = (
+        f"{percentage}% decision-field evidence coverage"
+        if isinstance(percentage, (int, float)) and 0 <= percentage <= 100
+        else "Not yet assessed"
+    )
+    research_status = (
+        "Hands-on tested"
+        if evidence.get("test_status") == "tested"
+        else "Research-based"
+    )
+    sources = set(items(pricing.get("sourceUrls")))
+    sources.update(items(evidence.get("source_ids")))
+    for claim in data.get("claims", []):
+        if isinstance(claim, dict):
+            sources.update(items(claim.get("sourceUrls")))
+            if claim.get("sourceUrl"):
+                sources.add(str(claim["sourceUrl"]).strip())
+    return {
+        "research_status": research_status,
+        "verification_status": readiness_label,
+        "last_checked": str(pricing.get("checkedOn") or "Not yet checked"),
+        "source_count": len(sources),
+        "pricing_status": (
+            f"Source-checked {pricing['checkedOn']}"
+            if pricing.get("checkedOn")
+            else "Not source-checked"
+        ),
+        "confidence": confidence,
+    }
+
+
+def legacy_trust_metadata(record: dict) -> dict[str, str | int]:
+    sources = record.get("sources", [])
+    if not isinstance(sources, list):
+        sources = []
+    sources = {
+        str(source.get("url") or source.get("source_url") or "").strip()
+        if isinstance(source, dict) else str(source).strip()
+        for source in sources
+    } - {""}
+    content_status = record.get("contentStatus")
+    if not isinstance(content_status, dict):
+        content_status = {}
+    checked = record.get("lastVerified") or content_status.get("lastReviewed") or "Not recorded"
+    return {
+        "research_status": "Catalog listing only — not independently researched",
+        "verification_status": "Legacy listing — unverified",
+        "last_checked": str(checked),
+        "source_count": len(sources),
+        "pricing_status": (
+            "Catalog pricing only — unverified"
+            if record.get("price_from") is not None or record.get("has_free_tier") is True
+            else "Not recorded"
+        ),
+        "confidence": "Not assessed — legacy listing only",
+    }
+
+
+def render_trust_panel(data: dict, slug: str) -> str:
+    metadata = profile_trust_metadata(data, slug)
+    source_count = metadata["source_count"]
+    source_label = f"{source_count} {'source' if source_count == 1 else 'sources'}"
+    affiliate_copy = (
+        "Some ToolNest links may earn a commission, at no extra cost to you."
+    )
+
+    facts = [
+        ("Research status", str(metadata["research_status"])),
+        ("Verification status", str(metadata["verification_status"])),
+        ("Pricing checked", esc(metadata["last_checked"])),
+        ("Evidence sources", source_label),
+        (
+            "Affiliate disclosure",
+            f'{affiliate_copy} <a href="/affiliate-disclosure.html">Disclosure details</a>',
+        ),
+        ("Confidence level", str(metadata["confidence"])),
+    ]
+    return render_trust_facts(facts)
+
+
+def render_legacy_trust_panel(record: dict) -> str:
+    metadata = legacy_trust_metadata(record)
+    source_count = metadata["source_count"]
+    source_label = f"{source_count} {'source' if source_count == 1 else 'sources'} recorded"
+    facts = [
+        ("Research status", str(metadata["research_status"])),
+        ("Verification status", str(metadata["verification_status"])),
+        ("Last catalog check", esc(metadata["last_checked"])),
+        (
+            "Evidence sources",
+            source_label,
+        ),
+        (
+            "Affiliate disclosure",
+            'Some ToolNest links may earn a commission, at no extra cost to you. '
+            '<a href="/affiliate-disclosure.html">Disclosure details</a>',
+        ),
+        ("Confidence level", str(metadata["confidence"])),
+    ]
+    return render_trust_facts(facts, legacy=True)
+
+
+def render_catalog_profile_header(
+    record: dict,
+    slug: str,
+    category: str,
+    logo_html: str,
+    official_url: str,
+    compare_href: str,
+) -> str:
+    name = str(record.get("name") or slug.replace("-", " ").title())
+    summary = str(record.get("summary") or "").strip()
+    skip_if = str(record.get("skip_if") or "").strip()
+    catalog_note = summary or "No catalog summary is available for this listing."
+    if skip_if:
+        catalog_note = f"{catalog_note} {skip_if}"
+    return (
+        '<div class="pp-head">'
+        f'<span class="pp-logo">{logo_html}</span>'
+        '<div class="pp-id">'
+        '<p class="pp-eyebrow">Legacy catalog listing</p>'
+        f'<h1>{esc(name)} software profile</h1>'
+        f'<p class="pp-tagline">{esc(category)} listing; not independently researched.</p>'
+        f'<p class="pp-hero-verdict"><strong>Catalog note (unverified):</strong> {esc(catalog_note)}</p>'
+        '</div>'
+        '<div class="pp-actions">'
+        f'{official_site_cta(name, slug, official_url)}'
+        f'<a class="pp-btn" href="{esc(compare_href)}">Compare Alternatives</a>'
+        '<a class="pp-btn pp-btn--ghost" href="#user-reviews">Write Review</a>'
+        '</div></div>'
+        f'{render_legacy_trust_panel(record)}'
+    )
+
+
+def render_trust_facts(facts: list[tuple[str, str]], legacy: bool = False) -> str:
+    details = "".join(
+        f"<div><dt>{label}</dt><dd>{value}</dd></div>"
+        for label, value in facts
+    )
+    return (
+        '<section class="pp-trust-panel'
+        + (' pp-trust-panel--legacy' if legacy else '')
+        + '" aria-label="Research and verification details">'
+        f"<dl>{details}</dl></section>"
+    )
+
+
+def ensure_profile_header(content: str, slug: str) -> str:
+    data_path = ROOT / "data" / "tools" / f"{slug}.json"
+    if not data_path.is_file():
+        return content
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    panel = render_trust_panel(data, slug)
+
+    content = re.sub(
+        r'<section class="pp-trust-panel"[^>]*>.*?</section>',
+        "",
+        content,
+        count=1,
+        flags=re.DOTALL,
+    )
+    header = re.search(
+        r'(<div class="pp-actions">.*?</div>\s*</div>)',
+        content,
+        flags=re.DOTALL,
+    )
+    if not header:
+        return content
+    content = content[:header.end()] + panel + content[header.end():]
+
+    name = esc(data.get("identity", {}).get("name", slug))
+
+    def normalize_primary(match: re.Match) -> str:
+        opening, _body = match.groups()
+        if "aria-label=" not in opening:
+            opening = opening[:-1] + f' aria-label="Visit {name} official site (opens in a new tab)">'
+        return f"{opening}Visit Official Site</a>"
+
+    content = re.sub(
+        r'(<a\b[^>]*class="[^"]*(?:pp-btn--primary|tn-b-cta)[^"]*"[^>]*>)(.*?)</a>',
+        normalize_primary,
+        content,
+        flags=re.DOTALL,
+    )
+
+    snapshot = re.search(
+        r'(<div class="p-aside-panel pp-snap">.*?</dl>)(.*?)(</div>)',
+        content,
+        flags=re.DOTALL,
+    )
+    if snapshot:
+        body = snapshot.group(2)
+        review = re.search(r'<a\b[^>]*href="#user-reviews"[^>]*>.*?</a>', body, re.DOTALL)
+        if review:
+            review_open = re.match(r'<a\b[^>]*>', review.group(0)).group(0)
+            review_open = re.sub(r'class="[^"]*"', 'class="pp-btn pp-btn--ghost"', review_open)
+            normalized_review = f'{review_open}Write Review</a>'
+            body = body[:review.start()] + normalized_review + body[review.end():]
+        else:
+            normalized_review = '<a class="pp-btn pp-btn--ghost" href="#user-reviews">Write Review</a>'
+
+        compare = re.search(r'<a\b[^>]*href="[^"]*(?:#alternatives|/alternatives/|/compare/)[^"]*"[^>]*>.*?</a>', body, re.DOTALL)
+        if compare:
+            compare_open = re.match(r'<a\b[^>]*>', compare.group(0)).group(0)
+            compare_open = re.sub(
+                r'href="[^"]+"',
+                f'href="{esc(alternatives_href(data, slug))}"',
+                compare_open,
+                count=1,
+            )
+            compare_open = re.sub(r'class="[^"]*"', 'class="pp-btn"', compare_open)
+            normalized_compare = f'{compare_open}Compare Alternatives</a>'
+            body = body[:compare.start()] + normalized_compare + body[compare.end():]
+        else:
+            normalized_compare = (
+                f'<a class="pp-btn" href="{esc(alternatives_href(data, slug))}">'
+                "Compare Alternatives</a>"
+            )
+            insert_at = review.start() if review else len(body)
+            body = body[:insert_at] + normalized_compare + body[insert_at:]
+        if not review:
+            body += normalized_review
+        content = content[:snapshot.start(2)] + body + content[snapshot.end(2):]
+
+    def normalize_hero_action(match: re.Match) -> str:
+        opening, body = match.groups()
+        if 'href="#alternatives"' in opening or "Compare" in body:
+            opening = re.sub(
+                r'href="[^"]+"',
+                f'href="{esc(alternatives_href(data, slug))}"',
+                opening,
+                count=1,
+            )
+            body = "Compare Alternatives"
+        elif 'href="#user-reviews"' in opening:
+            body = "Write Review"
+        return f"{opening}{body}</a>"
+
+    actions = re.search(
+        r'(<div class="pp-actions">)(.*?)(</div>)',
+        content,
+        flags=re.DOTALL,
+    )
+    if actions:
+        normalized = re.sub(
+            r'(<a\b[^>]*>)(.*?)</a>',
+            normalize_hero_action,
+            actions.group(2),
+            flags=re.DOTALL,
+        )
+        content = content[:actions.start(2)] + normalized + content[actions.end(2):]
+    return content
 
 
 def render_tab_nav(sections: list[str]) -> str:
@@ -308,7 +593,8 @@ def render_faq(data: dict, slug: str) -> str:
 
 
 def render_snapshot(data: dict, slug: str, category: str, category_href: str, cta_url: str) -> str:
-    name = esc(data.get("identity", {}).get("name", ""))
+    raw_name = str(data.get("identity", {}).get("name", ""))
+    name = esc(raw_name)
     pricing = data.get("pricing", {})
     ready = readiness(slug)
     label, tone = READINESS_LABELS.get(ready.get("state", ""), ("Not yet assessed", "low"))
@@ -329,11 +615,12 @@ def render_snapshot(data: dict, slug: str, category: str, category_href: str, ct
                  f'<p>Plans compared against the official pricing page on {esc(checked)}. Field-level verification is in progress. <a href="/how-we-test.html">How we verify</a></p>')
     else:
         trust = '<p class="pp-trust-label pp-trust--low">Verification pending</p><p>Confirm details with the vendor before buying. <a href="/how-we-test.html">How we verify</a></p>'
-    visit = f'<a class="pp-btn pp-btn--primary" href="{esc(cta_url)}" rel="sponsored nofollow noopener" target="_blank">Visit {name}</a>' if cta_url else ""
+    visit = official_site_cta(raw_name, slug, cta_url)
     return (
         '<aside class="p-aside pp-aside">'
         f'<div class="p-aside-panel pp-snap"><h3>Buyer snapshot</h3><dl>{dl}</dl>{visit}'
-        f'<a class="pp-btn" href="#user-reviews">Write a review</a></div>'
+        f'<a class="pp-btn" href="{esc(alternatives_href(data, slug))}">Compare Alternatives</a>'
+        '<a class="pp-btn pp-btn--ghost" href="#user-reviews">Write Review</a></div>'
         f'<div class="p-aside-panel pp-trust"><h3>Evidence confidence</h3>{trust}</div>'
         f'<div class="p-aside-panel"><h3>Category</h3><a href="{esc(category_href)}">Browse {esc(category)} tools</a></div>'
         '</aside>'

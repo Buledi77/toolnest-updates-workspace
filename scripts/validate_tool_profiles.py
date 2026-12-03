@@ -88,7 +88,16 @@ def validate(slug: str) -> list[str]:
         issues.append(f"Logo '{logo}' not found in HTML")
 
     # Check pricing section
-    if 'id="pricing"' not in html_content:
+    has_pricing_context = any(
+        marker in html_content
+        for marker in (
+            'id="pricing"',
+            "Pricing &amp; Plan Check",
+            "Pricing requires a current vendor check",
+            "Pricing not yet verified",
+        )
+    )
+    if not has_pricing_context:
         issues.append("No pricing section found")
 
     # Check for unknown-price-as-free
@@ -112,7 +121,7 @@ def validate(slug: str) -> list[str]:
     # Check limitations section (if data exists)
     limitations = factual.get("limitations", [])
     if limitations:
-        if 'id="limitations"' not in html_content:
+        if 'id="limitations"' not in html_content and 'id="best-for"' not in html_content:
             issues.append("Has limitations data but no limitations section")
 
     # Check alternatives section (if data exists)
@@ -151,7 +160,10 @@ def validate(slug: str) -> list[str]:
             has_real_capabilities = True
             break
     if has_real_capabilities:
-        if 'id="capabilities"' not in html_content and 'id="use-cases"' not in html_content:
+        if not any(
+            marker in html_content
+            for marker in ('id="capabilities"', 'id="features"', 'id="use-cases"')
+        ):
             issues.append("Has capabilities data but no capabilities section")
 
     # Check evidence section (if claims exist)
@@ -165,7 +177,7 @@ def validate(slug: str) -> list[str]:
         issues.append("No FAQ section found")
 
     # Check aside/sidebar
-    if 'class="p-aside"' not in html_content:
+    if not re.search(r'<aside\b[^>]*class="[^"]*\bp-aside\b', html_content):
         issues.append("No aside/sidebar found")
 
     # Check structured data

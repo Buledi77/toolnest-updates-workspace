@@ -5,6 +5,10 @@ import json
 import re
 from pathlib import Path
 
+from profile_sections import legacy_trust_metadata, profile_trust_metadata
+from regenerate_tool_profiles import legacy_official_url, valid_official_url
+from tool_page_ux import profile_page_slug
+
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_JSON = ROOT / "data" / "tools-v1.json"
 TOOLS_JSON = ROOT / "data" / "tools.json"
@@ -44,8 +48,79 @@ def initials(name):
     return "".join(word[0] for word in words[:2]).upper() or "?"
 
 
+def research_data_for_route(authoritative, route_slug):
+    profile = next(
+        (tool for tool in authoritative if profile_page_slug(tool) == route_slug),
+        None,
+    )
+    if not profile:
+        return None, None
+    data_path = ROOT / "data" / "tools" / f"{profile['id']}.json"
+    if not data_path.is_file():
+        return profile, None
+    return profile, json.loads(data_path.read_text(encoding="utf-8"))
+
+
+def catalog_trust_metadata(record, route_slug, authoritative):
+    profile, research = research_data_for_route(authoritative, route_slug)
+    if research:
+        trust = profile_trust_metadata(research, profile["id"])
+        identity = research.get("identity", {})
+        official_url = valid_official_url(
+            identity.get("official_url") or record.get("site") or profile.get("site")
+        )
+        return {
+            "researchStatus": trust["research_status"],
+            "verificationStatus": trust["verification_status"],
+            "lastChecked": trust["last_checked"],
+            "sourceCount": trust["source_count"],
+            "pricingStatus": trust["pricing_status"],
+            "confidence": trust["confidence"],
+            "officialSiteStatus": (
+                "Confirmed source URL available"
+                if official_url else "No confirmed official URL"
+            ),
+            "officialSiteUrl": official_url,
+        }
+
+    trust = legacy_trust_metadata(record)
+    official_url = legacy_official_url(record, route_slug)
+    return {
+        "researchStatus": trust["research_status"],
+        "verificationStatus": trust["verification_status"],
+        "lastChecked": trust["last_checked"],
+        "sourceCount": trust["source_count"],
+        "pricingStatus": trust["pricing_status"],
+        "confidence": trust["confidence"],
+        "officialSiteStatus": (
+            "Confirmed source URL available"
+            if official_url else "No confirmed official URL"
+        ),
+        "officialSiteUrl": official_url,
+    }
+
+
+def sync_catalog_trust(rows, authoritative):
+    changed = False
+    for record in rows:
+        route_slug = profile_page_slug(record)
+        metadata = catalog_trust_metadata(record, route_slug, authoritative)
+        if record.get("toolnestTrust") != metadata:
+            record["toolnestTrust"] = metadata
+            changed = True
+    if changed:
+        CATALOG_JSON.write_text(
+            json.dumps(rows, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+
+
 def directory_rows(rows, authoritative):
-    profiles = {tool["id"]: tool for tool in authoritative}
+    profiles = {
+        profile_page_slug(tool): tool
+        for tool in authoritative
+    }
     canonical_labels = {
         tool["category"]["slug"]: tool["category"]["label"]
         for tool in authoritative
@@ -59,27 +134,59 @@ def directory_rows(rows, authoritative):
         if not slug or not name:
             raise ValueError(f"Directory row is missing a slug or name: {record!r}")
 
-        profile_id = tool_id or (slug if slug in profiles else "")
-        is_profile = bool(tool_id and tool_id in profiles)
+        profile_id = profile_page_slug(record)
+        profile = profiles.get(profile_id)
+        is_profile = bool(tool_id and profile)
+        research_backed = profile is not None
         legacy = not is_profile
         category = category_label(record, canonical_labels)
-        if profile_id in profiles:
-            category = category_label(profiles[profile_id], canonical_labels)
+        if profile:
+            category = category_label(profile, canonical_labels)
         summary = str(record.get("summary") or "").strip()
+        trust = record.get("toolnestTrust") or catalog_trust_metadata(
+            record, profile_id, authoritative
+        )
+        research_data_path = (
+            ROOT / "data" / "tools" / f"{profile['id']}.json" if profile else None
+        )
+        research_data = (
+            json.loads(research_data_path.read_text(encoding="utf-8"))
+            if research_data_path and research_data_path.is_file()
+            else {}
+        )
+        best = ""
+        skip_if = str(record.get("skip_if") or record.get("skipIf") or "")
+        if profile and research_data:
+            profile_best = research_data.get("editorial", {}).get("best_for", [])
+            if profile_best:
+                best = str(profile_best[0])
+            profile_skip = research_data.get("editorial", {}).get("not_recommended_for", [])
+            if profile_skip:
+                skip_if = str(profile_skip[0])
+        elif profile:
+            best = str(profile.get("best") or "")
         output.append({
             "listingId": slug if is_profile else "legacy-" + slug,
             "id": slug,
             "name": name,
             "cat": category,
             "authoritative": is_profile,
+            "researchBacked": research_backed,
             "profileId": profile_id,
-            "best": str(record.get("best") or "") if is_profile else "",
+            "verificationStatus": trust["verificationStatus"],
+            "lastChecked": trust["lastChecked"],
+            "sourceCount": trust["sourceCount"],
+            "pricingStatus": trust["pricingStatus"],
+            "officialSiteStatus": trust["officialSiteStatus"],
+            "officialSiteUrl": trust["officialSiteUrl"],
+            "confidence": trust["confidence"],
+            "best": best,
             "summary": summary,
-            "skipIf": str(record.get("skip_if") or record.get("skipIf") or "") if is_profile else "",
+            "skipIf": skip_if,
             "price_from": record.get("price_from"),
             "billing_basis": record.get("billing_basis") or "",
             "has_free_tier": record.get("has_free_tier") is True,
-            "site": str(record.get("site") or "") if is_profile else "",
+            "site": trust["officialSiteUrl"],
             "affiliateUrl": str(record.get("affiliateUrl") or "") if is_profile else "",
             "logo": str(record.get("logo") or "").strip(),
             "initials": initials(name),
@@ -188,8 +295,9 @@ def update_metadata(html, count, profile_count):
     return html.replace(">>>>>>>", "")
 
 
-def main():
+def regenerate_directory():
     rows, authoritative = load_catalogs()
+    sync_catalog_trust(rows, authoritative)
     directory = directory_rows(rows, authoritative)
     count = len(directory)
     profile_count = sum(row["authoritative"] for row in directory)
@@ -206,6 +314,11 @@ def main():
     html = update_metadata(html, count, profile_count)
     html = replace_jsonld_itemlist(html, directory)
     TOOLS_INDEX.write_text(html, encoding="utf-8")
+    return count, profile_count
+
+
+def main():
+    count, profile_count = regenerate_directory()
     print(f"Updated {TOOLS_INDEX.relative_to(ROOT)}: {count} listings, {profile_count} researched profiles.")
 
 
