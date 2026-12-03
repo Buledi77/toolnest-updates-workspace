@@ -115,7 +115,7 @@ class FirebaseReviewsContractTests(unittest.TestCase):
         cursor_data = json.loads((ROOT / "data" / "tools" / "cursor.json").read_text(encoding="utf-8"))
         section = regenerate_tool_profiles.render_alternatives_section(cursor_data)
         self.assertIn('href="/tools/windsurf.html"', section)
-        self.assertIn("View unverified listing", section)
+        self.assertIn("View catalog profile", section)
         self.assertNotIn('/tools/index.html?q=Windsurf', section)
 
     def test_profile_generator_emits_valid_routes_ctas_and_decision_summary(self):

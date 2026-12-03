@@ -107,11 +107,22 @@ footer {
 }
 
 .tn-directory .card {
-  min-height: 310px;
+  min-height: 0;
   gap: var(--tn-space-3);
   border: 1px solid var(--tn-color-border);
   border-radius: var(--tn-radius-card);
   box-shadow: var(--tn-shadow-card);
+}
+
+.tn-directory .card::before,
+.tn-directory .card:hover::before {
+  display: none;
+}
+
+.tn-directory .card:hover {
+  transform: translateY(-2px);
+  border-color: #9ab8ad;
+  box-shadow: 0 8px 20px rgba(26, 29, 33, .08);
 }
 
 .tn-directory .card > div:first-child {
@@ -123,10 +134,18 @@ footer {
   height: 48px;
   flex-basis: 48px;
   border-radius: 14px;
-  background: linear-gradient(145deg, #fff, var(--tn-color-brand-soft));
+  border: 1px solid #e1ddd2;
+  background: #f3f1ec;
   color: var(--tn-color-brand);
   font-family: var(--tn-font-display);
   font-size: .96rem;
+}
+
+.tn-directory .tool-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 7px;
 }
 
 .tn-directory .tool-heading h2 {
@@ -223,6 +242,213 @@ footer {
 .tn-directory .card:focus-within {
   outline: 3px solid rgba(27, 94, 75, .2);
   outline-offset: 3px;
+}
+
+.tcard {
+  min-width: 0;
+  min-height: 220px;
+  border-color: var(--tn-color-border);
+  border-radius: var(--tn-radius-card);
+  box-shadow: var(--tn-shadow-card);
+}
+
+.tcard:hover {
+  transform: translateY(-2px);
+  border-color: #9ab8ad;
+  box-shadow: 0 8px 20px rgba(26, 29, 33, .08);
+}
+
+.tcard .tcat,
+.tn-directory .cat {
+  color: #435347;
+  font-weight: 700;
+}
+
+.tcard .tstate {
+  max-width: 48%;
+  color: var(--tn-color-muted);
+  text-align: right;
+}
+
+.tcard .tprice {
+  padding-top: var(--tn-space-2);
+  border-top: 1px solid var(--tn-color-border);
+  color: var(--tn-color-ink);
+}
+
+.tcard .tlinks a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border: 1px solid #9aaba4;
+  border-radius: 10px;
+  background: #fff;
+  color: #174b3e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tcard .tlinks a:first-child {
+  border-color: #1b5e4b;
+  background: #1b5e4b;
+  color: #fff;
+}
+
+.tcard .tlinks a:hover {
+  border-color: #154a3b;
+  background: #e8f2ef;
+  color: #174b3e;
+  text-decoration: none;
+}
+
+.tcard .tlinks a:first-child:hover {
+  background: #154a3b;
+  color: #fff;
+}
+
+.cat-b {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+.cat-b.on {
+  border-color: #1b5e4b;
+  background: #1b5e4b;
+  color: #fff;
+}
+
+.tn-profile .pp-logo {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--tn-color-border);
+  border-radius: 18px;
+  background: #f3f1ec;
+  color: var(--tn-color-brand);
+  font-family: var(--tn-font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.tn-profile .pp-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.tn-profile .pp-logo > span {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  letter-spacing: -.04em;
+}
+
+:where(button, input, select, textarea, a, summary):focus-visible {
+  outline: 3px solid #176a55;
+  outline-offset: 3px;
+}
+
+:where(button, input[type="submit"], input[type="button"], .btn, .pp-btn,
+  .primary-a, .sec-a, .rlink, .lnk, .pbtn, .chip, .chip-l, .goal) {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.btn,
+.pp-btn,
+.tn-directory .foot a.primary-a,
+.tn-directory .foot a.sec-a {
+  border-radius: 11px;
+  box-shadow: none;
+  font-weight: 700;
+  transition: background-color .16s ease, border-color .16s ease,
+    color .16s ease, transform .12s ease;
+}
+
+.btn {
+  border: 1px solid #1b5e4b;
+  background: #1b5e4b;
+  color: #fff !important;
+}
+
+.btn::after {
+  display: none !important;
+}
+
+.btn:hover,
+.pp-btn--primary:hover {
+  border-color: #154a3b;
+  background: #154a3b;
+  box-shadow: none;
+  transform: translateY(-1px);
+}
+
+.btn:active,
+.pp-btn:active {
+  transform: translateY(1px);
+}
+
+.btn.ghost,
+.pp-btn--ghost {
+  border: 1px solid #9aaba4;
+  background: #fff;
+  color: #174b3e !important;
+}
+
+.btn.ghost:hover,
+.pp-btn--ghost:hover {
+  border-color: #1b5e4b;
+  background: #e8f2ef;
+}
+
+.pp-btn--primary {
+  border-color: #1b5e4b;
+  background: #1b5e4b;
+  color: #fff;
+}
+
+.pp-btn--unavailable,
+.pp-btn--unavailable:hover {
+  border-color: #cbd1d7;
+  background: #f1f3f5;
+  color: #53606b;
+  transform: none;
+}
+
+.tn-directory .foot a.primary-a {
+  justify-content: center;
+  padding: 8px 14px;
+  border: 1px solid #1b5e4b;
+  background: #1b5e4b;
+  color: #fff;
+  text-decoration: none;
+}
+
+.tn-directory .foot a.primary-a:hover {
+  border-color: #154a3b;
+  background: #154a3b;
+}
+
+.tn-directory .foot a.sec-a {
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid #9aaba4;
+  background: #fff;
+  color: #174b3e;
+  text-decoration: none;
+}
+
+.tn-directory .foot a.sec-a:hover {
+  border-color: #1b5e4b;
+  background: #e8f2ef;
 }
 
 .tcard, .cmp-card, .icard, .rpanel, .ritem, .p-flow > .p-sec > .grid > .card {

@@ -64,7 +64,7 @@
  .tmeta{display:flex;justify-content:space-between;align-items:center;gap:8px}
  .tcat{font-size:.72rem;font-weight:800;color:var(--brand-dk);background:var(--brand-lt);border:1px solid var(--brand-bd);padding:2px 9px;border-radius:999px;white-space:nowrap}
  .tstate{font-size:.7rem;font-weight:700;color:var(--muted);text-align:right}
- .tprice{font-size:.76rem;font-weight:700;color:var(--muted);white-space:nowrap}
+ .tprice{font-size:.76rem;font-weight:700;color:var(--muted);white-space:normal}
  .thead{display:flex;align-items:center;gap:12px;margin-top:8px}
  .tico{width:44px;height:44px;border-radius:12px;border:1px solid #cbd5e1;background:linear-gradient(145deg,#ffffff,#f1f5f9);display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:.9rem;color:var(--navy);overflow:hidden;flex-shrink:0;box-shadow:0 2px 6px rgba(15,23,42,.06)}
  .tico img{width:28px;height:28px;object-fit:contain}
@@ -349,7 +349,7 @@
  var reviewStatus=document.getElementById('tn-review-status');
  function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
  function starGlyphs(n){var r=Math.max(1,Math.min(5,Number(n)||5));return '\u2605'.repeat(r)+'\u2606'.repeat(5-r);}
- function priceStr(t){if(typeof t.price_from==='number'&&t.price_from>0)return 'From $'+t.price_from+(t.billing_basis?'/'+t.billing_basis:'');if(t.has_free_tier)return 'Free tier';return 'Pricing varies';}
+ function priceStr(t){var status=String(t.pricingStatus||t.pricing_status||'');if(status.indexOf('Source-checked')!==0)return 'Pricing: Not verified yet';if(typeof t.price_from==='number'&&t.price_from>0)return 'From $'+t.price_from+(t.billing_basis?'/'+t.billing_basis:'');if(t.has_free_tier===true)return 'Free tier';return 'Pricing not recorded';}
  function reviewStats(slug){
  if(!reviewApi)return {count:0,averageRating:0,source:'local'};
  return reviewApi.getStats(slug);
@@ -388,10 +388,10 @@
  var imgTag=display.logo?'<img src="'+esc(display.logo)+'" alt="" data-fallback="'+esc(display.initials||t.initials)+'" width="128" height="128" decoding="async" fetchpriority="high" loading="lazy">':'';
  var initials=esc(display.initials||t.initials||'?');
  var title=profile?'<a href="'+href+'">'+esc(display.name)+'</a>':esc(t.name);
- var summary=profile?display.best:'Legacy directory listing; ToolNest profile not yet researched.';
+ var summary=profile?display.best:'Catalog listing; product-specific fit guidance is not verified yet.';
  var skip=profile&&display.skipIf?'<div class="tskip"><strong>Skip if:</strong> '+esc(display.skipIf)+'</div>':'';
- var status=profile?'':'<span class="tstate">Listing only</span>';
- var price=profile?priceStr(display):'Legacy pricing; verify';
+ var status=profile?'':'<span class="tstate">Not verified yet</span>';
+ var price=profile?priceStr(display):'Pricing: Not verified yet';
  return '<article class="tcard" data-tool-slug="'+esc(t.slug)+'"><div><div class="tmeta"><span class="tcat">'+esc(display.cat||t.cat)+'</span>'+status+'</div>'+
  '<div class="thead"><span class="tico">'+imgTag+'<span'+(display.logo?' hidden':'')+'>'+initials+'</span></span><h3>'+title+'</h3></div>'+
  '<p class="tbest">'+esc(summary)+'</p><p class="tprice">'+esc(price)+'</p></div>'+
@@ -453,7 +453,7 @@
  if(matches.length){
  heroSug.innerHTML=matches.map(function(t){
  var profile=PROFILE_BY_SLUG[t.slug];
- var description=profile?profile.best:'Legacy directory listing; profile not yet researched.';
+ var description=profile?profile.best:'Catalog listing; product details are not verified yet.';
  return '<button type="button" role="option" aria-selected="false" id="tn-hero-option-'+esc(t.slug)+'" class="hsug-row" data-slug="'+esc(t.slug)+'" data-name="'+esc(t.name)+'"><span><strong>'+esc(t.name)+'</strong> &mdash; '+esc(description)+'</span><span class="hsug-meta">'+esc(t.cat)+'</span></button>';
  }).join('');
  heroSug.classList.add('open');

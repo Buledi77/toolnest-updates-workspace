@@ -30,6 +30,7 @@ from tool_page_ux import (
     profile_page_slug,
     render_decision_summary,
     render_review_section,
+    pricing_is_source_checked,
 )
 import profile_sections as ps
 
@@ -157,11 +158,13 @@ def legacy_category_route(record: dict, category: str) -> str:
     return route if (ROOT / route.lstrip("/")).is_file() else "/tools/index.html"
 
 
-def render_legacy_catalog_profile(record: dict, slug: str) -> str:
+def render_catalog_only_profile(record: dict, slug: str) -> str:
     name = str(record.get("name") or slug.replace("-", " ").title())
     category = legacy_category_label(record)
     official_url = legacy_official_url(record, slug)
     logo = str(record.get("logo") or "").strip()
+    if not logo and (ROOT / "assets" / "logos" / f"{slug}.png").is_file():
+        logo = f"/assets/logos/{slug}.png"
     logo_path = ROOT / logo.lstrip("/") if logo.startswith("/") else None
     if logo_path and logo_path.is_file():
         logo_html = (
@@ -180,11 +183,74 @@ def render_legacy_catalog_profile(record: dict, slug: str) -> str:
     )
     canonical = f"{PUBLIC_HOST}/tools/{slug}.html"
     description = (
-        f"{name} is a ToolNest legacy software listing in {category}. "
-        "Catalog details are unverified; confirm information with the vendor."
+        f"{name} ToolNest catalog profile in {category}. "
+        "Product details and pricing are marked by their recorded verification status."
     )
     escaped_name = esc(name)
     escaped_category = esc(category)
+    summary = str(record.get("summary") or "").strip()
+    if not summary or "software profile in " in summary.lower():
+        summary = "No product-specific overview is recorded yet."
+    fit_notes = []
+    for key in ("bestFor", "best_for", "best"):
+        value = record.get(key)
+        candidates = value if isinstance(value, list) else [value]
+        for item in candidates:
+            text = str(item or "").strip()
+            if text and text.lower() not in {"ai-powered tool", "software tool"} and text not in fit_notes:
+                fit_notes.append(text)
+    capabilities = []
+    for key in ("capabilities", "pros"):
+        value = record.get(key)
+        candidates = value if isinstance(value, list) else [value]
+        for item in candidates:
+            text = str(item or "").strip()
+            if isinstance(item, dict):
+                text = str(item.get("description") or "").strip()
+            if text and text not in capabilities:
+                capabilities.append(text)
+    limits = []
+    for key in ("cons", "limitations"):
+        value = record.get(key)
+        candidates = value if isinstance(value, list) else [value]
+        for item in candidates:
+            text = str(item or "").strip()
+            if isinstance(item, dict):
+                text = str(item.get("description") or "").strip()
+            if text and text not in limits:
+                limits.append(text)
+    skip_if = str(record.get("skip_if") or record.get("skipIf") or "").strip()
+    if skip_if and skip_if not in limits:
+        limits.append(skip_if)
+
+    def unverified_list(values: list[str], fallback: str) -> str:
+        if not values:
+            return f"<p>{fallback}</p>"
+        return (
+            '<p class="pp-meta">Catalog notes only; not independently verified.</p>'
+            + "<ul>" + "".join(f"<li>{esc(value)}</li>" for value in values[:6]) + "</ul>"
+        )
+
+    sources = record.get("sources", [])
+    if not isinstance(sources, list):
+        sources = []
+    source_urls = []
+    for source in sources:
+        source_url = (
+            source.get("url") or source.get("source_url") or ""
+            if isinstance(source, dict) else source
+        )
+        source_url = str(source_url).strip()
+        if source_url.startswith("https://") and source_url not in source_urls:
+            source_urls.append(source_url)
+    source_markup = (
+        "<ul>" + "".join(
+            f'<li><a href="{esc(url)}" target="_blank" rel="nofollow noopener">{esc(url)}</a></li>'
+            for url in source_urls
+        ) + "</ul>"
+        if source_urls
+        else "<p>No evidence source URLs are recorded for this profile.</p>"
+    )
     breadcrumb = (
         '<nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li>'
         f'<li><a href="{esc(legacy_category_route(record, category))}">{escaped_category}</a></li>'
@@ -193,7 +259,7 @@ def render_legacy_catalog_profile(record: dict, slug: str) -> str:
     review = render_review_section(slug, name)
     return "\n".join(
         [
-            "<!-- TOOLNEST_GENERATED_LEGACY_PROFILE -->",
+            "<!-- TOOLNEST_GENERATED_CATALOG_PROFILE -->",
             "<!doctype html><html lang=\"en\"><head>",
             f"<title>{escaped_name} software profile | ToolNest</title>",
             '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
@@ -231,15 +297,41 @@ def render_legacy_catalog_profile(record: dict, slug: str) -> str:
             ),
             "</div></section>",
             '<nav class="pp-tabs" aria-label="Profile sections"><div class="wrap">'
-            '<a href="#overview">Overview</a><a href="#pricing">Pricing</a>'
-            '<a href="#user-reviews">Reviews</a></div></nav>',
+            '<a href="#overview">Overview</a><a href="#capabilities">Capabilities</a>'
+            '<a href="#limitations">Limitations</a><a href="#pricing">Pricing</a>'
+            '<a href="#evidence">Sources</a><a href="#user-reviews">Reviews</a></div></nav>',
             '<div class="wrap p-layout"><div class="p-main">',
-            f'<section class="p-sec" id="overview"><h2>{escaped_name} catalog listing</h2>'
-            f'<p>{escaped_name} appears in the ToolNest directory as a legacy listing. '
-            "Its catalog details have not been independently researched or verified.</p></section>",
-            f'<section class="p-sec" id="pricing"><h2>{escaped_name} pricing</h2>'
-            '<p>No source-checked pricing is available for this legacy listing. '
-            "Confirm current plans, prices, and limits with the vendor.</p></section>",
+            f'<section class="p-sec" id="overview"><h2>{escaped_name} overview and practical use</h2>'
+            f'<p>{esc(summary)}</p>'
+            f'<p>ToolNest currently categorizes this product under {escaped_category}. '
+            'Specific workflows and the intended buyer are not verified yet.</p>'
+            '<h3>Fit notes</h3>'
+            + unverified_list(
+                fit_notes,
+                "Not recorded. No product-specific buyer-fit guidance is available yet.",
+            )
+            + "</section>",
+            f'<section class="p-sec" id="capabilities"><h2>{escaped_name} key capabilities</h2>'
+            + unverified_list(
+                capabilities,
+                "Not recorded. No product-specific capabilities are supported by evidence currently on file.",
+            )
+            + "</section>",
+            f'<section class="p-sec" id="limitations"><h2>Limitations and who should skip {escaped_name}</h2>'
+            + unverified_list(
+                limits,
+                "Product-specific limits are not recorded. Skip this option for now if you need confirmed details about a must-have workflow, plan limit, integration, or availability.",
+            )
+            + "</section>",
+            f'<section class="p-sec" id="pricing"><h2>{escaped_name} pricing and availability</h2>'
+            '<p><strong>Not verified yet.</strong> Current prices, billing terms, free-plan status, '
+            'trial availability, and usage limits do not have a source-checked record here. '
+            'Any catalog price field is not presented as a verified price.</p></section>',
+            f'<section class="p-sec" id="evidence"><h2>{escaped_name} sources and verification</h2>'
+            '<p>Research status: catalog record only; independent source review is not recorded. '
+            'Confidence: not assessed.</p>'
+            f'<p>Catalog source URLs recorded: {len(source_urls)}.</p>{source_markup}'
+            '</section>',
             review,
             "</div></div></main>",
             '<footer><div class="wrap"><div class="f-grid"><nav aria-label="About this site" class="f-col">'
@@ -275,18 +367,19 @@ def generate_all_catalog_profile_pages(dry_run: bool = False) -> dict[str, int]:
                 reused += 1
                 continue
             existing = output.read_text(encoding="utf-8")
-            is_generated_legacy = (
-                "<!-- TOOLNEST_GENERATED_LEGACY_PROFILE -->" in existing
+            is_generated_catalog = (
+                "<!-- TOOLNEST_GENERATED_CATALOG_PROFILE -->" in existing
+                or "<!-- TOOLNEST_GENERATED_LEGACY_PROFILE -->" in existing
                 or (
                     'class="tn-profile"' in existing
                     and "pp-trust-panel--legacy" in existing
                     and "Legacy catalog listing" in existing
                 )
             )
-            if not is_generated_legacy:
+            if not is_generated_catalog:
                 reused += 1
                 continue
-            content = render_legacy_catalog_profile(record, slug)
+            content = render_catalog_only_profile(record, slug)
             if not dry_run:
                 output.write_text(content, encoding="utf-8", newline="\n")
             refreshed += 1
@@ -295,7 +388,7 @@ def generate_all_catalog_profile_pages(dry_run: bool = False) -> dict[str, int]:
             data = load_tool(data_path.stem)
             content = generate_page(data)
         else:
-            content = render_legacy_catalog_profile(record, slug)
+            content = render_catalog_only_profile(record, slug)
         if not dry_run:
             output.write_text(content, encoding="utf-8", newline="\n")
         generated += 1
@@ -517,7 +610,7 @@ def render_pricing_section(data: dict) -> str:
     source_urls = list_items(pricing.get("sourceUrls", []))
 
     # Determine pricing verification state
-    verified = bool(checked_on) and bool(plans)
+    verified = pricing_is_source_checked(data)
     verification_label = ""
     if verified:
         verification_label = f"Pricing checked {esc(checked_on)}"
@@ -537,15 +630,17 @@ def render_pricing_section(data: dict) -> str:
 
     # Build pricing summary
     pricing_summary = ""
-    if first_paid_price:
+    if verified and first_paid_price:
         if free_plan_status or pricing.get("freePlan"):
             pricing_summary = f"Free + paid plans from {first_paid_price}"
         else:
             pricing_summary = f"From {first_paid_price}"
-    elif pricing_status:
+    elif verified and pricing_status:
         pricing_summary = esc(pricing_status)
-    elif free_plan_status:
+    elif verified and free_plan_status:
         pricing_summary = "Free plan available"
+    else:
+        pricing_summary = "Not verified yet"
 
     lines = []
     lines.append(f'<section class="p-sec" id="pricing">')
@@ -718,8 +813,8 @@ def render_alternatives_section(data: dict) -> str:
             "View researched profile →"
             if profile_type == "Researched profile"
             else (
-                "View unverified listing →"
-                if profile_type == "Legacy listing — unverified"
+                "View catalog profile →"
+                if profile_type == "Not verified yet"
                 else "Find directory listing →"
             )
         )
@@ -800,9 +895,6 @@ def render_evidence_section(data: dict) -> str:
             if text:
                 claim_items.append(f"{esc(text)}")
 
-    if not evidence_items and not claim_items and not source_urls:
-        return ""
-
     lines = []
     lines.append(f'<section class="p-sec" id="evidence">')
     lines.append(f"<h2>Sources &amp; evidence</h2>")
@@ -821,6 +913,11 @@ def render_evidence_section(data: dict) -> str:
         lines.append("<h3>Official sources</h3>")
         for url in source_urls:
             lines.append(f'<p><a href="{esc(url)}" target="_blank" rel="nofollow">{esc(url)}</a></p>')
+    if not evidence_items and not claim_items and not source_urls:
+        lines.append(
+            "<p>Not recorded. No source URLs or product-specific claims are attached "
+            "to this profile yet. Verification status: not verified yet.</p>"
+        )
 
     lines.append("</section>")
     return "\n".join(lines)
@@ -1160,7 +1257,8 @@ def main():
         report = generate_all_catalog_profile_pages(dry_run=args.dry_run)
         print(
             "Catalog profiles: {catalog_rows} listings, {unique_routes} unique routes, "
-            "{generated} generated, {reused} already present, {missing} missing.".format(**report)
+            "{generated} generated, {refreshed} refreshed, {reused} already present, "
+            "{missing} missing.".format(**report)
         )
         return
 

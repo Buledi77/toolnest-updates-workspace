@@ -12,7 +12,12 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-from tool_page_ux import alternative_info, catalog_rows, tool_has_free_tier
+from tool_page_ux import (
+    alternative_info,
+    catalog_rows,
+    pricing_is_source_checked,
+    tool_has_free_tier,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 READINESS = ROOT / "data" / "decision-readiness-summary.json"
@@ -86,6 +91,8 @@ def plans(data: dict) -> list[dict]:
 
 
 def starting_price(data: dict) -> str:
+    if not pricing_is_source_checked(data):
+        return ""
     paid = [p["priceMonthly"] for p in plans(data) if isinstance(p.get("priceMonthly"), (int, float)) and p["priceMonthly"] > 0]
     if paid:
         return f"${min(paid):g}/mo"
@@ -143,12 +150,13 @@ def render_product_header(data: dict, slug: str, category: str, category_href: s
     free = tool_has_free_tier(slug)
     ready = readiness(slug)
     label, tone = READINESS_LABELS.get(ready.get("state", ""), ("", ""))
+    has_evidence = bool(profile_trust_metadata(data, slug)["source_count"])
     chips = [f'<a class="pp-chip pp-chip--cat" href="{esc(category_href)}">{esc(category)}</a>']
     if free:
         chips.append('<span class="pp-chip pp-chip--free">Free plan</span>')
     if price:
         chips.append(f'<span class="pp-chip">From {esc(price)}</span>')
-    if label and ready.get("verification_percentage"):
+    if has_evidence and label and ready.get("verification_percentage"):
         chips.append(f'<a class="pp-chip pp-chip--{tone}" href="#evidence" title="Share of decision fields backed by official sources">{esc(label)} · {ready.get("verification_percentage", 0)}% verified</a>')
     visit = official_site_cta(name, slug, cta_url)
     return (
@@ -170,21 +178,6 @@ def render_product_header(data: dict, slug: str, category: str, category_href: s
 def profile_trust_metadata(data: dict, slug: str) -> dict[str, str | int]:
     evidence = data.get("evidence", {})
     pricing = data.get("pricing", {})
-    readiness_data = readiness(slug)
-    readiness_label, _ = READINESS_LABELS.get(
-        readiness_data.get("state", ""), ("Not yet assessed", "low")
-    )
-    percentage = readiness_data.get("verification_percentage")
-    confidence = (
-        f"{percentage}% decision-field evidence coverage"
-        if isinstance(percentage, (int, float)) and 0 <= percentage <= 100
-        else "Not yet assessed"
-    )
-    research_status = (
-        "Hands-on tested"
-        if evidence.get("test_status") == "tested"
-        else "Research-based"
-    )
     sources = set(items(pricing.get("sourceUrls")))
     sources.update(items(evidence.get("source_ids")))
     for claim in data.get("claims", []):
@@ -192,21 +185,40 @@ def profile_trust_metadata(data: dict, slug: str) -> dict[str, str | int]:
             sources.update(items(claim.get("sourceUrls")))
             if claim.get("sourceUrl"):
                 sources.add(str(claim["sourceUrl"]).strip())
+    readiness_data = readiness(slug)
+    readiness_label, _ = READINESS_LABELS.get(
+        readiness_data.get("state", ""), ("Not yet assessed", "low")
+    )
+    percentage = readiness_data.get("verification_percentage")
+    confidence = (
+        f"{percentage}% decision-field evidence coverage"
+        if sources and isinstance(percentage, (int, float)) and 0 <= percentage <= 100
+        else "Not assessed"
+    )
+    research_status = (
+        "Hands-on tested"
+        if evidence.get("test_status") == "tested"
+        else "Research-based" if sources else "Source review not recorded"
+    )
+    pricing_checked = pricing_is_source_checked(data)
+    if not sources:
+        readiness_label = "Not verified yet"
     return {
         "research_status": research_status,
         "verification_status": readiness_label,
-        "last_checked": str(pricing.get("checkedOn") or "Not yet checked"),
+        "last_checked": str(
+            pricing.get("checkedOn") if pricing_checked else "Not verified yet"
+        ),
         "source_count": len(sources),
         "pricing_status": (
             f"Source-checked {pricing['checkedOn']}"
-            if pricing.get("checkedOn")
-            else "Not source-checked"
+            if pricing_checked else "Not verified yet"
         ),
         "confidence": confidence,
     }
 
 
-def legacy_trust_metadata(record: dict) -> dict[str, str | int]:
+def catalog_only_trust_metadata(record: dict) -> dict[str, str | int]:
     sources = record.get("sources", [])
     if not isinstance(sources, list):
         sources = []
@@ -220,16 +232,12 @@ def legacy_trust_metadata(record: dict) -> dict[str, str | int]:
         content_status = {}
     checked = record.get("lastVerified") or content_status.get("lastReviewed") or "Not recorded"
     return {
-        "research_status": "Catalog listing only — not independently researched",
-        "verification_status": "Legacy listing — unverified",
+        "research_status": "Catalog record only — independent source review not recorded",
+        "verification_status": "Not verified yet",
         "last_checked": str(checked),
         "source_count": len(sources),
-        "pricing_status": (
-            "Catalog pricing only — unverified"
-            if record.get("price_from") is not None or record.get("has_free_tier") is True
-            else "Not recorded"
-        ),
-        "confidence": "Not assessed — legacy listing only",
+        "pricing_status": "Not verified yet",
+        "confidence": "Not assessed",
     }
 
 
@@ -255,8 +263,8 @@ def render_trust_panel(data: dict, slug: str) -> str:
     return render_trust_facts(facts)
 
 
-def render_legacy_trust_panel(record: dict) -> str:
-    metadata = legacy_trust_metadata(record)
+def render_catalog_only_trust_panel(record: dict) -> str:
+    metadata = catalog_only_trust_metadata(record)
     source_count = metadata["source_count"]
     source_label = f"{source_count} {'source' if source_count == 1 else 'sources'} recorded"
     facts = [
@@ -274,7 +282,7 @@ def render_legacy_trust_panel(record: dict) -> str:
         ),
         ("Confidence level", str(metadata["confidence"])),
     ]
-    return render_trust_facts(facts, legacy=True)
+    return render_trust_facts(facts, catalog_only=True)
 
 
 def render_catalog_profile_header(
@@ -288,35 +296,37 @@ def render_catalog_profile_header(
     name = str(record.get("name") or slug.replace("-", " ").title())
     summary = str(record.get("summary") or "").strip()
     skip_if = str(record.get("skip_if") or "").strip()
-    catalog_note = summary or "No catalog summary is available for this listing."
+    catalog_note = summary or "No product-specific overview is recorded yet."
+    if "software profile in " in catalog_note.lower():
+        catalog_note = "No product-specific overview is recorded yet."
     if skip_if:
-        catalog_note = f"{catalog_note} {skip_if}"
+        catalog_note = f"{catalog_note} Catalog fit note (not verified): {skip_if}"
     return (
         '<div class="pp-head">'
         f'<span class="pp-logo">{logo_html}</span>'
         '<div class="pp-id">'
-        '<p class="pp-eyebrow">Legacy catalog listing</p>'
+        '<p class="pp-eyebrow">ToolNest catalog profile</p>'
         f'<h1>{esc(name)} software profile</h1>'
-        f'<p class="pp-tagline">{esc(category)} listing; not independently researched.</p>'
-        f'<p class="pp-hero-verdict"><strong>Catalog note (unverified):</strong> {esc(catalog_note)}</p>'
+        f'<p class="pp-tagline">{esc(category)} · Product-specific details are shown only when recorded.</p>'
+        f'<p class="pp-hero-verdict"><strong>Catalog note (not verified):</strong> {esc(catalog_note)}</p>'
         '</div>'
         '<div class="pp-actions">'
         f'{official_site_cta(name, slug, official_url)}'
         f'<a class="pp-btn" href="{esc(compare_href)}">Compare Alternatives</a>'
         '<a class="pp-btn pp-btn--ghost" href="#user-reviews">Write Review</a>'
         '</div></div>'
-        f'{render_legacy_trust_panel(record)}'
+        f'{render_catalog_only_trust_panel(record)}'
     )
 
 
-def render_trust_facts(facts: list[tuple[str, str]], legacy: bool = False) -> str:
+def render_trust_facts(facts: list[tuple[str, str]], catalog_only: bool = False) -> str:
     details = "".join(
         f"<div><dt>{label}</dt><dd>{value}</dd></div>"
         for label, value in facts
     )
     return (
         '<section class="pp-trust-panel'
-        + (' pp-trust-panel--legacy' if legacy else '')
+        + (' pp-trust-panel--catalog' if catalog_only else '')
         + '" aria-label="Research and verification details">'
         f"<dl>{details}</dl></section>"
     )
@@ -444,19 +454,23 @@ def render_pricing_cards(data: dict) -> str:
     pricing = data.get("pricing", {})
     name = esc(data.get("identity", {}).get("name", ""))
     plan_rows = plans(data)
-    if not plan_rows:
-        return ""
+    if not pricing_is_source_checked(data):
+        return (
+            '<section class="p-sec" id="pricing">'
+            f"<h2>{name} pricing and availability</h2>"
+            "<p><strong>Not verified yet.</strong> Current prices, billing terms, "
+            "free-plan status, trial availability, and usage limits are not recorded "
+            "with a source-checked citation.</p></section>"
+        )
     checked = pricing.get("checkedOn", "")
     sources = items(pricing.get("sourceUrls"))
     cards = []
-    paid = [p for p in plan_rows if isinstance(p.get("priceMonthly"), (int, float)) and p["priceMonthly"] > 0]
-    popular = paid[1]["name"] if len(paid) > 2 else ""
     for plan in plan_rows[:6]:
         monthly, annual = plan.get("priceMonthly"), plan.get("priceAnnualMonthlyEquivalent")
         if monthly is None:
             amount, unit = "Custom", "Contact vendor"
         elif monthly == 0:
-            amount, unit = "Free", "No card required" if "card" in str(plan.get("notes", "")).lower() else "Forever plan"
+            amount, unit = "Free", "Plan limits apply"
         else:
             amount, unit = f"{price_text(monthly)}/mo", "Billed monthly"
         annual_note = f'<p class="pp-annual">{price_text(annual)}/mo billed annually</p>' if isinstance(annual, (int, float)) and annual and annual != monthly else ""
@@ -464,9 +478,8 @@ def render_pricing_cards(data: dict) -> str:
         bullets = [f"{humanize(k)}: {v}" for k, v in limits.items()
                    if not isinstance(v, (dict, list)) and str(v) not in {"True", "False"} and "price" not in k.lower()][:4]
         notes = str(plan.get("notes", "")).strip()
-        badge = '<span class="pp-plan-badge">Most chosen tier</span>' if plan["name"] == popular else ""
         cards.append(
-            f'<article class="pp-plan{" pp-plan--featured" if badge else ""}">{badge}'
+            '<article class="pp-plan">'
             f'<h3>{esc(plan["name"])}</h3><p class="pp-price"><b>{esc(amount)}</b><span>{esc(unit)}</span></p>{annual_note}'
             + (f'<p class="pp-plan-note">{esc(notes)}</p>' if notes else "")
             + (f'<ul>{"".join(f"<li>{CHECK}{esc(b)}</li>" for b in bullets)}</ul>' if bullets else "")
@@ -493,14 +506,23 @@ def render_pricing_cards(data: dict) -> str:
 def render_features(data: dict) -> str:
     name = esc(data.get("identity", {}).get("name", ""))
     caps = items(data.get("factual_profile", {}).get("capabilities"))
-    title = f"{name} features"
     if not caps:
         caps = [sentence(c) for c in items(data.get("discovery", {}).get("use_cases"))]
-        title = f"What teams use {name} for"
     if not caps:
-        return ""
+        return (
+            '<section class="p-sec" id="capabilities">'
+            f"<h2>{name} key capabilities</h2>"
+            "<p>Not recorded. No product-specific capabilities are supported by "
+            "evidence currently on file.</p></section>"
+        )
     cards = "".join(f'<li>{CHECK}<span>{esc(sentence(c))}</span></li>' for c in caps[:12])
-    return f'<section class="p-sec" id="features"><h2>{title}</h2><ul class="pp-feature-grid">{cards}</ul></section>'
+    return (
+        f'<section class="p-sec" id="capabilities"><span id="features"></span>'
+        f"<h2>{name} key capabilities</h2>"
+        '<p class="pp-meta">Capabilities currently recorded in the product profile; '
+        'check the linked sources for verification status.</p>'
+        f'<ul class="pp-feature-grid">{cards}</ul></section>'
+    )
 
 
 def render_pros_cons(data: dict) -> str:
@@ -508,17 +530,27 @@ def render_pros_cons(data: dict) -> str:
     editorial = data.get("editorial", {})
     pros = items(editorial.get("best_for"))
     cons = items(data.get("factual_profile", {}).get("limitations")) + items(editorial.get("not_recommended_for"))
-    if not pros and not cons:
-        return ""
     col = lambda title, rows, icon, cls: (
         f'<div class="pp-pc pp-pc--{cls}"><h3>{title}</h3><ul>'
         + "".join(f"<li>{icon}<span>{esc(sentence(r))}</span></li>" for r in rows[:6])
         + "</ul></div>"
     ) if rows else ""
+    fit = col("Where it may fit", pros, CHECK, "pro") or (
+        '<div class="pp-pc pp-pc--pro"><h3>Best fit</h3>'
+        "<p>Not recorded. Product-specific buyer-fit guidance is not available yet.</p></div>"
+    )
+    skip = col("Limitations and who should skip it", cons, CROSS, "con") or (
+        '<div class="pp-pc pp-pc--con"><h3>Limitations and who should skip it</h3>'
+        "<p>No product-specific limitations are recorded. Skip this option for now "
+        "if you need confirmed details about a must-have workflow, plan limit, "
+        "integration, or availability.</p></div>"
+    )
     return (
-        f'<section class="p-sec" id="best-for"><h2>{name} pros &amp; cons</h2>'
-        '<p class="pp-meta">Strengths describe where it fits best; trade-offs come from documented limits and fit checks.</p>'
-        f'<div class="pp-pc-grid">{col("Where it shines", pros, CHECK, "pro")}{col("Trade-offs to check", cons, CROSS, "con")}</div></section>'
+        f'<section class="p-sec" id="limitations"><span id="best-for"></span>'
+        f'<h2>{name} limitations and who should skip it</h2>'
+        '<p class="pp-meta">Fit notes and limitations are shown only as recorded; '
+        'unverified details should be checked with the vendor.</p>'
+        f'<div class="pp-pc-grid">{fit}{skip}</div></section>'
     )
 
 
@@ -547,8 +579,21 @@ def render_alternative_cards(data: dict, slug: str) -> str:
     for alt_id in alts[:6]:
         alt_name, route, logo, label = alternative_info(alt_id)
         row = catalog_row(alt_id)
-        price = price_text(row.get("price_from"))
-        meta = [m for m in (row.get("cat") or "", f"From {price}/mo" if price and price != "Free" else "", "Free plan" if row.get("has_free_tier") else "") if m]
+        trust = row.get("toolnestTrust", {})
+        pricing_checked = (
+            isinstance(trust, dict)
+            and str(trust.get("pricingStatus") or "").startswith("Source-checked")
+        )
+        price = price_text(row.get("price_from")) if pricing_checked else ""
+        meta = [
+            item
+            for item in (
+                row.get("cat") or "",
+                f"From {price}/mo" if price and price != "Free" else "",
+                "Free plan" if pricing_checked and row.get("has_free_tier") else "",
+            )
+            if item
+        ]
         compare = next((c for c in comparisons if alt_id.replace("moz-pro", "mozpro") in c.split("-vs-") and slug in c.split("-vs-")), "")
         compare_link = f'<a class="pp-alt-compare" href="/compare/{esc(compare)}.html">Compare side by side</a>' if compare and (ROOT / "compare" / f"{compare}.html").is_file() else ""
         logo_html = f'<img src="{esc(logo)}" alt="" width="40" height="40" loading="lazy" decoding="async">' if logo else f'<span>{esc(alt_name[:2].upper())}</span>'
@@ -570,7 +615,10 @@ def render_faq(data: dict, slug: str) -> str:
     free = first_text(pricing.get("freeLimits")) or first_text(data.get("factual_profile", {}).get("free_plan_status"))
     if tool_has_free_tier(slug):
         qa.append((f"Does {name} have a free plan?", f"Yes. {sentence(free)}" if free else "Yes, a free plan is available; check its limits before relying on it."))
-    trial = first_text(pricing.get("trial")) or first_text(data.get("factual_profile", {}).get("trial_status"))
+    trial = (
+        first_text(pricing.get("trial"))
+        or first_text(data.get("factual_profile", {}).get("trial_status"))
+    ) if pricing_is_source_checked(data) else ""
     if trial:
         qa.append((f"Is there a {name} free trial?", sentence(trial)))
     best = first_text(data.get("editorial", {}).get("best_for"))
@@ -598,14 +646,18 @@ def render_snapshot(data: dict, slug: str, category: str, category_href: str, ct
     pricing = data.get("pricing", {})
     ready = readiness(slug)
     label, tone = READINESS_LABELS.get(ready.get("state", ""), ("Not yet assessed", "low"))
-    rows = [("Starting price", starting_price(data) or "Check vendor"),
-            ("Free plan", "Yes" if tool_has_free_tier(slug) else "No"),
-            ("Free trial", short(first_text(pricing.get("trial")) or first_text(data.get("factual_profile", {}).get("trial_status"))) or "See pricing notes"),
+    pricing_checked = pricing_is_source_checked(data)
+    rows = [("Starting price", starting_price(data) or "Not verified yet"),
+            ("Free plan", "Yes" if tool_has_free_tier(slug) else "No" if pricing_checked else "Not verified yet"),
+            ("Free trial", short(first_text(pricing.get("trial")) or first_text(data.get("factual_profile", {}).get("trial_status"))) if pricing_checked else "Not verified yet"),
             ("Platforms", short(", ".join(platforms(data)), 40) or ("Multiple" if platforms(data) else "Not listed")),
-            ("Prices checked", pricing.get("checkedOn") or "Pending")]
+            ("Prices checked", pricing.get("checkedOn") if pricing_checked else "Not verified yet")]
     dl = "".join(f"<div><dt>{k}</dt><dd>{esc(v)}</dd></div>" for k, v in rows)
-    pct = int(ready.get("verification_percentage", 0) or 0)
-    checked = pricing.get("checkedOn")
+    pct = (
+        int(ready.get("verification_percentage", 0) or 0)
+        if profile_trust_metadata(data, slug)["source_count"] else 0
+    )
+    checked = pricing.get("checkedOn") if pricing_checked else ""
     if pct:
         trust = (f'<p class="pp-trust-label pp-trust--{tone}">{esc(label)}</p>'
                  f'<div class="pp-meter" role="img" aria-label="{pct}% of decision fields verified"><i style="width:{pct}%"></i></div>'

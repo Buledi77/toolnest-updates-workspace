@@ -308,11 +308,11 @@ class CatalogRenderingContractTests(unittest.TestCase):
                 problems.append(f"{row.get('name')}: official URL status contradicts URL value")
             if not row.get("id") and row.get("slug") not in {
                 tool.get("id") for tool in self.authoritative
-            } and trust["verificationStatus"] != "Legacy listing — unverified":
-                problems.append(f"{row.get('name')}: legacy listing has a contradictory verification status")
+            } and trust["verificationStatus"] != "Not verified yet":
+                problems.append(f"{row.get('name')}: catalog-only record has a contradictory verification status")
         self.assertNoProblems(problems, "catalog trust metadata")
         self.assertEqual(633, len(self.tools))
-        self.assertIn("Legacy listing — unverified", statuses)
+        self.assertIn("Not verified yet", statuses)
 
     def test_sitewide_design_system_and_canonical_brand_are_present(self):
         problems = []
@@ -415,11 +415,31 @@ class CatalogRenderingContractTests(unittest.TestCase):
                 problems.append(f"{row.get('listingId')}: missing profile page {profile_id}")
             if not row.get("researchBacked") and row.get("best"):
                 problems.append(f"{row.get('listingId')}: unverified row exposes researched fit copy")
-            if row.get("researchBacked") and row.get("verificationStatus") == "Legacy listing — unverified":
-                problems.append(f"{row.get('listingId')}: researched route has a contradictory legacy status")
-            if not row.get("researchBacked") and row.get("verificationStatus") != "Legacy listing — unverified":
+            if row.get("researchBacked") and row.get("verificationStatus") == "Not verified yet":
+                problems.append(f"{row.get('listingId')}: researched route has a contradictory status")
+            if not row.get("researchBacked") and row.get("verificationStatus") != "Not verified yet":
                 problems.append(f"{row.get('listingId')}: unresearched route lacks an explicit unverified status")
         self.assertNoProblems(problems, "directory profile actions")
+
+    def test_all_catalog_profiles_have_decision_sections_and_honest_status(self):
+        required_sections = (
+            'id="overview"',
+            'id="capabilities"',
+            'id="limitations"',
+            'id="pricing"',
+            'id="evidence"',
+        )
+        problems = []
+        for slug in {profile_page_slug(row) for row in self.tools}:
+            page = read_page(f"tools/{slug}.html")
+            missing = [section for section in required_sections if section not in page]
+            if missing:
+                problems.append(f"{slug}: missing decision sections {missing}")
+            if "Legacy listing — unverified" in page:
+                problems.append(f"{slug}: obsolete verification downgrade remains")
+            if 'class="pp-trust-panel pp-trust-panel--catalog"' in page and "Not verified yet" not in page:
+                problems.append(f"{slug}: catalog-only trust status is not explicit")
+        self.assertNoProblems(problems, "catalog profile completeness")
 
     def test_unearned_verified_reader_label_is_absent(self):
         html = read_page("index.html").lower()

@@ -1050,7 +1050,7 @@ def add_editorial_strip(content: str, path: Path, config: dict) -> str:
         and not (ROOT / "data" / "tools" / f"{path.stem}.json").is_file()
     )
     status = (
-        "Legacy listing — unverified"
+        "Not verified yet"
         if legacy_tool
         else (
             "Hands-on tested"
@@ -1059,7 +1059,10 @@ def add_editorial_strip(content: str, path: Path, config: dict) -> str:
         )
     )
     name = "ToolNest Catalog" if legacy_tool else "ToolNest Research"
-    status_link = f"<span>{status}</span>" if legacy_tool else f'<a href="/how-we-test.html">{status}</a>'
+    status_link = (
+        f'<a href="/how-we-test.html">{status}</a>'
+        if legacy_tool else f'<a href="/how-we-test.html">{status}</a>'
+    )
     strip = (
         '<div class="wrap tn-trust-strip">'
         f'<p class="tn-research-line">{name} &middot; '

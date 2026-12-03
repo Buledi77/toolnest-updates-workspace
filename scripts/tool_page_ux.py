@@ -60,35 +60,40 @@ def researched_tool_page_slugs() -> set[str]:
     return {PAGE_SLUG_ALIASES.get(slug, slug) for slug in researched_tool_ids()}
 
 
-def tool_has_free_tier(page_slug: str) -> bool:
-    record = next(
-        (
-            row for row in catalog_rows()
-            if isinstance(row, dict)
-            and profile_page_slug(row) == page_slug
-            and "has_free_tier" in row
-        ),
-        None,
+def pricing_is_source_checked(data: dict) -> bool:
+    pricing = data.get("pricing", {})
+    source_urls = [
+        str(url).strip()
+        for url in pricing.get("sourceUrls", [])
+        if isinstance(url, str) and url.strip().lower().startswith("https://")
+    ]
+    plans = pricing.get("plans", [])
+    if not pricing.get("checkedOn") or not source_urls or not plans:
+        return False
+    return not any(
+        "v1-migration" in str(plan.get("sourceTier") or "").lower()
+        or "reported" in str(plan.get("sourceTier") or "").lower()
+        for plan in plans
+        if isinstance(plan, dict)
     )
-    if record:
-        return record.get("has_free_tier") is True
+
+
+def tool_has_free_tier(page_slug: str) -> bool:
     data = _tool_page_data(page_slug)
+    if not pricing_is_source_checked(data):
+        return False
     pricing = data.get("pricing", {})
     if "freePlan" in pricing:
         free_plan = pricing.get("freePlan")
-        return (
-            bool(free_plan.get("available"))
-            if isinstance(free_plan, dict)
-            else bool(free_plan)
-        )
-    factual = data.get("factual_profile", {})
-    if factual.get("free_plan_status"):
-        return True
+        if free_plan is not None:
+            return (
+                bool(free_plan.get("available"))
+                if isinstance(free_plan, dict)
+                else bool(free_plan)
+            )
     return any(
-        isinstance(row, dict)
-        and profile_page_slug(row) == page_slug
-        and row.get("has_free_tier") is True
-        for row in catalog_rows()
+        isinstance(plan, dict) and plan.get("priceMonthly") == 0
+        for plan in pricing.get("plans", [])
     )
 
 
@@ -159,7 +164,7 @@ def alternative_info(alt_id: str) -> tuple[str, str, str, str]:
         profile_status = (
             "Researched profile"
             if target_page in researched_tool_page_slugs()
-            else "Legacy listing — unverified"
+            else "Not verified yet"
         )
         return (
             str(
@@ -280,6 +285,8 @@ def _format_price(value: int | float) -> str:
 
 def _summary_pricing(data: dict, page_slug: str) -> str:
     pricing = data.get("pricing", {})
+    if not pricing_is_source_checked(data):
+        return "Not verified yet"
     plans = pricing.get("plans", [])
     paid_prices = [
         plan.get("priceMonthly")

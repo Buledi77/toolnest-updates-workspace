@@ -29,7 +29,7 @@ class ProfileTrustPanelTests(unittest.TestCase):
                 continue
             page = page_path.read_text(encoding="utf-8")
             panel = re.search(
-                r'<section class="pp-trust-panel(?: pp-trust-panel--legacy)?"[^>]*>.*?</section>',
+                r'<section class="pp-trust-panel(?: pp-trust-panel--catalog)?"[^>]*>.*?</section>',
                 page,
                 flags=re.DOTALL,
             )
@@ -38,15 +38,15 @@ class ProfileTrustPanelTests(unittest.TestCase):
                 page,
                 flags=re.DOTALL,
             )
-            panel_count = len(re.findall(r'<section class="pp-trust-panel(?: pp-trust-panel--legacy)?"', page))
+            panel_count = len(re.findall(r'<section class="pp-trust-panel(?: pp-trust-panel--catalog)?"', page))
             if not panel or panel_count != 1:
                 problems.append(f"{slug}: missing or duplicate trust panel")
                 continue
-            legacy = "pp-trust-panel--legacy" in panel.group(0)
+            catalog_only = "pp-trust-panel--catalog" in panel.group(0)
             expected_fields = (
                 "Research status",
                 "Verification status",
-                "Last catalog check" if legacy else "Pricing checked",
+                "Last catalog check" if catalog_only else "Pricing checked",
                 "Evidence sources",
                 "Affiliate disclosure",
                 "Confidence level",
@@ -89,7 +89,7 @@ class ProfileTrustPanelTests(unittest.TestCase):
                 review_target = targets[-1]
                 if review_target != "#user-reviews" or 'id="user-reviews"' not in page:
                     problems.append(f"{slug}: broken review anchor")
-            if not legacy:
+            if not catalog_only:
                 snapshot = re.search(
                     r'<div class="p-aside-panel pp-snap">.*?</dl>(.*?)</div>',
                     page,
@@ -110,14 +110,14 @@ class ProfileTrustPanelTests(unittest.TestCase):
                 for attribute in ('target="_blank"', 'rel="sponsored nofollow noopener"')
             ):
                 problems.append(f"{slug}: official-site CTA is missing safe outbound-link attributes")
-            if legacy and "Legacy listing — unverified" not in panel.group(0):
-                problems.append(f"{slug}: legacy verification status is not explicit")
-            if legacy:
+            if catalog_only and "Not verified yet" not in panel.group(0):
+                problems.append(f"{slug}: catalog-only verification status is not explicit")
+            if catalog_only:
                 title = re.search(r"<title>(.*?)</title>", page)
-                if not title or "Software Listing | ToolNest" not in title.group(1):
-                    problems.append(f"{slug}: legacy page title implies researched review content")
+                if not title or "software profile | ToolNest" not in title.group(1):
+                    problems.append(f"{slug}: catalog-only title implies researched review content")
                 if "Research-based profile" in page:
-                    problems.append(f"{slug}: legacy page has a false researched trust strip")
+                    problems.append(f"{slug}: catalog-only page has a false researched trust strip")
             elif "Not yet assessed" not in panel.group(0) and not re.search(
                 r"<dt>Confidence level</dt><dd>\d+% decision-field evidence coverage</dd>",
                 panel.group(0),

@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from profile_sections import legacy_trust_metadata, profile_trust_metadata
+from profile_sections import catalog_only_trust_metadata, profile_trust_metadata
 from regenerate_tool_profiles import legacy_official_url, valid_official_url
 from tool_page_ux import profile_page_slug
 
@@ -83,7 +83,7 @@ def catalog_trust_metadata(record, route_slug, authoritative):
             "officialSiteUrl": official_url,
         }
 
-    trust = legacy_trust_metadata(record)
+    trust = catalog_only_trust_metadata(record)
     official_url = legacy_official_url(record, route_slug)
     return {
         "researchStatus": trust["research_status"],
