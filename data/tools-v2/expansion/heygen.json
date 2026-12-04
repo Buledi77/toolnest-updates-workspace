@@ -110,95 +110,55 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "heygen-pricing-plans",
-        "claim": "HeyGen pricing plans and credit allowances",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "heygen-free-plan",
-        "claim": "HeyGen Free plan limits",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       },
       {
-        "claim_id": "heygen-trial",
-        "claim": "No separate trial length listed",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-2"
       },
       {
-        "claim_id": "heygen-credit-rates",
-        "claim": "Avatar and translation credit rates",
-        "sourceUrl": "https://help.heygen.com/en/articles/15126059-how-to-use-credits-on-heygen",
-        "sourceType": "official_help_center",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-3"
       },
       {
-        "claim_id": "heygen-plan-credit-rules",
-        "claim": "Plan credit allowances and add-on rules",
-        "sourceUrl": "https://help.heygen.com/en/articles/15126059-how-to-use-credits-on-heygen",
-        "sourceType": "official_help_center",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-4"
       },
       {
-        "claim_id": "heygen-language-coverage",
-        "claim": "Language coverage and translation modes",
-        "sourceUrl": "https://www.heygen.com/translate",
-        "sourceType": "official_product_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-5"
       },
       {
-        "claim_id": "heygen-scorm",
-        "claim": "SCORM export and LMS support",
-        "sourceUrl": "https://help.heygen.com/en/articles/10549082-how-to-export-heygen-videos-using-scorm",
-        "sourceType": "official_help_center",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-6"
       },
       {
-        "claim_id": "heygen-avatar-iv",
-        "claim": "Avatar IV credit rates and limits",
-        "sourceUrl": "https://help.heygen.com/en/articles/11269603-heygen-avatar-iv-complete-guide",
-        "sourceType": "official_help_center",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-7"
       },
       {
-        "claim_id": "heygen-duration-caps",
-        "claim": "Per-video duration limits",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-8"
       },
       {
-        "claim_id": "heygen-pro-tiers",
-        "claim": "Pro credit tiers",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-9"
       },
       {
-        "claim_id": "heygen-rollover",
-        "claim": "Credit rollover rules",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-10"
       },
       {
-        "claim_id": "heygen-cancellation",
-        "claim": "Cancellation and downgrade behaviour",
-        "sourceUrl": "https://www.heygen.com/pricing",
-        "sourceType": "official_pricing_page",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-11"
       },
       {
-        "claim_id": "heygen-limitations",
-        "claim": "Operational limitations",
-        "sourceUrl": "https://help.heygen.com/en/articles/15126059-how-to-use-credits-on-heygen",
-        "sourceType": "official_help_center",
-        "checkedOn": "2026-11-28"
+        "claim_id": "pricing-refresh-2026-12-02-12"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-13"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-14"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-15"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-16"
       }
     ],
     "source_ids": [
@@ -207,7 +167,8 @@
       "heygen-avatar-iv-guide",
       "heygen-video-translation",
       "heygen-scorm",
-      "heygen-translate-page"
+      "heygen-translate-page",
+      "pricing-page"
     ],
     "handsOn": false,
     "evidenceStatus": "Research-based, not a ToolNest hands-on test"
@@ -229,13 +190,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/heygen.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "ready"
   },
   "freshness": {
     "created_at": "2026-11-14T22:03:16Z",
-    "updated_at": "2026-11-28T00:00:00Z",
-    "last_verified_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-12-02T01:51:47.768877+00:00",
+    "last_verified_at": "2026-12-02T01:51:47.768877+00:00",
     "next_review_at": "2026-12-28T00:00:00Z",
     "stale_fields": [],
     "change_history_reference": null

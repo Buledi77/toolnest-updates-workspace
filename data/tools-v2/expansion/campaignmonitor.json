@@ -31,8 +31,38 @@
   },
   "relationships": {},
   "evidence": {
-    "claim_refs": [],
-    "source_ids": []
+    "claim_refs": [
+      {
+        "claim_id": "pricing-refresh-2026-12-02-0"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-1"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-2"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-3"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-4"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-5"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-6"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-7"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-8"
+      }
+    ],
+    "source_ids": [
+      "pricing-page"
+    ]
   },
   "monetization": {
     "official_non_affiliate_url": "https://www.campaignmonitor.com"
@@ -42,10 +72,13 @@
     "standalone_page_status": "published",
     "indexability": "index",
     "sitemap_eligible": true,
-    "content_quality_status": "adequate",
+    "content_quality_status": "reviewed",
     "canonical_url": "https://www.toolnestai.tech/tools/campaignmonitor.html"
   },
-  "freshness": {},
+  "freshness": {
+    "last_verified_at": "2026-12-02T01:48:07.505739+00:00",
+    "updated_at": "2026-12-02T01:48:07.505739+00:00"
+  },
   "decision_readiness": {
     "state": "PARTIALLY_VERIFIED",
     "verified_fields": 0,

@@ -333,42 +333,46 @@
     ],
     "claim_refs": [
       {
-        "claim_id": "semrush-current-plan-structure"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "semrush-ai-visibility-addon"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       },
       {
-        "claim_id": "semrush-workflow-coverage"
+        "claim_id": "pricing-refresh-2026-12-02-2"
       },
       {
-        "claim_id": "semrush-capabilities"
+        "claim_id": "pricing-refresh-2026-12-02-3"
       },
       {
-        "claim_id": "semrush-core-use-case"
+        "claim_id": "pricing-refresh-2026-12-02-4"
       },
       {
-        "claim_id": "semrush-free-plan"
+        "claim_id": "pricing-refresh-2026-12-02-5"
       },
       {
-        "claim_id": "semrush-limitations"
+        "claim_id": "pricing-refresh-2026-12-02-6"
       },
       {
-        "claim_id": "semrush-platforms"
+        "claim_id": "pricing-refresh-2026-12-02-7"
       },
       {
-        "claim_id": "semrush-pricing-model"
+        "claim_id": "pricing-refresh-2026-12-02-8"
       },
       {
-        "claim_id": "semrush-target-user"
+        "claim_id": "pricing-refresh-2026-12-02-9"
       },
       {
-        "claim_id": "semrush-trial"
+        "claim_id": "pricing-refresh-2026-12-02-10"
+      },
+      {
+        "claim_id": "pricing-refresh-2026-12-02-11"
       }
     ],
     "source_ids": [
       "semrush-pricing",
-      "semrush-ai-visibility-pricing"
+      "semrush-ai-visibility-pricing",
+      "pricing-page"
     ]
   },
   "claims": [
@@ -446,13 +450,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/semrush.html",
     "template_type": "premium-review",
-    "content_quality_status": "ready",
+    "content_quality_status": "reviewed",
     "prepublish_status": "ready"
   },
   "freshness": {
     "created_at": "2026-11-14T20:59:43Z",
-    "updated_at": "2026-11-22T00:00:00Z",
-    "last_verified_at": "2026-11-22T00:00:00Z",
+    "updated_at": "2026-12-02T01:50:25.829600+00:00",
+    "last_verified_at": "2026-12-02T01:50:25.829600+00:00",
     "next_review_at": "2026-12-22T00:00:00Z",
     "stale_fields": [],
     "change_history_reference": null

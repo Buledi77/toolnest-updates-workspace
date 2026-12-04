@@ -74,7 +74,9 @@
   },
   "evidence": {
     "claim_refs": [],
-    "source_ids": []
+    "source_ids": [
+      "pricing-page"
+    ]
   },
   "monetization": {
     "affiliate_status": "unknown",
@@ -93,13 +95,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/notebooklm.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "published"
   },
   "freshness": {
     "created_at": "2026-11-20T15:27:01Z",
-    "updated_at": "2026-11-20T15:27:01Z",
-    "last_verified_at": null,
+    "updated_at": "2026-12-02T01:49:49.263882+00:00",
+    "last_verified_at": "2026-12-02T01:49:49.263882+00:00",
     "next_review_at": null,
     "stale_fields": [],
     "change_history_reference": null

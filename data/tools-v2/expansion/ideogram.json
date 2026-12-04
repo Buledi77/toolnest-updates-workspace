@@ -106,26 +106,21 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "ideogram-pricing-verified"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "ideogram-capability-0"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       },
       {
-        "claim_id": "ideogram-capability-1"
+        "claim_id": "pricing-refresh-2026-12-02-2"
       },
       {
-        "claim_id": "ideogram-capability-2"
-      },
-      {
-        "claim_id": "ideogram-limitation-0"
-      },
-      {
-        "claim_id": "ideogram-limitation-1"
+        "claim_id": "pricing-refresh-2026-12-02-3"
       }
     ],
     "source_ids": [
-      "ideogram-pricing"
+      "ideogram-pricing",
+      "pricing-page"
     ],
     "handsOn": false,
     "evidenceStatus": "Research-based, not a ToolNest hands-on test"
@@ -147,13 +142,13 @@
     "sitemap_eligible": true,
     "canonical_url": "https://www.toolnestai.tech/tools/ideogram.html",
     "template_type": "review",
-    "content_quality_status": "assessed",
+    "content_quality_status": "reviewed",
     "prepublish_status": "ready"
   },
   "freshness": {
     "created_at": "2026-11-14T22:03:16Z",
-    "updated_at": "2026-11-23T00:00:00Z",
-    "last_verified_at": "2026-11-22T23:52:00Z",
+    "updated_at": "2026-12-02T01:51:49.161196+00:00",
+    "last_verified_at": "2026-12-02T01:51:49.161196+00:00",
     "next_review_at": null,
     "stale_fields": [],
     "change_history_reference": null

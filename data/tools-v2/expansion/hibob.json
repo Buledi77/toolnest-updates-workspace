@@ -57,20 +57,15 @@
   "evidence": {
     "claim_refs": [
       {
-        "claim_id": "hibob-pricing-verified"
+        "claim_id": "pricing-refresh-2026-12-02-0"
       },
       {
-        "claim_id": "hibob-capabilities"
-      },
-      {
-        "claim_id": "hibob-limitations"
-      },
-      {
-        "claim_id": "hibob-platform"
+        "claim_id": "pricing-refresh-2026-12-02-1"
       }
     ],
     "source_ids": [
-      "hibob-pricing"
+      "hibob-pricing",
+      "pricing-page"
     ],
     "confidence": "unverified",
     "test_status": "research_only"
@@ -82,9 +77,12 @@
     "indexability": "index",
     "canonical_url": "https://www.toolnestai.tech/tools/hibob.html",
     "sitemap_eligible": true,
-    "content_quality_status": "assessed"
+    "content_quality_status": "reviewed"
   },
-  "freshness": {},
+  "freshness": {
+    "last_verified_at": "2026-12-02T01:49:00.857504+00:00",
+    "updated_at": "2026-12-02T01:49:00.857504+00:00"
+  },
   "decision_readiness": {
     "state": "PARTIALLY_VERIFIED",
     "verified_fields": 4,
