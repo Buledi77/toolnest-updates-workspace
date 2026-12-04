@@ -95,7 +95,7 @@ def get_alternatives_list(tool_id):
 def load_legacy_ids():
     """Load canonical tool IDs from tools.json."""
     catalog = load_json(TOOLS_JSON)
-    return {t["id"] for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])}
+    return {t["id"] for t in (catalog if isinstance(catalog, list) else catalog.get("tools", []))}
 
 
 def get_best_of_references(tool_id):

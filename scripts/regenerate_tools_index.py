@@ -136,16 +136,16 @@ def directory_rows(rows, authoritative):
 
         profile_id = profile_page_slug(record)
         profile = profiles.get(profile_id)
+        trust = record.get("toolnestTrust") or catalog_trust_metadata(
+            record, profile_id, authoritative
+        )
         is_profile = bool(tool_id and profile)
-        research_backed = profile is not None
+        research_backed = bool(profile is not None and trust.get("sourceCount"))
         legacy = not is_profile
         category = category_label(record, canonical_labels)
         if profile:
             category = category_label(profile, canonical_labels)
         summary = str(record.get("summary") or "").strip()
-        trust = record.get("toolnestTrust") or catalog_trust_metadata(
-            record, profile_id, authoritative
-        )
         research_data_path = (
             ROOT / "data" / "tools" / f"{profile['id']}.json" if profile else None
         )
@@ -163,8 +163,10 @@ def directory_rows(rows, authoritative):
             profile_skip = research_data.get("editorial", {}).get("not_recommended_for", [])
             if profile_skip:
                 skip_if = str(profile_skip[0])
-        elif profile:
+        elif profile and research_backed:
             best = str(profile.get("best") or "")
+        if not research_backed:
+            best = ""
         output.append({
             "listingId": slug if is_profile else "legacy-" + slug,
             "id": slug,

@@ -76,12 +76,12 @@
     "skip_if": "Skip if contact list growth pushes monthly tiers past your budget faster than flat-rate tools.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "82% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.activecampaign.com"
     }
@@ -217,12 +217,12 @@
     "skip_if": "Skip if you prefer full manual design control or custom brand guidelines over templated ad creatives.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "36% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.adcreative.ai"
     }
@@ -531,9 +531,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "Not verified yet",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Not verified yet",
       "confidence": "36% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://ahrefs.com"
@@ -898,12 +898,12 @@
     "skip_if": "Skip if your target region or niche has sparse contact coverage in shared B2B databases.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "91% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.apollo.io"
     }
@@ -1064,12 +1064,12 @@
     "skip_if": "Skip if you need pixel-level slide layout freedom or heavy custom animations.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.beautiful.ai"
     }
@@ -1281,12 +1281,12 @@
     "skip_if": "Skip if simple invoice/bill tracking in your accounting app already covers AP/AR needs.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "9% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.bill.com"
     }
@@ -2222,12 +2222,12 @@
     "skip_if": "Skip if you need heavy multi-channel marketing automation or complex enterprise sales forecasting.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "9% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.capsulecrm.com"
     }
@@ -2974,12 +2974,12 @@
     "skip_if": "Skip if your outreach volume is low or you prefer manual LinkedIn prospecting over automated sequences.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "82% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.closely.com"
     }
@@ -3227,12 +3227,12 @@
     "skip_if": "Skip if you prefer organizing internal team events directly without per-event platform pricing.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "27% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.confetti.life"
     }
@@ -3356,12 +3356,12 @@
     "skip_if": "Skip if your team is all-remote desk workers who do not need mobile shift schedules or GPS time clocks.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.connecteam.com"
     }
@@ -3813,12 +3813,12 @@
     "skip_if": "Skip if your accounting software already handles receipt capture and bank feeds cleanly for your volume.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "9% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.go-dext.com"
     }
@@ -4760,12 +4760,12 @@
     "skip_if": "Skip if you need full double-entry inventory management or multi-entity enterprise accounting.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "9% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.freshbooks.com"
     }
@@ -5069,12 +5069,12 @@
     "skip_if": "Skip if subscriber list growth pushes monthly tiers past flat-rate alternatives.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.getresponse.com"
     }
@@ -7769,12 +7769,12 @@
     "skip_if": "Skip if external meeting recording is restricted by compliance rules or your call tool already transcribes.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.meetgeek.ai"
     }
@@ -7861,12 +7861,12 @@
     "skip_if": "Skip if you require deterministic API access, strict text rendering accuracy, or a free tier.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.midjourney.com"
     }
@@ -9132,12 +9132,12 @@
     "skip_if": "Skip if basic e-signature or simple proposal templates already cover your sales closing flow.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.pandadoc.com"
     }
@@ -9299,12 +9299,12 @@
     "skip_if": "Skip if you need deep marketing automation or heavy support ticketing built in.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "91% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.pipedrive.com"
     }
@@ -9636,12 +9636,12 @@
     "skip_if": "Skip if you only need simple invoicing or prefer zero-cost/open-source accounting for a tiny operation.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "36% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://quickbooks.intuit.com"
     }
@@ -9723,12 +9723,12 @@
     "skip_if": "Skip if your current AI writing assistant or editor already handles paraphrasing and grammar checks.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://quillbot.com"
     }
@@ -10591,12 +10591,12 @@
     "skip_if": "Skip if you have few paper receipts or already capture expenses cleanly in your accounting app.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.shoeboxed.com"
     }
@@ -12614,12 +12614,12 @@
     "skip_if": "Skip if you run internal product sprints without client billing, retainers, or agency project time tracking.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.teamwork.com"
     }
@@ -12968,12 +12968,12 @@
     "skip_if": "Skip if your market research and executive benchmark needs are already covered by public or internal data.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "0% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.thetop.ai"
     }
@@ -13180,12 +13180,12 @@
     "skip_if": "Skip if your team culture prefers outcome-based tracking over detailed activity/time monitoring.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "36% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.timedoctor.com"
     }
@@ -13280,12 +13280,12 @@
     "skip_if": "Skip if you need complex resource Gantt charts, custom SQL views, or heavy multi-project dependencies.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://todoist.com"
     }
@@ -14453,12 +14453,12 @@
     "skip_if": "Skip if a simpler task board or project tracker already covers your team's workflow without setup overhead.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.wrike.com"
     }
@@ -14545,12 +14545,12 @@
     "skip_if": "Skip if your existing LLM chat subscription or editorial workflow already meets your drafting and SEO needs.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://writesonic.com"
     }
@@ -14685,12 +14685,12 @@
     "skip_if": "Skip if you need heavy inventory/manufacturing workflows or already run accounting cleanly on another ledger.",
     "pricing_status": "verified_manual",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.xero.com"
     }
@@ -17895,12 +17895,12 @@
     "skip_if": "Skip if you require deterministic API access, strict text rendering accuracy, or a free tier.",
     "logo": "/assets/logos/midjourney.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.midjourney.com"
     }
@@ -18597,12 +18597,12 @@
     "skip_if": "Skip if your existing LLM chat subscription or editorial workflow already meets your drafting and SEO needs.",
     "logo": "/assets/logos/writesonic.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://writesonic.com"
     }
@@ -18685,12 +18685,12 @@
     "skip_if": "Skip if your current AI writing assistant or editor already handles paraphrasing and grammar checks.",
     "logo": "/assets/logos/quillbot.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://quillbot.com"
     }
@@ -20178,12 +20178,12 @@
     "skip_if": "Skip if you need deep marketing automation or heavy support ticketing built in.",
     "logo": "/assets/logos/pipedrive.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "91% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.pipedrive.com"
     }
@@ -20310,12 +20310,12 @@
     "skip_if": "Skip if contact list growth pushes monthly tiers past your budget faster than flat-rate tools.",
     "logo": "/assets/logos/activecampaign.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-24",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-24",
-      "confidence": "82% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.activecampaign.com"
     }
@@ -21057,12 +21057,12 @@
     "skip_if": "Skip if basic e-signature or simple proposal templates already cover your sales closing flow.",
     "logo": "/assets/logos/pandadoc.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.pandadoc.com"
     }
@@ -21915,12 +21915,12 @@
     "skip_if": "Skip if a simpler task board or project tracker already covers your team's workflow without setup overhead.",
     "logo": "/assets/logos/wrike.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.wrike.com"
     }
@@ -21959,12 +21959,12 @@
     "skip_if": "Skip if you run internal product sprints without client billing, retainers, or agency project time tracking.",
     "logo": "/assets/logos/teamwork.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.teamwork.com"
     }
@@ -22355,12 +22355,12 @@
     "skip_if": "Skip if subscriber list growth pushes monthly tiers past flat-rate alternatives.",
     "logo": "/assets/logos/getresponse.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "18% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.getresponse.com"
     }
@@ -24994,12 +24994,12 @@
     "skip_if": "Skip if you need complex resource Gantt charts, custom SQL views, or heavy multi-project dependencies.",
     "logo": "/assets/logos/todoist.png",
     "toolnestTrust": {
-      "researchStatus": "Research-based",
-      "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "researchStatus": "Source review not recorded",
+      "verificationStatus": "Not verified yet",
+      "lastChecked": "Not verified yet",
       "sourceCount": 0,
-      "pricingStatus": "Source-checked 2026-11-23",
-      "confidence": "45% decision-field evidence coverage",
+      "pricingStatus": "Not verified yet",
+      "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://todoist.com"
     }

@@ -193,7 +193,7 @@ def profile_trust_metadata(data: dict, slug: str) -> dict[str, str | int]:
     confidence = (
         f"{percentage}% decision-field evidence coverage"
         if sources and isinstance(percentage, (int, float)) and 0 <= percentage <= 100
-        else "Not assessed"
+        else "Not yet assessed"
     )
     research_status = (
         "Hands-on tested"

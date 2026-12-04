@@ -266,6 +266,7 @@ def render_catalog_only_profile(record: dict, slug: str) -> str:
             '<meta name="author" content="ToolNest Editorial"><link rel="author" href="/about.html">',
             '<link rel="stylesheet" href="/assets/site.min.css">',
             '<link rel="stylesheet" href="/assets/mobile-nav.min.css">',
+            '<link rel="stylesheet" href="/assets/toolnest-design-system.css">',
             '<link rel="stylesheet" href="/assets/tool-experience.css">',
             '<script src="/assets/mobile-nav.min.js" defer></script>',
             '<script src="/assets/js/firebase-reviews.js" defer></script>',
@@ -275,11 +276,16 @@ def render_catalog_only_profile(record: dict, slug: str) -> str:
             f'<meta property="og:title" content="{escaped_name} software profile | ToolNest">',
             f'<meta property="og:description" content="{esc(description)}">',
             f'<meta property="og:url" content="{esc(canonical)}">',
+            '<meta property="og:image" content="https://www.toolnestai.tech/assets/og-default.png">',
+            '<meta name="twitter:card" content="summary_large_image">',
+            f'<meta name="twitter:title" content="{escaped_name} software profile | ToolNest">',
+            f'<meta name="twitter:description" content="{esc(description)}">',
+            '<meta name="twitter:image" content="https://www.toolnestai.tech/assets/og-default.png">',
             '<meta name="robots" content="index,follow,max-image-preview:large">',
             "</head><body class=\"tn-profile\">",
             '<a class="skip" href="#top">Skip to content</a>',
             '<header class="top light"><div class="bar">'
-            '<a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a>'
+            '<a aria-label="ToolNest home" class="logo" href="/"><img src="/assets/toolnest-mark.svg" alt="" width="24" height="24"><span>Tool<i>Nest</i></span></a>'
             '<nav aria-label="Main"><a href="/tools/index.html" aria-current="page">Tools</a>'
             '<a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a>'
             '<a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav>'
@@ -1075,7 +1081,17 @@ def generate_page(data: dict) -> str:
         description = f"{esc(name)} review: pricing, plan limits, and who should choose or skip it. Editorial analysis by ToolNest."
 
     # Title
-    title = f"{esc(name)} Review: {esc(cat)} Platform | ToolNest"
+    raw_title = f"{esc(name)} Review: {esc(cat)} Platform | ToolNest"
+    if len(raw_title) > 60:
+        suffix = " | ToolNest"
+        short_base = f"{esc(name)} Review: {esc(cat)}"
+        max_body = 60 - len(suffix)
+        if len(short_base) <= max_body:
+            raw_title = short_base + suffix
+        else:
+            trimmed = short_base[:max_body].rsplit(" ", 1)[0].rstrip(" :-–—(")
+            raw_title = f"{trimmed or short_base[:max_body]}{suffix}"
+    title = raw_title
 
     # H1
     h1 = f"{esc(name)} review: who it is for and who should skip it"
@@ -1161,6 +1177,7 @@ def generate_page(data: dict) -> str:
     html_parts.append('<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">')
     html_parts.append('<meta name="author" content="ToolNest Editorial"><link rel="author" href="/about.html">')
     html_parts.append('<link rel="stylesheet" href="/assets/site.min.css">')
+    html_parts.append('<link rel="stylesheet" href="/assets/toolnest-design-system.css">')
     html_parts.append(f'<script type="application/ld+json">{webpage_json}</script>')
     html_parts.append('<link rel="stylesheet" href="/assets/mobile-nav.min.css">')
     html_parts.append('<link rel="stylesheet" href="/assets/tool-experience.css">')
@@ -1199,7 +1216,7 @@ def generate_page(data: dict) -> str:
     html_parts.append('<a class="skip" href="#top">Skip to content</a>')
 
     # Header
-    html_parts.append('<header class="top light"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><span>Tool<i>Nest</i></span></a>')
+    html_parts.append('<header class="top light"><div class="bar"><a aria-label="ToolNest home" class="logo" href="/"><img src="/assets/toolnest-mark.svg" alt="" width="24" height="24"><span>Tool<i>Nest</i></span></a>')
     html_parts.append('<nav aria-label="Main"><a href="/tools/index.html" aria-current="page">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav>')
     html_parts.append('<button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span class="mnav-ico" aria-hidden="true"></span></button></div>')
     html_parts.append('<nav class="mnav" id="mnav" aria-label="Mobile" hidden><a href="/">Home</a><a href="/tools/index.html">Tools</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Compare</a><a href="/alternatives/index.html">Alternatives</a><a href="/best/index.html">Best of</a><a class="btn" href="/#picker">Find my tool</a></nav></header>')
