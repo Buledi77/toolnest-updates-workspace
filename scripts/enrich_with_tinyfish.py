@@ -55,11 +55,9 @@ def make_payload(tool: dict[str, Any], max_steps: int = MAX_AGENT_STEPS) -> dict
             "unknown when a fact is not publicly stated."
         ),
         "browser_profile": "lite",
-        "agent_config": {
-            "mode": "strict",
-            "max_steps": max_steps,
-            "max_duration_seconds": 300
-        },
+        # Account limitations confirmed against the live API: custom max_steps and
+        # strict agent mode are both beta-gated and return HTTP 403, so no
+        # agent_config is sent. The local reservation still assumes the worst case.
         "output_schema": {
             "type": "object",
             "properties": {
@@ -273,7 +271,10 @@ def main() -> int:
     if not scheduled:
         raise SystemExit("No TinyFish runs fit within the remaining $38 worst-case budget.")
 
-    api_key = os.environ.get("TINYFISH_API_KEY", "").strip()
+    # Accept the platform's lower-cased secret name as well as the documented one.
+    api_key = (
+        os.environ.get("TINYFISH_API_KEY") or os.environ.get("tinyfish") or ""
+    ).strip()
     if not api_key:
         raise SystemExit("--execute requires the TINYFISH_API_KEY environment variable.")
     output_path = staged_output_path(args.output)

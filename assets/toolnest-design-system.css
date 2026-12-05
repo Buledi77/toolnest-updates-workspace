@@ -527,3 +527,11 @@ footer {
 .tn-order-note{margin:10px 0 20px;padding:12px 15px;border-left:3px solid #065f46;background:#ecfdf5;border-radius:0 10px 10px 0;font-size:.86rem;color:#134e4a;line-height:1.55}
 .tn-order-note strong{color:#065f46}
 @media(max-width:640px){.tn-dt{font-size:.84rem}.tn-dt th,.tn-dt td{padding:8px 10px}.tn-dt caption{padding:10px 12px}}
+/* Verified pricing block (added by scripts/apply_verified_pricing.py) */
+.tn-verified-line{margin:0 0 12px;font-size:1.02rem;line-height:1.6;color:#0f172a}
+.tn-verified-line strong{color:#065f46}
+.tn-plan-list{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:8px}
+.tn-plan-list li{position:relative;padding:10px 14px 10px 30px;border:1px solid #e2e8f0;border-radius:10px;background:#f8fafc;font-size:.9rem;line-height:1.55;color:#334155}
+.tn-plan-list li::before{content:"";position:absolute;left:12px;top:16px;width:7px;height:7px;border-radius:50%;background:#10b981}
+.tn-source-line{margin:0;font-size:.82rem;line-height:1.6;color:#64748b}
+.tn-source-line a{color:#065f46;font-weight:600}

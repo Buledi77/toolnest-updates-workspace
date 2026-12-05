@@ -1,0 +1,23 @@
+{
+ "tool_id": "ahrefs",
+ "applied_at": "2026-12-05T05:47:08.653125+00:00",
+ "checked_date": "2026-12-05",
+ "official_site": "https://ahrefs.com",
+ "verification": [
+  "fetched https://ahrefs.com/pricing (13820 chars)",
+  "price present: $29",
+  "free-tier statement recorded"
+ ],
+ "result": {
+  "pricing_page_url": "https://ahrefs.com/pricing",
+  "starting_paid_price": "$29/mo (Starter plan, billed monthly only); $129/mo (Lite plan, the first full-featured plan)",
+  "billing_interval": "Monthly billing is the default. Annual billing is available and saves up to 17%. Annual prices shown: Lite $1,290/yr ($107.50/mo effective), Standard $2,490/yr ($207.50/mo), Advanced $4,490/yr ($374.17/mo), Enterprise $1,990/yr from $166/mo. Starter is billed monthly only.",
+  "free_plan_or_trial": "No free trial is offered. Ahrefs states: 'We never run discounts.' A permanent free plan called 'Ahrefs Free' exists for website owners, providing 'free limited access to Site Explorer & Site Audit.' This is a free tier, not a trial.",
+  "plan_limits": "Starter ($29/mo): limited access for seeing what people search and spying on competitors.\n\nLite ($129/mo or $1,290/yr): 750 tracked keywords, 100,000 crawl credits, 6 months of historical data, 5 non-verified projects (unlimited verified), 150 AI prompt checks, 1,000 credits per user.\n\nStandard ($249/mo or $2,490/yr): 2,000 tracked keywords, 500,000 crawl credits, 2 years historical data, 20 non-verified projects, 300 AI prompt checks, unlimited credits per user.\n\nAdvanced ($449/mo or $4,490/yr): 5,000 tracked keywords, 1.5M crawl credits, 5 years historical data, 50 non-verified projects, 600 AI prompt checks, unlimited credits per user.\n\nEnterprise (from $166/mo or $1,990/yr): 10,000+ tracked keywords, 5M+ crawl credits, unlimited historical data, 100 unverified projects, 2,500+ AI prompt checks, unlimited users.\n\nAdditional add-ons: Brand Radar (from $199/mo), Traffic Explorer ($99/mo or $83/mo annual), Report Builder ($99/mo or $990/yr), Content Kit (from $99/mo), Project Boost ($20/mo or $200/yr per project). Additional users cost $40/$60/$80/mo depending on plan.\n\nSource quote on pricing: 'The prices shown are exclusive of tax. Consumption tax will be added separately where applicable.' FAQ states: 'We never run discounts. But if you're a website owner, you can sign up for Ahrefs Free to get free limited access to Site Explorer & Site Audit.'",
+  "evidence": "Extracted from official Ahrefs pricing page (https://ahrefs.com/pricing) on 2026-12-05. Annual pricing confirmed by toggling 'Pay annually' switch. Plan comparison table provides all limit details. FAQ section explicitly states no discounts or free trials, with Ahrefs Free available as permanent limited access for website owners.",
+  "source_urls": [
+   "https://ahrefs.com/pricing"
+  ]
+ },
+ "run_id": "81981957-960e-416e-8a37-ce09ca47d44a"
+}

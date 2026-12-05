@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_HOST = "www.toolnestai.tech"
 EXTENSIONS = {".html", ".xml", ".txt", ".json", ".css", ".js"}
 SKIP_SEO = {"googlef7f3d54afb5d5344.html"}
+# Beta profiles are held to the noindex rule enforced by check_seo_integrity.
+BETA_PAGES = {f"tools/{slug}.html" for slug in ("decision-engine", "stack-analyzer")}
 CONTENT_EXCLUDED = {"404.html", *SKIP_SEO}
 
 
@@ -139,8 +141,8 @@ def main() -> int:
     allowlist = set(allowlist_data.get("paths", []))
     unique = unique_marked_sections(metrics)
     expected_indexable = {
-        path: page_route(path) in allowlist
-        or (item.words >= 450 and bool(unique[path]))
+        path: path not in BETA_PAGES
+        and (page_route(path) in allowlist or (item.words >= 450 and bool(unique[path])))
         for path, item in metrics.items()
     }
     inbound_links = Counter()

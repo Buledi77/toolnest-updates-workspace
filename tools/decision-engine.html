@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
-<head><title>Software Decision Review: Features &amp; Pricing | ToolNest</title>
+<head>
+<meta name="robots" content="noindex, follow"><title>Software Decision Review: Features &amp; Pricing | ToolNest</title>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -211,7 +212,7 @@
 <link rel="stylesheet" href="/assets/toolnest-design-system.css">
 
 
-<meta name="description" content="Software Decision Engine: editorial review covering strengths, trade-offs, pricing, and who should choose or skip this tool for your workflow. Check.">
+<meta name="description" content="Software Decision Engine review: pricing, plan limits, free-tier status and who it fits, with the official source and the date every figure was checked.">
 <link rel="canonical" href="https://www.toolnestai.tech/tools/decision-engine.html">
 <meta property="og:title" content="Software Decision Review: Features &amp; Pricing | ToolNest">
 <meta property="og:description" content="Software Decision Engine: editorial review covering strengths, trade-offs, pricing, and who should choose or skip this tool for your workflow. Check.">
@@ -224,7 +225,6 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VS0TB85N2G"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VS0TB85N2G");</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolnestai.tech/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.toolnestai.tech/tools/index.html"},{"@type":"ListItem","position":3,"name":"Software Decision Engine","item":"https://www.toolnestai.tech/tools/decision-engine.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Software Decision Review: Features & Pricing | ToolNest","description":"Software Decision Engine: editorial review covering strengths, trade-offs, pricing, and who should choose or skip this tool for your workflow. Check.","url":"https://www.toolnestai.tech/tools/decision-engine.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.toolnestai.tech/tools/decision-engine.html"},"author":{"@type":"Organization","name":"ToolNest Editorial","url":"https://www.toolnestai.tech/editorial-policy.html"},"publisher":{"@type":"Organization","name":"ToolNest","url":"https://www.toolnestai.tech/","logo":{"@type":"ImageObject","url":"https://www.toolnestai.tech/assets/og-default.png"}},"image":"https://www.toolnestai.tech/assets/og-default.png"}</script>
-<meta name="robots" content="noindex, follow">
 <!-- tn-ux-upgrade-ld -->
 <script type="application/ld+json" data-tn-ux-upgrade-ld>{"@context":"https://schema.org","@type":"SoftwareApplication","name":"decision-engine","url":"https://www.toolnestai.tech/tools/decision-engine.html","isPartOf":{"@type":"WebSite","name":"ToolNest","url":"https://www.toolnestai.tech/"}}</script>
 </head>
@@ -299,7 +299,7 @@
  <p style="margin:3px 0 0;font-size:0.86rem;color:#475569">Add practical feedback on setup, pricing, or trade-offs.</p>
  <form class="tn-pro-form" data-tn-pf>
  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
- <input type="text" name="author" placeholder="Your name or role (e.g. Ops lead)">
+ <input type="text" name="author" placeholder="Your name or role (e.g. Ops lead)" aria-label="Your name or role (e.g. Ops lead)">
  <select name="verdict">
  <option value="Strong fit">Strong fit</option>
  <option value="Good with trade-offs">Good with trade-offs</option>
@@ -406,7 +406,7 @@
 </div>
 <div class="de-filter-group">
 <label class="de-filter-label" for="deSearch">Search tools</label>
-<input type="text" class="de-search" id="deSearch" placeholder="Type to filter tools by name…" autocomplete="off">
+<input type="text" class="de-search" id="deSearch" placeholder="Type to filter tools by name…" autocomplete="off" aria-label="Type to filter tools by name…">
 </div>
 
 <div class="de-filter-group">
@@ -427,11 +427,11 @@
 
 <div class="de-filter-group">
 <div class="de-toggle-row" style="display:none">
-<div class="de-toggle" id="deFreePlanToggle" role="switch" aria-checked="false" tabindex="0"></div>
+<div class="de-toggle" id="deFreePlanToggle" role="switch" aria-checked="false"></div>
 <span class="de-toggle-label" for="deFreePlanToggle">Only show tools with a free plan</span>
 </div>
 <div class="de-toggle-row">
-<div class="de-toggle on" id="deShowConsToggle" role="switch" aria-checked="true" tabindex="0"></div>
+<div class="de-toggle on" id="deShowConsToggle" role="switch" aria-checked="true"></div>
 <span class="de-toggle-label" for="deShowConsToggle">Show known drawbacks in results</span>
 </div>
 </div>

@@ -1,0 +1,21 @@
+{
+ "tool_id": "activecampaign",
+ "rejected_at": "2026-12-05T05:51:32.365273+00:00",
+ "reason": [
+  "fetched https://www.activecampaign.com/pricing (22417 chars)",
+  "entry price not present on source page"
+ ],
+ "result": {
+  "pricing_page_url": "https://www.activecampaign.com/pricing",
+  "starting_paid_price": "$15/month",
+  "billing_interval": "Billed yearly",
+  "free_plan_or_trial": "Free 14-day trial (no permanent free plan)",
+  "plan_limits": "All plans are based on contact count. Starter includes 1 user, 10x contact limit for email sends, Limited segmentation, 15 active business goals, and 10 Active Intelligence credits. Plus includes 1 user, 10x email send limit, Standard segmentation, 25 goals, and 50 credits. Pro includes 3 users, 12x email send limit, Advanced segmentation, 200 goals, and 500 credits. Enterprise includes 5 users, 15x email send limit, Premium segmentation, 200 goals, and 500 credits. SMS, WhatsApp, and Transactional email are available as add-ons across plans. Contact limit can be selected from 1,000 to >50,000 contacts.",
+  "evidence": "Plan cards show: Starter 'Starts at $15 / Month Billed yearly for 1,000 contacts', Plus 'Starts at $49 / Month Billed yearly for 1,000 contacts', Pro 'Starts at $79 / Month Billed yearly for 1,000 contacts', Enterprise 'Starts at $145 / Month Billed yearly'. Free trial banner: 'Free 14-day trial with email sign-up'. Feature table: Starter has 1 user, 10x email sends, Limited segmentation, 15 goals, 10 AI credits. Plus: 1 user, 10x sends, Standard segmentation, 25 goals, 50 credits. Pro: 3 users, 12x sends, Advanced segmentation, 200 goals, 500 credits. Enterprise: 5 users, 15x sends, Premium segmentation, 200 goals, 500 credits, SSO, HIPAA support, dedicated account team, uptime SLA.",
+  "source_urls": [
+   "https://www.activecampaign.com/pricing"
+  ]
+ },
+ "run_id": "28e964bd-867a-46d0-bcdb-f744f763b6ba",
+ "next_step": "Confirm the figure on the vendor page by hand, or re-run after the page exposes prices in HTML."
+}
