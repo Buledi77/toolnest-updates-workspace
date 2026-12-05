@@ -40,6 +40,7 @@ HTML_DIRS = [
     ROOT / "best",
     ROOT / "category",
     ROOT / "goals",
+    ROOT / "authors",
 ]
 ROOT_HTML_FILES = ["index.html", "about.html", "affiliate-disclosure.html",
                    "how-we-test.html", "editorial-policy.html", "corrections.html",

@@ -535,3 +535,6 @@ footer {
 .tn-plan-list li::before{content:"";position:absolute;left:12px;top:16px;width:7px;height:7px;border-radius:50%;background:#10b981}
 .tn-source-line{margin:0;font-size:.82rem;line-height:1.6;color:#64748b}
 .tn-source-line a{color:#065f46;font-weight:600}
+/* Dark floating header on pages whose hero is dark: keep the wordmark legible */
+header.top:not(.light) .tn-wordmark,header.top:not(.light) .tn-wordmark span,header.top:not(.light) .logo span{color:#E8EAED}
+header.top:not(.light) .tn-wordmark i,header.top:not(.light) .logo i{color:#5FE3CB}
