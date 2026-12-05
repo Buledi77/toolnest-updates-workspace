@@ -1016,3 +1016,20 @@ img.wm[data-logo] {
 .tn-profile .tn-pro-alt strong, .tn-profile .tn-pro-alt small { display: block; }
 .tn-profile .tn-pro-alt small { color: var(--tn-ux-muted); font-size: .76rem; }
 @media (max-width: 760px) { .pp-tabs { top: calc(70px + env(safe-area-inset-top, 0px)); } }
+
+/* --- ToolNest UX upgrade: at-a-glance + related modules (post-build) --- */
+.tn-glance-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0 12px}
+.tn-glance-grid>div{border:1px solid var(--tn-ux-border,#e2e8f0);border-radius:12px;padding:12px 14px;background:#fff}
+.tn-glance-grid dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;color:#64748b;font-weight:700;margin:0 0 4px}
+.tn-glance-grid dd{margin:0;font-weight:650;color:#0f172a;font-size:.95rem;line-height:1.45;word-break:break-word}
+.tn-glance-grid dd a{color:#065f46;text-decoration:none;border-bottom:1px solid rgba(6,95,70,.25)}
+.tn-glance-grid dd a:hover{border-bottom-color:#065f46}
+.tn-glance-note{display:block;font-weight:500;color:#64748b;font-size:.78rem;margin-top:4px}
+.tn-related-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 22px;padding-left:18px;margin:12px 0}
+.tn-related-list li{font-size:.93rem;line-height:1.45;color:#334155}
+.tn-related-list li a{font-weight:650;color:#0f172a;text-decoration:none}
+.tn-related-list li a:hover{color:#065f46;text-decoration:underline}
+.tn-related-links{margin-top:14px;font-size:.9rem;line-height:1.9;color:#475569}
+.tn-related-links a{font-weight:600;color:#065f46;text-decoration:none}
+.tn-related-links a:hover{text-decoration:underline}
+@media(max-width:560px){.tn-glance-grid{grid-template-columns:1fr}}

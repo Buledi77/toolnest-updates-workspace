@@ -6,6 +6,8 @@
 
 
  <style>
+ .skip{position:absolute;left:-9999px;top:0;background:#065f46;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:200}
+ .skip:focus{left:0}
  :root{--bg:#ffffff;--surface:#f8fafc;--ink:#0f172a;--muted:#334155;--line:#cbd5e1;--brand:#047857;--brand-dk:#065f46;--brand-lt:#ecfdf5;--brand-bd:#a7f3d0;--navy:#0f172a;--amber:#d97706;--amber-lt:#fffbeb;--amber-bd:#fde68a;--amber-tx:#92400e;--teal-lt:#f0fdfa;--teal-bd:#99f6e4;--teal-tx:#115e59;--rose-lt:#fff1f2;--rose-bd:#fecdd3;--rose-tx:#9f1239}
  *{box-sizing:border-box}
  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -156,6 +158,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 </head>
 <body>
+<a class="skip" href="#picker">Skip to main content</a>
  <header class="hd">
  <div class="wrap hd-in">
  <a class="brand" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a>
