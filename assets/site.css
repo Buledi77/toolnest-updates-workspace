@@ -10,7 +10,7 @@
   --bg:#F4F5F7;
   --surface:#FFFFFF;
   --ink:#1A1D21;
-  --muted:#5F6B7A;
+  --muted:#4B5563;
   --line:#E2E6EB;
   --brand:#1B5E4B;
   --soft:#E8EAED;
@@ -2763,4 +2763,28 @@ img.wm[data-logo] {
   .goal-card {
     transition: none;
   }
+}
+
+/* === Human-Crafted Polish: Focus, Touch & Responsive Guard === */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+img, svg, video {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
