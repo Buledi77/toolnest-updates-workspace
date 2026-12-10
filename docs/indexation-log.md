@@ -145,3 +145,10 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Remaining noindex tool profiles: 352. Sitemap has 424 URLs.
 - Checks: SEO integrity and site quality pass. Test suite: same 17 failures before and after this batch (missing generated report files and a missing local dependency in this environment), no new failures.
 - Known data issue to fix next: some catalog categories are wrong (for example AWS and Cloudflare sit under `seo`, BigQuery under `marketing-email`), which makes the "same category" links on those profiles irrelevant. Fix the category before upgrading those pages.
+
+## 2026-12-11 — Tool profiles upgraded and indexed (batch 6)
+- 25 more tool profiles upgraded with a tool-specific "Before you commit" section and a two-question FAQ (560-626 main-content words each). Prices and limits are not stated as fact; each page points to the official pricing page.
+- Pages: perplexity-pro, cohere, groq, together-ai, lm-studio, suno, elicit, languagetool, speechify, fathom, tl-dv, tactiq, remove-bg, photoroom, adobe-firefly, bolt-new, aider, cline, tabnine, replit-agent, figjam, lucidchart, draw-io, ticktick, logseq.
+- Action: removed `noindex,follow`, set `index, follow`, added the 25 URLs to `sitemap.xml`.
+- Remaining noindex tool profiles: 327. Sitemap has 449 URLs.
+- Checks: SEO integrity and site quality pass. Test suite: same 17 failures as before the batch, no new failures.
