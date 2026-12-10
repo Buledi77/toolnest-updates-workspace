@@ -92,26 +92,37 @@ def parse_page_meta(html_path):
     title_match = re.search(r"<title>([^<]+)</title>", content, re.IGNORECASE)
     meta["title"] = title_match.group(1) if title_match else None
 
-    # Meta description
-    desc_match = re.search(
-        r'<meta\s+name=["\']description["\']\s+content=["\']([^"\']+)["\']',
-        content, re.IGNORECASE
-    )
-    meta["description"] = desc_match.group(1) if desc_match else None
+    # Meta description and robots. Attribute order varies between generated
+    # pages (`name` first, or `content` first with a self-closing tag), so parse
+    # every <meta> tag and read the attributes by name.
+    meta_tags = re.findall(r"<meta\b[^>]*>", content, re.IGNORECASE)
 
-    # Canonical
-    canonical_matches = re.findall(
-        r'<link\s+rel=["\']canonical["\']\s+href=["\']([^"\']+)["\']',
-        content, re.IGNORECASE
-    )
+    def meta_value(wanted: str) -> str | None:
+        for tag in meta_tags:
+            if not re.search(
+                rf'name\s*=\s*["\']{wanted}["\']', tag, re.IGNORECASE
+            ):
+                continue
+            value = re.search(
+                r'content\s*=\s*["\']([^"\']*)["\']', tag, re.IGNORECASE
+            )
+            if value:
+                return value.group(1)
+        return None
+
+    meta["description"] = meta_value("description")
+
+    # Canonical. Accept both attribute orders too.
+    canonical_matches = []
+    for tag in re.findall(r"<link\b[^>]*>", content, re.IGNORECASE):
+        if not re.search(r'rel\s*=\s*["\']canonical["\']', tag, re.IGNORECASE):
+            continue
+        href = re.search(r'href\s*=\s*["\']([^"\']+)["\']', tag, re.IGNORECASE)
+        if href:
+            canonical_matches.append(href.group(1))
     meta["canonicals"] = canonical_matches
 
-    # Robots
-    robots_match = re.search(
-        r'<meta\s+name=["\']robots["\']\s+content=["\']([^"\']+)["\']',
-        content, re.IGNORECASE
-    )
-    meta["robots"] = robots_match.group(1) if robots_match else None
+    meta["robots"] = meta_value("robots")
 
     # Check for noindex in robots
     meta["noindex"] = False

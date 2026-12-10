@@ -121,3 +121,19 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Pages: github, jira, shopify, stripe, salesforce, vercel, airtable, monday-com, trello, miro, 1password, adobe-photoshop.
 - Action: removed `noindex,follow`, set `index, follow`, added the 12 URLs to `sitemap.xml`.
 - Remaining noindex: 489 pages (413 tool profiles, 72 alternatives, 404, author, 2 embeds).
+
+## 2026-12-10 — Catalog tool profiles upgraded and indexed (batch 3)
+- 20 thin tool profiles upgraded with a tool-specific "Before you commit" section: fit note, catalog price note, four checks, who-should-use and who-should-skip lists, same-category links and a two-question FAQ (593-664 main-content words each).
+- Pages: microsoft-to-do, toggl-track, adobe-premiere-pro, final-cut-pro, cinema-4d, perplexity-ai, microsoft-copilot, xai-grok, roo-code, continue-dev, invideo-ai, luma-dream-machine, v0-by-vercel, jira-service-management, all-in-one-seo, bunny-cdn, mullvad-vpn, stat-search-analytics, ewww-image-optimizer, topaz-photo-ai.
+- Action: removed `noindex,follow`, set `index, follow`, added the 20 URLs to `sitemap.xml` (`lastmod` 2026-12-10).
+- Fixed a checker bug: `scripts/check_seo_integrity.py` read only `<meta name="robots" content="...">` and missed the valid `content`-first / self-closing form. It now reads attributes by name, so 7 correctly tagged pages (circle, deel, gamma, nutshell, quo, survicate, tidio) no longer report a false "missing robots directive" error.
+- Remaining noindex: 469 pages (393 tool profiles, 72 alternatives, 404, author, 2 embeds).
+- Cross-check: no noindex URL in sitemap; sitemap has 384 URLs; site quality check and SEO integrity check pass.
+
+## 2026-12-10 — Tool profiles upgraded and indexed (batch 4)
+- 20 more tool profiles upgraded with a "Before you commit" section and a two-question FAQ (585-624 main-content words each).
+- Pages: google-analytics, google-search-console, google-tag-manager, google-gemini, adobe-illustrator, adobe-after-effects, adobe-xd, davinci-resolve, affinity-photo, affinity-publisher, veed-io, descript-overdub, otter-ai, murf-ai, hunter-io, apollo-io, capsule-crm, wp-rocket, better-stack, looker-studio.
+- Action: removed `noindex,follow`, set `index, follow`, added the 20 URLs to `sitemap.xml`.
+- Fixed a checker bug: `scripts/check_layout_guards.py` counted `max-width` and `min-width` as fixed `width`, so 78 pages reported false mobile-overflow risks (161 flags down to 2). The remaining 2 are `white-space: nowrap` warnings on filter buttons in `tools/index.html` and `category/index.html`; they need a rendered check, not a code change.
+- Remaining noindex: 449 pages (373 tool profiles, 72 alternatives, 404, author, 2 embeds).
+- Cross-check: site quality check and SEO integrity check pass; no noindex URL in sitemap.

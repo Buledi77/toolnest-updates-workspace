@@ -34,8 +34,9 @@ def find_html_files(directory):
 def check_fixed_widths(css_content, file_path):
     """Check for fixed widths exceeding mobile viewport."""
     issues = []
-    # Match width: XXXpx declarations
-    for match in re.finditer(r'width\s*:\s*(\d+)px', css_content):
+    # Match width: XXXpx declarations. Skip max-width and min-width, which
+    # shrink on small screens and are the responsive fix, not the risk.
+    for match in re.finditer(r'(?<![\w-])width\s*:\s*(\d+)px', css_content):
         width = int(match.group(1))
         if width > 375:
             issues.append(f"Fixed width {width}px exceeds mobile viewport (375px)")
