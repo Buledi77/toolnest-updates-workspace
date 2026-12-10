@@ -108,3 +108,16 @@ Reversal: remove the `noindex,follow` meta tag and re-add the URL to the sitemap
 
 ### 2026-11-28 correction
 - Restored 4 protected pages (category/developer-tools and 3 utility tools) after regression tests flagged them as required navigation. They remain indexable.
+
+## 2026-12-09 — Empty alternatives pages upgraded and indexed
+- 16 alternatives pages that said "No specific alternatives identified yet" now list 3-5 relevant alternatives, choice guidance, a pre-switch checklist, an FAQ and a sources note (462-590 main-content words each).
+- Action: removed `noindex,follow`, set `index, follow`, added the 16 URLs to `sitemap.xml`.
+- Fixed conflict: `tools/activecampaign.html` had `noindex` while listed in the sitemap; the page passes the gate (450 words + unique section), so it is now indexable and stays in the sitemap.
+- Remaining noindex: 501 pages (425 tool profiles, 72 alternatives, 404, author, 2 embeds). All stay noindex until they pass the 450-word + unique-section rule.
+Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
+
+## 2026-12-09 — Key tool pages upgraded and indexed
+- 12 high-demand tool pages upgraded with a "Before you choose" section, plan checks, choose/look-elsewhere lists, related-tool links and a 2-question FAQ (601-653 main-content words each).
+- Pages: github, jira, shopify, stripe, salesforce, vercel, airtable, monday-com, trello, miro, 1password, adobe-photoshop.
+- Action: removed `noindex,follow`, set `index, follow`, added the 12 URLs to `sitemap.xml`.
+- Remaining noindex: 489 pages (413 tool profiles, 72 alternatives, 404, author, 2 embeds).
