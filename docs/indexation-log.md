@@ -161,3 +161,11 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Action: removed `noindex,follow`, set `index, follow`, added the 25 URLs to `sitemap.xml`.
 - Remaining noindex tool profiles: 302. Sitemap has 474 URLs.
 - Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures as before, no new failures.
+
+## 2026-12-11 — Search Console review and price-consistency fix
+- Search Console (3 months, screenshots from 2026-12-11): 1 click, 2.58K impressions, average position 41.5, CTR 0%. Indexed 298, not indexed 65 (noindex 23, redirect 12, not found 4, canonical 2, discovered 19, crawled 5, as of 2026-12-07). Sitemap submitted with 474 URLs.
+- Top impression pages: compare/mozpro-vs-semrush (692 impressions, position 49.8), tools/mozpro (243), compare/claude-vs-gemini (124). Top query "moz pro vs semrush" (513 impressions, position 51.5).
+- Fix: the Moz vs Semrush summary table showed Moz "From $99" and Semrush "From $130", while the page body and meta description used $49 and $139. Semrush's public page now lists SEO $139/mo and Starter $199/mo. Table corrected to Moz Pro from $49/mo and Semrush SEO from $139/mo. Commercial check date updated to 11 December 2026.
+- Title changed to "Moz Pro vs Semrush" (spelling used in searches). Description now names the plans and drops the "official pricing" claim.
+- Mozpro tool page: Semrush card price corrected to $139/mo.
+- Open items: 4 not-found and 12 redirect URLs in the Search Console report need the exported URL list; Screaming Frog card on the Moz page shows "From $259/mo", not re-verified.
