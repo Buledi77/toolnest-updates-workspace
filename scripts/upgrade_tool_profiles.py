@@ -372,16 +372,26 @@ def price_note(name: str, record: dict | None) -> str:
     )
 
 
+def category_slug(record: dict | None) -> str | None:
+    """Catalog records store the category either as a slug string or as a dict."""
+    category = (record or {}).get("category")
+    if isinstance(category, str):
+        return category or None
+    if isinstance(category, dict):
+        return category.get("slug") or None
+    return None
+
+
 def related_links(slug: str, record: dict | None) -> str:
-    category = (record or {}).get("category") or {}
-    cat_slug = category.get("slug") if isinstance(category, dict) else None
+    cat_slug = category_slug(record)
+    if not cat_slug:
+        return ""
     catalog = load_catalog()
     picks: list[tuple[str, str]] = []
     for other_slug, other in sorted(catalog.items()):
         if other_slug == slug or len(picks) >= 3:
             continue
-        other_cat = other.get("category") or {}
-        if not isinstance(other_cat, dict) or other_cat.get("slug") != cat_slug:
+        if category_slug(other) != cat_slug:
             continue
         if not (ROOT / "tools" / f"{other_slug}.html").is_file():
             continue

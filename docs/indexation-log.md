@@ -152,3 +152,12 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Action: removed `noindex,follow`, set `index, follow`, added the 25 URLs to `sitemap.xml`.
 - Remaining noindex tool profiles: 327. Sitemap has 449 URLs.
 - Checks: SEO integrity and site quality pass. Test suite: same 17 failures as before the batch, no new failures.
+
+## 2026-12-11 — Catalog category fix, related links fixed, tool profiles upgraded and indexed (batch 7)
+- Catalog: 27 hosting and infrastructure tools (AWS, Cloudflare, Fly.io, Railway, Render, DigitalOcean and similar) moved from the `seo` category to the existing `hosting` category in `data/tools-v1.json`.
+- Bug fixed: `related_links` in `scripts/upgrade_tool_profiles.py` read only dict-style categories, but 480 of 633 catalog records store the category as a slug string, so the "Other tools in the same category" links were empty on earlier batches. The helper now accepts both forms.
+- Backfill: 85 already-upgraded profile pages (batches 1 to 6) received the same-category links.
+- Batch 7: 25 more tool profiles upgraded with a "Before you commit" section and a two-question FAQ (590-625 main-content words each): adobe-indesign, affinity-designer, bear, capacities, capcut, craft, dashlane, docker, grafana, lastpass, ia-writer, scrivener, ulysses, things-3, omnifocus, roam-research, tana, whimsical, sketch, mindmeister, kling-ai, pika, dall-e-3, phind, you-com.
+- Action: removed `noindex,follow`, set `index, follow`, added the 25 URLs to `sitemap.xml`.
+- Remaining noindex tool profiles: 302. Sitemap has 474 URLs.
+- Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures as before, no new failures.

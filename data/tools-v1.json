@@ -16876,7 +16876,7 @@
   {
     "slug": "prerender",
     "name": "Prerender",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Prerender software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -16898,7 +16898,7 @@
   {
     "slug": "cloudflare-zaraz",
     "name": "Cloudflare Zaraz",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Cloudflare Zaraz software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17162,7 +17162,7 @@
   {
     "slug": "fastly",
     "name": "Fastly",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Fastly software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17184,7 +17184,7 @@
   {
     "slug": "akamai",
     "name": "Akamai",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Akamai software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17206,7 +17206,7 @@
   {
     "slug": "imperva",
     "name": "Imperva",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Imperva software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17228,7 +17228,7 @@
   {
     "slug": "stackpath",
     "name": "StackPath",
-    "category": "seo",
+    "category": "hosting",
     "summary": "StackPath software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17249,7 +17249,7 @@
   {
     "slug": "kinsta",
     "name": "Kinsta",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Kinsta software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 35,
@@ -17271,7 +17271,7 @@
   {
     "slug": "wp-engine",
     "name": "WP Engine",
-    "category": "seo",
+    "category": "hosting",
     "summary": "WP Engine software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 20,
@@ -17293,7 +17293,7 @@
   {
     "slug": "cloudways",
     "name": "Cloudways",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Cloudways software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 14,
@@ -17315,7 +17315,7 @@
   {
     "slug": "rocket-net",
     "name": "Rocket.net",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Rocket.net software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 1,
@@ -17337,7 +17337,7 @@
   {
     "slug": "pressable",
     "name": "Pressable",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Pressable software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 25,
@@ -17359,7 +17359,7 @@
   {
     "slug": "flywheel",
     "name": "Flywheel",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Flywheel software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 15,
@@ -17381,7 +17381,7 @@
   {
     "slug": "siteground",
     "name": "SiteGround",
-    "category": "seo",
+    "category": "hosting",
     "summary": "SiteGround software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 3,
@@ -17403,7 +17403,7 @@
   {
     "slug": "bluehost",
     "name": "Bluehost",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Bluehost software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 2,
@@ -17447,7 +17447,7 @@
   {
     "slug": "namecheap",
     "name": "Namecheap",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Namecheap software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 1,
@@ -17469,7 +17469,7 @@
   {
     "slug": "porkbun",
     "name": "Porkbun",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Porkbun software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 1,
@@ -17491,7 +17491,7 @@
   {
     "slug": "cloudflare",
     "name": "Cloudflare",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Cloudflare software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17557,7 +17557,7 @@
   {
     "slug": "render",
     "name": "Render",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Render software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17578,7 +17578,7 @@
   {
     "slug": "railway",
     "name": "Railway",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Railway software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17600,7 +17600,7 @@
   {
     "slug": "fly-io",
     "name": "Fly.io",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Fly.io software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17622,7 +17622,7 @@
   {
     "slug": "digitalocean",
     "name": "DigitalOcean",
-    "category": "seo",
+    "category": "hosting",
     "summary": "DigitalOcean software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 4,
@@ -17644,7 +17644,7 @@
   {
     "slug": "linode",
     "name": "Linode",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Linode software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 5,
@@ -17666,7 +17666,7 @@
   {
     "slug": "vultr",
     "name": "Vultr",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Vultr software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 2,
@@ -17688,7 +17688,7 @@
   {
     "slug": "hetzner",
     "name": "Hetzner",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Hetzner software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 4,
@@ -17710,7 +17710,7 @@
   {
     "slug": "aws",
     "name": "AWS",
-    "category": "seo",
+    "category": "hosting",
     "summary": "AWS software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17732,7 +17732,7 @@
   {
     "slug": "google-cloud",
     "name": "Google Cloud",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Google Cloud software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
@@ -17754,7 +17754,7 @@
   {
     "slug": "microsoft-azure",
     "name": "Microsoft Azure",
-    "category": "seo",
+    "category": "hosting",
     "summary": "Microsoft Azure software profile in seo with pricing, seat/usage limit checks, and buyer trade-offs.",
     "pricing_status": "verified_manual",
     "price_from": 0,
