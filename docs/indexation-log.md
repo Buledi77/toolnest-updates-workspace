@@ -137,3 +137,11 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Fixed a checker bug: `scripts/check_layout_guards.py` counted `max-width` and `min-width` as fixed `width`, so 78 pages reported false mobile-overflow risks (161 flags down to 2). The remaining 2 are `white-space: nowrap` warnings on filter buttons in `tools/index.html` and `category/index.html`; they need a rendered check, not a code change.
 - Remaining noindex: 449 pages (373 tool profiles, 72 alternatives, 404, author, 2 embeds).
 - Cross-check: site quality check and SEO integrity check pass; no noindex URL in sitemap.
+
+## 2026-12-11 — Tool profiles upgraded and indexed (batch 5)
+- 20 more tool profiles upgraded with a tool-specific "Before you commit" section and a two-question FAQ (579-634 main-content words each). Prices and limits are not stated as fact; each page points to the official pricing page.
+- Pages: deepseek, mistral-ai, ollama, openrouter, hugging-face, leonardo-ai, windsurf, fireflies-ai, krisp, calendly, zoho-crm, hubspot-crm, help-scout, clockify, obsidian, bitwarden, postman, gitlab, mailerlite, hotjar.
+- Action: removed `noindex,follow`, set `index, follow`, added the 20 URLs to `sitemap.xml` (`lastmod` 2026-12-10 via the shared script constant).
+- Remaining noindex tool profiles: 352. Sitemap has 424 URLs.
+- Checks: SEO integrity and site quality pass. Test suite: same 17 failures before and after this batch (missing generated report files and a missing local dependency in this environment), no new failures.
+- Known data issue to fix next: some catalog categories are wrong (for example AWS and Cloudflare sit under `seo`, BigQuery under `marketing-email`), which makes the "same category" links on those profiles irrelevant. Fix the category before upgrading those pages.
