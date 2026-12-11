@@ -169,3 +169,10 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Title changed to "Moz Pro vs Semrush" (spelling used in searches). Description now names the plans and drops the "official pricing" claim.
 - Mozpro tool page: Semrush card price corrected to $139/mo.
 - Open items: 4 not-found and 12 redirect URLs in the Search Console report need the exported URL list; Screaming Frog card on the Moz page shows "From $259/mo", not re-verified.
+
+## 2026-12-11 — Search Console review and top-page fixes
+- Added docs/gsc-snapshot-2026-12-11.md with the owner's Search Console figures.
+- compare/mozpro-vs-semrush.html (692 impressions, 0 clicks): meta description now states that prices are billed monthly and asks the reader to confirm on official pages. Checked Semrush's $139/mo list price on its official pricing page; Moz Pro Starter $49/mo matches several sources.
+- index.html: removed the claim of "moderated user reviews", which is not live yet.
+- Known issue, not yet changed: 179 pages say "Last reviewed November 2026" and 156 say "verified pricing". Many records are not verified, so these claims need a decision (remove, or verify per page).
+- Checks: SEO integrity and site quality pass. Test suite: 17 pre-existing failures, no new ones.
