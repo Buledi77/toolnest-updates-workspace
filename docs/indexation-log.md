@@ -195,3 +195,9 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - tools/streak.html: price check date updated to 2026-12-11 (prices match the official page).
 - Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures, no new ones.
 - Not done: 302 noindex tool pages, the remaining unverified tool claims, and the GSC 404 and redirect URL lists (the owner needs to export them from Search Console).
+
+## 2026-12-11 — Unsupported review claims removed
+
+- Replaced "New submissions are reviewed before they can affect the public rating." and "Published ratings include reviews approved by moderation." with "No user reviews are published yet." across 575 pages. No user reviews or moderation exist, so these lines were unsupported.
+- Removed the visible "Last reviewed November 2026" span from non-tool pages whose claim could not be verified.
+- Test result: same 17 pre-existing failures as baseline; no new failures. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
