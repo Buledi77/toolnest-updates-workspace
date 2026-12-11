@@ -87,6 +87,9 @@
       },
       {
         "claim_id": "claude-platform"
+      },
+      {
+        "claim_id": "claude-pricing-verified-2026-12-11"
       }
     ],
     "source_ids": [

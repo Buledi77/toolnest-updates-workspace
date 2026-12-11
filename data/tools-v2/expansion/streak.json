@@ -79,9 +79,14 @@
       },
       {
         "claim_id": "streak-trial"
+      },
+      {
+        "claim_id": "streak-pricing-verified-2026-12-11"
       }
     ],
-    "source_ids": [],
+    "source_ids": [
+      "streak-pricing"
+    ],
     "confidence": "unverified",
     "test_status": "research_only"
   },

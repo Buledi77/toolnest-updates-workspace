@@ -184,3 +184,14 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - tools/activecampaign.html fell below the 450-word indexable gate after its claim was removed. It is now `noindex,follow` and removed from sitemap.xml (473 URLs).
 - Still open: 302 tool pages are noindex. They stay that way until each has verified official facts. Templated text is not counted as real content.
 - Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures, no new ones.
+
+## 2026-12-11 — Official-page checks, template text removed, wrong prices corrected
+- Checked official pages directly: Streak (Pro $49 annual / $59 monthly, Pro+ $69 / $89, Enterprise $129 / $159), Screaming Frog licence ($279 per licence per year for 1 to 4 licences, with volume tiers), Notion (Free $0, Plus $10, Business $20 per seat per month), Claude (Free $0, Pro $20 monthly or $17 annual, Max $100, Ultra $200). Recorded in data/evidence/evidence-ledger.json with source entries and claims dated 2026-12-11.
+- Corrected tools/screamingfrog.html: the page listed Semrush at $130/mo and Moz Pro at $99/mo, and called the licence "Custom pricing". Now Semrush $139/mo, Moz Pro $49/mo, and the licence at $279 per year.
+- tools/consensus.html: removed USD prices that the official pricing page did not show. Now says the prices were not confirmed on 2026-12-11.
+- compare/claude-vs-gemini.html: replaced an internal-jargon sentence ("ToolNest evidence ledger") with the official Claude prices.
+- Removed template junk ("For Claude vs Gemini: Enterprise Plans & Fit,") from 21 pages, and capitalised the sentences that followed.
+- compare/monday-vs-notion.html: Notion prices now say "on Notion's pricing page" instead of "billed yearly", which the official page does not state.
+- tools/streak.html: price check date updated to 2026-12-11 (prices match the official page).
+- Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures, no new ones.
+- Not done: 302 noindex tool pages, the remaining unverified tool claims, and the GSC 404 and redirect URL lists (the owner needs to export them from Search Console).

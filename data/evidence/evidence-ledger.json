@@ -413,13 +413,18 @@
       "source_type": "official_pricing",
       "publisher": "Notion",
       "official": true,
-      "accessed_at": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
       "region": "global-display-example",
       "currency": "USD",
       "billing_term": "annual and monthly billing options",
       "status": "active",
-      "source_history": []
+      "source_history": [
+        {
+          "accessed_at": "2026-11-23",
+          "verified_at": "2026-11-23"
+        }
+      ]
     },
     {
       "source_id": "notion-product",
@@ -647,10 +652,15 @@
       "source_type": "official_pricing",
       "publisher": "Anthropic",
       "official": true,
-      "accessed_at": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
       "status": "active",
-      "source_history": []
+      "source_history": [
+        {
+          "accessed_at": "2026-11-23",
+          "verified_at": "2026-11-23"
+        }
+      ]
     },
     {
       "source_id": "hubspot-pricing",
@@ -1132,13 +1142,18 @@
       "source_type": "official_pricing",
       "publisher": "Streak",
       "official": true,
-      "accessed_at": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
       "region": "global",
       "currency": "USD",
       "billing_term": "monthly",
       "status": "active",
-      "source_history": []
+      "source_history": [
+        {
+          "accessed_at": "2026-11-23",
+          "verified_at": "2026-11-23"
+        }
+      ]
     },
     {
       "source_id": "streak-sales-crm",
@@ -1803,6 +1818,20 @@
       "region": "global",
       "currency": null,
       "billing_term": null,
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "screamingfrog-licence",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/licence/",
+      "source_type": "official_pricing",
+      "publisher": "Screaming Frog",
+      "official": true,
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "per licence per year",
       "status": "active",
       "source_history": []
     }
@@ -13927,6 +13956,136 @@
       "status": "verified",
       "disputed_by": null,
       "replacement_claim_id": null
+    },
+    {
+      "claim_id": "streak-pricing-verified-2026-12-11",
+      "tool_id": "streak",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Pro": {
+          "annual": 49,
+          "monthly": 59
+        },
+        "Pro+": {
+          "annual": 69,
+          "monthly": 89
+        },
+        "Enterprise": {
+          "annual": 129,
+          "monthly": 159
+        },
+        "unit": "per user per month"
+      },
+      "source_ids": [
+        "streak-pricing"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "annual or monthly per user",
+      "supporting_excerpt": "Pro is $49 per user/month billed annually or $59 billed monthly; Pro+ is $69 or $89; Enterprise is $129 or $159.",
+      "evidence_note": "Checked directly on the official page on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "stale_after": "2027-01-10",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "screamingfrog-pricing-verified-2026-12-11",
+      "tool_id": "screaming-frog",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "licence": "SEO Spider",
+        "price": 279,
+        "period": "per licence per year",
+        "licences": "1 to 4",
+        "volume": {
+          "5-9": 265,
+          "10-19": 249,
+          "20+": 235
+        }
+      },
+      "source_ids": [
+        "screamingfrog-licence"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "per year",
+      "supporting_excerpt": "The licence page shows $279 USD per licence per year for 1 to 4 licences, with volume tiers.",
+      "evidence_note": "Checked directly on the official page on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "stale_after": "2027-01-10",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "notion-pricing-verified-2026-12-11",
+      "tool_id": "notion",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Plus": 10,
+        "Business": 20,
+        "Enterprise": "custom",
+        "unit": "per seat per month"
+      },
+      "source_ids": [
+        "notion-pricing"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "per seat per month",
+      "supporting_excerpt": "Free is $0 per seat per month; Plus is $10 and Business is $20 per seat per month; Enterprise is custom.",
+      "evidence_note": "Checked directly on the official page on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "stale_after": "2027-01-10",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "claude-pricing-verified-2026-12-11",
+      "tool_id": "claude",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Pro": {
+          "monthly": 20,
+          "annual": 17
+        },
+        "Max": 100,
+        "Ultra": 200
+      },
+      "source_ids": [
+        "claude-pricing"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": "Pro is $20 billed monthly or $17 per month billed annually; Max is $100; Ultra is $200 per month.",
+      "evidence_note": "Checked directly on the official page on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "stale_after": "2027-01-10",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
     }
   ],
   "disputes": [],
