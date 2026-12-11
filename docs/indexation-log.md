@@ -176,3 +176,11 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - index.html: removed the claim of "moderated user reviews", which is not live yet.
 - Known issue, not yet changed: 179 pages say "Last reviewed November 2026" and 156 say "verified pricing". Many records are not verified, so these claims need a decision (remove, or verify per page).
 - Checks: SEO integrity and site quality pass. Test suite: 17 pre-existing failures, no new ones.
+
+## 2026-12-11 — Unverified claims removed, descriptions fixed, one page noindexed
+- Verification rule: a page keeps "reviewed" or "pricing checked" wording only if its catalog record has `toolnestTrust.lastChecked` and `sourceCount > 0`. 127 tool pages pass and were restored to their committed versions.
+- Removed the "Last reviewed November 2026" line and the "verified pricing" and "checked November 2026" wording from the 55 pages that fail the rule (tools, alternatives, compare, best). Pricing is now sent to the official pricing page.
+- Descriptions: shortened 21 pages that exceeded 160 characters; rewrote claude-vs-gemini within limit.
+- tools/activecampaign.html fell below the 450-word indexable gate after its claim was removed. It is now `noindex,follow` and removed from sitemap.xml (473 URLs).
+- Still open: 302 tool pages are noindex. They stay that way until each has verified official facts. Templated text is not counted as real content.
+- Checks: SEO integrity and site quality pass. Test suite: same 17 pre-existing failures, no new ones.
