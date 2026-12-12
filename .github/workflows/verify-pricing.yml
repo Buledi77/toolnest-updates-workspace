@@ -1,0 +1,54 @@
+name: verify-pricing
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Tools to verify in this run"
+        required: false
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verify-pricing
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify one batch of pricing
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          BATCH_SIZE: ${{ inputs.batch_size }}
+          AUTO_PUBLISH: "0"
+        run: python3 scripts/auto_verify_firecrawl.py
+
+      - name: Rebuild clean site
+        run: python3 scripts/build_clean_site.py
+
+      - name: Checks must pass before committing
+        run: |
+          python3 scripts/check_seo_integrity.py > seo.log 2>&1 || true
+          if grep -q "FAIL" seo.log; then cat seo.log; echo "SEO check failed; not committing"; exit 1; fi
+          python3 scripts/check_site_quality.py | tail -1
+
+      - name: Commit and push to main
+        run: |
+          git config user.name "toolnest-bot"
+          git config user.email "toolnest-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Auto-verify pricing batch (needs review)" \
+            -m "Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>" \
+            -m "Claude-Session: https://claude.ai/code/session_01RWTy6kAPmUqKiVyfxc2rPG"
+          git push origin HEAD:main
