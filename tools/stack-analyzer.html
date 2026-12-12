@@ -741,7 +741,7 @@ function getBillingLabelUnit(t){
  var unknownTitle = elUnknownBox.querySelector('h4');
  if(unknownTitle) unknownTitle.textContent = 'Known cost unavailable';
  var unknownDesc = elUnknownBox.querySelector('p');
- if(unknownDesc) unknownDesc.innerHTML = 'All ' + ids.length + ' selected tools have unverified pricing. <strong>No cost estimate is available.</strong>';
+ if(unknownDesc) unknownDesc.innerHTML = 'All ' + ids.length + ' selected tools have uncurrent pricing & limits. <strong>No cost estimate is available.</strong>';
  } else {
  // Mixed or all known: show known costs
  elTotals.style.display = "grid";
@@ -812,7 +812,7 @@ function getBillingLabelUnit(t){
  var unknownTitle = elUnknownBox.querySelector('h4');
  if(unknownTitle) unknownTitle.textContent = 'Complete stack total unavailable';
  var unknownDesc = elUnknownBox.querySelector('p');
- if(unknownDesc) unknownDesc.innerHTML = unknownCount + ' selected tool' + (unknownCount>1?'s have':' has') + ' unverified pricing and are excluded from the totals above.';
+ if(unknownDesc) unknownDesc.innerHTML = unknownCount + ' selected tool' + (unknownCount>1?'s have':' has') + ' uncurrent pricing & limits and are excluded from the totals above.';
  } else {
  elUnknownBox.style.display = "none";
  }

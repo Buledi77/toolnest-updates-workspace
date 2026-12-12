@@ -209,3 +209,12 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - On the 27 pages where Starting price is "Not verified yet": pricing dates now read "Not verified yet" / "Prices not yet confirmed", and "verified pricing" in descriptions became "pricing details".
 - Padded shortened meta descriptions (112 pages) with a neutral line to keep them within the 100-170 character rule.
 - Tests: same 17 pre-existing failures as baseline. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
+
+## 2026-12-13 — Homepage trust polish and remaining "verified pricing" wording
+
+- Homepage H1 now reads "Compare AI Tool Pricing, Free Limits & Real Trade-Offs".
+- Review section hidden (until the Firebase backend is connected) and its header link removed, so the conflicting "stay in this browser" / "moderated" messages are not shown.
+- Removed the duplicate header "Directory" link; "Browse 633 listings" remains. Footer Directory kept.
+- Removed the "moderated user reviews" claim from homepage meta and og/twitter descriptions.
+- Replaced "verified pricing" with "current pricing & limits" on 127 tools/ pages.
+- Tests: same 17 pre-existing failures as baseline. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
