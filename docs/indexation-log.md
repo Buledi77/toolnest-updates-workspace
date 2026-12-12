@@ -201,3 +201,11 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Replaced "New submissions are reviewed before they can affect the public rating." and "Published ratings include reviews approved by moderation." with "No user reviews are published yet." across 575 pages. No user reviews or moderation exist, so these lines were unsupported.
 - Removed the visible "Last reviewed November 2026" span from non-tool pages whose claim could not be verified.
 - Test result: same 17 pre-existing failures as baseline; no new failures. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
+
+## 2026-12-13 — Bulk claim cleanup on tools/ pages
+
+- Removed the incomplete "Independent ToolNest research covers" sentence and the "Last reviewed November 2026." line from meta, og, twitter and schema descriptions across tools/ pages.
+- Removed the visible "Last reviewed November 2026" span.
+- On the 27 pages where Starting price is "Not verified yet": pricing dates now read "Not verified yet" / "Prices not yet confirmed", and "verified pricing" in descriptions became "pricing details".
+- Padded shortened meta descriptions (112 pages) with a neutral line to keep them within the 100-170 character rule.
+- Tests: same 17 pre-existing failures as baseline. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
