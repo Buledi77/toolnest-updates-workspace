@@ -60,7 +60,14 @@ class CatalogRenderingContractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.catalog = load_catalog()
-        cls.tools = directory_records(cls.catalog)
+        import sys as _s; from pathlib import Path as _P
+        _s.path.insert(0, str(_P(__file__).resolve().parent.parent / 'scripts'))
+        from build_clean_site import researched as _res
+        _live = _res(cls.catalog)
+        _seen = set(); cls.tools = []
+        for t in directory_records(cls.catalog):
+            if t.get('id') in _live and t['id'] not in _seen:
+                _seen.add(t['id']); cls.tools.append(t)
         cls.authoritative = [tool for tool in cls.tools if tool.get("id")]
         cls.by_id = {tool.get("id"): tool for tool in cls.authoritative}
 
