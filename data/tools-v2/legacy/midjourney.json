@@ -103,10 +103,14 @@
       },
       {
         "claim_id": "midjourney-limitation-1"
+      },
+      {
+        "claim_id": "midjourney-pricing-2026-12-13"
       }
     ],
     "source_ids": [
-      "midjourney-pricing"
+      "midjourney-pricing",
+      "midjourney-plans-2026-12-13"
     ]
   },
   "monetization": {

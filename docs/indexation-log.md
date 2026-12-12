@@ -218,3 +218,11 @@ Cross-check: no noindex URL in sitemap; sitemap has 352 URLs.
 - Removed the "moderated user reviews" claim from homepage meta and og/twitter descriptions.
 - Replaced "verified pricing" with "current pricing & limits" on 127 tools/ pages.
 - Tests: same 17 pre-existing failures as baseline. check_seo_integrity: 0 FAIL. check_site_quality: PASS.
+
+## 2026-12-13 — Top 10 tool pricing re-verification
+
+- Confirmed from official pages (search-verified): Claude, Canva, Midjourney, Notion, Cursor, ElevenLabs, GitHub Copilot. Pricing on those pages and in tools-v1.json now reflects those sources, checked 2026-12-13.
+- Not verified yet (conflicting or not extracted): ChatGPT paid plans, Perplexity Max, Semrush Pro (conflicting $129.95 vs $139.95). Shown as "Not verified yet"; ledger status needs_review.
+- Pages were already index,follow and in the sitemap; no change needed.
+- Ledger: 10 new pricing claims and sources (verified_at 2026-12-13). Tool evidence records linked to them.
+- Tests: same 17 pre-existing failures as baseline. check_seo_integrity: 0 FAIL. check_site_quality: PASS.

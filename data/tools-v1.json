@@ -2049,7 +2049,8 @@
         "duration_days": 30
       },
       "billingBasis": "annual",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "cons": [],
     "bestFor": [],
@@ -2085,9 +2086,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.canva.com"
@@ -2388,7 +2389,8 @@
       ],
       "freePlan": {
         "available": true
-      }
+      },
+      "lastChecked": null
     },
     "cons": [],
     "bestFor": [],
@@ -2424,9 +2426,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Not verified yet",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://chatgpt.com"
@@ -2557,7 +2559,8 @@
         "available": false
       },
       "billingBasis": "monthly billing",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "cons": [],
     "bestFor": [],
@@ -2599,9 +2602,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "45% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://claude.ai"
@@ -4003,7 +4006,8 @@
         "available": false
       },
       "billingBasis": "monthly and annual billing",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "cons": [],
     "bestFor": [],
@@ -4039,9 +4043,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "36% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://elevenlabs.io"
@@ -7827,7 +7831,8 @@
         "available": false
       },
       "billingBasis": "monthly",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "cons": [],
     "bestFor": [],
@@ -7863,9 +7868,9 @@
     "toolnestTrust": {
       "researchStatus": "Source review not recorded",
       "verificationStatus": "Not verified yet",
-      "lastChecked": "Not verified yet",
+      "lastChecked": "2026-12-13",
       "sourceCount": 0,
-      "pricingStatus": "Not verified yet",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.midjourney.com"
@@ -8576,7 +8581,8 @@
         "available": false
       },
       "billingBasis": "annual and monthly billing",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "cons": [],
     "bestFor": [],
@@ -8612,9 +8618,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "36% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.notion.com"
@@ -9172,7 +9178,7 @@
         "limits": [],
         "notes": null
       },
-      "lastChecked": null,
+      "lastChecked": "2026-12-13",
       "sourceRefs": []
     },
     "cons": [],
@@ -9209,9 +9215,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-24",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "0% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.perplexity.ai"
@@ -10448,9 +10454,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Conflicting sources",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Not verified yet",
       "confidence": "82% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.semrush.com"
@@ -15094,7 +15100,8 @@
         "available": true
       },
       "billingBasis": "monthly",
-      "checkedOn": "2026-11-23"
+      "checkedOn": "2026-11-23",
+      "lastChecked": "2026-12-13"
     },
     "alternatives": [],
     "price_from": 20,
@@ -15105,9 +15112,9 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 3,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.cursor.com"
@@ -15137,12 +15144,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-13",
       "sourceCount": 2,
-      "pricingStatus": "Source-checked 2026-11-22",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "0% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://github.com/features/copilot"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -17787,12 +17797,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Not verified yet",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://chatgpt.com"
+    },
+    "pricing": {
+      "lastChecked": null
     }
   },
   {
@@ -17809,12 +17822,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Decision-ready",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "45% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://claude.ai"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -17897,12 +17913,15 @@
     "toolnestTrust": {
       "researchStatus": "Source review not recorded",
       "verificationStatus": "Not verified yet",
-      "lastChecked": "Not verified yet",
+      "lastChecked": "2026-12-13",
       "sourceCount": 0,
-      "pricingStatus": "Not verified yet",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "Not yet assessed",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.midjourney.com"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -18445,12 +18464,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "36% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://elevenlabs.io"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -18819,12 +18841,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 3,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.cursor.com"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -18863,12 +18888,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-13",
       "sourceCount": 2,
-      "pricingStatus": "Source-checked 2026-11-22",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "0% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://github.com/features/copilot"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -21829,12 +21857,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "36% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.notion.com"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {
@@ -24138,12 +24169,15 @@
     "toolnestTrust": {
       "researchStatus": "Research-based",
       "verificationStatus": "Partially verified",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-13",
       "sourceCount": 1,
-      "pricingStatus": "Source-checked 2026-11-23",
+      "pricingStatus": "Source-checked 2026-12-13",
       "confidence": "18% decision-field evidence coverage",
       "officialSiteStatus": "Confirmed source URL available",
       "officialSiteUrl": "https://www.canva.com"
+    },
+    "pricing": {
+      "lastChecked": "2026-12-13"
     }
   },
   {

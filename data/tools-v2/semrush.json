@@ -364,11 +364,15 @@
       },
       {
         "claim_id": "semrush-trial"
+      },
+      {
+        "claim_id": "semrush-pricing-2026-12-13"
       }
     ],
     "source_ids": [
       "semrush-pricing",
-      "semrush-ai-visibility-pricing"
+      "semrush-ai-visibility-pricing",
+      "semrush-pricing-2026-12-13"
     ]
   },
   "claims": [

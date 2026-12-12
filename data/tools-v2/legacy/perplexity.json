@@ -73,8 +73,14 @@
     "replaced_by": []
   },
   "evidence": {
-    "claim_refs": [],
-    "source_ids": []
+    "claim_refs": [
+      {
+        "claim_id": "perplexity-pricing-2026-12-13"
+      }
+    ],
+    "source_ids": [
+      "perplexity-pricing-2026-12-13"
+    ]
   },
   "monetization": {
     "affiliate_status": "unknown",

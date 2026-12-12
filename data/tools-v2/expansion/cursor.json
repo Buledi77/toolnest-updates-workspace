@@ -103,10 +103,14 @@
     "claim_refs": [
       {
         "claim_id": "cursor-pricing-verified"
+      },
+      {
+        "claim_id": "cursor-pricing-2026-12-13"
       }
     ],
     "source_ids": [
-      "cursor-pricing"
+      "cursor-pricing",
+      "cursor-pricing-2026-12-13"
     ],
     "handsOn": false,
     "evidenceStatus": "Research-based, not a ToolNest hands-on test"

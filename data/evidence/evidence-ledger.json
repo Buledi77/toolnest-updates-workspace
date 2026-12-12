@@ -1834,6 +1834,146 @@
       "billing_term": "per licence per year",
       "status": "active",
       "source_history": []
+    },
+    {
+      "source_id": "claude-pricing-2026-12-13",
+      "url": "https://claude.com/pricing",
+      "source_type": "official_pricing",
+      "publisher": "Anthropic",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "canva-pricing-2026-12-13",
+      "url": "https://www.canva.com/us/pricing/",
+      "source_type": "official_pricing",
+      "publisher": "Canva",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "midjourney-plans-2026-12-13",
+      "url": "https://docs.midjourney.com/plans",
+      "source_type": "official_pricing",
+      "publisher": "Midjourney",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "notion-pricing-us-2026-12-13",
+      "url": "https://www.notion.com/pricing/US",
+      "source_type": "official_pricing",
+      "publisher": "Notion",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "cursor-pricing-2026-12-13",
+      "url": "https://cursor.com/help/account-and-billing/pricing",
+      "source_type": "official_pricing",
+      "publisher": "Cursor",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "elevenlabs-pricing-2026-12-13",
+      "url": "https://elevenlabs.io/pricing",
+      "source_type": "official_pricing",
+      "publisher": "ElevenLabs",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "github-copilot-plans-2026-12-13",
+      "url": "https://docs.github.com/en/copilot/concepts/billing/individual-plans",
+      "source_type": "official_pricing",
+      "publisher": "GitHub",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "perplexity-pricing-2026-12-13",
+      "url": "https://intercom.help/perplexity-ai/en/articles/10352986-pricing-and-payment-for-enterprise-pro",
+      "source_type": "official_pricing",
+      "publisher": "Perplexity",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "chatgpt-pricing-2026-12-13",
+      "url": "https://chatgpt.com/pricing",
+      "source_type": "official_pricing",
+      "publisher": "OpenAI",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
+    },
+    {
+      "source_id": "semrush-pricing-2026-12-13",
+      "url": "https://www.semrush.com/kb/140-how-much-does-semrush-cost",
+      "source_type": "official_pricing",
+      "publisher": "Semrush",
+      "official": true,
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "region": "global",
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "status": "active",
+      "source_history": []
     }
   ],
   "claims": [
@@ -14085,6 +14225,287 @@
       "disputed_by": null,
       "replacement_claim_id": null,
       "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "claude-pricing-2026-12-13",
+      "tool_id": "claude",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Pro": {
+          "monthly": 20,
+          "annual": 17
+        },
+        "Max": 100,
+        "Ultra": 200
+      },
+      "source_ids": [
+        "claude-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "canva-pricing-2026-12-13",
+      "tool_id": "canva",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Pro": {
+          "annual_usd": 144
+        },
+        "Business": {
+          "annual_usd": 250
+        }
+      },
+      "source_ids": [
+        "canva-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "midjourney-pricing-2026-12-13",
+      "tool_id": "midjourney",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Basic": 10,
+        "Standard": 30,
+        "Pro": 60,
+        "Mega": 120
+      },
+      "source_ids": [
+        "midjourney-plans-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "notion-pricing-2026-12-13",
+      "tool_id": "notion",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Plus": 10,
+        "Business": 20
+      },
+      "source_ids": [
+        "notion-pricing-us-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "cursor-pricing-2026-12-13",
+      "tool_id": "cursor",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Hobby": 0,
+        "Pro": 20,
+        "Pro+": 60,
+        "Ultra": 200,
+        "Teams": 40
+      },
+      "source_ids": [
+        "cursor-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "elevenlabs-pricing-2026-12-13",
+      "tool_id": "elevenlabs",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Starter": 6,
+        "Creator": 22,
+        "Pro": 99,
+        "Scale": 299,
+        "Business": 990
+      },
+      "source_ids": [
+        "elevenlabs-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "github-copilot-pricing-2026-12-13",
+      "tool_id": "github-copilot",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Free": 0,
+        "Pro": {
+          "monthly": 10,
+          "annual": 100
+        },
+        "Pro+": {
+          "monthly": 39,
+          "annual": 390
+        }
+      },
+      "source_ids": [
+        "github-copilot-plans-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "perplexity-pricing-2026-12-13",
+      "tool_id": "perplexity",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": {
+        "Pro": 20,
+        "Enterprise Pro": 40,
+        "Enterprise Max": 325
+      },
+      "source_ids": [
+        "perplexity-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Checked on the official source on this date; prices change, so re-check before relying on them.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "verified",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "verified_on_official_page",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "chatgpt-pricing-2026-12-13",
+      "tool_id": "chatgpt",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": null,
+      "source_ids": [
+        "chatgpt-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Official figures conflict or were not extracted on this date; price shown as Not verified yet.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "needs_review",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "unresolved",
+      "anomalies_detected": []
+    },
+    {
+      "claim_id": "semrush-pricing-2026-12-13",
+      "tool_id": "semrush",
+      "field_path": "factual_profile.pricing",
+      "claim_type": "pricing",
+      "value": null,
+      "source_ids": [
+        "semrush-pricing-2026-12-13"
+      ],
+      "region": null,
+      "currency": "USD",
+      "billing_term": "monthly or annual",
+      "supporting_excerpt": null,
+      "evidence_note": "Official figures conflict or were not extracted on this date; price shown as Not verified yet.",
+      "accessed_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "stale_after": "2027-01-13",
+      "status": "needs_review",
+      "disputed_by": null,
+      "replacement_claim_id": null,
+      "last_check_result": "unresolved",
       "anomalies_detected": []
     }
   ],

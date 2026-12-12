@@ -94,11 +94,15 @@
       },
       {
         "claim_id": "notion-pricing-verified-2026-12-11"
+      },
+      {
+        "claim_id": "notion-pricing-2026-12-13"
       }
     ],
     "source_ids": [
       "notion-pricing",
-      "notion-product"
+      "notion-product",
+      "notion-pricing-us-2026-12-13"
     ]
   },
   "monetization": {

@@ -90,10 +90,14 @@
       },
       {
         "claim_id": "claude-pricing-verified-2026-12-11"
+      },
+      {
+        "claim_id": "claude-pricing-2026-12-13"
       }
     ],
     "source_ids": [
-      "claude-pricing"
+      "claude-pricing",
+      "claude-pricing-2026-12-13"
     ]
   },
   "monetization": {

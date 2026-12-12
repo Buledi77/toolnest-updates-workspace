@@ -78,10 +78,14 @@
     "claim_refs": [
       {
         "claim_id": "chatgpt-pricing-verified"
+      },
+      {
+        "claim_id": "chatgpt-pricing-2026-12-13"
       }
     ],
     "source_ids": [
-      "chatgpt-pricing"
+      "chatgpt-pricing",
+      "chatgpt-pricing-2026-12-13"
     ]
   },
   "monetization": {

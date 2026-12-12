@@ -84,10 +84,14 @@
       },
       {
         "claim_id": "elevenlabs-capabilities"
+      },
+      {
+        "claim_id": "elevenlabs-pricing-2026-12-13"
       }
     ],
     "source_ids": [
-      "elevenlabs-pricing"
+      "elevenlabs-pricing",
+      "elevenlabs-pricing-2026-12-13"
     ]
   },
   "monetization": {

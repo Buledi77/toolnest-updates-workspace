@@ -105,8 +105,14 @@
     "replaced_by": []
   },
   "evidence": {
-    "claim_refs": [],
-    "source_ids": [],
+    "claim_refs": [
+      {
+        "claim_id": "github-copilot-pricing-2026-12-13"
+      }
+    ],
+    "source_ids": [
+      "github-copilot-plans-2026-12-13"
+    ],
     "handsOn": false,
     "evidenceStatus": "Research-based, not a ToolNest hands-on test"
   },
