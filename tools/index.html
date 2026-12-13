@@ -92,13 +92,11 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolnestai.tech/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.toolnestai.tech/tools/index.html"},{"@type":"ListItem","position":3,"name":"Software tools directory (633 listings, 153 researched profiles)","item":"https://www.toolnestai.tech/tools/index.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Software Tools: 633 Listings, 153 Researched | ToolNest","description":"Browse 633 software listings, including 153 researched ToolNest profiles. Legacy listings are identified separately and may need vendor verification.","url":"https://www.toolnestai.tech/tools/index.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.toolnestai.tech/tools/index.html"},"author":{"@type":"Organization","name":"ToolNest Editorial","url":"https://www.toolnestai.tech/editorial-policy.html"},"publisher":{"@type":"Organization","name":"ToolNest","url":"https://www.toolnestai.tech/","logo":{"@type":"ImageObject","url":"https://www.toolnestai.tech/assets/og-default.png"}},"image":"https://www.toolnestai.tech/assets/og-default.png"}</script>
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="/assets/editorial-refresh.css">
 </head>
 <body class="tn-directory">
  <header class="tn-hd">
  <div class="wrap tn-hd-in">
  <a class="tn-brand" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span><span class="tn-pill">633 listings</span></a>
- <details class="directory-mobile-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Comparisons</a><a href="/best/index.html">Best picks</a><a href="/how-we-test.html">How we test</a></nav></details>
  <nav class="tn-nav" aria-label="Primary navigation">
  <a href="/">Home</a>
  <a href="/compare/index.html">Comparisons</a>
@@ -110,9 +108,8 @@
 
  <section class="dir-hero">
  <div class="wrap">
- <span class="directory-kicker">THE TOOLNEST DIRECTORY</span>
- <h1>Find software that fits.</h1>
- <p>Explore 633 listings and find researched profiles with fit notes. Filter by what matters to you.</p>
+ <h1>Software tools directory (633 listings, 153 researched profiles)</h1>
+ <p>Search by name, workflow, category, or free-tier signal. The 153 researched profiles include ToolNest fit notes; legacy listings are clearly marked.</p>
  <div class="controls">
  <input id="q" class="inp" type="search" placeholder="Search tools by name, category, use case, or skip-if note..." aria-label="Search tools">
  <select id="cat" class="sel" aria-label="Filter by category">
@@ -124,8 +121,7 @@
  <option value="cat">Sort: Category</option>
  <option value="price">Sort: Lowest starting price</option>
  </select>
- <label class="chk"><input id="freeOnly" type="checkbox"> Verified free tier</label>
- <label class="chk"><input id="researchedOnly" type="checkbox"> Researched profiles</label>
+ <label class="chk"><input id="freeOnly" type="checkbox"> Free tier only</label>
  </div>
  </div>
  </section>
@@ -156,7 +152,6 @@
  cat: params.get("cat") || "All",
  sort: params.get("sort") || "az",
  freeOnly: params.get("free") === "1",
- researchedOnly: params.get("researched") === "1",
  page: Math.max(1, parseInt(params.get("page") || "1", 10) || 1)
  };
 
@@ -164,7 +159,6 @@
  var catEl = document.getElementById("cat");
  var sortEl = document.getElementById("sort");
  var freeEl = document.getElementById("freeOnly");
- var researchedEl = document.getElementById("researchedOnly");
  var gridEl = document.getElementById("grid");
  var countEl = document.getElementById("count");
  var pagerEl = document.getElementById("pager");
@@ -183,7 +177,6 @@
  catEl.value = state.cat;
  sortEl.value = state.sort;
  freeEl.checked = state.freeOnly;
- researchedEl.checked = state.researchedOnly;
 
  function esc(s) {
  return String(s || "").replace(/[&<>"']/g, function (c) {
@@ -210,7 +203,6 @@
  var list = TOOLS.filter(function (t) {
  if (state.cat && state.cat !== "All" && t.cat !== state.cat) return false;
  if (state.freeOnly && !hasVerifiedFreeTier(t)) return false;
- if (state.researchedOnly && !t.researchBacked) return false;
  if (!q) return true;
  var hay = [t.name, t.id, t.cat, t.best, t.skipIf, t.summary].join(" ").toLowerCase();
  return hay.indexOf(q) >= 0;
@@ -245,7 +237,8 @@
  list.forEach(function (tool) { if (tool.researchBacked) profileRoutes[tool.profileId] = true; });
  var profilesInResults = Object.keys(profileRoutes).length;
  countEl.textContent = "Showing " + (start + 1) + "-" + Math.min(start + PER_PAGE, total) +
- " of " + total + " listings · " + profilesInResults + " researched profile routes represented";
+ " of " + total + " listings (" + profilesInResults + " researched profiles in these results; " +
+ PROFILE_COUNT + " overall)";
 
  gridEl.innerHTML = slice.map(function (t) {
  var href = t.profileId ? "/tools/" + encodeURIComponent(t.profileId) + ".html" : "";
@@ -258,7 +251,7 @@
  ? '<p class="best"><strong>Best for:</strong> ' + esc(t.best || "See profile for research details.") + '</p>'
  : (t.summary && String(t.summary).toLowerCase().indexOf("software profile in ") !== 0
  ? '<p class="legacy-note"><strong>Catalog note (not verified):</strong> ' + esc(t.summary) + '</p>'
- : '<p class="legacy-note">Product-specific fit guidance: Not verified yet.</p>');
+ : '<p class="legacy-note">Product-specific fit guidance: Not verified yet.</p>'));
  var skip = t.skipIf ? '<div class="skip"><strong>' + (t.researchBacked ? 'Skip if:' : 'Catalog fit note (not verified):') + '</strong> ' + esc(t.skipIf) + '</div>' : '';
  var ext = t.site
  ? '<a class="sec-a" href="' + esc(t.site) + '" aria-label="Visit ' + esc(t.name) + ' official site (opens in a new tab)" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>'
@@ -305,10 +298,9 @@
  catEl.addEventListener("change", function () { state.cat = catEl.value; state.page = 1; render(); });
  sortEl.addEventListener("change", function () { state.sort = sortEl.value; state.page = 1; render(); });
  freeEl.addEventListener("change", function () { state.freeOnly = freeEl.checked; state.page = 1; render(); });
- researchedEl.addEventListener("change", function () { state.researchedOnly = researchedEl.checked; state.page = 1; render(); });
  clearBtn.addEventListener("click", function () {
- state.q = ""; state.cat = "All"; state.sort = "az"; state.freeOnly = false; state.researchedOnly = false; state.page = 1;
- qEl.value = ""; catEl.value = "All"; sortEl.value = "az"; freeEl.checked = false; researchedEl.checked = false;
+ state.q = ""; state.cat = "All"; state.sort = "az"; state.freeOnly = false; state.page = 1;
+ qEl.value = ""; catEl.value = "All"; sortEl.value = "az"; freeEl.checked = false;
  render();
  });
 
