@@ -123,7 +123,8 @@ def main() -> int:
     args = ap.parse_args()
 
     names = load_names()
-    pages = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts)
+    excluded = {".git", ".venv", "node_modules", ".cache"}
+    pages = sorted(p for p in ROOT.rglob("*.html") if not excluded.intersection(p.parts))
     titles_seen: dict[str, Path] = {}
     descs_seen: dict[str, Path] = {}
     parsed: dict[Path, tuple[str, str]] = {}
@@ -144,6 +145,13 @@ def main() -> int:
         rel = path.relative_to(ROOT).as_posix()
         stem = path.stem
         body = path.read_text(encoding="utf-8")
+        # Catalog-only profiles are explicitly not researched reviews. Their
+        # shorter, factual titles and descriptions must not be rewritten using
+        # the review template or its source-check claims.
+        if "TOOLNEST_GENERATED_CATALOG_PROFILE" in body or "pp-trust-panel--catalog" in body:
+            titles_seen[title] = path
+            descs_seen[desc] = path
+            continue
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
         h1_name = clean_name(h1.group(1)) if h1 else ""
 

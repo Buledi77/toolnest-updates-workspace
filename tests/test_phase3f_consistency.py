@@ -14,6 +14,7 @@ import re
 import sys
 import unittest
 from pathlib import Path
+from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -29,6 +30,23 @@ from build_site import (  # noqa: E402
 from content_metrics import measure, unique_marked_sections  # noqa: E402
 
 
+class RobotsParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.value = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "meta" and attrs.get("name", "").lower() == "robots":
+            self.value = attrs.get("content")
+
+
+def robots_directive(content):
+    parser = RobotsParser()
+    parser.feed(content)
+    return parser.value
+
+
 class TestTierCIndexability(unittest.TestCase):
     """Verify Tier-C tools have consistent robots directives."""
 
@@ -40,10 +58,7 @@ class TestTierCIndexability(unittest.TestCase):
             html_path = ROOT / "tools" / f"{tool}.html"
             self.assertTrue(html_path.exists(), f"{tool}.html missing")
             content = html_path.read_text(encoding="utf-8")
-            robots = re.search(
-                r'name=["\']robots["\']\s+content=["\']([^"\']+)["\']',
-                content, re.IGNORECASE
-            )
+            robots = robots_directive(content)
             self.assertIsNotNone(robots, f"{tool}: missing robots directive")
 
     def test_tier_c_tools_consistent_with_quality_gate(self):
@@ -60,10 +75,7 @@ class TestTierCIndexability(unittest.TestCase):
         for tool in self.tier_c_tools:
             html_path = ROOT / "tools" / f"{tool}.html"
             content = html_path.read_text(encoding="utf-8")
-            robots = re.search(
-                r'name=["\']robots["\']\s+content=["\']([^"\']+)["\']',
-                content, re.IGNORECASE
-            )
+            robots = robots_directive(content)
             self.assertIsNotNone(robots, f"{tool}: missing robots directive")
             relative = f"tools/{tool}.html"
             expected_indexable = (
@@ -75,7 +87,7 @@ class TestTierCIndexability(unittest.TestCase):
                     and bool(unique_sections.get(relative))
                 )
             )
-            directives = {part.strip().lower() for part in robots.group(1).split(",")}
+            directives = {part.strip().lower() for part in robots.split(",")}
             actual_indexable = "index" in directives and "noindex" not in directives
             self.assertEqual(
                 actual_indexable,
@@ -95,6 +107,9 @@ class TestShellLeakage(unittest.TestCase):
         text = re.sub(r"<code[^>]*>.*?</code>", "", text, flags=re.DOTALL | re.IGNORECASE)
         # Tables contain pricing data that uses $X patterns — not shell leakage
         text = re.sub(r"<table[^>]*>.*?</table>", "", text, flags=re.DOTALL | re.IGNORECASE)
+        # Starting-price definition lists are pricing, not shell snippets.
+        text = re.sub(r"(<dt>\s*Starting price\s*</dt>\s*)<dd[^>]*>.*?</dd>",
+                      r"\1", text, flags=re.DOTALL | re.IGNORECASE)
         return text
 
     def test_no_bin_bash_in_generated_html(self):
@@ -258,6 +273,19 @@ class TestP0Orphans(unittest.TestCase):
                 found_link,
                 f"{orphan}: no contextual link found from any alternative ({alternatives})"
             )
+
+
+class TestConsistencyParsers(unittest.TestCase):
+    def test_robots_attribute_order_and_self_closing_meta(self):
+        self.assertEqual('noindex,follow', robots_directive('<meta content="noindex,follow" name="robots"/>'))
+        self.assertEqual('index,follow', robots_directive('<meta name="robots" content="index,follow">'))
+        self.assertIsNone(robots_directive('<meta name="description" content="robots">'))
+
+    def test_price_exclusion_does_not_remove_surrounding_prose(self):
+        checker = TestShellLeakage()
+        prose = checker._prose_content('<dl><dt>Starting price</dt><dd>From $5 · monthly</dd></dl><p>Bad $1 here</p>')
+        self.assertNotIn('$5', prose)
+        self.assertIn('$1', prose)
 
 
 if __name__ == "__main__":

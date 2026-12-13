@@ -12,6 +12,8 @@ import re
 import sys
 from pathlib import Path
 
+from tool_page_ux import catalog_rows, profile_page_slug
+
 ROOT = Path(__file__).resolve().parents[1]
 TOOL_DIR = ROOT / "data" / "tools-v2"
 LEGACY_DATA_PATH = ROOT / "data" / "tools.json"
@@ -142,14 +144,14 @@ def check_each_v2_record_has_html_page(v2_records, html_slugs):
     return errors
 
 
-def check_each_html_page_has_v2_record(html_slugs, v2_records_by_slug):
-    """Check that each HTML page in tools/ has a corresponding tools-v2 record."""
+def check_each_html_page_has_v2_record(html_slugs, v2_records_by_slug, catalog_only_slugs=frozenset()):
+    """Flag unknown profile pages; explicitly labeled catalog-only routes need no v2 record."""
     errors = []
     for slug in html_slugs:
         if slug in SPECIAL_TOOL_PAGES:
             continue
-        if slug not in v2_records_by_slug:
-            errors.append(f"HTML page tools/{slug}.html has no tools-v2 record")
+        if slug not in v2_records_by_slug and slug not in catalog_only_slugs:
+            errors.append(f"HTML page tools/{slug}.html has no tools-v2 record or labeled catalog entry")
     return errors
 
 
@@ -299,6 +301,18 @@ def run_inventory_check():
     v2_ids = set(v2_records_by_id.keys())
     catalog_ids = {t.get("id") for t in catalog_tools}
 
+    # Catalog-only profiles are legitimate routes, but are not v2 research.
+    # Require both a known catalog route and an explicit unverified panel;
+    # unlabeled or unknown pages remain errors rather than being silently accepted.
+    known_catalog_routes = {profile_page_slug(row) for row in catalog_rows()}
+    catalog_only_slugs = set()
+    for slug in known_catalog_routes - set(v2_records_by_slug):
+        page = TOOLS_HTML_DIR / f"{slug}.html"
+        if page.is_file():
+            content = page.read_text(encoding="utf-8")
+            if "pp-trust-panel--catalog" in content and "Not verified yet" in content:
+                catalog_only_slugs.add(slug)
+
     # Load HTML slugs
     html_slugs = list_html_slugs(TOOLS_HTML_DIR)
     compare_slugs = list_html_slugs(COMPARE_HTML_DIR)
@@ -309,6 +323,7 @@ def run_inventory_check():
         "timestamp": None,  # filled below
         "catalog_count": len(catalog_tools),
         "v2_record_count": len(v2_records),
+        "catalog_only_profile_count": len(catalog_only_slugs),
         "search_index_count": len(search_docs),
         "html_profile_count": len(html_slugs - SPECIAL_TOOL_PAGES),
         "compare_page_count": len(compare_slugs) - (1 if COMPARE_INDEX in compare_slugs else 0),
@@ -323,7 +338,7 @@ def run_inventory_check():
         ("catalog_count", check_catalog_count(catalog_tools)),
         ("catalog_tools_have_v2_records", check_each_catalog_tool_has_v2_record(catalog_tools, v2_records_by_id)),
         ("v2_records_have_html_pages", check_each_v2_record_has_html_page(v2_records, html_slugs)),
-        ("html_pages_have_v2_records", check_each_html_page_has_v2_record(html_slugs, v2_records_by_slug)),
+        ("html_pages_have_v2_records", check_each_html_page_has_v2_record(html_slugs, v2_records_by_slug, catalog_only_slugs)),
         ("search_index_coverage", check_search_index_coverage(catalog_tools, search_docs)),
         ("search_index_matches_inventory", check_search_index_matches_inventory(search_docs, v2_records_by_id)),
         ("relationship_references", check_relationship_references(v2_records, v2_ids)),

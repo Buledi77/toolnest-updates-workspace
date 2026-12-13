@@ -5,13 +5,26 @@ Validates that all check modules produce expected output and structure.
 """
 
 import json
+import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 REPORTS_DIR = ROOT / "reports" / "phase3"
+
+
+@pytest.fixture(scope="module", autouse=True)
+def generate_current_qa_reports():
+    """Reports are ignored build artifacts; generate them instead of relying on stale files."""
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "qa_engine.py")],
+        cwd=ROOT, text=True, capture_output=True, timeout=120,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
 
 
 def test_inventory_count_matches_catalog():
