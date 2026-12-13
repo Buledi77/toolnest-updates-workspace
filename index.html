@@ -16,6 +16,7 @@
  .hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
  .brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:1.22rem;letter-spacing:-.025em;color:var(--navy)}
  .nav{display:flex;align-items:center;gap:20px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.nav a{padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
  .nav a:hover{color:var(--navy)}
  .btn-p{background:var(--brand);color:#fff!important;padding:9px 16px;border-radius:10px;font-weight:700;font-size:.9rem;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
  .btn-p:hover{background:var(--brand-dk)}
@@ -44,7 +45,7 @@
  @media(max-width:900px){.live-res-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
  @media(max-width:580px){.live-res-grid{grid-template-columns:1fr}}
  .chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:.82rem;font-weight:600;color:var(--muted)}
- .chips a{background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:999px;transition:all .15s}
+ .chips a{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;transition:all .15s}
  .chips a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-lt)}
  .sec{padding:36px 0}
  .sec-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
@@ -54,7 +55,7 @@
  @media(max-width:860px){.cat-wrap{grid-template-columns:1fr}}
  .cat-list{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
  @media(max-width:860px){.cat-list{flex-direction:row;flex-wrap:wrap}}
- .cat-b{text-align:left;padding:9px 12px;border-radius:9px;border:0;background:transparent;color:var(--muted);font-weight:700;font-size:.88rem;cursor:pointer;transition:all .15s}
+ .cat-b{text-align:left;padding:10px 14px;border-radius:9px;border:0;background:transparent;color:var(--muted);font-weight:700;font-size:.9rem;cursor:pointer;min-height:44px;display:flex;align-items:center;transition:all .15s}
  .cat-b:hover{background:#fff;color:var(--navy)}
  .cat-b.on{background:var(--navy);color:#fff}
  .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
