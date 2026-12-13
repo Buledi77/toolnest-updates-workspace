@@ -224,7 +224,7 @@ def check_local_assets():
             content = html_file.read_text(encoding="utf-8")
             for match in asset_pattern.finditer(content):
                 asset_path = match.group(1)
-                full_path = ROOT / asset_path.lstrip("/")
+                full_path = ROOT / urlparse(asset_path).path.lstrip("/")
                 if not full_path.is_file():
                     errors.append(
                         f"{html_file.relative_to(ROOT)} references missing asset: {asset_path}"

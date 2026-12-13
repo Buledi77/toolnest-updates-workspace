@@ -268,6 +268,7 @@ def render_catalog_only_profile(record: dict, slug: str) -> str:
             '<link rel="stylesheet" href="/assets/mobile-nav.min.css">',
             '<link rel="stylesheet" href="/assets/toolnest-design-system.css">',
             '<link rel="stylesheet" href="/assets/tool-experience.css">',
+            '<link rel="stylesheet" href="/assets/profile-layout.css?v=20261213-1">',
             '<script src="/assets/mobile-nav.min.js" defer></script>',
             '<script src="/assets/js/firebase-reviews.js" defer></script>',
             '<script src="/assets/js/tool-page-reviews.js" defer></script>',
@@ -1181,6 +1182,7 @@ def generate_page(data: dict) -> str:
     html_parts.append(f'<script type="application/ld+json">{webpage_json}</script>')
     html_parts.append('<link rel="stylesheet" href="/assets/mobile-nav.min.css">')
     html_parts.append('<link rel="stylesheet" href="/assets/tool-experience.css">')
+    html_parts.append('<link rel="stylesheet" href="/assets/profile-layout.css?v=20261213-1">')
     html_parts.append('<script src="/assets/mobile-nav.min.js" defer></script>')
     html_parts.append('<meta property="og:site_name" content="ToolNest">')
     html_parts.append('<meta property="og:type" content="article">')

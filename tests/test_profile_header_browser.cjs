@@ -1,6 +1,12 @@
 /* Run against a local server: BASE_URL=http://localhost:8000 CHROME_PATH=/path/to/chromium node tests/test_profile_header_browser.cjs */
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 const puppeteer = require('puppeteer');
+
+// The original logo stylesheet contained no profile-layout import. Simulate a
+// visitor retaining that cached CSS after the site is updated.
+const oldLogoCss = fs.readFileSync(path.join(__dirname, '../assets/logo-frames.css'), 'utf8');
 
 (async () => {
   const browser = await puppeteer.launch({
@@ -9,9 +15,17 @@ const puppeteer = require('puppeteer');
     headless: true,
   });
   try {
-    for (const slug of ['adwisely', 'chatgpt', 'github-copilot', 'google-search-console', 'activecampaign']) {
+    for (const slug of ['ahrefs', 'adwisely', 'chatgpt', 'github-copilot', 'google-search-console', 'activecampaign']) {
       for (const width of [320, 360, 390, 620, 640, 768, 1440]) {
         const page = await browser.newPage();
+        await page.setRequestInterception(true);
+        page.on('request', request => {
+          if (new URL(request.url()).pathname === '/assets/logo-frames.css') {
+            request.respond({ status: 200, contentType: 'text/css', body: oldLogoCss });
+          } else {
+            request.continue();
+          }
+        });
         await page.setViewport({ width, height: 900 });
         await page.goto(`${process.env.BASE_URL || 'http://localhost:8000'}/tools/${slug}.html`, { waitUntil: 'load' });
         const result = await page.evaluate(() => {
@@ -27,7 +41,7 @@ const puppeteer = require('puppeteer');
         await page.close();
       }
     }
-    console.log('Profile header checks passed for five profiles at seven widths.');
+    console.log('Profile header checks passed for six profiles at seven widths.');
   } finally {
     await browser.close();
   }
