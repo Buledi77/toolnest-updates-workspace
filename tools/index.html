@@ -49,7 +49,7 @@
  .best { margin: 0; font-size: 0.88rem; color: var(--muted); }
  .legacy-note { margin: 0; font-size: 0.82rem; color: var(--muted); }
  .profile-pending { color: var(--muted); font-size: 0.86rem; font-weight: 600; }
- .skip { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-ink); font-size: 0.82rem; padding: 8px 10px; border-radius: 8px; }
+ .catalog-skip { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-ink); font-size: 0.82rem; padding: 8px 10px; border-radius: 8px; }
  .foot { display: flex; justify-content: space-between; align-items: center; font-size: 0.86rem; font-weight: 600; padding-top: 6px; border-top: 1px solid #f1f5f9; }
  .foot a.primary-a { color: var(--accent); }
  .foot a.sec-a { color: var(--muted); }
@@ -92,11 +92,13 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolnestai.tech/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.toolnestai.tech/tools/index.html"},{"@type":"ListItem","position":3,"name":"Software tools directory (633 listings, 153 researched profiles)","item":"https://www.toolnestai.tech/tools/index.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Software Tools: 633 Listings, 153 Researched | ToolNest","description":"Browse 633 software listings, including 153 researched ToolNest profiles. Legacy listings are identified separately and may need vendor verification.","url":"https://www.toolnestai.tech/tools/index.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.toolnestai.tech/tools/index.html"},"author":{"@type":"Organization","name":"ToolNest Editorial","url":"https://www.toolnestai.tech/editorial-policy.html"},"publisher":{"@type":"Organization","name":"ToolNest","url":"https://www.toolnestai.tech/","logo":{"@type":"ImageObject","url":"https://www.toolnestai.tech/assets/og-default.png"}},"image":"https://www.toolnestai.tech/assets/og-default.png"}</script>
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="stylesheet" href="/assets/discovery-design.css">
 </head>
 <body class="tn-directory">
  <header class="tn-hd">
  <div class="wrap tn-hd-in">
  <a class="tn-brand" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span><span class="tn-pill">633 listings</span></a>
+ <details class="directory-menu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/category/index.html">Categories</a><a href="/compare/index.html">Comparisons</a><a href="/best/index.html">Best picks</a><a href="/how-we-test.html">How we test</a></nav></details>
  <nav class="tn-nav" aria-label="Primary navigation">
  <a href="/">Home</a>
  <a href="/compare/index.html">Comparisons</a>
@@ -108,8 +110,9 @@
 
  <section class="dir-hero">
  <div class="wrap">
- <h1>Software tools directory (633 listings, 153 researched profiles)</h1>
- <p>Search by name, workflow, category, or free-tier signal. The 153 researched profiles include ToolNest fit notes; legacy listings are clearly marked.</p>
+ <span class="directory-label">THE TOOLNEST DIRECTORY</span>
+ <h1>Find software that fits.</h1>
+ <p>Search by name, workflow or category. Research status and available pricing information are shown on each listing.</p>
  <div class="controls">
  <input id="q" class="inp" type="search" placeholder="Search tools by name, category, use case, or skip-if note..." aria-label="Search tools">
  <select id="cat" class="sel" aria-label="Filter by category">
@@ -126,7 +129,7 @@
  </div>
  </section>
 
- <main><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">Software tools directory (633 listings, 153 researched profiles)</li></ol></nav>
+ <main class="directory-results wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/index.html">Tools</a></li><li aria-current="page">Directory</li></ol></nav>
  <div class="meta-bar">
  <div id="count" aria-live="polite">Showing 1-24 of 633 listings</div>
  <button id="clearBtn" class="pbtn" type="button">Reset filters</button>
@@ -179,7 +182,7 @@
  freeEl.checked = state.freeOnly;
 
  function esc(s) {
- return String(s || "").replace(/[&<>"']/g, function (c) {
+ return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
  });
  }
@@ -237,8 +240,7 @@
  list.forEach(function (tool) { if (tool.researchBacked) profileRoutes[tool.profileId] = true; });
  var profilesInResults = Object.keys(profileRoutes).length;
  countEl.textContent = "Showing " + (start + 1) + "-" + Math.min(start + PER_PAGE, total) +
- " of " + total + " listings (" + profilesInResults + " researched profiles in these results; " +
- PROFILE_COUNT + " overall)";
+ " of " + total + " listings (" + profilesInResults + " researched profiles in these results)";
 
  gridEl.innerHTML = slice.map(function (t) {
  var href = t.profileId ? "/tools/" + encodeURIComponent(t.profileId) + ".html" : "";
@@ -249,10 +251,10 @@
  var status = '<span class="profile-status ' + (t.researchBacked ? 'is-researched' : 'is-unverified') + '" title="' + esc(t.verificationStatus) + '">' + esc(t.verificationStatus) + '</span>';
  var detail = t.researchBacked
  ? '<p class="best"><strong>Best for:</strong> ' + esc(t.best || "See profile for research details.") + '</p>'
- : (t.summary && String(t.summary).toLowerCase().indexOf("software profile in ") !== 0
+ : (t.summary && String(t.summary).toLowerCase().indexOf("software profile in ") === -1
  ? '<p class="legacy-note"><strong>Catalog note (not verified):</strong> ' + esc(t.summary) + '</p>'
- : '<p class="legacy-note">Product-specific fit guidance: Not verified yet.</p>'));
- var skip = t.skipIf ? '<div class="skip"><strong>' + (t.researchBacked ? 'Skip if:' : 'Catalog fit note (not verified):') + '</strong> ' + esc(t.skipIf) + '</div>' : '';
+ : '<p class="legacy-note">Product-specific fit guidance: Not verified yet.</p>');
+ var skip = t.skipIf ? '<div class="catalog-skip"><strong>' + (t.researchBacked ? 'Skip if:' : 'Catalog fit note (not verified):') + '</strong> ' + esc(t.skipIf) + '</div>' : '';
  var ext = t.site
  ? '<a class="sec-a" href="' + esc(t.site) + '" aria-label="Visit ' + esc(t.name) + ' official site (opens in a new tab)" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>'
  : '<span class="site-unconfirmed" title="No confirmed official-site URL is listed">Official site not confirmed</span>';
