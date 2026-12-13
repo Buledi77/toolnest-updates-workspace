@@ -444,8 +444,6 @@ def run_seo_check():
     # 13. Check Tier-C indexability consistency (v2 editorial vs HTML robots)
     tier_c_tools = ["circle", "deel", "gamma", "nutshell", "quo", "survicate", "tidio"]
     tier_c_errors = []
-    from build_clean_site import load_catalog, researched
-    live_tools = researched(load_catalog())
     indexability_metrics = {}
     for html_path in ROOT.rglob("*.html"):
         relative = html_path.relative_to(ROOT).as_posix()
@@ -476,8 +474,6 @@ def run_seo_check():
                     and bool(unique_sections.get(tool_path))
                 )
             )
-            if tool not in live_tools:
-                expected_indexable = False  # unverified tools are noindex by policy
             directives = {part.strip().lower() for part in robots.split(",")}
             actual_indexable = "index" in directives and "noindex" not in directives
             if actual_indexable != expected_indexable:

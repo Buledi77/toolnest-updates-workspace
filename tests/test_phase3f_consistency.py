@@ -56,8 +56,6 @@ class TestTierCIndexability(unittest.TestCase):
         unique_sections = unique_marked_sections(metrics)
         allowlist = load_allowlist()
         redirects = redirect_sources()
-        from build_clean_site import load_catalog, researched  # noqa: E402
-        live_tools = researched(load_catalog())
 
         for tool in self.tier_c_tools:
             html_path = ROOT / "tools" / f"{tool}.html"
@@ -68,8 +66,15 @@ class TestTierCIndexability(unittest.TestCase):
             )
             self.assertIsNotNone(robots, f"{tool}: missing robots directive")
             relative = f"tools/{tool}.html"
-            # Clean-site policy (build_clean_site.py): only researched tools are indexable.
-            expected_indexable = tool in live_tools
+            expected_indexable = (
+                False
+                if relative in NOINDEX_PAGES or page_route(relative) in redirects
+                else page_route(relative) in allowlist
+                or (
+                    metrics[relative].words >= MIN_INDEXABLE_WORDS
+                    and bool(unique_sections.get(relative))
+                )
+            )
             directives = {part.strip().lower() for part in robots.group(1).split(",")}
             actual_indexable = "index" in directives and "noindex" not in directives
             self.assertEqual(
@@ -112,7 +117,7 @@ class TestShellLeakage(unittest.TestCase):
         # Exclude: digits, commas, dashes, decimals, slashes, parens, spaces followed by price words
         pattern = re.compile(
             r"(?<!\w)\$([1-9])(?!\d|,|[\u2013\u2014\u2012\u2015\-]|\.\d|/|\)|"
-            r"\s*(?:month|mo|yr|year|per|each|usd|seat|user|a\s|for\s|at\s|·))"
+            r"\s*(?:month|mo|yr|year|per|each|usd|seat|user|a\s|for\s|at\s))"
         )
         for html_file in ROOT.rglob("*.html"):
             if ".git" in html_file.parts:

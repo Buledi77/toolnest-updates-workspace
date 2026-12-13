@@ -18,19 +18,6 @@ import pytest
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-
-import sys as _sys
-from pathlib import Path as _Path
-_sys.path.insert(0, str(_Path(__file__).resolve().parent.parent / "scripts"))
-from build_clean_site import load_catalog as _cat, researched as _res  # noqa: E402
-
-
-def _live_tools(paths):
-    """Batch-A tools only count when they are researched (live) under build_clean_site."""
-    live = _res(_cat())
-    return {p for p in paths if p.rsplit("/", 1)[-1].removesuffix(".html") in live}
-
-
 def _find_noindex_pages():
     """Return a set of relative paths (e.g. 'tools/foo.html') that contain noindex."""
     noindex = set()
@@ -119,7 +106,6 @@ class TestNoindexNotInSitemap:
             'tools/heygen.html',
             'tools/ideogram.html',
         }
-        batch_a = _live_tools(batch_a)
         wrongly_noindex = batch_a & noindex
         assert not wrongly_noindex, (
             f"Batch A tools should be indexable but have noindex: "
@@ -159,7 +145,6 @@ class TestNoindexNotInSitemap:
             '/tools/heygen.html',
             '/tools/ideogram.html',
         }
-        batch_a_paths = _live_tools(batch_a_paths)
         missing = batch_a_paths - sitemap_urls
         assert not missing, (
             f"Batch A tools missing from sitemap.xml: "
