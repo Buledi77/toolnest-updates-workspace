@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import tool_page_ux  # noqa: E402
 import regenerate_tool_profiles  # noqa: E402
+from stylesheet_contract import loads_stylesheet  # noqa: E402
 
 
 class FirebaseReviewsContractTests(unittest.TestCase):
@@ -87,7 +88,7 @@ class FirebaseReviewsContractTests(unittest.TestCase):
 
     def test_homepage_typeahead_is_keyboard_accessible_and_shared_styles_load(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn('/assets/tool-experience.css', html)
+        self.assertTrue(loads_stylesheet(html, '/assets/tool-experience.css'))
         self.assertIn('aria-autocomplete="list"', html)
         self.assertIn('aria-controls="tn-hero-sug"', html)
         self.assertIn("ArrowDown", html)

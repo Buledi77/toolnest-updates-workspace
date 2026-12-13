@@ -3,6 +3,7 @@
 
 import sys
 import tempfile
+import warnings
 import unittest
 from pathlib import Path
 
@@ -54,7 +55,11 @@ class StrictHeadTests(unittest.TestCase):
     def test_unclosed_meta_reported(self):
         bad = HEAD.replace('content="A test page description that is long enough.">',
                            'content="A test page description that is long enough."')
-        errors = self._errors(page(bad))
+        # The malformed fixture intentionally causes an html5lib parser warning.
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            errors = self._errors(page(bad))
+        self.assertTrue(any("Coercing non-XML name" in str(w.message) for w in caught))
         # html5lib swallows the following <link> into the unclosed meta, so the
         # missing-canonical error is the correct observable symptom.
         self.assertTrue(any("canonical" in e for e in errors), errors)

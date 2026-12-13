@@ -1,0 +1,5 @@
+# Dependencies used by the repository's Python QA suite.
+pytest==9.2.0
+html5lib==1.1
+lxml==6.2.1
+playwright==1.66.0

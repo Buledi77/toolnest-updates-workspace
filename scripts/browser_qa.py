@@ -17,6 +17,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import os
 import socket
 import sys
 import threading
@@ -304,7 +305,8 @@ def run_browser_qa(pages=None, sample=None, output_path=None):
     }
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        browser_path = os.environ.get("TOOLNEST_CHROMIUM_PATH")
+        browser = p.chromium.launch(headless=True, **({"executable_path": browser_path} if browser_path else {}))
 
         for page_info in pages:
             page_result = {

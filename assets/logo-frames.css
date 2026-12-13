@@ -1,3 +1,5 @@
+@import url("/assets/profile-layout.css");
+
 /* Product logos only. Keep the complete mark visible and give every frame
    consistent breathing room; ToolNest's own wordmark is intentionally excluded. */
 :is(.tico,.tool-logo,.pp-logo,.pp-alt-logo,.tn-pro-logo,.tn-pro-mini,.tc-logo,.cc-logo,.rc-logo,.tile.has-logo,.lk-ic):has(> img[src*="/assets/logos/"]) {

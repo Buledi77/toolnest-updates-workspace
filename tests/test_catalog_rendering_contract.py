@@ -21,6 +21,7 @@ CATALOG_PATH = ROOT / "data" / "tools-v1.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from tool_page_ux import profile_page_slug
+from stylesheet_contract import loads_stylesheet
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 REQUIRED_FIELDS = ("id", "name", "cat", "site", "best", "category")
@@ -325,7 +326,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
         ] + [ROOT / "tools" / f"{slug}.html" for slug in routes]
         for page_path in pages:
             html = page_path.read_text(encoding="utf-8")
-            if '/assets/toolnest-design-system.css' not in html:
+            if not loads_stylesheet(html, '/assets/toolnest-design-system.css'):
                 problems.append(f"{page_path.relative_to(ROOT)}: shared design system not loaded")
             if '/assets/toolnest-mark.svg' not in html:
                 problems.append(f"{page_path.relative_to(ROOT)}: canonical ToolNest brand mark missing")
@@ -388,7 +389,7 @@ class CatalogRenderingContractTests(unittest.TestCase):
         ]
         missing_styles = [
             page.name for page in table_pages
-            if stylesheet not in page.read_text(encoding="utf-8")
+            if not loads_stylesheet(page.read_text(encoding="utf-8"), stylesheet)
         ]
         css = (ROOT / "assets" / "comparison-responsive.css").read_text(encoding="utf-8")
         logo_script = (ROOT / "assets" / "js" / "comparison-logos.js").read_text(encoding="utf-8")
