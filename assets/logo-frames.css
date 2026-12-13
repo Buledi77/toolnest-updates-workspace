@@ -1,0 +1,82 @@
+/* Product logos only. Keep the complete mark visible and give every frame
+   consistent breathing room; ToolNest's own wordmark is intentionally excluded. */
+:is(.tico,.tool-logo,.pp-logo,.pp-alt-logo,.tn-pro-logo,.tn-pro-mini,.tc-logo,.cc-logo,.rc-logo,.tile.has-logo,.lk-ic):has(> img[src*="/assets/logos/"]) {
+  box-sizing:border-box;
+  overflow:hidden;
+  background:#fff;
+}
+:is(.tico,.tool-logo,.pp-logo,.pp-alt-logo,.tn-pro-logo,.tn-pro-mini,.tc-logo,.cc-logo,.rc-logo,.tile.has-logo,.lk-ic) > img[src*="/assets/logos/"] {
+  display:block !important;
+  position:static !important;
+  inset:auto !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  max-height:100% !important;
+  box-sizing:border-box !important;
+  padding:14% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  background:transparent !important;
+  border-radius:inherit;
+}
+/* Small alternative icons need a little less inset to remain legible. */
+:is(.tn-pro-mini,.tc-logo,.rc-logo) > img[src*="/assets/logos/"] { padding:12% !important; }
+/* Comparison heroes sit on dark backgrounds; a neutral frame keeps dark marks visible. */
+.vsbar .plate > a:has(> img[src*="/assets/logos/"]) {
+  display:grid;
+  place-items:center;
+  width:72px;
+  height:72px;
+  padding:9px;
+  box-sizing:border-box;
+  background:#fff;
+  border:1px solid #e2e9e4;
+  border-radius:15px;
+  overflow:hidden;
+}
+.vsbar .plate > a > img[src*="/assets/logos/"],
+.vsbar .plate > img[src*="/assets/logos/"] {
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  box-sizing:border-box;
+  object-fit:contain;
+  object-position:center;
+}
+.vsbar .plate > img[src*="/assets/logos/"] {
+  width:72px;
+  height:72px;
+  padding:9px;
+  background:#fff;
+  border:1px solid #e2e9e4;
+  border-radius:15px;
+}
+@media(max-width:600px){
+  .vsbar .plate > a:has(> img[src*="/assets/logos/"]),
+  .vsbar .plate > img[src*="/assets/logos/"] {width:58px;height:58px;padding:7px;border-radius:12px}
+}
+/* Comparison logos load lazily: layer them over the initials until loaded,
+   rather than creating a second grid row inside the small frame. */
+.comparison-card .cc-logo {position:relative}
+.comparison-card .cc-logo > img[src*="/assets/logos/"] {position:absolute !important;inset:0 !important}
+/* The decision engine uses the image itself as the frame. */
+img.de-card-logo[src*="/assets/logos/"] {
+  box-sizing:border-box;
+  padding:6px;
+  border:1px solid #e2e9e4;
+  background:#fff;
+  object-fit:contain;
+  object-position:center;
+}
+/* A few editorial guides place a product mark inline rather than in a tile. */
+p > img[src*="/assets/logos/"] {
+  box-sizing:border-box;
+  padding:6px;
+  background:#fff;
+  border:1px solid #e2e9e4;
+  object-fit:contain;
+  object-position:center;
+}
