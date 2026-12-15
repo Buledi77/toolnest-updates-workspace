@@ -444,8 +444,8 @@ def main():
     print("=" * 60)
 
     v1 = load(V1)
-    tools = (v1 if isinstance(v1,list) else v1.get("tools", [])
-    tools_map = {t["id"]: t for t in tools}
+    tools = (v1 if isinstance(v1,list) else v1.get("tools", []))
+    tools_map = {t["id"]: t for t in tools if isinstance(t, dict) and t.get("id")}
 
     updated = 0
     verified = 0

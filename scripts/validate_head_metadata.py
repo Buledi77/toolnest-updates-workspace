@@ -30,6 +30,8 @@ from __future__ import annotations
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+
+from content_metrics import iter_source_html
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -234,7 +236,7 @@ def validate_file(path: Path, root: Path) -> list[str]:
 
 
 def iter_html_files(root: Path):
-    for path in sorted(root.rglob("*.html")):
+    for path in sorted(iter_source_html(root)):
         if path.name == "googlef7f3d54afb5d5344.html":
             continue  # plain-text verification file, not a page
         if set(path.relative_to(root).parts) & SKIP_DIRS:

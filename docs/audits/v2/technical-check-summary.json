@@ -1,0 +1,49 @@
+{
+  "json_files_parsed": 537,
+  "json_parse_errors": [],
+  "redirect_count": 387,
+  "duplicate_redirect_sources": {},
+  "render_routes": 853,
+  "render_attempts": 1706,
+  "render_failures": 0,
+  "horizontal_overflow_detections": 0,
+  "routes_with_page_errors": {
+    "alternatives/chatgpt-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "alternatives/claude-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "alternatives/clickup-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "alternatives/gemini-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "alternatives/monday-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "alternatives/notion-alternatives.html": [
+      "dataLayer is not defined"
+    ],
+    "assets/price-and-limit-changes/embed/seo-calculator.html": [
+      "Expected property name or '}' in JSON at position 708 (line 1 column 709)"
+    ],
+    "best/best-writing-tools.html": [
+      "dataLayer is not defined"
+    ],
+    "tools/automation-budget-estimator.html": [
+      "Invalid or unexpected token"
+    ],
+    "tools/seo-cost-calculator.html": [
+      "Expected property name or '}' in JSON at position 708 (line 1 column 709)"
+    ],
+    "tools/stack-analyzer.html": [
+      "Invalid or unexpected token"
+    ],
+    "tools/workflow-explorer.html": [
+      "Invalid or unexpected token"
+    ]
+  },
+  "browser_scope": "single Chromium engine; local checked-out HTML; third-party requests/all writes blocked; 60ms post-load observation; no exhaustive interaction or production validity claim"
+}

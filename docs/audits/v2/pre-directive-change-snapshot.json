@@ -1,0 +1,42 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "d5fe8329acf3e5f1add465a18cd89d0f5874df612151aaf3807bba00c42e0af4",
+    "origin": "pre-directive unmerged change; no further production implementation in Stage 1"
+  },
+  {
+    "path": "compare/index.html",
+    "sha256": "d30ba01425f03ea864841a57ade5cc7cbc10c3aee6dda720b3441bc716ea1865",
+    "origin": "pre-directive unmerged change; no further production implementation in Stage 1"
+  },
+  {
+    "path": "scripts/browser_qa.py",
+    "sha256": "594170537e6363e5f637c1e5db45a52f55ac2d36bad4a21311284f5bcbf6730b",
+    "origin": "pre-directive unmerged change; no further production implementation in Stage 1"
+  },
+  {
+    "path": "scripts/site_audit.py",
+    "sha256": "b4b396c7740e6ddb7905b7a2561c62490cd3921d69e15170539a1b0afd156666",
+    "origin": "pre-directive unmerged change; no further production implementation in Stage 1"
+  },
+  {
+    "path": "tools/index.html",
+    "sha256": "f784fbab3a19d9b36fdd5409754389b72aa5213f4140770058100f10c9707d5a",
+    "origin": "pre-directive unmerged change; no further production implementation in Stage 1"
+  },
+  {
+    "path": ".github/workflows/buyer-discovery.yml",
+    "sha256": "88456c8840a39f18ba499c787d3780981f4776d84f225bada2186b76e6d1359c",
+    "origin": "pre-directive unmerged new file"
+  },
+  {
+    "path": "assets/js/comparison-picker.js",
+    "sha256": "cf34d7a6cec95d273a214afb6a5a06ba92d12746027b45a3918c94ec2c7d7058",
+    "origin": "pre-directive unmerged new file"
+  },
+  {
+    "path": "tests/test_buyer_discovery_browser.py",
+    "sha256": "e4c36d86e15973a47b1ce8174433a200e2234c839f3fa1c216329d7622b1bafa",
+    "origin": "pre-directive unmerged new file"
+  }
+]

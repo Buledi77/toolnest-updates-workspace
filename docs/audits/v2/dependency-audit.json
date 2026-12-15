@@ -1,0 +1,92 @@
+{
+  "root": {
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 28,
+        "dev": 0,
+        "optional": 0,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 27
+      }
+    },
+    "vulnerabilities": {},
+    "error": null
+  },
+  "functions": {
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 1,
+        "critical": 0,
+        "total": 1
+      },
+      "dependencies": {
+        "prod": 148,
+        "dev": 0,
+        "optional": 59,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 206
+      }
+    },
+    "vulnerabilities": {
+      "websocket-driver": {
+        "name": "websocket-driver",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1251590,
+            "name": "websocket-driver",
+            "dependency": "websocket-driver",
+            "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+            "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
+            "severity": "high",
+            "cwe": [
+              "CWE-248"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<0.8.3"
+          },
+          {
+            "source": 1251591,
+            "name": "websocket-driver",
+            "dependency": "websocket-driver",
+            "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+            "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
+            "severity": "high",
+            "cwe": [
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<0.8.3"
+          }
+        ],
+        "effects": [],
+        "range": "<=0.8.2",
+        "nodes": [
+          "node_modules/websocket-driver"
+        ],
+        "fixAvailable": true
+      }
+    },
+    "error": null
+  }
+}

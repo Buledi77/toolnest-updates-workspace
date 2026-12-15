@@ -94,8 +94,15 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="stylesheet" href="/assets/discovery-design.css">
 <link rel="stylesheet" href="/assets/logo-frames.css">
+<style id="tn-directory-accessibility">
+.directory-skip{position:fixed;top:8px;left:12px;z-index:1000;padding:12px 18px;background:#0b2220;color:#fff;border-radius:8px;transform:translateY(-160%)}
+.directory-skip:focus{transform:translateY(0)}
+#directory-search{scroll-margin-top:80px}
+.controls .chk{min-height:44px}
+</style>
 </head>
-<body class="tn-directory">
+<body class="tn-directory" id="top">
+ <a class="directory-skip" href="#directory-search">Skip to search and filters</a>
  <header class="tn-hd">
  <div class="wrap tn-hd-in">
  <a class="tn-brand" href="/"><img class="tn-brand-mark" src="/assets/toolnest-mark.svg" width="34" height="34" alt="" aria-hidden="true"><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span><span class="tn-pill">633 listings</span></a>
@@ -109,7 +116,7 @@
  </div>
  </header>
 
- <section class="dir-hero">
+ <section class="dir-hero" id="directory-search" tabindex="-1">
  <div class="wrap">
  <span class="directory-label">THE TOOLNEST DIRECTORY</span>
  <h1>Find software that fits.</h1>
@@ -125,7 +132,8 @@
  <option value="cat">Sort: Category</option>
  <option value="price">Sort: Lowest starting price</option>
  </select>
- <label class="chk"><input id="freeOnly" type="checkbox"> Free tier only</label>
+ <label class="chk"><input id="freeOnly" type="checkbox"> Source-checked free tier</label>
+ <label class="chk"><input id="researchOnly" type="checkbox"> Research-backed only</label>
  </div>
  </div>
  </section>
@@ -156,6 +164,7 @@
  cat: params.get("cat") || "All",
  sort: params.get("sort") || "az",
  freeOnly: params.get("free") === "1",
+ researchOnly: params.get("research") === "1",
  page: Math.max(1, parseInt(params.get("page") || "1", 10) || 1)
  };
 
@@ -163,6 +172,7 @@
  var catEl = document.getElementById("cat");
  var sortEl = document.getElementById("sort");
  var freeEl = document.getElementById("freeOnly");
+ var researchEl = document.getElementById("researchOnly");
  var gridEl = document.getElementById("grid");
  var countEl = document.getElementById("count");
  var pagerEl = document.getElementById("pager");
@@ -177,10 +187,12 @@
  });
  if (state.cat !== "All" && CATS.indexOf(state.cat) === -1) state.cat = "All";
 
+ if (["az", "za", "cat", "price"].indexOf(state.sort) === -1) state.sort = "az";
  qEl.value = state.q;
  catEl.value = state.cat;
  sortEl.value = state.sort;
  freeEl.checked = state.freeOnly;
+ researchEl.checked = state.researchOnly;
 
  function esc(s) {
  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -207,6 +219,7 @@
  var list = TOOLS.filter(function (t) {
  if (state.cat && state.cat !== "All" && t.cat !== state.cat) return false;
  if (state.freeOnly && !hasVerifiedFreeTier(t)) return false;
+ if (state.researchOnly && !t.researchBacked) return false;
  if (!q) return true;
  var hay = [t.name, t.id, t.cat, t.best, t.skipIf, t.summary].join(" ").toLowerCase();
  return hay.indexOf(q) >= 0;
@@ -222,11 +235,24 @@
  return list;
  }
 
+ function syncUrl() {
+ var next = new URLSearchParams(window.location.search);
+ ["q", "cat", "sort", "free", "research", "page"].forEach(function (key) { next.delete(key); });
+ if (state.q) next.set("q", state.q);
+ if (state.cat !== "All") next.set("cat", state.cat);
+ if (state.sort !== "az") next.set("sort", state.sort);
+ if (state.freeOnly) next.set("free", "1");
+ if (state.researchOnly) next.set("research", "1");
+ if (state.page > 1) next.set("page", String(state.page));
+ var query = next.toString();
+ window.history.replaceState(null, "", window.location.pathname + (query ? "?" + query : "") + window.location.hash);
+ }
  function render() {
  var list = filteredList();
  var total = list.length;
  var pages = Math.max(1, Math.ceil(total / PER_PAGE));
  if (state.page > pages) state.page = 1;
+ syncUrl();
  var start = (state.page - 1) * PER_PAGE;
  var slice = list.slice(start, start + PER_PAGE);
 
@@ -301,9 +327,10 @@
  catEl.addEventListener("change", function () { state.cat = catEl.value; state.page = 1; render(); });
  sortEl.addEventListener("change", function () { state.sort = sortEl.value; state.page = 1; render(); });
  freeEl.addEventListener("change", function () { state.freeOnly = freeEl.checked; state.page = 1; render(); });
+ researchEl.addEventListener("change", function () { state.researchOnly = researchEl.checked; state.page = 1; render(); });
  clearBtn.addEventListener("click", function () {
- state.q = ""; state.cat = "All"; state.sort = "az"; state.freeOnly = false; state.page = 1;
- qEl.value = ""; catEl.value = "All"; sortEl.value = "az"; freeEl.checked = false;
+ state.q = ""; state.cat = "All"; state.sort = "az"; state.freeOnly = false; state.researchOnly = false; state.page = 1;
+ qEl.value = ""; catEl.value = "All"; sortEl.value = "az"; freeEl.checked = false; researchEl.checked = false;
  render();
  });
 

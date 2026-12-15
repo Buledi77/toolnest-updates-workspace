@@ -156,3 +156,11 @@ def section_name(path: Path) -> str:
 
 def page_route(relative: str) -> str:
     return "/" if relative == "index.html" else f"/{relative}"
+
+
+def iter_source_html(root):
+    """Enumerate source HTML without counting deploy copies or dependency fixtures."""
+    root = Path(root)
+    excluded = {'.git', 'node_modules', '.venv', 'venv', 'dist', 'build', '.vercel', '.cache'}
+    return (path for path in root.rglob('*.html')
+            if not excluded.intersection(path.relative_to(root).parts))

@@ -1,0 +1,47 @@
+{
+  "audit_reference": "docs/audits/v2/FORENSIC-AUDIT.md",
+  "implementation_scope": "Local correctness, evidence safety and release hardening; not entire master project completion",
+  "tests": {
+    "passed": 555,
+    "subtests_passed": 11,
+    "command": "python -m pytest -q",
+    "evidence_scope": "local environment with compatible Chromium and native libraries",
+    "final_rerun": "555 passed, 11 subtests passed in 44.36s"
+  },
+  "runtime_validation": {
+    "html_pages": 853,
+    "javascript_blocks_and_files": 552,
+    "json_data_islands": 2439,
+    "python_sources": 194,
+    "errors": []
+  },
+  "artifact_browser_smoke": {
+    "routes": 853,
+    "observations": 1706,
+    "failures": 0,
+    "scope": "local initial render; writes/external requests blocked; Chromium 390px/1440px"
+  },
+  "functions_dependency_audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 148,
+      "dev": 0,
+      "optional": 59,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 206
+    }
+  },
+  "production_deployed": false,
+  "live_database_verified": false,
+  "new_product_verifications_awarded": 0,
+  "catalogue_content_unchanged": true,
+  "known_runtime_engine_warning": "Existing Firebase database dependencies declare Node >=24.12.0 while functions engine is 22; requires supported-cloud-runtime/dependency compatibility review before backend release."
+}

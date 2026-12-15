@@ -15,13 +15,14 @@ Evidence status mapping for scoring:
   official_source_conflict -> CONFLICTING_SOURCES (lowers confidence significantly)
   official_source_unavailable -> UNKNOWN
   disputed           -> CONFLICTING_SOURCES
-  needs_review       -> EDITORIAL_ASSESSMENT (treated as moderate until reviewed)
+  needs_review       -> UNKNOWN (awaits independent review)
 """
 
 import hashlib
 import json
 import sys
 from pathlib import Path
+from datetime import date
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS_PATH = ROOT / "data" / "tools-v1.json"
@@ -71,9 +72,18 @@ def build_evidence_map(ledger):
         elif status in ("official_source_conflict", "disputed"):
             scoring_state = "CONFLICTING_SOURCES"
         elif status == "needs_review":
-            scoring_state = "EDITORIAL_ASSESSMENT"
+            scoring_state = "UNKNOWN"
         else:
             scoring_state = "UNKNOWN"
+
+        if scoring_state == "VERIFIED_MATCH":
+            try:
+                checked = date.fromisoformat(claim.get("verified_at") or "")
+                expires = date.fromisoformat(stale_after or "")
+                if not checked <= date.today() < expires:
+                    scoring_state = "UNKNOWN"
+            except (ValueError, TypeError):
+                scoring_state = "UNKNOWN"
 
         summary = {
             "claim_id": claim_id,
@@ -197,7 +207,10 @@ def build_bundle():
         except Exception:
             pass
 
-    tools = tools_data.get("tools", [])
+    rows = tools_data if isinstance(tools_data, list) else tools_data.get("tools", [])
+    tools = [row for row in rows if isinstance(row, dict) and row.get("id")]
+    if len({row["id"] for row in tools}) != len(tools):
+        raise ValueError("Duplicate authoritative tool IDs in decision bundle inputs")
     evidence_map = build_evidence_map(ledger)
 
     bundle_tools = []

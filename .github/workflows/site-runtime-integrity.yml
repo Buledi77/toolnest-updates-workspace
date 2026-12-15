@@ -1,0 +1,54 @@
+name: Site runtime and release artifact
+on:
+  pull_request:
+    paths:
+      - '**.html'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'data/**'
+      - 'functions/**'
+      - 'vercel.json'
+      - '.vercelignore'
+      - '.github/workflows/**'
+permissions:
+  contents: read
+jobs:
+  release-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements-qa.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Parse all public script and JSON islands and Python tooling
+        run: python scripts/validate_site_runtime.py
+      - name: Check offline catalogue identity and review policy
+        run: |
+          python scripts/build_catalogue_verification.py --check
+          python -m pytest -q tests/test_catalogue_verification.py
+      - name: Assemble a fresh public artifact
+        run: |
+          python scripts/build_decision_engine_data.py
+          python scripts/validate_bundle_freshness.py
+          python scripts/build_public_artifact.py
+      - name: Render every built page at mobile and desktop sizes
+        run: python scripts/smoke_public_artifact.py
+      - name: Regression tests
+        run: python -m pytest -q tests/test_runtime_integrity.py tests/test_buyer_discovery_browser.py
+      - name: Retain route coverage evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-artifact-smoke
+          path: reports/public-artifact-smoke.json
+      - name: Backend syntax and known high-severity dependency check
+        run: |
+          node --check functions/index.js
+          npm audit --package-lock-only --audit-level=high --prefix functions

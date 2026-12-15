@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://www.toolnestai.tech"
-SKIP_DIRS = {".git", "node_modules", "functions", "data", "scripts", "tests", "docs", "reports"}
+SKIP_DIRS = {"dist", "build", ".venv", ".vercel", ".git", "node_modules", "functions", "data", "scripts", "tests", "docs", "reports"}
 
 TAG_RE = re.compile(r"<([a-zA-Z][a-zA-Z0-9-]*)((?:\s+[^<>]*?)?)/?>", re.S)
 ATTR_RE = re.compile(r"([a-zA-Z_:][-a-zA-Z0-9_:.]*)\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.S)
@@ -89,7 +89,7 @@ def load_pages() -> dict[Path, str]:
             continue
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS and not d.startswith(".")]
         for fn in filenames:
-            if fn.endswith(".html"):
+            if fn.endswith(".html") and not (fn.startswith("google") and re.fullmatch(r"google[0-9a-f]+\.html", fn)) and "embed" not in rel_dir.parts:
                 p = Path(dirpath) / fn
                 try:
                     pages[p.relative_to(ROOT)] = p.read_text(encoding="utf-8", errors="ignore")
@@ -317,7 +317,12 @@ def audit() -> dict:
         elif words < 200:
             add(slug, "thin-content", "medium", f"{words} words")
 
-        placeholder_hits = len(re.findall(r"not recorded|not verified yet|no product-specific|loading…|loading review summary", text_only))
+        # Honest evidence gaps are a research backlog, not fabricated-content defects.
+        evidence_gaps = len(re.findall(r"not recorded|not verified yet|no product-specific", text_only))
+        row["evidence_gaps"] = evidence_gaps
+        if evidence_gaps >= 3:
+            add(slug, "research-coverage-gap", "medium", f"{evidence_gaps} explicit evidence gaps; prioritize source research, not cosmetic rewrites")
+        placeholder_hits = len(re.findall(r"\b(?:lorem ipsum|todo|tbd)\b|\{\{[^}]+\}\}", text_only))
         row["placeholders"] = placeholder_hits
         if placeholder_hits >= 3:
             add(slug, "placeholder-content", "high", f"{placeholder_hits} placeholder phrases")

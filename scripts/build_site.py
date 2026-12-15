@@ -12,6 +12,8 @@ from datetime import date
 from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
+
+from content_metrics import iter_source_html
 from urllib.parse import urlparse
 
 from content_metrics import measure, section_name, unique_marked_sections
@@ -2120,7 +2122,7 @@ def main() -> None:
     allowlist = load_allowlist()
     researched_tool_slugs = researched_tool_page_slugs()
     metrics = {}
-    for path in sorted(ROOT.rglob("*.html")):
+    for path in sorted(iter_source_html(ROOT)):
         relative = path.relative_to(ROOT).as_posix()
         if ".git" not in path.parts and relative not in {"404.html", *SKIP_PAGES}:
             content = path.read_text(encoding="utf-8")
@@ -2138,7 +2140,7 @@ def main() -> None:
     pages = []
     used_titles: set[str] = set()
     used_descriptions: set[str] = set()
-    for path in sorted(ROOT.rglob("*.html")):
+    for path in sorted(iter_source_html(ROOT)):
         if ".git" in path.parts or path.relative_to(ROOT).as_posix() in SKIP_PAGES:
             continue
         content = path.read_text(encoding="utf-8")
@@ -2232,6 +2234,8 @@ def main() -> None:
         cwd=ROOT,
         check=True,
     )
+
+    subprocess.run(["python3", str(ROOT / "scripts/validate_site_runtime.py")], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":

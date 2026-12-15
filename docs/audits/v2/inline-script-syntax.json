@@ -1,0 +1,23 @@
+{
+  "scripts_checked": 542,
+  "errors": [
+    {
+      "path": "tools/automation-budget-estimator.html",
+      "script_index": 7,
+      "error": "Invalid or unexpected token",
+      "location": "tools/automation-budget-estimator.html:script-7:48\n var toolIds = zapier • make • n8n • ifttt;\n                      \n"
+    },
+    {
+      "path": "tools/stack-analyzer.html",
+      "script_index": 6,
+      "error": "Invalid or unexpected token",
+      "location": "tools/stack-analyzer.html:script-6:268\n var exampleIds = notion • canva • grammarly • semrush;\n                         \n"
+    },
+    {
+      "path": "tools/workflow-explorer.html",
+      "script_index": 6,
+      "error": "Invalid or unexpected token",
+      "location": "tools/workflow-explorer.html:script-6:9\n \"candidate_tools\": grammarly • quillbot • prowritingaid • hemingway • writesonic,\n                              \n"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ from build_site import (  # noqa: E402
     MIN_INDEXABLE_WORDS, ROOT as SCRIPT_ROOT, SKIP_PAGES, page_route,
 )
 from content_metrics import measure, unique_marked_sections  # noqa: E402
+from content_metrics import iter_source_html
 
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
@@ -32,7 +33,7 @@ def indexable_paths() -> set[str]:
     allow = json.loads((ROOT / "data" / "index-allowlist.json").read_text(encoding="utf-8"))
     allow_set = set(allow.get("paths", [])) if isinstance(allow, dict) else set(allow)
     metrics = {}
-    for path in SCRIPT_ROOT.rglob("*.html"):
+    for path in iter_source_html(SCRIPT_ROOT):
         rel = path.relative_to(SCRIPT_ROOT).as_posix()
         if ".git" not in path.parts and rel not in {"404.html", *SKIP_PAGES}:
             metrics[rel] = measure(path.read_text(encoding="utf-8"))

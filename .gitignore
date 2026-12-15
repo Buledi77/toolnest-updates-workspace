@@ -74,3 +74,6 @@ node_modules/
 .env
 assets/js/firebase-config.js
 data/staging/tinyfish/
+
+# Generated public deploy artifact
+/dist/

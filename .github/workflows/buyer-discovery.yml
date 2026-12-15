@@ -1,0 +1,30 @@
+name: Buyer discovery regressions
+
+on:
+  pull_request:
+    paths:
+      - "tools/index.html"
+      - "compare/**"
+      - "assets/**"
+      - "scripts/regenerate_tools_index.py"
+      - "tests/test_buyer_discovery_browser.py"
+      - ".github/workflows/buyer-discovery.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  browser-regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install QA dependencies
+        run: python -m pip install -r requirements-qa.txt
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Check buyer journeys on mobile and desktop
+        run: python -m pytest -q tests/test_buyer_discovery_browser.py

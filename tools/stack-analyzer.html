@@ -396,7 +396,7 @@
 
  var TOOLS_URL = "/data/tools-v1.json";
  var tools = [];
- var selected = {};
+ var selected = Object.create(null);
  var activeCat = "all";
  var searchQuery = "";
 
@@ -426,8 +426,9 @@
  tools = rows.filter(function(tool){return tool && tool.id;});
  tools.sort(function(a,b){return a.name.localeCompare(b.name);});
  buildCatFilter();
- renderToolList();
  restoreUrlState();
+ renderSelected();
+ renderToolList();
  }).catch(function(e){
  elToolList.innerHTML = '<div class="sa-empty"><p>Error loading tool data.</p></div>';
  console.error("Failed to load tools:", e);
@@ -657,7 +658,7 @@ function getBillingLabelUnit(t){
  if(exampleBtn){
  exampleBtn.addEventListener("click", function(){
  // Load an illustrative example stack
- var exampleIds = notion • canva • grammarly • semrush;
+ var exampleIds = ["notion", "canva", "grammarly", "semrush"];
  for(var i=0;i<exampleIds.length;i++){
  selected[exampleIds[i]] = true;
  }
@@ -944,7 +945,7 @@ function getBillingLabelUnit(t){
  if(params.has("tools")){
  var ids = params.get("tools").split(",").map(function(s){return s.trim();}).filter(Boolean);
  for(var i=0;i<ids.length;i++){
- selected[ids[i]] = true;
+ if(tools.some(function(tool){return tool.id === ids[i];})) selected[ids[i]] = true;
  }
  renderSelected();
  renderToolList();

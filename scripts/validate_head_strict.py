@@ -18,6 +18,8 @@ Usage: python scripts/validate_head_strict.py
 from __future__ import annotations
 
 from pathlib import Path
+
+from content_metrics import iter_source_html
 from urllib.parse import urlsplit
 import warnings
 
@@ -108,7 +110,7 @@ def validate_file(path: Path, root: Path) -> list[str]:
 
 
 def iter_html(root: Path):
-    for path in sorted(root.rglob("*.html")):
+    for path in sorted(iter_source_html(root)):
         if path.name in SKIP_FILES or set(path.relative_to(root).parts) & SKIP_DIRS:
             continue
         yield path
