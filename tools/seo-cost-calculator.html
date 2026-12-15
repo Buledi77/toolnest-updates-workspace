@@ -154,9 +154,9 @@
 <p>For 5 sites and 500 tracked keywords on annual billing, the cheapest fitting plans from the current ledger are:</p>
 <table class="p-pricing-table"><caption class="sr">Cheapest fitting plan by tool</caption>
 <thead><tr><th scope="col">Tool</th><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Limit that binds first</th></tr></thead>
-<tbody><tr><th scope="row">Semrush</th><td>SEO</td><td>$117.33/mo equivalent</td><td>sites</td></tr>
-<tr><th scope="row">Moz Pro</th><td>Medium</td><td>$143/mo equivalent</td><td>none at this usage</td></tr>
-<tr><th scope="row">Ahrefs</th><td colspan="3">No verified plan fits 5 sites / 500 keywords on the published limits; check the official site.</td></tr></tbody></table>
+<tbody><tr><th scope=row>Semrush</th><td colspan=3>No verified plan fits 5 sites / 500 keywords on the published limits; check the official site.</td></tr>
+<tr><th scope=row>Moz Pro</th><td>Medium</td><td>$143/mo equivalent</td><td>none at this usage</td></tr>
+<tr><th scope=row>Ahrefs</th><td colspan=3>No verified plan fits 5 sites / 500 keywords on the published limits; check the official site.</td></tr></tbody></table>
 </section>
 <section class="p-sec"><h2>Calculate your own fit</h2>
 <form class="p-feats" id="calc">
@@ -182,31 +182,8 @@
 <p class="tn-related-links"><a href="/#picker">Find a tool for my workflow</a> · <a href="/how-we-test.html">How we assess tools</a></p>
 </section>
 </main>
-<script id="ledger-data" type="application/json">{"semrush":{"plans":[{"name":"Free","monthly_usd":0,"projects":1,"reports_per_day":10},{"name":"SEO","monthly_usd":139,"annual_monthly_equivalent_usd":117.33,"websites":5,"daily_tracked_keywords":500},{"name":"Starter","monthly_usd":199,"annual_monthly_equivalent_usd":165.17,"websites":5,"daily_tracked_keywords":500,"daily_ai_prompts":50},{"name":"Pro+","monthly_usd":299,"annual_monthly_equivalent_usd":248.17,"websites":15,"daily_tracked_keywords":1500,"daily_ai_prompts":100},{"name":"Advanced","price":"custom","websites":"40+","daily_tracked_keywords":"5000+","daily_ai_prompts":"official sources conflict: pricing page says unlimited; Knowledge Base says 200"}],"verified_at":"2026-11-18","sources":{'id': 'semrush-pricing', 'url': 'https://www.semrush.com/pricing/'},"status":"needs_review"},"moz-pro":{"plans":{'name': 'Standard', 'monthly_usd': 99, 'annual_monthly_equivalent_usd': 79, 'tracked_sites': 3, 'tracked_keywords': 300, 'pages_crawled_monthly': 400000} • {'name': 'Medium', 'monthly_usd': 179, 'annual_monthly_equivalent_usd': 143, 'tracked_sites': 10, 'tracked_keywords': 1500, 'pages_crawled_monthly': 2000000} • {'name': 'Large', 'monthly_usd': 299, 'annual_monthly_equivalent_usd': 239, 'tracked_sites': 25, 'tracked_keywords': 3000, 'pages_crawled_monthly': 5000000},"verified_at":"2026-11-18","sources":{'id': 'moz-pro-pricing', 'url': 'https://moz.com/products/pro/pricing'},"status":"verified"},"ahrefs":{"plans":{'name': 'Starter', 'displayed_monthly_usd': 29} • {'name': 'Lite', 'displayed_monthly_usd': 129} • {'name': 'Standard', 'displayed_monthly_usd': 249} • {'name': 'Advanced', 'displayed_monthly_usd': 449} • {'name': 'Enterprise', 'displayed_monthly_usd': 1499},"verified_at":"2026-11-23","sources":{'id': 'ahrefs-pricing', 'url': 'https://ahrefs.com/pricing'},"status":"verified_official"}}</script>
-<script>
-(function(){
- var data=JSON.parse(document.getElementById('ledger-data').textContent);
- var sites=document.getElementById('sites'),kw=document.getElementById('keywords'),bill=document.getElementById('billing'),out=document.getElementById('result');
- function num(v){return typeof v==='number'?v:null;}
- function calc(){
- var s=Math.max(1,parseInt(sites.value,10)||1), k=Math.max(1,parseInt(kw.value,10)||1), annual=bill.value==='annual';
- var rows=[],names={semrush:'Semrush','moz-pro':'Moz Pro',ahrefs:'Ahrefs'};
- Object.keys(data).forEach(function(t){
- var fits=[];
- data[t].plans.forEach(function(p){
- var sl=num(p.websites!==undefined?p.websites:p.tracked_sites),kl=num(p.daily_tracked_keywords!==undefined?p.daily_tracked_keywords:p.tracked_keywords);
- var pr=num(annual?p.annual_monthly_equivalent_usd:(p.monthly_usd!==undefined?p.monthly_usd:p.displayed_monthly_usd));
- if(sl===null||kl===null||pr===null)return;
- if(s<=sl&&k<=kl)fits.push({name:p.name,price:pr,bind:(s>=sl?'sites':(k>=kl?'keywords':'none at this usage'))});
- });
- fits.sort(function(a,b){return a.price-b.price;});
- rows.push(names[t]+': '+(fits.length?fits[0].name+' at $'+fits[0].price+'/mo ('+fits[0].bind+' binds first)':'no verified plan fits; check the official site'));
- });
- out.textContent=rows.join(' | ');
- }
- [sites,kw,bill].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});calc();
-})();
-</script>
+<script id="ledger-data" type="application/json">{"semrush":{"plans":[{"name":"Free","monthly_usd":0,"projects":1,"reports_per_day":10},{"name":"SEO","monthly_usd":139,"annual_monthly_equivalent_usd":117.33,"websites":5,"daily_tracked_keywords":500},{"name":"Starter","monthly_usd":199,"annual_monthly_equivalent_usd":165.17,"websites":5,"daily_tracked_keywords":500,"daily_ai_prompts":50},{"name":"Pro+","monthly_usd":299,"annual_monthly_equivalent_usd":248.17,"websites":15,"daily_tracked_keywords":1500,"daily_ai_prompts":100},{"name":"Advanced","price":"custom","websites":"40+","daily_tracked_keywords":"5000+","daily_ai_prompts":"official sources conflict: pricing page says unlimited; Knowledge Base says 200"}],"verified_at":"2026-11-18","sources":[{"id":"semrush-pricing","url":"https://www.semrush.com/pricing/"}],"status":"needs_review","stale_after":"2026-12-18"},"moz-pro":{"plans":[{"name":"Standard","monthly_usd":99,"annual_monthly_equivalent_usd":79,"tracked_sites":3,"tracked_keywords":300,"pages_crawled_monthly":400000},{"name":"Medium","monthly_usd":179,"annual_monthly_equivalent_usd":143,"tracked_sites":10,"tracked_keywords":1500,"pages_crawled_monthly":2000000},{"name":"Large","monthly_usd":299,"annual_monthly_equivalent_usd":239,"tracked_sites":25,"tracked_keywords":3000,"pages_crawled_monthly":5000000}],"verified_at":"2026-11-18","sources":[{"id":"moz-pro-pricing","url":"https://moz.com/products/pro/pricing"}],"status":"verified","stale_after":"2026-12-18"},"ahrefs":{"plans":[{"name":"Starter","displayed_monthly_usd":29},{"name":"Lite","displayed_monthly_usd":129},{"name":"Standard","displayed_monthly_usd":249},{"name":"Advanced","displayed_monthly_usd":449},{"name":"Enterprise","displayed_monthly_usd":1499}],"verified_at":"2026-11-23","sources":[{"id":"ahrefs-pricing","url":"https://ahrefs.com/pricing"}],"status":"verified_official","stale_after":"2026-12-23"}}</script>
+<script src="/assets/js/seo-cost-calculator.js" defer></script>
 <footer class="site-footer"><div class="tn-footer-brand"><a aria-label="ToolNest home" class="tn-brand-link" href="/"><img alt="" aria-hidden="true" class="tn-brand-mark" height="34" src="/assets/toolnest-mark.svg" width="34"/><span class="tn-wordmark"><span>Tool</span><i>Nest</i></span></a><span>Independent software research and decision guides</span></div><div class="wrap"><div class="f-grid"><nav aria-label="About this site" class="f-col"><h2>About</h2>
 <a href="/about.html">How we research and choose tools</a>
 <a href="/affiliate-disclosure.html">Disclosure</a>

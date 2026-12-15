@@ -21,12 +21,20 @@ node_modules/
 =
 
 # Scripts and automation - never deploy
-scripts/
+scripts/*
+!scripts/validate_site_runtime.py
+!scripts/build_decision_engine_data.py
+!scripts/validate_bundle_freshness.py
+!scripts/build_public_artifact.py
 
 # Data directories - exclude all except public runtime files
 data/*
 !data/tools-v1.json
-data/evidence/
+!data/decision-engine-config.json
+!data/canonical-facts.json
+!data/evidence/
+data/evidence/*
+!data/evidence/evidence-ledger.json
 data/research/
 data/leads/
 data/gsc/
@@ -46,3 +54,9 @@ screenshot_logos.js
 
 # Chrome testing directory
 chrome
+
+# Rebuilt from approved inputs on the deployment platform
+dist/
+
+# Isolated design preview; never deploy without a separate promotion gate
+ui/

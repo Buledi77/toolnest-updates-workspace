@@ -71,7 +71,7 @@ def collect_html_pages():
     for html_path in sorted(ROOT.rglob("*.html")):
         if html_path.name == "404.html":
             continue
-        if html_path.parent.name in ("node_modules", ".junie", ".git"):
+        if any(part in {"dist", "build", ".vercel", "node_modules", ".venv", "venv", ".junie", ".git"} for part in html_path.relative_to(ROOT).parts):
             continue
         rel = html_path.relative_to(ROOT)
         pages.append({
@@ -274,7 +274,7 @@ def run_browser_qa(pages=None, sample=None, output_path=None):
         for html_path in sorted(ROOT.rglob("*.html")):
             if html_path.name == "404.html":
                 continue
-            if html_path.parent.name in ("node_modules", ".junie", ".git"):
+            if any(part in {"dist", "build", ".vercel", "node_modules", ".venv", "venv", ".junie", ".git"} for part in html_path.relative_to(ROOT).parts):
                 continue
             rel = html_path.relative_to(ROOT)
             pages.append({

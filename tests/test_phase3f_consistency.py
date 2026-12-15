@@ -28,6 +28,7 @@ from build_site import (  # noqa: E402
     redirect_sources,
 )
 from content_metrics import measure, unique_marked_sections  # noqa: E402
+from content_metrics import iter_source_html
 
 
 class RobotsParser(HTMLParser):
@@ -64,7 +65,7 @@ class TestTierCIndexability(unittest.TestCase):
     def test_tier_c_tools_consistent_with_quality_gate(self):
         """Tier-C robots directives match the shared build-site indexability gate."""
         metrics = {}
-        for html_path in ROOT.rglob("*.html"):
+        for html_path in iter_source_html(ROOT):
             relative = html_path.relative_to(ROOT).as_posix()
             if ".git" not in html_path.parts and relative not in {"404.html", *SKIP_PAGES}:
                 metrics[relative] = measure(html_path.read_text(encoding="utf-8"))
@@ -114,7 +115,7 @@ class TestShellLeakage(unittest.TestCase):
 
     def test_no_bin_bash_in_generated_html(self):
         """No /bin/bash in any generated HTML."""
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             content = html_file.read_text(encoding="utf-8", errors="replace")
@@ -134,7 +135,7 @@ class TestShellLeakage(unittest.TestCase):
             r"(?<!\w)\$([1-9])(?!\d|,|[\u2013\u2014\u2012\u2015\-]|\.\d|/|\)|"
             r"\s*(?:month|mo|yr|year|per|each|usd|seat|user|a\s|for\s|at\s))"
         )
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             content = html_file.read_text(encoding="utf-8", errors="replace")
@@ -162,7 +163,7 @@ class TestMetadataQuality(unittest.TestCase):
 
     def test_no_truncated_titles(self):
         """Titles must not end with weak stop words."""
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             title, _ = self._parse_meta(html_file)
@@ -179,7 +180,7 @@ class TestMetadataQuality(unittest.TestCase):
 
     def test_no_truncated_descriptions(self):
         """Descriptions must not end with weak stop words."""
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             _, desc = self._parse_meta(html_file)
@@ -196,7 +197,7 @@ class TestMetadataQuality(unittest.TestCase):
 
     def test_description_length(self):
         """Descriptions should not exceed 160 characters (soft limit, allow 165 for edge cases)."""
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             _, desc = self._parse_meta(html_file)
@@ -207,7 +208,7 @@ class TestMetadataQuality(unittest.TestCase):
 
     def test_no_ellipsis_truncation(self):
         """Titles and descriptions must not have ellipsis from truncation."""
-        for html_file in ROOT.rglob("*.html"):
+        for html_file in iter_source_html(ROOT):
             if ".git" in html_file.parts:
                 continue
             title, desc = self._parse_meta(html_file)

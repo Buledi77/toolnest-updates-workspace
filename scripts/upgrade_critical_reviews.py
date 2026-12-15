@@ -175,11 +175,13 @@ def upgrade_review(filepath: Path, slug: str) -> bool:
         for other_slug, other_name, other_best in comparisons:
             comp_links += f'<p>Compare with <a href="/compare/{other_slug}-vs-{slug}.html">{other_name} vs {name}</a> — {other_best}</p>\n'
 
+        alt_link = (f'<p><a href="/alternatives/{slug}-alternatives.html">See all {name} alternatives</a></p>'
+                    if has_alt_page else "")
         alt_section = f'''<section class="p-sec" id="alternatives">
 <h2>Alternatives and comparisons</h2>
 <p>Choose an alternative when the core job is narrower or {name}'s workflow does not fit your needs.</p>
 {comp_links}
-{"<p><a href=\"/alternatives/" + slug + "-alternatives.html\">See all " + name + " alternatives</a></p>" if has_alt_page else ""}
+{alt_link}
 </section>'''
         # Insert before the sources section
         sources_match = re.search(r'<section class="p-sec" id="sources">', content)

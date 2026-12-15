@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ToolNest offline catalogue verification registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "records",
+    "audit_log"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "catalogue-verification-v1"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "audit_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "record_id",
+          "date",
+          "previous_event_hash",
+          "event_hash"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": [
+        "url",
+        "source_type",
+        "collected_at",
+        "excerpt"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_type": {
+          "type": "string"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "collector_id",
+        "reviewer_id",
+        "reviewed_at",
+        "rationale"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_yet_reviewed",
+            "website_verified",
+            "source_verified",
+            "pricing_verified",
+            "hands_on_tested",
+            "vendor_claimed",
+            "needs_reverification",
+            "discontinued_or_unavailable"
+          ]
+        },
+        "collector_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {},
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "test_artifact": {
+          "type": "string"
+        },
+        "test_procedure": {
+          "type": "string"
+        },
+        "test_outcome": {
+          "type": "string"
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "source_key",
+        "lifecycle",
+        "route_group_slug",
+        "identity_resolution",
+        "imported",
+        "field_reviews",
+        "conflicts",
+        "research_assignment"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "pattern": "^tnv-[a-f0-9-]{36}$"
+        },
+        "source_key": {
+          "type": "string",
+          "pattern": "^(primary|legacy):[a-z0-9-]+$"
+        },
+        "lifecycle": {
+          "enum": [
+            "active",
+            "missing_from_source"
+          ]
+        },
+        "route_group_slug": {
+          "type": "string"
+        },
+        "identity_resolution": {
+          "const": "unapproved"
+        },
+        "imported": {
+          "type": "object",
+          "required": [
+            "source_index",
+            "source_hash",
+            "slug_recorded",
+            "claim_ids_recorded",
+            "legacy_evidence_review"
+          ]
+        },
+        "field_reviews": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "identity",
+              "official_website",
+              "functionality",
+              "core_features",
+              "advanced_capabilities",
+              "pricing",
+              "free_plan",
+              "free_trial",
+              "usage_limits",
+              "platforms",
+              "integrations",
+              "api",
+              "security",
+              "privacy",
+              "deployment",
+              "support",
+              "target_audience",
+              "alternatives",
+              "limitations",
+              "availability",
+              "hands_on"
+            ]
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/review"
+          },
+          "description": "Absent field means NOT YET REVIEWED; imported labels do not award verification."
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "research_assignment": {
+          "type": [
+            "null",
+            "object"
+          ]
+        }
+      }
+    }
+  }
+}

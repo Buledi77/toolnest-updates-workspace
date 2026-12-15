@@ -1,0 +1,50 @@
+[
+  {
+    "path": "data/tools-v1.json",
+    "exists": true,
+    "tracked": true,
+    "sha256": "7fd2551e3bfeaf97029a3dc1fb6672f91b1666471c8fa1d1766887f41827d792"
+  },
+  {
+    "path": "data/tools.json",
+    "exists": true,
+    "tracked": true,
+    "sha256": "61d9eb06a4ce85cda6a0917ec9765ccc91e7823f229cbbd02eef0b4b455e3d50"
+  },
+  {
+    "path": "data/evidence/evidence-ledger.json",
+    "exists": true,
+    "tracked": true,
+    "sha256": "103a04a50beac0f6e30d6140e91773402c84797b3f06b4917657ed3481e7a365"
+  },
+  {
+    "path": "data/sources/source-registry.json",
+    "exists": true,
+    "tracked": true,
+    "sha256": "7df681fe553f40ce24fa2de6c1bd66437ea8a73129a32e4e768e4a3e63488065"
+  },
+  {
+    "path": "data/decision-engine-bundle.json",
+    "exists": false,
+    "tracked": false,
+    "sha256": null
+  },
+  {
+    "path": "sitemap.xml",
+    "exists": true,
+    "tracked": true,
+    "sha256": "25d2dc454bd289faef2b2516079f22098ca1109ab4a37c429bd3cbc9e606f7c4"
+  },
+  {
+    "path": "vercel.json",
+    "exists": true,
+    "tracked": true,
+    "sha256": "7cfe7c28c658191357f632678fb7199bb7b29e6556a9f03518cb74a8bd159d23"
+  },
+  {
+    "path": ".vercelignore",
+    "exists": true,
+    "tracked": true,
+    "sha256": "ffac90c10aace0efc452177bed90046d16198ce3cf1e78232bc01b7b4faac822"
+  }
+]

@@ -44,6 +44,7 @@ def plans_from_ledger(d: dict) -> dict:
             "verified_at": claim["verified_at"],
             "sources": [{"id": sid, "url": source_url(d, sid)} for sid in claim.get("source_ids", [])],
             "status": claim.get("status", "unknown"),
+            "stale_after": claim.get("stale_after"),
         }
     return out
 
@@ -66,13 +67,29 @@ def keyword_limit(plan: dict):
 
 
 def price(plan: dict, annual: bool):
-    return num(plan.get("annual_monthly_equivalent_usd") if annual else None) or num(
-        plan.get("monthly_usd") if not annual else None
-    ) or num(plan.get("displayed_monthly_usd"))
+    # Zero is a real price. Never substitute a monthly price for unknown annual terms.
+    if annual:
+        return num(plan.get("annual_monthly_equivalent_usd"))
+    value = plan.get("monthly_usd", plan.get("displayed_monthly_usd"))
+    return num(value)
+
+
+def usable_evidence(data: dict, today=None):
+    today = today or date.today()
+    if data.get("status") not in {"verified", "verified_official", "verified_official_dynamic"}:
+        return False
+    try:
+        checked = date.fromisoformat(data.get("verified_at", ""))
+        stale = date.fromisoformat(data.get("stale_after") or "")
+    except (ValueError, TypeError):
+        return False
+    return checked <= today < stale
 
 
 def best_fit(tool: str, data: dict, sites: int, keywords: int, annual: bool):
     candidates = []
+    if not usable_evidence(data[tool]):
+        return None, candidates
     for plan in data[tool]["plans"]:
         sl, kl, p = site_limit(plan), keyword_limit(plan), price(plan, annual)
         if sl is None or kl is None or p is None:
@@ -103,7 +120,7 @@ def main() -> None:
     d = ledger()
     data = plans_from_ledger(d)
     newest = max(datetime.strptime(x["verified_at"], "%Y-%m-%d").date() for x in data.values())
-    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
     source_links = []
     for tool in TOOL_IDS:
@@ -161,30 +178,7 @@ def main() -> None:
 <div class="p-aside-panel"><h3>Compare</h3><ul><li><a href="/compare/mozpro-vs-semrush.html">Moz Pro vs Semrush</a></li></ul></div></aside></div>
 </main>
 <script id="ledger-data" type="application/json">{payload}</script>
-<script>
-(function(){{
-  var data=JSON.parse(document.getElementById('ledger-data').textContent);
-  var sites=document.getElementById('sites'),kw=document.getElementById('keywords'),bill=document.getElementById('billing'),out=document.getElementById('result');
-  function num(v){{return typeof v==='number'?v:null;}}
-  function calc(){{
-    var s=Math.max(1,parseInt(sites.value,10)||1), k=Math.max(1,parseInt(kw.value,10)||1), annual=bill.value==='annual';
-    var rows=[],names={{semrush:'Semrush','moz-pro':'Moz Pro',ahrefs:'Ahrefs'}};
-    Object.keys(data).forEach(function(t){{
-      var fits=[];
-      data[t].plans.forEach(function(p){{
-        var sl=num(p.websites!==undefined?p.websites:p.tracked_sites),kl=num(p.daily_tracked_keywords!==undefined?p.daily_tracked_keywords:p.tracked_keywords);
-        var pr=num(annual?p.annual_monthly_equivalent_usd:(p.monthly_usd!==undefined?p.monthly_usd:p.displayed_monthly_usd));
-        if(sl===null||kl===null||pr===null)return;
-        if(s<=sl&&k<=kl)fits.push({{name:p.name,price:pr,bind:(s>=sl?'sites':(k>=kl?'keywords':'none at this usage'))}});
-      }});
-      fits.sort(function(a,b){{return a.price-b.price;}});
-      rows.push(names[t]+': '+(fits.length?fits[0].name+' at $'+fits[0].price+'/mo ('+fits[0].bind+' binds first)':'no verified plan fits; check the official site'));
-    }});
-    out.textContent=rows.join(' | ');
-  }}
-  [sites,kw,bill].forEach(function(el){{el.addEventListener('input',calc);el.addEventListener('change',calc);}});calc();
-}})();
-</script>
+<script src="/assets/js/seo-cost-calculator.js" defer></script>
 </body></html>
 '''
     OUT.write_text(html, encoding="utf-8")

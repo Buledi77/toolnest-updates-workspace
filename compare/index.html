@@ -36,6 +36,20 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Compare Software Tools: 63 Head-to-Head Guides | ToolNest","description":"Compare software tools side by side: head-to-head comparison covering features, pricing differences, and which tool fits your specific workflow better.","url":"https://www.toolnestai.tech/compare/index.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.toolnestai.tech/compare/index.html"},"author":{"@type":"Organization","name":"ToolNest Editorial","url":"https://www.toolnestai.tech/editorial-policy.html"},"publisher":{"@type":"Organization","name":"ToolNest","url":"https://www.toolnestai.tech/","logo":{"@type":"ImageObject","url":"https://www.toolnestai.tech/assets/og-default.png"}},"image":"https://www.toolnestai.tech/assets/og-default.png"}</script>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="stylesheet" href="/assets/logo-frames.css">
+<style id="tn-comparison-picker-styles">
+.comparison-picker{padding:clamp(18px,4vw,32px);margin-bottom:32px;border:1px solid #bdd5cc;border-radius:18px;background:linear-gradient(130deg,#eef8f2,#fff)}
+.comparison-picker[hidden],#compare-open[hidden]{display:none!important}
+.comparison-picker .eyebrow{color:#0f6b5c}
+#top .hero .lede{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+.comparison-picker h2{margin-top:8px}.comparison-picker p{max-width:70ch}
+.comparison-picker-fields{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}
+.comparison-picker-fields label{flex:1 1 230px;min-width:0;font-weight:600}
+.comparison-picker select{display:block;box-sizing:border-box;width:100%;margin-top:8px;padding:12px;min-height:48px;border:1px solid #748c84;border-radius:10px;background:#fff;color:#0b2220;font:inherit}
+.comparison-picker select:focus-visible,.comparison-picker a:focus-visible{outline:3px solid #0f6b5c;outline-offset:3px}
+#compare-picker-status{min-height:3em;color:#435b53;font-size:.9rem}
+#compare-open{white-space:normal;overflow-wrap:anywhere}
+</style>
+<script src="/assets/js/comparison-picker.js" defer></script>
 </head>
 <body>
 
@@ -81,6 +95,18 @@
 </div>
 <div class="wrap p-flow">
 <section class="p-sec">
+<div id="comparison-picker" class="comparison-picker" hidden>
+<p class="eyebrow">YOUR TWO OPTIONS. ONE CLEARER DECISION.</p>
+<h2>Already have two tools in mind?</h2>
+<p>Go straight to a published comparison. Only pairs with an existing guide are available; we do not generate unsupported verdicts.</p>
+<div class="comparison-picker-fields">
+<label for="compare-first">First tool<select id="compare-first"><option value="">Choose a tool</option></select></label>
+<label for="compare-second">Compare with<select id="compare-second" disabled><option value="">Choose an alternative</option></select></label>
+</div>
+<p id="compare-picker-status" role="status" aria-live="polite"></p>
+<a id="compare-open" class="btn" hidden>Read comparison</a>
+<p><a href="/tools/decision-engine.html">Not sure what you need? Start with your workflow →</a></p>
+</div>
 <h2>All comparison guides</h2>
 <p>Each guide gives a quick answer, strengths, skip conditions and links to alternatives.</p>
 <div class="cmp-search-bar">
@@ -88,7 +114,7 @@
 <input type="search" id="cmpSearch" class="cmp-search-input" placeholder="Search by tool name…" autocomplete="off" aria-label="Search by tool name…">
 </div>
 <div class="cmp-cat-filter" id="cmpCatFilter" role="group" aria-label="Filter by category">
-<button type="button" class="cmp-cat-chip active" data-cat="all" aria-pressed="true" aria-pressed="true">All (63)</button>
+<button type="button" class="cmp-cat-chip active" data-cat="all" aria-pressed="true">All (63)</button>
 <button type="button" class="cmp-cat-chip" data-cat="AI Assistants" aria-pressed="false">AI Assistants (3)</button>
 <button type="button" class="cmp-cat-chip" data-cat="Automation" aria-pressed="false">Automation (6)</button>
 <button type="button" class="cmp-cat-chip" data-cat="Design" aria-pressed="false">Design (5)</button>

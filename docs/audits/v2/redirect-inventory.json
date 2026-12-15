@@ -1,0 +1,2717 @@
+[
+  {
+    "source": "/(.*)",
+    "has": [
+      {
+        "type": "host",
+        "value": "toolnestai.tech"
+      }
+    ],
+    "destination": "https://www.toolnestai.tech/$1",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/authors/abdul-muswir.html",
+    "destination": "https://www.toolnestai.tech/about.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/authors/abdul-muswir",
+    "destination": "https://www.toolnestai.tech/about.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/accounting.html",
+    "destination": "https://www.toolnestai.tech/category/productivity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/accounting",
+    "destination": "https://www.toolnestai.tech/category/productivity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/semrush-vs-ahrefs.html",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/semrush-vs-ahrefs",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/zapier-vs-make.html",
+    "destination": "https://www.toolnestai.tech/compare/make-vs-zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/zapier-vs-make",
+    "destination": "https://www.toolnestai.tech/compare/make-vs-zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/notion-vs-clickup.html",
+    "destination": "https://www.toolnestai.tech/compare/clickup-vs-notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/notion-vs-clickup",
+    "destination": "https://www.toolnestai.tech/compare/clickup-vs-notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/canva-vs-adobeexpress.html",
+    "destination": "https://www.toolnestai.tech/compare/adobeexpress-vs-canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/canva-vs-adobeexpress",
+    "destination": "https://www.toolnestai.tech/compare/adobeexpress-vs-canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-elevenlabs.html",
+    "destination": "https://www.toolnestai.tech/compare/elevenlabs-vs-descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-elevenlabs",
+    "destination": "https://www.toolnestai.tech/compare/elevenlabs-vs-descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/ai-assistants.html",
+    "destination": "https://www.toolnestai.tech/category/ai-assistants.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/ai-assistants",
+    "destination": "https://www.toolnestai.tech/category/ai-assistants.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/automation.html",
+    "destination": "https://www.toolnestai.tech/category/automation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/automation",
+    "destination": "https://www.toolnestai.tech/category/automation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/design.html",
+    "destination": "https://www.toolnestai.tech/category/design.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/design",
+    "destination": "https://www.toolnestai.tech/category/design.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/email-marketing.html",
+    "destination": "https://www.toolnestai.tech/category/email-marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/email-marketing",
+    "destination": "https://www.toolnestai.tech/category/email-marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/hosting.html",
+    "destination": "https://www.toolnestai.tech/category/hosting.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/hosting",
+    "destination": "https://www.toolnestai.tech/category/hosting.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/image-generation.html",
+    "destination": "https://www.toolnestai.tech/category/image-generation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/image-generation",
+    "destination": "https://www.toolnestai.tech/category/image-generation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/marketing.html",
+    "destination": "https://www.toolnestai.tech/category/marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/marketing",
+    "destination": "https://www.toolnestai.tech/category/marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/productivity.html",
+    "destination": "https://www.toolnestai.tech/category/productivity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/productivity",
+    "destination": "https://www.toolnestai.tech/category/productivity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/research.html",
+    "destination": "https://www.toolnestai.tech/category/research.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/research",
+    "destination": "https://www.toolnestai.tech/category/research.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/sales.html",
+    "destination": "https://www.toolnestai.tech/category/sales.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/sales",
+    "destination": "https://www.toolnestai.tech/category/sales.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/seo.html",
+    "destination": "https://www.toolnestai.tech/category/seo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/seo",
+    "destination": "https://www.toolnestai.tech/category/seo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/voice-video.html",
+    "destination": "https://www.toolnestai.tech/category/voice-video.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/voice-video",
+    "destination": "https://www.toolnestai.tech/category/voice-video.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/website-builder.html",
+    "destination": "https://www.toolnestai.tech/category/website-builders.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/website-builder",
+    "destination": "https://www.toolnestai.tech/category/website-builders.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/writing.html",
+    "destination": "https://www.toolnestai.tech/category/writing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/writing",
+    "destination": "https://www.toolnestai.tech/category/writing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/index.html",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/index",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories/",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/categories",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/about",
+    "destination": "https://www.toolnestai.tech/about.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/affiliate-disclosure",
+    "destination": "https://www.toolnestai.tech/affiliate-disclosure.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/adobeexpress-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/adobeexpress-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/ahrefs-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/ahrefs-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/asana-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/asana-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/beehiiv-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/beehiiv-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/brevo-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/brevo-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/canva-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/canva-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/chatgpt-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/chatgpt-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/claude-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/claude-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/clickup-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/clickup-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/copyai-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/copyai-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/descript-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/descript-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/elevenlabs-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/elevenlabs-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/figma-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/figma-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/fireflies-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/fireflies-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/framer-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/framer-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/gemini-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/gemini-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/grammarly-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/grammarly-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/hemingway-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/hemingway-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/hostinger-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/hostinger-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/hubspot-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/hubspot-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/ifttt-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/ifttt-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/invideo-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/invideo-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/jasper-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/jasper-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/kapwing-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/kapwing-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/kit-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/kit-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/leonardo-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/leonardo-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/mailchimp-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/mailchimp-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/make-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/make-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/midjourney-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/midjourney-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/monday-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/monday-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/mozpro-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/mozpro-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/n8n-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/n8n-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/notebooklm-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/notebooklm-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/notion-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/notion-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/otter-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/otter-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/perplexity-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/perplexity-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/prowritingaid-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/prowritingaid-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/quillbot-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/quillbot-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/removebg-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/removebg-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/runway-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/runway-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/screamingfrog-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/screamingfrog-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/semrush-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/semrush-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/squarespace-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/squarespace-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/surferseo-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/surferseo-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/synthesia-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/synthesia-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/systeme-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/systeme-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/todoist-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/todoist-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/webflow-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/webflow-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/writesonic-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/writesonic-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/zapier-alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/zapier-alternatives.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-assistants-tools",
+    "destination": "https://www.toolnestai.tech/best/best-ai-assistants-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-assistants",
+    "destination": "https://www.toolnestai.tech/best/best-ai-assistants-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-assistants.html",
+    "destination": "https://www.toolnestai.tech/best/best-ai-assistants-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-tools-for-freelancers",
+    "destination": "https://www.toolnestai.tech/best/best-ai-tools-for-freelancers.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-tools-for-students",
+    "destination": "https://www.toolnestai.tech/best/best-ai-tools-for-students.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-tools-for-youtubers",
+    "destination": "https://www.toolnestai.tech/best/best-ai-tools-for-youtubers.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-video-tools",
+    "destination": "https://www.toolnestai.tech/best/best-ai-video-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-voice-tools",
+    "destination": "https://www.toolnestai.tech/best/best-ai-voice-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-ai-writing-tools",
+    "destination": "https://www.toolnestai.tech/best/best-ai-writing-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-automation-tools",
+    "destination": "https://www.toolnestai.tech/best/best-automation-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-design-tools",
+    "destination": "https://www.toolnestai.tech/best/best-design-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-email-marketing-tools",
+    "destination": "https://www.toolnestai.tech/best/best-email-marketing-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-hosting-tools",
+    "destination": "https://www.toolnestai.tech/best/best-hosting-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-image-generation-tools",
+    "destination": "https://www.toolnestai.tech/best/best-image-generation-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-marketing-tools",
+    "destination": "https://www.toolnestai.tech/best/best-marketing-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-productivity-tools",
+    "destination": "https://www.toolnestai.tech/best/best-productivity-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-research-tools",
+    "destination": "https://www.toolnestai.tech/best/best-research-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-sales-tools",
+    "destination": "https://www.toolnestai.tech/best/best-sales-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-seo-tools",
+    "destination": "https://www.toolnestai.tech/best/best-seo-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-voice-video-tools",
+    "destination": "https://www.toolnestai.tech/best/best-voice-video-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-website-and-hosting-tools",
+    "destination": "https://www.toolnestai.tech/best/best-website-and-hosting-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-website-builder-tools",
+    "destination": "https://www.toolnestai.tech/best/best-website-builder-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/best-writing-tools",
+    "destination": "https://www.toolnestai.tech/best/best-writing-tools.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/ai-assistants",
+    "destination": "https://www.toolnestai.tech/category/ai-assistants.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/automation",
+    "destination": "https://www.toolnestai.tech/category/automation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/design",
+    "destination": "https://www.toolnestai.tech/category/design.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/email-marketing",
+    "destination": "https://www.toolnestai.tech/category/email-marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/hosting",
+    "destination": "https://www.toolnestai.tech/category/hosting.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/image-generation",
+    "destination": "https://www.toolnestai.tech/category/image-generation.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/marketing",
+    "destination": "https://www.toolnestai.tech/category/marketing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/productivity",
+    "destination": "https://www.toolnestai.tech/category/productivity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/research",
+    "destination": "https://www.toolnestai.tech/category/research.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/sales",
+    "destination": "https://www.toolnestai.tech/category/sales.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/seo",
+    "destination": "https://www.toolnestai.tech/category/seo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/voice-video",
+    "destination": "https://www.toolnestai.tech/category/voice-video.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/website-builders",
+    "destination": "https://www.toolnestai.tech/category/website-builders.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/writing",
+    "destination": "https://www.toolnestai.tech/category/writing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/adobeexpress-vs-canva",
+    "destination": "https://www.toolnestai.tech/compare/adobeexpress-vs-canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/adobeexpress-vs-figma",
+    "destination": "https://www.toolnestai.tech/compare/adobeexpress-vs-figma.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/adobeexpress-vs-removebg",
+    "destination": "https://www.toolnestai.tech/compare/adobeexpress-vs-removebg.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ahrefs-vs-mozpro",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-mozpro.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ahrefs-vs-screamingfrog",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-screamingfrog.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ahrefs-vs-semrush",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ahrefs-vs-surferseo",
+    "destination": "https://www.toolnestai.tech/compare/ahrefs-vs-surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/asana-vs-notion",
+    "destination": "https://www.toolnestai.tech/compare/asana-vs-notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/beehiiv-vs-brevo",
+    "destination": "https://www.toolnestai.tech/compare/beehiiv-vs-brevo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/beehiiv-vs-kit",
+    "destination": "https://www.toolnestai.tech/compare/beehiiv-vs-kit.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/beehiiv-vs-mailchimp",
+    "destination": "https://www.toolnestai.tech/compare/beehiiv-vs-mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/brevo-vs-kit",
+    "destination": "https://www.toolnestai.tech/compare/brevo-vs-kit.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/brevo-vs-mailchimp",
+    "destination": "https://www.toolnestai.tech/compare/brevo-vs-mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/canva-vs-figma",
+    "destination": "https://www.toolnestai.tech/compare/canva-vs-figma.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/canva-vs-removebg",
+    "destination": "https://www.toolnestai.tech/compare/canva-vs-removebg.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/chatgpt-vs-claude",
+    "destination": "https://www.toolnestai.tech/compare/chatgpt-vs-claude.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/chatgpt-vs-gemini",
+    "destination": "https://www.toolnestai.tech/compare/chatgpt-vs-gemini.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/claude-vs-gemini",
+    "destination": "https://www.toolnestai.tech/compare/claude-vs-gemini.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/clickup-vs-notion",
+    "destination": "https://www.toolnestai.tech/compare/clickup-vs-notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/copyai-vs-grammarly",
+    "destination": "https://www.toolnestai.tech/compare/copyai-vs-grammarly.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/copyai-vs-jasper",
+    "destination": "https://www.toolnestai.tech/compare/copyai-vs-jasper.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-invideo",
+    "destination": "https://www.toolnestai.tech/compare/descript-vs-invideo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-kapwing",
+    "destination": "https://www.toolnestai.tech/compare/descript-vs-kapwing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-runway",
+    "destination": "https://www.toolnestai.tech/compare/descript-vs-runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/descript-vs-synthesia",
+    "destination": "https://www.toolnestai.tech/compare/descript-vs-synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/elevenlabs-vs-descript",
+    "destination": "https://www.toolnestai.tech/compare/elevenlabs-vs-descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/elevenlabs-vs-synthesia",
+    "destination": "https://www.toolnestai.tech/compare/elevenlabs-vs-synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/fireflies-vs-otter",
+    "destination": "https://www.toolnestai.tech/compare/fireflies-vs-otter.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/framer-vs-squarespace",
+    "destination": "https://www.toolnestai.tech/compare/framer-vs-squarespace.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/framer-vs-webflow",
+    "destination": "https://www.toolnestai.tech/compare/framer-vs-webflow.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/grammarly-vs-hemingway",
+    "destination": "https://www.toolnestai.tech/compare/grammarly-vs-hemingway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/grammarly-vs-jasper",
+    "destination": "https://www.toolnestai.tech/compare/grammarly-vs-jasper.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/grammarly-vs-prowritingaid",
+    "destination": "https://www.toolnestai.tech/compare/grammarly-vs-prowritingaid.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/grammarly-vs-quillbot",
+    "destination": "https://www.toolnestai.tech/compare/grammarly-vs-quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/grammarly-vs-writesonic",
+    "destination": "https://www.toolnestai.tech/compare/grammarly-vs-writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/hemingway-vs-prowritingaid",
+    "destination": "https://www.toolnestai.tech/compare/hemingway-vs-prowritingaid.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/hemingway-vs-quillbot",
+    "destination": "https://www.toolnestai.tech/compare/hemingway-vs-quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/hostinger-vs-systeme",
+    "destination": "https://www.toolnestai.tech/compare/hostinger-vs-systeme.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/hubspot-vs-systeme",
+    "destination": "https://www.toolnestai.tech/compare/hubspot-vs-systeme.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ifttt-vs-make",
+    "destination": "https://www.toolnestai.tech/compare/ifttt-vs-make.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ifttt-vs-n8n",
+    "destination": "https://www.toolnestai.tech/compare/ifttt-vs-n8n.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/ifttt-vs-zapier",
+    "destination": "https://www.toolnestai.tech/compare/ifttt-vs-zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/invideo-vs-runway",
+    "destination": "https://www.toolnestai.tech/compare/invideo-vs-runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/jasper-vs-semrush",
+    "destination": "https://www.toolnestai.tech/compare/jasper-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/kapwing-vs-runway",
+    "destination": "https://www.toolnestai.tech/compare/kapwing-vs-runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/kit-vs-mailchimp",
+    "destination": "https://www.toolnestai.tech/compare/kit-vs-mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/leonardo-vs-midjourney",
+    "destination": "https://www.toolnestai.tech/compare/leonardo-vs-midjourney.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/make-vs-n8n",
+    "destination": "https://www.toolnestai.tech/compare/make-vs-n8n.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/make-vs-zapier",
+    "destination": "https://www.toolnestai.tech/compare/make-vs-zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/monday-vs-notion",
+    "destination": "https://www.toolnestai.tech/compare/monday-vs-notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/mozpro-vs-screamingfrog",
+    "destination": "https://www.toolnestai.tech/compare/mozpro-vs-screamingfrog.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/mozpro-vs-semrush",
+    "destination": "https://www.toolnestai.tech/compare/mozpro-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/mozpro-vs-surferseo",
+    "destination": "https://www.toolnestai.tech/compare/mozpro-vs-surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/n8n-vs-zapier",
+    "destination": "https://www.toolnestai.tech/compare/n8n-vs-zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/notebooklm-vs-perplexity",
+    "destination": "https://www.toolnestai.tech/compare/notebooklm-vs-perplexity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/notion-vs-todoist",
+    "destination": "https://www.toolnestai.tech/compare/notion-vs-todoist.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/prowritingaid-vs-quillbot",
+    "destination": "https://www.toolnestai.tech/compare/prowritingaid-vs-quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/prowritingaid-vs-writesonic",
+    "destination": "https://www.toolnestai.tech/compare/prowritingaid-vs-writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/quillbot-vs-writesonic",
+    "destination": "https://www.toolnestai.tech/compare/quillbot-vs-writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/runway-vs-synthesia",
+    "destination": "https://www.toolnestai.tech/compare/runway-vs-synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/screamingfrog-vs-semrush",
+    "destination": "https://www.toolnestai.tech/compare/screamingfrog-vs-semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/semrush-vs-surferseo",
+    "destination": "https://www.toolnestai.tech/compare/semrush-vs-surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/squarespace-vs-webflow",
+    "destination": "https://www.toolnestai.tech/compare/squarespace-vs-webflow.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/contact",
+    "destination": "https://www.toolnestai.tech/contact.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/add-voice-to-videos",
+    "destination": "https://www.toolnestai.tech/goals/add-voice-to-videos.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/adobeexpress",
+    "destination": "https://www.toolnestai.tech/tools/adobeexpress.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/adobeexpress.html",
+    "destination": "https://www.toolnestai.tech/tools/adobeexpress.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/ahrefs",
+    "destination": "https://www.toolnestai.tech/tools/ahrefs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/ahrefs.html",
+    "destination": "https://www.toolnestai.tech/tools/ahrefs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/asana",
+    "destination": "https://www.toolnestai.tech/tools/asana.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/asana.html",
+    "destination": "https://www.toolnestai.tech/tools/asana.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/beehiiv",
+    "destination": "https://www.toolnestai.tech/tools/beehiiv.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/beehiiv.html",
+    "destination": "https://www.toolnestai.tech/tools/beehiiv.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/brevo",
+    "destination": "https://www.toolnestai.tech/tools/brevo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/brevo.html",
+    "destination": "https://www.toolnestai.tech/tools/brevo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/canva",
+    "destination": "https://www.toolnestai.tech/tools/canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/canva.html",
+    "destination": "https://www.toolnestai.tech/tools/canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/chatgpt",
+    "destination": "https://www.toolnestai.tech/tools/chatgpt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/chatgpt.html",
+    "destination": "https://www.toolnestai.tech/tools/chatgpt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/claude",
+    "destination": "https://www.toolnestai.tech/tools/claude.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/claude.html",
+    "destination": "https://www.toolnestai.tech/tools/claude.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/clickup",
+    "destination": "https://www.toolnestai.tech/tools/clickup.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/clickup.html",
+    "destination": "https://www.toolnestai.tech/tools/clickup.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/copyai",
+    "destination": "https://www.toolnestai.tech/tools/copyai.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/copyai.html",
+    "destination": "https://www.toolnestai.tech/tools/copyai.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/descript",
+    "destination": "https://www.toolnestai.tech/tools/descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/descript.html",
+    "destination": "https://www.toolnestai.tech/tools/descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/edit-video-podcasts",
+    "destination": "https://www.toolnestai.tech/goals/edit-video-podcasts.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/elevenlabs",
+    "destination": "https://www.toolnestai.tech/tools/elevenlabs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/elevenlabs.html",
+    "destination": "https://www.toolnestai.tech/tools/elevenlabs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/figma",
+    "destination": "https://www.toolnestai.tech/tools/figma.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/figma.html",
+    "destination": "https://www.toolnestai.tech/tools/figma.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/fireflies",
+    "destination": "https://www.toolnestai.tech/tools/fireflies.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/fireflies.html",
+    "destination": "https://www.toolnestai.tech/tools/fireflies.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/framer",
+    "destination": "https://www.toolnestai.tech/tools/framer.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/framer.html",
+    "destination": "https://www.toolnestai.tech/tools/framer.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/gemini",
+    "destination": "https://www.toolnestai.tech/tools/gemini.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/gemini.html",
+    "destination": "https://www.toolnestai.tech/tools/gemini.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/get-search-traffic",
+    "destination": "https://www.toolnestai.tech/goals/get-search-traffic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/grammarly",
+    "destination": "https://www.toolnestai.tech/tools/grammarly.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/grammarly.html",
+    "destination": "https://www.toolnestai.tech/tools/grammarly.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hemingway",
+    "destination": "https://www.toolnestai.tech/tools/hemingway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hemingway.html",
+    "destination": "https://www.toolnestai.tech/tools/hemingway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hostinger",
+    "destination": "https://www.toolnestai.tech/tools/hostinger.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hostinger.html",
+    "destination": "https://www.toolnestai.tech/tools/hostinger.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hubspot",
+    "destination": "https://www.toolnestai.tech/tools/hubspot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/hubspot.html",
+    "destination": "https://www.toolnestai.tech/tools/hubspot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/ifttt",
+    "destination": "https://www.toolnestai.tech/tools/ifttt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/ifttt.html",
+    "destination": "https://www.toolnestai.tech/tools/ifttt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/invideo",
+    "destination": "https://www.toolnestai.tech/tools/invideo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/invideo.html",
+    "destination": "https://www.toolnestai.tech/tools/invideo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/jasper",
+    "destination": "https://www.toolnestai.tech/tools/jasper.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/jasper.html",
+    "destination": "https://www.toolnestai.tech/tools/jasper.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/kapwing",
+    "destination": "https://www.toolnestai.tech/tools/kapwing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/kapwing.html",
+    "destination": "https://www.toolnestai.tech/tools/kapwing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/kit",
+    "destination": "https://www.toolnestai.tech/tools/kit.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/kit.html",
+    "destination": "https://www.toolnestai.tech/tools/kit.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/launch-a-website",
+    "destination": "https://www.toolnestai.tech/goals/launch-a-website.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/launch-online-course",
+    "destination": "https://www.toolnestai.tech/goals/launch-online-course.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/leonardo",
+    "destination": "https://www.toolnestai.tech/tools/leonardo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/leonardo.html",
+    "destination": "https://www.toolnestai.tech/tools/leonardo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/mailchimp",
+    "destination": "https://www.toolnestai.tech/tools/mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/mailchimp.html",
+    "destination": "https://www.toolnestai.tech/tools/mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/make",
+    "destination": "https://www.toolnestai.tech/tools/make.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/make.html",
+    "destination": "https://www.toolnestai.tech/tools/make.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/midjourney",
+    "destination": "https://www.toolnestai.tech/tools/midjourney.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/midjourney.html",
+    "destination": "https://www.toolnestai.tech/tools/midjourney.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/monday",
+    "destination": "https://www.toolnestai.tech/tools/monday.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/monday.html",
+    "destination": "https://www.toolnestai.tech/tools/monday.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/mozpro",
+    "destination": "https://www.toolnestai.tech/tools/mozpro.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/mozpro.html",
+    "destination": "https://www.toolnestai.tech/tools/mozpro.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/n8n",
+    "destination": "https://www.toolnestai.tech/tools/n8n.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/n8n.html",
+    "destination": "https://www.toolnestai.tech/tools/n8n.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/notebooklm",
+    "destination": "https://www.toolnestai.tech/tools/notebooklm.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/notebooklm.html",
+    "destination": "https://www.toolnestai.tech/tools/notebooklm.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/notion",
+    "destination": "https://www.toolnestai.tech/tools/notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/notion.html",
+    "destination": "https://www.toolnestai.tech/tools/notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/organise-my-work",
+    "destination": "https://www.toolnestai.tech/goals/organise-my-work.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/otter",
+    "destination": "https://www.toolnestai.tech/tools/otter.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/otter.html",
+    "destination": "https://www.toolnestai.tech/tools/otter.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/perplexity",
+    "destination": "https://www.toolnestai.tech/tools/perplexity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/perplexity.html",
+    "destination": "https://www.toolnestai.tech/tools/perplexity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/prowritingaid",
+    "destination": "https://www.toolnestai.tech/tools/prowritingaid.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/prowritingaid.html",
+    "destination": "https://www.toolnestai.tech/tools/prowritingaid.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/quillbot",
+    "destination": "https://www.toolnestai.tech/tools/quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/quillbot.html",
+    "destination": "https://www.toolnestai.tech/tools/quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/removebg",
+    "destination": "https://www.toolnestai.tech/tools/removebg.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/removebg.html",
+    "destination": "https://www.toolnestai.tech/tools/removebg.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/runway",
+    "destination": "https://www.toolnestai.tech/tools/runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/runway.html",
+    "destination": "https://www.toolnestai.tech/tools/runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/screamingfrog",
+    "destination": "https://www.toolnestai.tech/tools/screamingfrog.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/screamingfrog.html",
+    "destination": "https://www.toolnestai.tech/tools/screamingfrog.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/sell-online",
+    "destination": "https://www.toolnestai.tech/goals/sell-online.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/semrush",
+    "destination": "https://www.toolnestai.tech/tools/semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/semrush.html",
+    "destination": "https://www.toolnestai.tech/tools/semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/squarespace",
+    "destination": "https://www.toolnestai.tech/tools/squarespace.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/squarespace.html",
+    "destination": "https://www.toolnestai.tech/tools/squarespace.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/surferseo",
+    "destination": "https://www.toolnestai.tech/tools/surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/surferseo.html",
+    "destination": "https://www.toolnestai.tech/tools/surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/synthesia",
+    "destination": "https://www.toolnestai.tech/tools/synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/synthesia.html",
+    "destination": "https://www.toolnestai.tech/tools/synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/systeme",
+    "destination": "https://www.toolnestai.tech/tools/systeme.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/systeme.html",
+    "destination": "https://www.toolnestai.tech/tools/systeme.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/todoist",
+    "destination": "https://www.toolnestai.tech/tools/todoist.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/todoist.html",
+    "destination": "https://www.toolnestai.tech/tools/todoist.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/webflow",
+    "destination": "https://www.toolnestai.tech/tools/webflow.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/webflow.html",
+    "destination": "https://www.toolnestai.tech/tools/webflow.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/write-ad-copy",
+    "destination": "https://www.toolnestai.tech/goals/write-ad-copy.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/write-better-english",
+    "destination": "https://www.toolnestai.tech/goals/write-better-english.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/writesonic",
+    "destination": "https://www.toolnestai.tech/tools/writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/writesonic.html",
+    "destination": "https://www.toolnestai.tech/tools/writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/zapier",
+    "destination": "https://www.toolnestai.tech/tools/zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/zapier.html",
+    "destination": "https://www.toolnestai.tech/tools/zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/privacy",
+    "destination": "https://www.toolnestai.tech/privacy.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/terms",
+    "destination": "https://www.toolnestai.tech/terms.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/adobeexpress",
+    "destination": "https://www.toolnestai.tech/tools/adobeexpress.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/ahrefs",
+    "destination": "https://www.toolnestai.tech/tools/ahrefs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/asana",
+    "destination": "https://www.toolnestai.tech/tools/asana.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/beehiiv",
+    "destination": "https://www.toolnestai.tech/tools/beehiiv.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/brevo",
+    "destination": "https://www.toolnestai.tech/tools/brevo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/canva",
+    "destination": "https://www.toolnestai.tech/tools/canva.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/chatgpt",
+    "destination": "https://www.toolnestai.tech/tools/chatgpt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/claude",
+    "destination": "https://www.toolnestai.tech/tools/claude.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/clickup",
+    "destination": "https://www.toolnestai.tech/tools/clickup.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/copyai",
+    "destination": "https://www.toolnestai.tech/tools/copyai.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/descript",
+    "destination": "https://www.toolnestai.tech/tools/descript.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/elevenlabs",
+    "destination": "https://www.toolnestai.tech/tools/elevenlabs.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/figma",
+    "destination": "https://www.toolnestai.tech/tools/figma.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/fireflies",
+    "destination": "https://www.toolnestai.tech/tools/fireflies.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/framer",
+    "destination": "https://www.toolnestai.tech/tools/framer.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/gemini",
+    "destination": "https://www.toolnestai.tech/tools/gemini.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/grammarly",
+    "destination": "https://www.toolnestai.tech/tools/grammarly.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/hemingway",
+    "destination": "https://www.toolnestai.tech/tools/hemingway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/hostinger",
+    "destination": "https://www.toolnestai.tech/tools/hostinger.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/hubspot",
+    "destination": "https://www.toolnestai.tech/tools/hubspot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/ifttt",
+    "destination": "https://www.toolnestai.tech/tools/ifttt.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/invideo",
+    "destination": "https://www.toolnestai.tech/tools/invideo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/jasper",
+    "destination": "https://www.toolnestai.tech/tools/jasper.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/kapwing",
+    "destination": "https://www.toolnestai.tech/tools/kapwing.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/kit",
+    "destination": "https://www.toolnestai.tech/tools/kit.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/leonardo",
+    "destination": "https://www.toolnestai.tech/tools/leonardo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/mailchimp",
+    "destination": "https://www.toolnestai.tech/tools/mailchimp.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/make",
+    "destination": "https://www.toolnestai.tech/tools/make.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/midjourney",
+    "destination": "https://www.toolnestai.tech/tools/midjourney.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/monday",
+    "destination": "https://www.toolnestai.tech/tools/monday.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/mozpro",
+    "destination": "https://www.toolnestai.tech/tools/mozpro.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/n8n",
+    "destination": "https://www.toolnestai.tech/tools/n8n.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/notebooklm",
+    "destination": "https://www.toolnestai.tech/tools/notebooklm.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/notion",
+    "destination": "https://www.toolnestai.tech/tools/notion.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/otter",
+    "destination": "https://www.toolnestai.tech/tools/otter.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/perplexity",
+    "destination": "https://www.toolnestai.tech/tools/perplexity.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/prowritingaid",
+    "destination": "https://www.toolnestai.tech/tools/prowritingaid.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/quillbot",
+    "destination": "https://www.toolnestai.tech/tools/quillbot.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/removebg",
+    "destination": "https://www.toolnestai.tech/tools/removebg.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/runway",
+    "destination": "https://www.toolnestai.tech/tools/runway.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/screamingfrog",
+    "destination": "https://www.toolnestai.tech/tools/screamingfrog.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/semrush",
+    "destination": "https://www.toolnestai.tech/tools/semrush.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/squarespace",
+    "destination": "https://www.toolnestai.tech/tools/squarespace.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/surferseo",
+    "destination": "https://www.toolnestai.tech/tools/surferseo.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/synthesia",
+    "destination": "https://www.toolnestai.tech/tools/synthesia.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/systeme",
+    "destination": "https://www.toolnestai.tech/tools/systeme.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/todoist",
+    "destination": "https://www.toolnestai.tech/tools/todoist.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/webflow",
+    "destination": "https://www.toolnestai.tech/tools/webflow.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/writesonic",
+    "destination": "https://www.toolnestai.tech/tools/writesonic.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/zapier",
+    "destination": "https://www.toolnestai.tech/tools/zapier.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives",
+    "destination": "https://www.toolnestai.tech/alternatives/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/",
+    "destination": "https://www.toolnestai.tech/alternatives/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/index",
+    "destination": "https://www.toolnestai.tech/alternatives/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best",
+    "destination": "https://www.toolnestai.tech/best/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/",
+    "destination": "https://www.toolnestai.tech/best/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/index",
+    "destination": "https://www.toolnestai.tech/best/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/index",
+    "destination": "https://www.toolnestai.tech/category/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare",
+    "destination": "https://www.toolnestai.tech/compare/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/",
+    "destination": "https://www.toolnestai.tech/compare/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/index",
+    "destination": "https://www.toolnestai.tech/compare/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals",
+    "destination": "https://www.toolnestai.tech/goals/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/",
+    "destination": "https://www.toolnestai.tech/goals/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/index",
+    "destination": "https://www.toolnestai.tech/goals/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools",
+    "destination": "https://www.toolnestai.tech/tools/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/",
+    "destination": "https://www.toolnestai.tech/tools/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/index",
+    "destination": "https://www.toolnestai.tech/tools/index.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/index.html",
+    "destination": "https://www.toolnestai.tech/",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/index",
+    "destination": "https://www.toolnestai.tech/",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/tools/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/tools/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/compare/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/compare/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/alternatives/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/alternatives/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/best/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/best/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/category/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/category/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  },
+  {
+    "source": "/goals/:slug([^./]+)",
+    "destination": "https://www.toolnestai.tech/goals/:slug.html",
+    "permanent": true,
+    "target_kind": "external-or-host-normalization",
+    "local_target_exists": null
+  }
+]

@@ -1,0 +1,634 @@
+proposed_queue_rank,audit_key,tool_id_recorded,slug_recorded,name_recorded,priority_score_proposed,priority_reason,traffic_rank,popularity_rank,new_verification_awarded
+1,v1-row-251:hostinger,,hostinger,Hostinger,110,"['conflicting_or_review_claims', 'due_or_overdue_claims', 'stable_catalogue_id', 'source_evidence']",,,False
+2,v1-row-56:hostinger,hostinger,hostinger,Hostinger,100,"['conflicting_or_review_claims', 'due_or_overdue_claims', 'source_evidence']",,,False
+3,v1-row-382:activecampaign,,activecampaign,ActiveCampaign,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+4,v1-row-448:asana,,asana,Asana,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+5,v1-row-479:beehiiv,,beehiiv,Beehiiv,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+6,v1-row-267:chatgpt,,chatgpt,ChatGPT,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+7,v1-row-450:clickup,,clickup,ClickUp,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+8,v1-row-554:figma,,figma,Figma,80,"['conflicting_or_review_claims', 'stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+9,v1-row-105:semrush,semrush,semrush,Semrush,80,"['conflicting_or_review_claims', 'due_or_overdue_claims']",,,False
+10,v1-row-0:activecampaign,activecampaign,activecampaign,ActiveCampaign,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+11,v1-row-8:asana,asana,asana,Asana,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification', 'audiences']",,,False
+12,v1-row-10:beehiiv,beehiiv,beehiiv,beehiiv,70,"['conflicting_or_review_claims', 'source_evidence', 'audiences']",,,False
+13,v1-row-11:bill,bill,bill,BILL,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification']",,,False
+14,v1-row-147:bolt,bolt,bolt,Bolt.new,70,"['conflicting_or_review_claims', 'source_evidence']",,,False
+15,v1-row-19:capsule,capsule,capsule,Capsule,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification']",,,False
+16,v1-row-21:chatgpt,chatgpt,chatgpt,ChatGPT,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification', 'audiences']",,,False
+17,v1-row-25:clickup,clickup,clickup,ClickUp,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification', 'audiences']",,,False
+18,v1-row-35:dext,dext,dext,Dext,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification']",,,False
+19,v1-row-39:figma,figma,figma,Figma,70,"['conflicting_or_review_claims', 'source_evidence', 'audiences']",,,False
+20,v1-row-44:freshbooks,freshbooks,freshbooks,FreshBooks,70,"['conflicting_or_review_claims', 'source_evidence', 'last_verification']",,,False
+21,v1-row-601:1password,,1password,1Password,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+22,v1-row-175:accuranker,,accuranker,AccuRanker,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+23,v1-row-180:agencyanalytics,,agencyanalytics,AgencyAnalytics,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+24,v1-row-321:aider,,aider,Aider,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+25,v1-row-453:airtable,,airtable,Airtable,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+26,v1-row-203:alsoasked,,alsoasked,AlsoAsked,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+27,v1-row-202:answerthepublic,,answerthepublic,AnswerThePublic,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+28,v1-row-588:anytype,,anytype,Anytype,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+29,v1-row-397:apollo-io,,apollo-io,Apollo.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+30,v1-row-395:attio,,attio,Attio,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+31,v1-row-516:authorize-net,,authorize-net,Authorize.Net,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+32,v1-row-477:aweber,,aweber,AWeber,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+33,v1-row-456:basecamp,,basecamp,Basecamp,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+34,v1-row-359:beautiful-ai,,beautiful-ai,Beautiful.ai,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+35,v1-row-420:better-proposals,,better-proposals,Better Proposals,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+36,v1-row-631:better-stack,,better-stack,Better Stack,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+37,v1-row-507:bigcommerce,,bigcommerce,BigCommerce,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+38,v1-row-622:bitbucket,,bitbucket,Bitbucket,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+39,v1-row-386:bitrix24,,bitrix24,Bitrix24,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+40,v1-row-602:bitwarden,,bitwarden,Bitwarden,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+41,v1-row-250:bluehost,,bluehost,Bluehost,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+42,v1-row-170:botify,,botify,Botify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+43,v1-row-484:braze,,braze,Braze,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+44,v1-row-535:builderall,,builderall,Builderall,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+45,v1-row-482:buttondown,,buttondown,Buttondown,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+46,v1-row-208:byword,,byword,Byword,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+47,v1-row-423:cal-com,,cal-com,Cal.com,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+48,v1-row-422:calendly,,calendly,Calendly,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+49,v1-row-476:campaign-monitor,,campaign-monitor,Campaign Monitor,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+50,v1-row-587:capacities,,capacities,Capacities,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+51,v1-row-289:captions,,captions,Captions,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+52,v1-row-517:chargebee,,chargebee,Chargebee,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+53,v1-row-361:chronicle,,chronicle,Chronicle,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+54,v1-row-415:clari,,clari,Clari,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+55,v1-row-400:clearbit,,clearbit,Clearbit,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+56,v1-row-154:clearscope,,clearscope,Clearscope,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+57,v1-row-533:clickfunnels,,clickfunnels,ClickFunnels,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+58,v1-row-385:clickup-crm,,clickup-crm,ClickUp CRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+59,v1-row-354:clipdrop,,clipdrop,Clipdrop,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+60,v1-row-463:clockify,,clockify,Clockify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+61,v1-row-254:cloudflare,,cloudflare,Cloudflare,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+62,v1-row-245:cloudways,,cloudways,Cloudways,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+63,v1-row-452:coda,,coda,Coda,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+64,v1-row-318:codeium,,codeium,Codeium,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+65,v1-row-167:cognitiveseo,,cognitiveseo,CognitiveSEO,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+66,v1-row-172:conductor,,conductor,Conductor,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+67,v1-row-369:connected-papers,,connected-papers,Connected Papers,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+68,v1-row-478:constant-contact,,constant-contact,Constant Contact,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+69,v1-row-194:contentking,,contentking,ContentKing,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+70,v1-row-471:convertkit,,convertkit,ConvertKit,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+71,v1-row-380:copper,,copper,Copper,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+72,v1-row-303:copy-ai,,copy-ai,Copy.ai,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+73,v1-row-431:crisp,,crisp,Crisp,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+74,v1-row-209:cuppa,,cuppa,Cuppa,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+75,v1-row-483:customer-io,,customer-io,Customer.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+76,v1-row-603:dashlane,,dashlane,Dashlane,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+77,v1-row-549:databricks,,databricks,Databricks,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+78,v1-row-626:datadog,,datadog,Datadog,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+79,v1-row-260:digitalocean,,digitalocean,DigitalOcean,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+80,v1-row-221:diib,,diib,Diib,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+81,v1-row-618:docker,,docker,Docker,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+82,v1-row-417:docusign,,docusign,DocuSign,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+83,v1-row-429:drift,,drift,Drift,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+84,v1-row-510:ecwid,,ecwid,Ecwid,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+85,v1-row-467:everhour,,everhour,Everhour,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+86,v1-row-237:ewww-image-optimizer,,ewww-image-optimizer,EWWW Image Optimizer,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+87,v1-row-363:excalidraw,,excalidraw,Excalidraw,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+88,v1-row-239:fastly,,fastly,Fastly,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+89,v1-row-343:fireflies-ai,,fireflies-ai,Fireflies.ai,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+90,v1-row-335:fireworks-ai,,fireworks-ai,Fireworks AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+91,v1-row-295:fliki,,fliki,Fliki,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+92,v1-row-276:flux-ai,,flux-ai,Flux AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+93,v1-row-259:fly-io,,fly-io,Fly.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+94,v1-row-248:flywheel,,flywheel,Flywheel,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+95,v1-row-156:frase,,frase,Frase,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+96,v1-row-539:fullstory,,fullstory,FullStory,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+97,v1-row-481:ghost,,ghost,Ghost,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+98,v1-row-621:gitlab,,gitlab,GitLab,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+99,v1-row-412:gong,,gong,Gong,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+100,v1-row-628:grafana,,grafana,Grafana,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+101,v1-row-346:grain,,grain,Grain,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+102,v1-row-333:groq,,groq,Groq,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+103,v1-row-216:gsc-guardian,,gsc-guardian,GSC Guardian,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+104,v1-row-511:gumroad,,gumroad,Gumroad,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+105,v1-row-285:hailuo-ai,,hailuo-ai,Hailuo AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+106,v1-row-461:harvest,,harvest,Harvest,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+107,v1-row-544:heap,,heap,Heap,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+108,v1-row-436:help-scout,,help-scout,Help Scout,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+109,v1-row-589:heptabase,,heptabase,Heptabase,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+110,v1-row-263:hetzner,,hetzner,Hetzner,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+111,v1-row-458:hive,,hive,Hive,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+112,v1-row-442:hiver,,hiver,Hiver,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+113,v1-row-617:hoppscotch,,hoppscotch,Hoppscotch,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+114,v1-row-537:hotjar,,hotjar,Hotjar,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+115,v1-row-374:hubspot-crm,,hubspot-crm,HubSpot CRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+116,v1-row-466:hubstaff,,hubstaff,Hubstaff,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+117,v1-row-330:hugging-face,,hugging-face,Hugging Face,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+118,v1-row-234:imagify,,imagify,Imagify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+119,v1-row-241:imperva,,imperva,Imperva,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+120,v1-row-212:indexmenow,,indexmenow,IndexMeNow,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+121,v1-row-387:insightly,,insightly,Insightly,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+122,v1-row-294:invideo-ai,,invideo-ai,InVideo AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+123,v1-row-485:iterable,,iterable,Iterable,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+124,v1-row-192:jetoctopus,,jetoctopus,JetOctopus,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+125,v1-row-495:justuno,,justuno,Justuno,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+126,v1-row-441:kayako,,kayako,Kayako,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+127,v1-row-199:keysearch,,keysearch,KeySearch,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+128,v1-row-204:keyword-cupid,,keyword-cupid,Keyword Cupid,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+129,v1-row-243:kinsta,,kinsta,Kinsta,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+130,v1-row-470:klaviyo,,klaviyo,Klaviyo,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+131,v1-row-348:krisp,,krisp,Krisp,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+132,v1-row-619:kubernetes,,kubernetes,Kubernetes,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+133,v1-row-438:kustomer,,kustomer,Kustomer,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+134,v1-row-313:languagetool,,languagetool,LanguageTool,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+135,v1-row-512:lemon-squeezy,,lemon-squeezy,Lemon Squeezy,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+136,v1-row-392:less-annoying-crm,,less-annoying-crm,Less Annoying CRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+137,v1-row-445:linear,,linear,Linear,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+138,v1-row-261:linode,,linode,Linode,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+139,v1-row-540:logrocket,,logrocket,LogRocket,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+140,v1-row-584:logseq,,logseq,Logseq,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+141,v1-row-550:looker-studio,,looker-studio,Looker Studio,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+142,v1-row-570:lottiefiles,,lottiefiles,LottieFiles,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+143,v1-row-200:lowfruits,,lowfruits,LowFruits,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+144,v1-row-579:lucidchart,,lucidchart,Lucidchart,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+145,v1-row-473:mailerlite,,mailerlite,MailerLite,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+146,v1-row-408:mailshake,,mailshake,Mailshake,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+147,v1-row-166:majestic,,majestic,Majestic,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+148,v1-row-162:mangools,,mangools,Mangools,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+149,v1-row-195:marketmuse,,marketmuse,MarketMuse,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+150,v1-row-520:memberstack,,memberstack,Memberstack,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+151,v1-row-553:metabase,,metabase,Metabase,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+152,v1-row-524:mighty-networks,,mighty-networks,Mighty Networks,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+153,v1-row-582:mindmeister,,mindmeister,MindMeister,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+154,v1-row-577:miro,,miro,Miro,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+155,v1-row-440:missive,,missive,Missive,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+156,v1-row-488:moengage,,moengage,MoEngage,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+157,v1-row-449:monday-com,,monday-com,Monday.com,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+158,v1-row-220:morningscore,,morningscore,Morningscore,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+159,v1-row-296:murf-ai,,murf-ai,Murf.ai,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+160,v1-row-252:namecheap,,namecheap,Namecheap,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+161,v1-row-362:napkin-ai,,napkin-ai,Napkin AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+162,v1-row-627:new-relic,,new-relic,New Relic,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+163,v1-row-184:nibbler,,nibbler,Nibbler,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+164,v1-row-176:nightwatch,,nightwatch,Nightwatch,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+165,v1-row-388:nimble,,nimble,Nimble,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+166,v1-row-606:nordpass,,nordpass,NordPass,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+167,v1-row-614:nordvpn,,nordvpn,NordVPN,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+168,v1-row-307:novelai,,novelai,NovelAI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+169,v1-row-583:obsidian,,obsidian,Obsidian,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+170,v1-row-213:omega-indexer,,omega-indexer,Omega Indexer,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+171,v1-row-427:oncehub,,oncehub,OnceHub,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+172,v1-row-486:onesignal,,onesignal,OneSignal,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+173,v1-row-491:optinmonster,,optinmonster,OptinMonster,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+174,v1-row-342:otter-ai,,otter-ai,Otter.ai,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+175,v1-row-197:outranking,,outranking,Outranking,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+176,v1-row-410:outreach,,outreach,Outreach,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+177,v1-row-521:outseta,,outseta,Outseta,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+178,v1-row-513:paddle,,paddle,Paddle,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+179,v1-row-459:paymo,,paymo,Paymo,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+180,v1-row-515:paypal,,paypal,PayPal,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+181,v1-row-230:perfmatters,,perfmatters,Perfmatters,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+182,v1-row-372:phind,,phind,Phind,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+183,v1-row-352:photoroom,,photoroom,Photoroom,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+184,v1-row-360:pitch,,pitch,Pitch,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+185,v1-row-298:play-ht,,play-ht,Play.ht,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+186,v1-row-528:podia,,podia,Podia,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+187,v1-row-253:porkbun,,porkbun,Porkbun,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+188,v1-row-218:positionly,,positionly,Positionly,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+189,v1-row-541:posthog,,posthog,PostHog,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+190,v1-row-226:prerender,,prerender,Prerender,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+191,v1-row-247:pressable,,pressable,Pressable,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+192,v1-row-509:prestashop,,prestashop,PrestaShop,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+193,v1-row-496:privy,,privy,Privy,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+194,v1-row-629:prometheus,,prometheus,Prometheus,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+195,v1-row-419:proposify,,proposify,Proposify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+196,v1-row-610:proton-vpn,,proton-vpn,Proton VPN,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+197,v1-row-421:qwilr,,qwilr,Qwilr,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+198,v1-row-157:rank-math,,rank-math,Rank Math,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+199,v1-row-217:rank-ranger,,rank-ranger,Rank Ranger,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+200,v1-row-179:raven-tools,,raven-tools,Raven Tools,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+201,v1-row-518:recurly,,recurly,Recurly,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+202,v1-row-353:remove-bg,,remove-bg,Remove.bg,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+203,v1-row-257:render,,render,Render,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+204,v1-row-409:reply-io,,reply-io,Reply.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+205,v1-row-464:rescuetime,,rescuetime,RescueTime,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+206,v1-row-585:roam-research,,roam-research,Roam Research,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+207,v1-row-401:rocketreach,,rocketreach,RocketReach,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+208,v1-row-546:rudderstack,,rudderstack,RudderStack,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+209,v1-row-224:ryte,,ryte,Ryte,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+210,v1-row-305:rytr,,rytr,Rytr,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+211,v1-row-411:salesloft,,salesloft,Salesloft,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+212,v1-row-530:samcart,,samcart,SamCart,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+213,v1-row-424:savvycal,,savvycal,SavvyCal,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+214,v1-row-155:scalenut,,scalenut,Scalenut,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+215,v1-row-460:scoro,,scoro,Scoro,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+216,v1-row-160:se-ranking,,se-ranking,SE Ranking,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+217,v1-row-545:segment,,segment,Segment,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+218,v1-row-370:semantic-scholar,,semantic-scholar,Semantic Scholar,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+219,v1-row-625:sentry,,sentry,Sentry,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+220,v1-row-168:seo-powersuite,,seo-powersuite,SEO Powersuite,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+221,v1-row-211:seo-writing-ai,,seo-writing-ai,SEO Writing AI,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+222,v1-row-183:seoptimer,,seoptimer,SEOptimer,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+223,v1-row-219:serpstat,,serpstat,Serpstat,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+224,v1-row-505:shopify,,shopify,Shopify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+225,v1-row-446:shortcut,,shortcut,Shortcut,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+226,v1-row-233:shortpixel,,shortpixel,ShortPixel,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+227,v1-row-186:similarweb,,similarweb,Similarweb,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+228,v1-row-214:sinbyte,,sinbyte,Sinbyte,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+229,v1-row-222:sistrix,,sistrix,Sistrix,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+230,v1-row-169:sitebulb,,sitebulb,Sitebulb,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+231,v1-row-249:siteground,,siteground,SiteGround,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+232,v1-row-563:sketch,,sketch,Sketch,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+233,v1-row-523:skool,,skool,Skool,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+234,v1-row-494:sleeknote,,sleeknote,Sleeknote,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+235,v1-row-454:smartsheet,,smartsheet,Smartsheet,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+236,v1-row-403:snov-io,,snov-io,Snov.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+237,v1-row-547:snowflake,,snowflake,Snowflake,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+238,v1-row-299:speechify,,speechify,Speechify,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+239,v1-row-215:speedyindex,,speedyindex,SpeedyIndex,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+240,v1-row-572:spline,,spline,Spline,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+241,v1-row-161:spyfu,,spyfu,SpyFu,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+242,v1-row-242:stackpath,,stackpath,StackPath,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+243,v1-row-393:streak-crm,,streak-crm,Streak CRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+244,v1-row-514:stripe,,stripe,Stripe,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+245,v1-row-480:substack,,substack,Substack,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+246,v1-row-306:sudowrite,,sudowrite,Sudowrite,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+247,v1-row-389:sugarcrm,,sugarcrm,SugarCRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+248,v1-row-153:surfer-seo,,surfer-seo,Surfer SEO,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+249,v1-row-613:surfshark,,surfshark,Surfshark,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+250,v1-row-532:systeme-io,,systeme-io,Systeme.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+251,v1-row-317:tabnine,,tabnine,Tabnine,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+252,v1-row-347:tactiq,,tactiq,Tactiq,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+253,v1-row-432:tawk-to,,tawk-to,Tawk.to,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+254,v1-row-526:thinkific,,thinkific,Thinkific,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+255,v1-row-205:thruuu,,thruuu,Thruuu,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+256,v1-row-465:time-doctor,,time-doctor,Time Doctor,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+257,v1-row-345:tl-dv,,tl-dv,tl;dv,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+258,v1-row-447:trello,,trello,Trello,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+259,v1-row-201:ubersuggest,,ubersuggest,Ubersuggest,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+260,v1-row-592:ulysses,,ulysses,Ulysses,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+261,v1-row-630:uptimerobot,,uptimerobot,UptimeRobot,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+262,v1-row-292:veed-io,,veed-io,Veed.io,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+263,v1-row-255:vercel,,vercel,Vercel,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+264,v1-row-262:vultr,,vultr,Vultr,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+265,v1-row-489:webengage,,webengage,WebEngage,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+266,v1-row-182:whatagraph,,whatagraph,Whatagraph,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+267,v1-row-414:wingman,,wingman,Wingman,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+268,v1-row-493:wisepops,,wisepops,Wisepops,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+269,v1-row-506:woocommerce,,woocommerce,WooCommerce,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+270,v1-row-407:woodpecker,,woodpecker,Woodpecker,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+271,v1-row-185:woorank,,woorank,Woorank,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+272,v1-row-310:wordtune,,wordtune,Wordtune,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+273,v1-row-244:wp-engine,,wp-engine,WP Engine,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+274,v1-row-229:wp-rocket,,wp-rocket,WP Rocket,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+275,v1-row-198:writerzen,,writerzen,WriterZen,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+276,v1-row-581:xmind,,xmind,XMind,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+277,v1-row-223:xovi,,xovi,Xovi,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+278,v1-row-371:you-com,,you-com,You.com,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+279,v1-row-428:youcanbook-me,,youcanbook-me,YouCanBook.me,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+280,v1-row-608:zerotier,,zerotier,ZeroTier,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+281,v1-row-377:zoho-crm,,zoho-crm,Zoho CRM,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+282,v1-row-519:zuora,,zuora,Zuora,35,"['stable_catalogue_id', 'official_url', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+283,v1-row-472:activecampaign-email,,activecampaign-email,ActiveCampaign Email,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+284,v1-row-560:adobe-after-effects,,adobe-after-effects,Adobe After Effects,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+285,v1-row-274:adobe-firefly,,adobe-firefly,Adobe Firefly,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+286,v1-row-558:adobe-illustrator,,adobe-illustrator,Adobe Illustrator,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+287,v1-row-561:adobe-indesign,,adobe-indesign,Adobe InDesign,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+288,v1-row-557:adobe-photoshop,,adobe-photoshop,Adobe Photoshop,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+289,v1-row-351:adobe-podcast,,adobe-podcast,Adobe Podcast,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+290,v1-row-559:adobe-premiere-pro,,adobe-premiere-pro,Adobe Premiere Pro,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+291,v1-row-418:adobe-sign,,adobe-sign,Adobe Sign,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+292,v1-row-562:adobe-xd,,adobe-xd,Adobe XD,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+293,v1-row-565:affinity-designer,,affinity-designer,Affinity Designer,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+294,v1-row-564:affinity-photo,,affinity-photo,Affinity Photo,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+295,v1-row-566:affinity-publisher,,affinity-publisher,Affinity Publisher,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+296,v1-row-210:agility-writer,,agility-writer,Agility Writer,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+297,v1-row-240:akamai,,akamai,Akamai,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+298,v1-row-159:all-in-one-seo,,all-in-one-seo,All in One SEO,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+299,v1-row-543:amplitude,,amplitude,Amplitude,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+300,v1-row-232:asset-cleanup,,asset-cleanup,Asset CleanUp,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+301,v1-row-575:autocad,,autocad,AutoCAD,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+302,v1-row-178:awr-cloud,,awr-cloud,AWR Cloud,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+303,v1-row-264:aws,,aws,AWS,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+304,v1-row-591:bear,,bear,Bear,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+305,v1-row-548:bigquery,,bigquery,BigQuery,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+306,v1-row-573:blender,,blender,Blender,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+307,v1-row-322:bolt-new,,bolt-new,Bolt.new,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+308,v1-row-474:brevo,,brevo,Brevo,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+309,v1-row-173:brightedge,,brightedge,BrightEdge,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+310,v1-row-238:bunny-cdn,,bunny-cdn,Bunny CDN,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+311,v1-row-556:canva,,canva,Canva,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+312,v1-row-569:capcut,,capcut,CapCut,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+313,v1-row-391:capsule-crm,,capsule-crm,Capsule CRM,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+314,v1-row-500:carrd,,carrd,Carrd,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+315,v1-row-426:chili-piper,,chili-piper,Chili Piper,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+316,v1-row-413:chorus,,chorus,Chorus,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+317,v1-row-574:cinema-4d,,cinema-4d,Cinema 4D,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+318,v1-row-522:circle,,circle,Circle,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+319,v1-row-268:claude,,claude,Claude,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+320,v1-row-396:clay,,clay,Clay,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+321,v1-row-350:cleanvoice,,cleanvoice,Cleanvoice,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+322,v1-row-490:clevertap,,clevertap,CleverTap,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+323,v1-row-327:cline,,cline,Cline,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+324,v1-row-379:close,,close,Close,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+325,v1-row-227:cloudflare-zaraz,,cloudflare-zaraz,Cloudflare Zaraz,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+326,v1-row-319:cody,,cody,Cody,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+327,v1-row-336:cohere,,cohere,Cohere,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+328,v1-row-624:confluence,,confluence,Confluence,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+329,v1-row-366:consensus,,consensus,Consensus,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+330,v1-row-320:continue-dev,,continue-dev,Continue.dev,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+331,v1-row-586:craft,,craft,Craft,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+332,v1-row-314:cursor,,cursor,Cursor,30,"['stable_catalogue_id', 'source_evidence']",,,False
+333,v1-row-288:d-id,,d-id,D-ID,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+334,v1-row-273:dall-e-3,,dall-e-3,DALL-E 3,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+335,v1-row-181:dashthis,,dashthis,DashThis,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+336,v1-row-567:davinci-resolve,,davinci-resolve,DaVinci Resolve,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+337,v1-row-338:deepseek,,deepseek,DeepSeek,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+338,v1-row-290:descript,,descript,Descript,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+339,v1-row-349:descript-overdub,,descript-overdub,Descript Overdub,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+340,v1-row-326:devin,,devin,Devin,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+341,v1-row-580:draw-io,,draw-io,Draw.io,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+342,v1-row-297:elevenlabs,,elevenlabs,ElevenLabs,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+343,v1-row-367:elicit,,elicit,Elicit,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+344,v1-row-612:expressvpn,,expressvpn,ExpressVPN,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+345,v1-row-344:fathom,,fathom,Fathom,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+346,v1-row-555:figjam,,figjam,FigJam,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+347,v1-row-568:final-cut-pro,,final-cut-pro,Final Cut Pro,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+348,v1-row-231:flyingpress,,flyingpress,FlyingPress,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+349,v1-row-394:folk,,folk,Folk,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+350,v1-row-502:framer,,framer,Framer,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+351,v1-row-435:freshdesk,,freshdesk,Freshdesk,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+352,v1-row-378:freshsales,,freshsales,Freshsales,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+353,v1-row-439:front,,front,Front,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+354,v1-row-576:fusion-360,,fusion-360,Fusion 360,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+355,v1-row-357:gamma,,gamma,Gamma,30,"['stable_catalogue_id', 'source_evidence', 'use_cases', 'audiences']",,,False
+356,v1-row-475:getresponse,,getresponse,GetResponse,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+357,v1-row-620:github,,github,GitHub,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+358,v1-row-316:github-copilot,,github-copilot,GitHub Copilot,30,"['stable_catalogue_id', 'source_evidence']",,,False
+359,v1-row-383:gohighlevel,,gohighlevel,GoHighLevel,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+360,v1-row-189:google-analytics,,google-analytics,Google Analytics,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+361,v1-row-265:google-cloud,,google-cloud,Google Cloud,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+362,v1-row-269:google-gemini,,google-gemini,Google Gemini,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+363,v1-row-600:google-keep,,google-keep,Google Keep,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+364,v1-row-188:google-search-console,,google-search-console,Google Search Console,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+365,v1-row-190:google-tag-manager,,google-tag-manager,Google Tag Manager,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+366,v1-row-437:gorgias,,gorgias,Gorgias,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+367,v1-row-309:grammarly,,grammarly,Grammarly,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+368,v1-row-536:groove-cm,,groove-cm,Groove.cm,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+369,v1-row-286:heygen,,heygen,HeyGen,30,"['stable_catalogue_id', 'source_evidence']",,,False
+370,v1-row-402:hunter-io,,hunter-io,Hunter.io,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+371,v1-row-593:ia-writer,,ia-writer,iA Writer,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+372,v1-row-275:ideogram,,ideogram,Ideogram,30,"['stable_catalogue_id', 'source_evidence']",,,False
+373,v1-row-616:insomnia,,insomnia,Insomnia,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+374,v1-row-405:instantly-ai,,instantly-ai,Instantly.ai,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+375,v1-row-498:instapage,,instapage,Instapage,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+376,v1-row-430:intercom,,intercom,Intercom,30,"['stable_catalogue_id', 'source_evidence']",,,False
+377,v1-row-302:jasper,,jasper,Jasper,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+378,v1-row-623:jira,,jira,Jira,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+379,v1-row-444:jira-service-management,,jira-service-management,Jira Service Management,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+380,v1-row-373:kagi,,kagi,Kagi,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+381,v1-row-527:kajabi,,kajabi,Kajabi,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+382,v1-row-293:kapwing,,kapwing,Kapwing,30,"['stable_catalogue_id', 'source_evidence', 'audiences']",,,False
+383,v1-row-534:kartra,,kartra,Kartra,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+384,v1-row-381:keap,,keap,Keap,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+385,v1-row-604:keeper,,keeper,Keeper,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+386,v1-row-284:kling-ai,,kling-ai,Kling AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+387,v1-row-207:koalawriter,,koalawriter,KoalaWriter,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+388,v1-row-279:krea-ai,,krea-ai,Krea AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+389,v1-row-163:kwfinder,,kwfinder,KWFinder,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+390,v1-row-605:lastpass,,lastpass,LastPass,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+391,v1-row-499:leadpages,,leadpages,Leadpages,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+392,v1-row-529:learnworlds,,learnworlds,LearnWorlds,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+393,v1-row-404:lemlist,,lemlist,Lemlist,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+394,v1-row-277:leonardo-ai,,leonardo-ai,Leonardo.ai,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+395,v1-row-165:linkminer,,linkminer,LinkMiner,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+396,v1-row-433:livechat,,livechat,LiveChat,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+397,v1-row-332:lm-studio,,lm-studio,LM Studio,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+398,v1-row-323:lovable,,lovable,Lovable,30,"['stable_catalogue_id', 'source_evidence']",,,False
+399,v1-row-283:luma-dream-machine,,luma-dream-machine,Luma Dream Machine,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+400,v1-row-171:lumar,,lumar,Lumar,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+401,v1-row-399:lusha,,lusha,Lusha,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+402,v1-row-508:magento,,magento,Magento,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+403,v1-row-280:magnific-ai,,magnific-ai,Magnific AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+404,v1-row-469:mailchimp,,mailchimp,Mailchimp,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+405,v1-row-364:mermaid,,mermaid,Mermaid,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+406,v1-row-266:microsoft-azure,,microsoft-azure,Microsoft Azure,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+407,v1-row-538:microsoft-clarity,,microsoft-clarity,Microsoft Clarity,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+408,v1-row-271:microsoft-copilot,,microsoft-copilot,Microsoft Copilot,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+409,v1-row-599:microsoft-to-do,,microsoft-to-do,Microsoft To Do,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+410,v1-row-272:midjourney,,midjourney,Midjourney,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+411,v1-row-337:mistral-ai,,mistral-ai,Mistral AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+412,v1-row-542:mixpanel,,mixpanel,Mixpanel,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+413,v1-row-384:monday-crm,,monday-crm,Monday CRM,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+414,v1-row-611:mullvad-vpn,,mullvad-vpn,Mullvad VPN,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+415,v1-row-256:netlify,,netlify,Netlify,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+416,v1-row-196:neuronwriter,,neuronwriter,NeuronWriter,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+417,v1-row-228:nitropack,,nitropack,NitroPack,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+418,v1-row-341:notebooklm,,notebooklm,NotebookLM,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+419,v1-row-451:notion,,notion,Notion,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+420,v1-row-331:ollama,,ollama,Ollama,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+421,v1-row-597:omnifocus,,omnifocus,OmniFocus,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+422,v1-row-193:oncrawl,,oncrawl,Oncrawl,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+423,v1-row-225:oncrawl-audit,,oncrawl-audit,OnCrawl Audit,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+424,v1-row-329:openrouter,,openrouter,OpenRouter,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+425,v1-row-291:opusclip,,opusclip,OpusClip,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+426,v1-row-416:pandadoc,,pandadoc,PandaDoc,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+427,v1-row-270:perplexity-ai,,perplexity-ai,Perplexity AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+428,v1-row-365:perplexity-pages,,perplexity-pages,Perplexity Pages,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+429,v1-row-340:perplexity-pro,,perplexity-pro,Perplexity Pro,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+430,v1-row-282:pika,,pika,Pika,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+431,v1-row-632:pingdom,,pingdom,Pingdom,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+432,v1-row-376:pipedrive,,pipedrive,Pipedrive,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+433,v1-row-278:playground-ai,,playground-ai,Playground AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+434,v1-row-615:postman,,postman,Postman,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+435,v1-row-552:power-bi,,power-bi,Power BI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+436,v1-row-311:prowritingaid,,prowritingaid,ProWritingAid,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+437,v1-row-487:pusher-beams,,pusher-beams,Pusher Beams,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+438,v1-row-308:quillbot,,quillbot,QuillBot,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+439,v1-row-258:railway,,railway,Railway,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+440,v1-row-325:replit-agent,,replit-agent,Replit Agent,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+441,v1-row-571:rive,,rive,Rive,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+442,v1-row-246:rocket-net,,rocket-net,Rocket.net,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+443,v1-row-328:roo-code,,roo-code,Roo Code,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+444,v1-row-281:runway,,runway,Runway,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+445,v1-row-375:salesforce,,salesforce,Salesforce,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+446,v1-row-312:sapling,,sapling,Sapling,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+447,v1-row-368:scispace,,scispace,SciSpace,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+448,v1-row-191:screaming-frog-log-analyser,,screaming-frog-log-analyser,Screaming Frog Log Analyser,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+449,v1-row-594:scrivener,,scrivener,Scrivener,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+450,v1-row-187:semrush-sensor,,semrush-sensor,Semrush Sensor,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+451,v1-row-164:serpwatcher,,serpwatcher,SERPWatcher,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+452,v1-row-406:smartlead,,smartlead,Smartlead,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+453,v1-row-236:smush,,smush,Smush,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+454,v1-row-504:squarespace,,squarespace,Squarespace,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+455,v1-row-174:stat-search-analytics,,stat-search-analytics,STAT Search Analytics,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+456,v1-row-492:sumo,,sumo,Sumo,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+457,v1-row-300:suno,,suno,Suno,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+458,v1-row-287:synthesia,,synthesia,Synthesia,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+459,v1-row-551:tableau,,tableau,Tableau,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+460,v1-row-607:tailscale,,tailscale,Tailscale,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+461,v1-row-590:tana,,tana,Tana,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+462,v1-row-525:teachable,,teachable,Teachable,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+463,v1-row-457:teamwork,,teamwork,Teamwork,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+464,v1-row-468:tempo,,tempo,Tempo,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+465,v1-row-596:things-3,,things-3,Things 3,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+466,v1-row-531:thrivecart,,thrivecart,ThriveCart,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+467,v1-row-598:ticktick,,ticktick,TickTick,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+468,v1-row-425:tidycal,,tidycal,TidyCal,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+469,v1-row-235:tinypng,,tinypng,TinyPNG,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+470,v1-row-595:todoist,,todoist,Todoist,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+471,v1-row-334:together-ai,,together-ai,Together AI,30,"['stable_catalogue_id', 'source_evidence', 'use_cases', 'audiences']",,,False
+472,v1-row-462:toggl-track,,toggl-track,Toggl Track,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+473,v1-row-358:tome,,tome,Tome,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+474,v1-row-355:topaz-photo-ai,,topaz-photo-ai,Topaz Photo AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+475,v1-row-356:topaz-video-ai,,topaz-video-ai,Topaz Video AI,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+476,v1-row-301:udio,,udio,Udio,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+477,v1-row-497:unbounce,,unbounce,Unbounce,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+478,v1-row-324:v0-by-vercel,,v0-by-vercel,v0 by Vercel,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+479,v1-row-390:vtiger,,vtiger,Vtiger,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+480,v1-row-501:webflow,,webflow,Webflow,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+481,v1-row-578:whimsical,,whimsical,Whimsical,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+482,v1-row-177:wincher,,wincher,Wincher,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+483,v1-row-315:windsurf,,windsurf,Windsurf,30,"['stable_catalogue_id', 'source_evidence']",,,False
+484,v1-row-609:wireguard,,wireguard,WireGuard,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+485,v1-row-503:wix,,wix,Wix,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+486,v1-row-455:wrike,,wrike,Wrike,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+487,v1-row-304:writesonic,,writesonic,Writesonic,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'audiences']",,,False
+488,v1-row-339:xai-grok,,xai-grok,xAI Grok,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+489,v1-row-158:yoast-seo,,yoast-seo,Yoast SEO,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+490,v1-row-434:zendesk,,zendesk,Zendesk,30,"['stable_catalogue_id', 'source_evidence', 'last_verification']",,,False
+491,v1-row-206:zimmwriter,,zimmwriter,ZimmWriter,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+492,v1-row-443:zoho-desk,,zoho-desk,Zoho Desk,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+493,v1-row-398:zoominfo,,zoominfo,ZoomInfo,30,"['stable_catalogue_id', 'source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+494,v1-row-1:adcreative,adcreative,adcreative,AdCreative.ai,20,"['source_evidence', 'last_verification']",,,False
+495,v1-row-2:adobeexpress,adobeexpress,adobeexpress,Adobe Express,20,"['source_evidence', 'audiences']",,,False
+496,v1-row-3:adwisely,adwisely,adwisely,Adwisely,20,"['source_evidence', 'last_verification']",,,False
+497,v1-row-5:aircall,aircall,aircall,Aircall,20,['source_evidence'],,,False
+498,v1-row-6:amplitude,amplitude,amplitude,Amplitude,20,"['source_evidence', 'last_verification']",,,False
+499,v1-row-7:apollo,apollo,apollo,Apollo.io,20,"['source_evidence', 'last_verification']",,,False
+500,v1-row-9:beautifulai,beautifulai,beautifulai,Beautiful.ai,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+501,v1-row-12:brand24,brand24,brand24,Brand24,20,"['source_evidence', 'last_verification']",,,False
+502,v1-row-13:breadbutter,breadbutter,breadbutter,Bread & Butter,20,"['source_evidence', 'last_verification']",,,False
+503,v1-row-14:brevo,brevo,brevo,Brevo,20,"['source_evidence', 'audiences']",,,False
+504,v1-row-15:browseai,browseai,browseai,Browse AI,20,"['source_evidence', 'use_cases', 'audiences']",,,False
+505,v1-row-16:callrail,callrail,callrail,CallRail,20,"['source_evidence', 'use_cases', 'audiences']",,,False
+506,v1-row-17:campaignmonitor,campaignmonitor,campaignmonitor,Campaign Monitor by Marigold,20,"['source_evidence', 'use_cases', 'audiences']",,,False
+507,v1-row-18:canva,canva,canva,Canva,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+508,v1-row-20:castmagic,castmagic,castmagic,Castmagic,20,['source_evidence'],,,False
+509,v1-row-22:circle,circle,circle,Circle,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+510,v1-row-23:claude,claude,claude,Claude,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+511,v1-row-24:clevertap,clevertap,clevertap,CleverTap,20,"['source_evidence', 'last_verification']",,,False
+512,v1-row-26:close,close,close,Close,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+513,v1-row-27:closely,closely,closely,Closely,20,"['source_evidence', 'last_verification']",,,False
+514,v1-row-28:cloudtalk,cloudtalk,cloudtalk,CloudTalk,20,['source_evidence'],,,False
+515,v1-row-29:confetti,confetti,confetti,Confetti,20,"['source_evidence', 'last_verification']",,,False
+516,v1-row-30:connecteam,connecteam,connecteam,Connecteam,20,"['source_evidence', 'last_verification']",,,False
+517,v1-row-31:consensus,consensus,consensus,Consensus,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+518,v1-row-32:copyai,copyai,copyai,Copy.ai,20,"['source_evidence', 'audiences']",,,False
+519,v1-row-148:cursor,cursor,cursor,Cursor,20,['source_evidence'],,,False
+520,v1-row-33:deel,deel,deel,Deel,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+521,v1-row-34:descript,descript,descript,Descript,20,"['source_evidence', 'audiences']",,,False
+522,v1-row-36:dripify,dripify,dripify,Dripify,20,"['source_evidence', 'last_verification']",,,False
+523,v1-row-37:elevenlabs,elevenlabs,elevenlabs,ElevenLabs,20,"['source_evidence', 'audiences']",,,False
+524,v1-row-38:expertex,expertex,expertex,ExpertEx,20,"['source_evidence', 'last_verification']",,,False
+525,v1-row-40:fireflies,fireflies,fireflies,Fireflies.ai,20,"['source_evidence', 'audiences']",,,False
+526,v1-row-41:flexiquiz,flexiquiz,flexiquiz,FlexiQuiz,20,"['source_evidence', 'last_verification']",,,False
+527,v1-row-42:flocksy,flocksy,flocksy,Flocksy,20,"['source_evidence', 'last_verification']",,,False
+528,v1-row-43:framer,framer,framer,Framer,20,"['source_evidence', 'audiences']",,,False
+529,v1-row-45:freshdesk,freshdesk,freshdesk,Freshdesk,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+530,v1-row-46:gamma,gamma,gamma,Gamma,20,"['source_evidence', 'use_cases', 'audiences']",,,False
+531,v1-row-47:gemini,gemini,gemini,Gemini,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+532,v1-row-48:getresponse,getresponse,getresponse,GetResponse,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+533,v1-row-149:github-copilot,github-copilot,github-copilot,GitHub Copilot,20,['source_evidence'],,,False
+534,v1-row-49:glide,glide,glide,Glide,20,['source_evidence'],,,False
+535,v1-row-50:gorgias,gorgias,gorgias,Gorgias,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+536,v1-row-51:grammarly,grammarly,grammarly,Grammarly,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+537,v1-row-52:helpscout,helpscout,helpscout,Help Scout,20,['source_evidence'],,,False
+538,v1-row-53:hemingway,hemingway,hemingway,Hemingway Editor,20,"['source_evidence', 'audiences']",,,False
+539,v1-row-150:heygen,heygen,heygen,HeyGen,20,['source_evidence'],,,False
+540,v1-row-54:hibob,hibob,hibob,HiBob,20,"['source_evidence', 'last_verification']",,,False
+541,v1-row-55:hightouch,hightouch,hightouch,Hightouch,20,"['source_evidence', 'last_verification']",,,False
+542,v1-row-57:hubspot,hubspot,hubspot,HubSpot,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+543,v1-row-151:ideogram,ideogram,ideogram,Ideogram,20,['source_evidence'],,,False
+544,v1-row-58:ifttt,ifttt,ifttt,IFTTT,20,"['source_evidence', 'audiences']",,,False
+545,v1-row-59:instantly,instantly,instantly,Instantly,20,['source_evidence'],,,False
+546,v1-row-60:instapage,instapage,instapage,Instapage,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+547,v1-row-61:intercom,intercom,intercom,Intercom,20,['source_evidence'],,,False
+548,v1-row-62:invideo,invideo,invideo,InVideo,20,"['source_evidence', 'audiences']",,,False
+549,v1-row-63:jasper,jasper,jasper,Jasper,20,"['source_evidence', 'audiences']",,,False
+550,v1-row-64:kapwing,kapwing,kapwing,Kapwing,20,"['source_evidence', 'audiences']",,,False
+551,v1-row-65:keap,keap,keap,Keap (formerly Infusionsoft),20,"['source_evidence', 'use_cases', 'audiences']",,,False
+552,v1-row-66:kit,kit,kit,Kit,20,"['source_evidence', 'audiences']",,,False
+553,v1-row-67:krispcall,krispcall,krispcall,KrispCall,20,['source_evidence'],,,False
+554,v1-row-68:learnworlds,learnworlds,learnworlds,LearnWorlds,20,"['source_evidence', 'last_verification']",,,False
+555,v1-row-69:lemlist,lemlist,lemlist,lemlist,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+556,v1-row-70:leonardo,leonardo,leonardo,Leonardo AI,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+557,v1-row-71:logome,logome,logome,Logome.ai,20,"['source_evidence', 'last_verification']",,,False
+558,v1-row-152:lovable,lovable,lovable,Lovable,20,['source_evidence'],,,False
+559,v1-row-72:lusha,lusha,lusha,Lusha,20,"['source_evidence', 'last_verification']",,,False
+560,v1-row-73:mailchimp,mailchimp,mailchimp,Mailchimp,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+561,v1-row-74:make,make,make,Make,20,"['source_evidence', 'audiences']",,,False
+562,v1-row-75:manychat,manychat,manychat,Manychat,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+563,v1-row-76:meetgeek,meetgeek,meetgeek,MeetGeek,20,"['source_evidence', 'last_verification']",,,False
+564,v1-row-77:midjourney,midjourney,midjourney,Midjourney,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+565,v1-row-78:mixpanel,mixpanel,mixpanel,Mixpanel,20,"['source_evidence', 'last_verification']",,,False
+566,v1-row-79:monday,monday,monday,monday.com,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+567,v1-row-80:moosend,moosend,moosend,Moosend,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+568,v1-row-82:murf,murf,murf,Murf AI,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+569,v1-row-83:n8n,n8n,n8n,n8n,20,"['source_evidence', 'audiences']",,,False
+570,v1-row-84:netlify,netlify,netlify,Netlify,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+571,v1-row-85:notebooklm,notebooklm,notebooklm,NotebookLM,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+572,v1-row-86:notion,notion,notion,Notion,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+573,v1-row-87:nutshell,nutshell,nutshell,Nutshell,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+574,v1-row-88:omnisend,omnisend,omnisend,Omnisend,20,['source_evidence'],,,False
+575,v1-row-89:omniseo,omniseo,omniseo,OmniSEO,20,"['source_evidence', 'last_verification']",,,False
+576,v1-row-90:otter,otter,otter,Otter.ai,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+577,v1-row-91:pandadoc,pandadoc,pandadoc,PandaDoc,20,"['source_evidence', 'last_verification']",,,False
+578,v1-row-92:perplexity,perplexity,perplexity,Perplexity,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+579,v1-row-93:pipedrive,pipedrive,pipedrive,Pipedrive,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+580,v1-row-94:pixelunion,pixelunion,pixelunion,Pixel Union,20,"['source_evidence', 'last_verification']",,,False
+581,v1-row-95:prowritingaid,prowritingaid,prowritingaid,ProWritingAid,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+582,v1-row-96:quickbooks,quickbooks,quickbooks,QuickBooks,20,"['source_evidence', 'last_verification']",,,False
+583,v1-row-97:quillbot,quillbot,quillbot,QuillBot,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+584,v1-row-98:quo,quo,quo,Quo,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+585,v1-row-100:removebg,removebg,removebg,remove.bg,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+586,v1-row-101:replyio,replyio,replyio,Reply.io,20,"['source_evidence', 'last_verification']",,,False
+587,v1-row-99:rgestudio,rgestudio,rgestudio,Really Good Emails,20,"['source_evidence', 'last_verification']",,,False
+588,v1-row-102:runway,runway,runway,Runway,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+589,v1-row-103:salesforce-smb,salesforce-smb,salesforce-smb,Salesforce Essentials,20,"['source_evidence', 'last_verification']",,,False
+590,v1-row-106:shoeboxed,shoeboxed,shoeboxed,Shoeboxed,20,"['source_evidence', 'last_verification']",,,False
+591,v1-row-107:simpletexting,simpletexting,simpletexting,SimpleTexting,20,"['source_evidence', 'last_verification']",,,False
+592,v1-row-108:smartlead,smartlead,smartlead,Smartlead,20,"['source_evidence', 'last_verification']",,,False
+593,v1-row-109:smartli,smartli,smartli,Smartli,20,"['source_evidence', 'last_verification']",,,False
+594,v1-row-110:softr,softr,softr,Softr,20,"['source_evidence', 'last_verification']",,,False
+595,v1-row-111:softsync,softsync,softsync,SoftSync AI,20,"['source_evidence', 'last_verification']",,,False
+596,v1-row-112:spiky,spiky,spiky,Spiky,20,"['source_evidence', 'last_verification']",,,False
+597,v1-row-113:sproutsocial,sproutsocial,sproutsocial,Sprout Social,20,"['source_evidence', 'last_verification']",,,False
+598,v1-row-114:squarespace,squarespace,squarespace,Squarespace,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+599,v1-row-115:stamped,stamped,stamped,Stamped.io,20,"['source_evidence', 'last_verification']",,,False
+600,v1-row-116:storydoc,storydoc,storydoc,Storydoc,20,"['source_evidence', 'last_verification']",,,False
+601,v1-row-117:storylane,storylane,storylane,Storylane,20,"['source_evidence', 'last_verification']",,,False
+602,v1-row-118:streak,streak,streak,Streak,20,"['source_evidence', 'last_verification']",,,False
+603,v1-row-120:surveymonkey,surveymonkey,surveymonkey,SurveyMonkey,20,['source_evidence'],,,False
+604,v1-row-121:survicate,survicate,survicate,Survicate,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+605,v1-row-122:synthesia,synthesia,synthesia,Synthesia,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+606,v1-row-123:systeme,systeme,systeme,Systeme.io,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+607,v1-row-124:teachable,teachable,teachable,Teachable,20,"['source_evidence', 'last_verification']",,,False
+608,v1-row-125:teamwork,teamwork,teamwork,Teamwork,20,"['source_evidence', 'last_verification']",,,False
+609,v1-row-126:teikametrics,teikametrics,teikametrics,Teikametrics,20,"['source_evidence', 'last_verification']",,,False
+610,v1-row-127:textline,textline,textline,Textline,20,"['source_evidence', 'last_verification']",,,False
+611,v1-row-128:thetop,thetop,thetop,TheTop,20,"['source_evidence', 'last_verification']",,,False
+612,v1-row-129:tidio,tidio,tidio,Tidio,20,"['source_evidence', 'last_verification', 'use_cases', 'audiences']",,,False
+613,v1-row-130:timedoctor,timedoctor,timedoctor,Time Doctor,20,"['source_evidence', 'last_verification']",,,False
+614,v1-row-131:todoist,todoist,todoist,Todoist,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+615,v1-row-132:trainual,trainual,trainual,Trainual,20,"['source_evidence', 'last_verification']",,,False
+616,v1-row-133:transpond,transpond,transpond,Transpond,20,"['source_evidence', 'last_verification']",,,False
+617,v1-row-134:ueni,ueni,ueni,UENI,20,"['source_evidence', 'last_verification']",,,False
+618,v1-row-135:unbounce,unbounce,unbounce,Unbounce,20,"['source_evidence', 'last_verification']",,,False
+619,v1-row-136:upfluence,upfluence,upfluence,Upfluence,20,"['source_evidence', 'last_verification']",,,False
+620,v1-row-137:upwork,upwork,upwork,Upwork,20,"['source_evidence', 'last_verification']",,,False
+621,v1-row-138:webflow,webflow,webflow,Webflow,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+622,v1-row-139:windsorai,windsorai,windsorai,Windsor.ai,20,"['source_evidence', 'last_verification']",,,False
+623,v1-row-140:wingify,wingify,wingify,Wingify (now VWO),20,"['source_evidence', 'last_verification']",,,False
+624,v1-row-141:wrike,wrike,wrike,Wrike,20,"['source_evidence', 'last_verification']",,,False
+625,v1-row-142:writesonic,writesonic,writesonic,Writesonic,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+626,v1-row-143:xero,xero,xero,Xero,20,"['source_evidence', 'last_verification']",,,False
+627,v1-row-144:xtiles,xtiles,xtiles,xTiles,20,"['source_evidence', 'last_verification']",,,False
+628,v1-row-145:zapier,zapier,zapier,Zapier,20,"['source_evidence', 'last_verification', 'audiences']",,,False
+629,v1-row-146:zendesk,zendesk,zendesk,Zendesk,20,"['source_evidence', 'last_verification']",,,False
+630,v1-row-4:ahrefs,ahrefs,ahrefs,Ahrefs,0,[],,,False
+631,v1-row-81:mozpro,mozpro,mozpro,Moz Pro,0,[],,,False
+632,v1-row-104:screamingfrog,screamingfrog,screamingfrog,Screaming Frog,0,[],,,False
+633,v1-row-119:surferseo,surferseo,surferseo,Surfer SEO,0,[],,,False

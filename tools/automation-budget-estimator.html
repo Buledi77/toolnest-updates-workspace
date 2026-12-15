@@ -278,7 +278,7 @@
  var container = document.getElementById('pricing-inputs');
  container.innerHTML = '';
 
- var toolIds = zapier • make • n8n • ifttt;
+ var toolIds = ["zapier", "make", "n8n", "ifttt"];
  toolIds.forEach(function(toolId) {
  var tool = TOOLS[toolId];
  var chk = document.getElementById('chk-' + toolId);
@@ -302,7 +302,7 @@
  }
 
  function updatePricingInputs() {
- var toolIds = zapier • make • n8n • ifttt;
+ var toolIds = ["zapier", "make", "n8n", "ifttt"];
  toolIds.forEach(function(toolId) {
  var chk = document.getElementById('chk-' + toolId);
  var row = document.getElementById('pricing-' + toolId);

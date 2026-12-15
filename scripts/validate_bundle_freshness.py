@@ -64,7 +64,9 @@ def validate():
 
     # 4. Tool count check
     tools_data = load_json(TOOLS_PATH)
-    expected_tool_count = len(tools_data.get("tools", []))
+    rows = tools_data if isinstance(tools_data, list) else tools_data.get("tools", [])
+    profile_rows = [t for t in rows if isinstance(t, dict) and t.get("id")]
+    expected_tool_count = len(profile_rows)
     bundle_tools = bundle.get("tools", [])
     actual_tool_count = len(bundle_tools)
 
@@ -76,7 +78,7 @@ def validate():
         )
 
     # 5. All tools present exactly once
-    v1_ids = {t["id"] for t in tools_data.get("tools", [])}
+    v1_ids = {t["id"] for t in profile_rows}
     bundle_ids = [t.get("id") for t in bundle_tools]
     bundle_id_set = set(bundle_ids)
 

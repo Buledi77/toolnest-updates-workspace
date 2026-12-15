@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Software research workspace — ToolNest concept</title>
+<link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/ui/workspace.css">
+<script src="/ui/workspace.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to catalogue</a>
+<div class="shell">
+<aside class="rail" aria-label="Workspace navigation">
+<a class="wordmark" href="/ui/index.html"><span class="brand-mark" aria-hidden="true">tn</span>toolnest<span class="brand-period">.</span></a>
+<p class="rail-eyebrow">SOFTWARE INTELLIGENCE</p>
+<nav aria-label="Primary"><a class="nav-item active" href="/ui/index.html" aria-current="page"><span aria-hidden="true">▦</span> Explore software</a><a class="nav-item" href="/tools/decision-engine.html"><span aria-hidden="true">↗</span> Decision workspace</a><a class="nav-item" href="/compare/index.html"><span aria-hidden="true">⇄</span> Compare tools</a><a class="nav-item" href="/tools/stack-analyzer.html"><span aria-hidden="true">⊞</span> Review your stack</a></nav>
+<div class="rail-section"><p class="rail-eyebrow">YOUR WORKSPACE</p><button class="nav-item" id="open-shortlist"><span aria-hidden="true">☆</span> Shortlist <span id="saved-count" class="nav-count">0</span></button><p class="rail-caption">Kept in this tab until you reload.<br>No account or tracking required by this prototype.</p></div>
+<div class="rail-bottom"><span class="small-mark" aria-hidden="true">↳</span><h2>Evidence before endorsement.</h2><p>A listed tool is not a tested tool. Know what the data can—and cannot—tell you.</p><a href="/how-we-test.html">Read our methodology <span aria-hidden="true">↗</span></a></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><span class="breadcrumb">Workspace <span aria-hidden="true">/</span> <strong>Explore</strong></span><span class="concept-label">DESIGN PREVIEW <span class="preview-dot" aria-hidden="true"></span> Not a live release</span><a class="top-link" href="/tools/index.html">Current directory ↗</a></header>
+<main id="main" tabindex="-1">
+<div class="intro"><div><p class="eyebrow">THE SOFTWARE FIELD GUIDE</p><h1>Better software decisions.<br><em>Less guesswork.</em></h1><p class="intro-copy">Explore the catalogue. Build a shortlist. Look closer at the evidence before you commit.</p></div><div class="edition"><span>WORKING CATALOGUE</span><strong id="total-count">—</strong><span>listing records, not verified products</span></div></div>
+<form class="search-form" id="search-form" role="search"><span class="search-icon" aria-hidden="true">⌕</span><label class="sr-only" for="query">Search recorded names, categories and descriptions</label><input id="query" type="search" placeholder="A product name, category or task…" autocomplete="off"><button class="search-button" type="submit">Search catalogue <span aria-hidden="true">↗</span></button></form>
+<div class="scope-note"><span class="note-dot" aria-hidden="true"></span><p>Real catalogue data. Imported labels are not new verification. Shared routes remain separate records.</p><a href="/editorial-policy.html">Editorial standards ↗</a></div>
+<section class="catalogue" aria-labelledby="catalogue-heading">
+<div class="catalogue-top"><div><p class="eyebrow">DISCOVERY / 01</p><h2 id="catalogue-heading">The catalogue</h2></div><p id="result-status" role="status" aria-live="polite">Loading catalogue…</p></div>
+<div class="toolbar"><div class="filters"><label>Category <select id="category"><option value="">All categories</option></select></label><label>Recorded label <select id="label"><option value="">All recorded labels</option></select></label></div><label class="sort-label">Order <select id="sort"><option value="name">Name A–Z</option><option value="name-desc">Name Z–A</option></select></label><button class="text-button" id="reset" type="button">Reset filters</button></div>
+<div id="error" class="error" role="alert" hidden><h3>The catalogue could not be loaded.</h3><p>No sample results have been substituted. Try again or use the existing directory.</p><button type="button" id="retry" class="button-dark">Try again</button> <a href="/tools/index.html">Open current directory ↗</a></div>
+<div class="table-scroll" id="table-wrap" tabindex="0" role="region" aria-label="Software listing records, scroll horizontally if needed"><table><thead><tr><th scope="col">SOFTWARE / RECORDED DESCRIPTION</th><th scope="col">CATEGORY</th><th scope="col">RECORDED EVIDENCE LABEL</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody id="results"></tbody></table></div>
+<div class="empty" id="empty" hidden><span aria-hidden="true">↳</span><h3>No records match these filters.</h3><p>Try a shorter name or remove a category. Search uses recorded text, not AI-generated recommendations.</p><button type="button" class="button-dark" id="empty-reset">Clear search and filters</button></div>
+<div class="pagination" id="pagination"><span id="page-status"></span><div><button type="button" id="previous" aria-label="Previous results page">← Previous</button><button type="button" id="next" aria-label="Next results page">Next →</button></div></div>
+</section>
+<section class="research-strip" aria-labelledby="research-heading"><div class="strip-number" aria-hidden="true">02 /</div><div><p class="eyebrow">BEYOND A LIST OF LOGOS</p><h2 id="research-heading">A shortlist is a starting point.<br>Not a verdict.</h2></div><div class="strip-copy"><p>Pricing, product fit and limitations need context. Open the profile, check its sources, and separate vendor claims from documented tests.</p><a href="/how-we-test.html">Understand the evidence ↗</a></div></section>
+<footer class="page-footer"><span>ToolNest · Software, considered.</span><span>Prototype navigation connects to existing ToolNest pages. No ratings or prices invented.</span></footer>
+</main>
+</div>
+</div>
+<dialog id="record-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">RECORD INSPECTOR</span><button type="button" class="close-button" id="close-dialog" aria-label="Close record inspector">✕</button></div><div id="dialog-content"></div></dialog>
+<dialog id="shortlist-dialog" aria-labelledby="shortlist-title"><div class="dialog-top"><span class="eyebrow">THIS TAB ONLY</span><button type="button" class="close-button" id="close-shortlist" aria-label="Close shortlist">✕</button></div><h2 id="shortlist-title">Your shortlist</h2><p class="muted">Listing records you selected. Inclusion is not an endorsement. Selections are cleared on reload.</p><div id="shortlist-content"></div></dialog>
+</body></html>

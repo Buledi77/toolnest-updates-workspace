@@ -35,7 +35,7 @@ def load_json(path):
 def get_catalog_entry(tool_id):
     """Get tool entry from tools.json catalog."""
     catalog = load_json(TOOLS_JSON)
-    for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []):
+    for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])):
         if t["id"] == tool_id:
             return t
     return None

@@ -18,6 +18,8 @@ import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict, deque
 from pathlib import Path
 
+from content_metrics import iter_source_html
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from content_metrics import measure, unique_marked_sections  # noqa: E402
@@ -32,7 +34,7 @@ ORIGIN = "https://www.toolnestai.tech"
 
 
 def html_files() -> list[Path]:
-    return [p for p in sorted(ROOT.rglob("*.html"))
+    return [p for p in sorted(iter_source_html(ROOT))
             if not set(p.relative_to(ROOT).parts) & SKIP
             and p.name != "googlef7f3d54afb5d5344.html"]
 

@@ -32,7 +32,7 @@ def load_json(path):
 
 def build_workflow_maps():
     catalog = load_json("data/tools.json")
-    tools = {t["id"]: t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", [])}
+    tools = {t["id"]: t for t in (catalog if isinstance(catalog,list) else catalog.get("tools", []))}
 
     # Load taxonomy
     taxonomy = load_json("data/taxonomy/taxonomy-v1.json")
@@ -163,7 +163,7 @@ def build_workflow_maps():
                 for comp in comparison_map[tool_id]:
                     if comp["vs"] in candidate_tools:
                         relevant_comparisons.append(comp["path"])
-        relevant_comparisons = list(set(relevant_comparisons))
+        relevant_comparisons = sorted(set(relevant_comparisons))
 
         # Find relevant alternatives
         relevant_alternatives = []

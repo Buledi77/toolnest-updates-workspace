@@ -379,7 +379,7 @@
 <div class="p-feats">
 <div class="p-feat">
 <b>Select your use cases</b>
-<p>Choose what you want to accomplish. The engine matches tools by their verified use case tags.</p>
+<p>Choose what you want to accomplish. The engine matches tools by their recorded use case tags; these are not independently verified by the matching process.</p>
 </div>
 <div class="p-feat">
 <b>Filter by category &amp; platform</b>
@@ -391,7 +391,7 @@
 </div>
 <div class="p-feat">
 <b>No fabricated data</b>
-<p>Scoring uses only verified structured data. When data is missing, the engine shows "unknown" instead of guessing.</p>
+<p>Fit scoring uses recorded structured catalogue data, not a guarantee of verified capabilities. Missing data is shown as "unknown" instead of guessed.</p>
 </div>
 </div>
 </section>
@@ -419,19 +419,19 @@
 </div>
 </div>
 <h3>Evidence Confidence</h3>
-<p>Shows how much verified data supports each recommendation:</p>
+<p>Summarizes legacy evidence claims, separately from fit scoring. This is a claim-count heuristic, not a scientific confidence score or a hands-on testing badge:</p>
 <div class="p-feats">
 <div class="p-feat">
 <b>Strong evidence</b>
-<p>3+ verified data fields (use cases, category, best-for, platform, pricing). Recommendation is well-supported.</p>
+<p>3+ distinct current legacy verified claims before conflict downgrades. Claims may cover overlapping fields and do not verify every matching tag.</p>
 </div>
 <div class="p-feat">
 <b>Moderate evidence</b>
-<p>1-2 verified data fields. Some gaps remain — check the full profile for details.</p>
+<p>At least one current legacy verified claim, or two editorial assessments, before conflict downgrades. Editorial assessments are not factual verification.</p>
 </div>
 <div class="p-feat">
 <b>Limited evidence</b>
-<p>Few or no verified data fields. Recommendation may be based on category match alone.</p>
+<p>Insufficient current legacy evidence, or confidence reduced by conflicts. Fit matching may still use recorded catalogue tags.</p>
 </div>
 </div>
 <p class="de-note">⚠️ <strong>Three-state reasoning:</strong> When data is missing (UNKNOWN), the engine does not count it as a match or mismatch — it simply skips that dimension and reports the gap. This prevents tools with incomplete data from being unfairly ranked. <a href="/how-we-test.html">Learn about our data standards</a>.</p>
@@ -490,6 +490,8 @@
 <nav aria-label="ToolNest utilities" class="f-col" data-tn-utilities><h3>Decision tools</h3><a href="/tools/seo-cost-calculator.html">SEO cost calculator</a><a href="/tools/price-and-limit-changes.html">Price and limit changes</a><a href="/tools/state-of-seo-pricing-2026.html">State of SEO pricing 2026</a><a href="/tools/index.html">All tools</a><a href="/category/index.html">Categories</a><a href="/best/index.html">Best-of lists</a><a href="/compare/index.html">Comparisons</a><a href="/goals/index.html">Goals</a><a href="/alternatives/index.html">Alternatives</a><a href="/how-we-test.html">How we test</a><a href="/corrections.html">Corrections</a></nav>
 
 
+<script src="/assets/js/decision-evidence.js"></script>
+<script src="/assets/js/decision-trace.js"></script>
 <script>
 (function(){
  "use strict";
@@ -956,7 +958,9 @@ function renderFilters(){
  var hasConsData = !!(t.cons && t.cons.length > 0);
 
  // Evidence confidence from bundle (Step 2: evidence-to-scoring integration)
- var evidenceConfidence = t.evidence_confidence || null;
+ // Never trust build-time confidence after a claim's expiry date.
+ var evidenceConfidence = window.ToolNestDecisionEvidence ?
+ window.ToolNestDecisionEvidence.confidence(t.evidence_claims) : null;
  var evidenceLevel, verifiedFields, hasConflict;
  if(evidenceConfidence){
  // Use evidence-based confidence from the ledger
@@ -987,7 +991,7 @@ function renderFilters(){
  var ucScore = Math.round((ucMatches / selectedUseCases.length) * 40);
  score += ucScore;
  if(ucMatches > 0){
- reasons.push({rule:"Use Case Match",points:ucScore,max:40,detail:ucMatches + " of " + selectedUseCases.length + " use cases matched",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Use Case Match",points:ucScore,max:40,detail:ucMatches + " of " + selectedUseCases.length + " use cases matched",state:"RECORDED_MATCH"});
  // Trace entry
  recommendationTrace.push({
  requirement:"use_case_match",
@@ -995,7 +999,7 @@ function renderFilters(){
  rule:"Use Case Match",
  points:ucScore,
  max:40,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else {
@@ -1007,7 +1011,7 @@ function renderFilters(){
  rule:"Use Case Match",
  points:0,
  max:40,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
  }
@@ -1037,14 +1041,14 @@ function renderFilters(){
  }
  if(catMatch){
  score += 20;
- reasons.push({rule:"Category Match",points:20,max:20,detail:"Tool is in the \"" + t.cat + "\" category",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Category Match",points:20,max:20,detail:"Tool is in the \"" + t.cat + "\" category",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"category_match",
  field:"cat",
  rule:"Category Match",
  points:20,
  max:20,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else if(t.cat){
@@ -1056,9 +1060,12 @@ function renderFilters(){
  rule:"Category Match",
  points:0,
  max:20,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
+ } else {
+ evidenceNotes.push("Category data unavailable");
+ recommendationTrace.push({requirement:"category_match",field:"cat",rule:"Category Match",points:0,max:20,state:"UNKNOWN",unknown_effect:"dimension_skipped"});
  }
  }
 
@@ -1079,16 +1086,18 @@ function renderFilters(){
  var bfScore = Math.round((bfMatches / selectedUseCases.length) * 20);
  score += bfScore;
  if(bfMatches > 0){
- reasons.push({rule:"Best For Match",points:bfScore,max:20,detail:bfMatches + " of " + selectedUseCases.length + " use cases in bestFor",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Best For Match",points:bfScore,max:20,detail:bfMatches + " of " + selectedUseCases.length + " use cases in bestFor",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"best_for_match",
  field:"bestFor",
  rule:"Best For Match",
  points:bfScore,
  max:20,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
+ } else {
+ recommendationTrace.push({requirement:"best_for_match",field:"bestFor",rule:"Best For Match",points:0,max:20,state:"RECORDED_MISMATCH",unknown_effect:"none"});
  }
  } else {
  // UNKNOWN — no bestFor data, do NOT score positively
@@ -1122,14 +1131,14 @@ function renderFilters(){
  var platScore = Math.round((platMatches / selectedPlatforms.length) * 10);
  score += platScore;
  if(platMatches > 0){
- reasons.push({rule:"Platform Match",points:platScore,max:10,detail:"Available on " + platMatches + " of " + selectedPlatforms.length + " selected platforms",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Platform Match",points:platScore,max:10,detail:"Available on " + platMatches + " of " + selectedPlatforms.length + " selected platforms",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"platform_match",
  field:"platforms",
  rule:"Platform Match",
  points:platScore,
  max:10,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else {
@@ -1141,7 +1150,7 @@ function renderFilters(){
  rule:"Platform Match",
  points:0,
  max:10,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
  }
@@ -1178,7 +1187,8 @@ function renderFilters(){
  evidenceNotes: evidenceNotes,
  isCategoryOnly: isCategoryOnly,
  hasConflict: hasConflict,
- recommendationTrace: recommendationTrace
+ recommendationTrace: recommendationTrace,
+ evidenceSummary: evidenceConfidence
  });
  }
  }
@@ -1269,7 +1279,7 @@ function renderFilters(){
  html += '</div>';
 
  // Evidence confidence badge
- var evDetail = r.verifiedFields + ' verified field' + (r.verifiedFields !== 1 ? 's' : '');
+ var evDetail = r.verifiedFields + ' supporting claim' + (r.verifiedFields !== 1 ? 's' : '') + ' (legacy verified or editorial)';
  if(r.hasConflict){
  evDetail += ' · ⚠️ Conflicting sources detected';
  }
@@ -1317,6 +1327,11 @@ function renderFilters(){
  html += '</p></div></details>';
  }
 
+ // Explanatory trace is separate from fit weights and evidence approval.
+ if(window.ToolNestDecisionTrace){
+ html += window.ToolNestDecisionTrace.render(r.recommendationTrace, r.evidenceSummary);
+ }
+
  // Actions
  html += '<div class="de-card-actions">';
  html += '<a class="de-action-profile" href="/tools/' + escapeHtml(t.id) + '.html">View full profile</a>';
@@ -1335,7 +1350,7 @@ function renderFilters(){
  console.warn("Decision Engine: evidence bundle unavailable — showing limited-data notice");
  }
 
- html += '<p class="de-note">⚠️ <strong>Transparency note:</strong> Scores are based on structured data from ' + tools.length + ' reviewed tools. Each result shows a separate <strong>Fit Score</strong> (how well the tool matches your criteria) and <strong>Evidence Confidence</strong> (how much verified data supports this tool). When data is missing, the engine shows gaps rather than guessing. <a href="/how-we-test.html">Learn about our data standards</a>.</p>';
+ html += '<p class="de-note">⚠️ <strong>Transparency note:</strong> Scores are based on structured data from ' + tools.length + ' catalogue records with explicit IDs. Each result shows a separate <strong>Fit Score</strong> (recorded-field matching points) and <strong>Evidence Confidence</strong> (a legacy claim-count heuristic, not a verification of every matching field). When data is missing, the engine shows gaps rather than guessing. <a href="/how-we-test.html">Learn about our data standards</a>.</p>';
 
  elResults.innerHTML = html;
  }

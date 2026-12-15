@@ -28,6 +28,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from content_metrics import iter_source_html
+
 from build_site import (
     MIN_INDEXABLE_WORDS,
     NOINDEX_PAGES,
@@ -445,7 +447,7 @@ def run_seo_check():
     tier_c_tools = ["circle", "deel", "gamma", "nutshell", "quo", "survicate", "tidio"]
     tier_c_errors = []
     indexability_metrics = {}
-    for html_path in ROOT.rglob("*.html"):
+    for html_path in iter_source_html(ROOT):
         relative = html_path.relative_to(ROOT).as_posix()
         if ".git" not in html_path.parts and relative not in {"404.html", *SKIP_PAGES}:
             indexability_metrics[relative] = measure(
