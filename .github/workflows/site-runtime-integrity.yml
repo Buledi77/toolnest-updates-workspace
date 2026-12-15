@@ -4,6 +4,7 @@ on:
     paths:
       - '**.html'
       - 'assets/**'
+      - 'ui/**'
       - 'scripts/**'
       - 'tests/**'
       - 'data/**'
@@ -41,7 +42,7 @@ jobs:
       - name: Render every built page at mobile and desktop sizes
         run: python scripts/smoke_public_artifact.py
       - name: Regression tests
-        run: python -m pytest -q tests/test_runtime_integrity.py tests/test_buyer_discovery_browser.py tests/test_decision_evidence_runtime.py
+        run: python -m pytest -q tests/test_runtime_integrity.py tests/test_buyer_discovery_browser.py tests/test_decision_evidence_runtime.py tests/test_decision_trace.py tests/test_design_workspace_browser.py tests/test_design_architecture.py
       - name: Retain route coverage evidence
         if: always()
         uses: actions/upload-artifact@v4

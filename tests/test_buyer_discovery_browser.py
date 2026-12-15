@@ -197,5 +197,14 @@ def test_decision_badge_rechecks_stale_bundle_in_browser(browser_page):
         assert 'Strong evidence' not in text
         assert 'Moderate evidence' not in text
         assert '0 supporting claims' in text
+        card = page.locator('.de-card').first
+        card.locator('.de-calculation summary').click()
+        trace = card.locator('.de-calculation')
+        assert 'Recorded match' in trace.inner_text()
+        assert 'unknown/ineligible claims: 3' in trace.inner_text()
+        assert 'not independent verification' in trace.inner_text()
+        rows = trace.locator('tbody tr')
+        assert rows.count() == 1  # Category-only criteria, no hidden weighting changes.
+        assert rows.first.locator('td').last.inner_text() == '20 / 20'
     finally:
         page.unroute(pattern)

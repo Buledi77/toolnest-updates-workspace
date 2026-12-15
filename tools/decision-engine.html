@@ -491,6 +491,7 @@
 
 
 <script src="/assets/js/decision-evidence.js"></script>
+<script src="/assets/js/decision-trace.js"></script>
 <script>
 (function(){
  "use strict";
@@ -990,7 +991,7 @@ function renderFilters(){
  var ucScore = Math.round((ucMatches / selectedUseCases.length) * 40);
  score += ucScore;
  if(ucMatches > 0){
- reasons.push({rule:"Use Case Match",points:ucScore,max:40,detail:ucMatches + " of " + selectedUseCases.length + " use cases matched",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Use Case Match",points:ucScore,max:40,detail:ucMatches + " of " + selectedUseCases.length + " use cases matched",state:"RECORDED_MATCH"});
  // Trace entry
  recommendationTrace.push({
  requirement:"use_case_match",
@@ -998,7 +999,7 @@ function renderFilters(){
  rule:"Use Case Match",
  points:ucScore,
  max:40,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else {
@@ -1010,7 +1011,7 @@ function renderFilters(){
  rule:"Use Case Match",
  points:0,
  max:40,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
  }
@@ -1040,14 +1041,14 @@ function renderFilters(){
  }
  if(catMatch){
  score += 20;
- reasons.push({rule:"Category Match",points:20,max:20,detail:"Tool is in the \"" + t.cat + "\" category",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Category Match",points:20,max:20,detail:"Tool is in the \"" + t.cat + "\" category",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"category_match",
  field:"cat",
  rule:"Category Match",
  points:20,
  max:20,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else if(t.cat){
@@ -1059,9 +1060,12 @@ function renderFilters(){
  rule:"Category Match",
  points:0,
  max:20,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
+ } else {
+ evidenceNotes.push("Category data unavailable");
+ recommendationTrace.push({requirement:"category_match",field:"cat",rule:"Category Match",points:0,max:20,state:"UNKNOWN",unknown_effect:"dimension_skipped"});
  }
  }
 
@@ -1082,16 +1086,18 @@ function renderFilters(){
  var bfScore = Math.round((bfMatches / selectedUseCases.length) * 20);
  score += bfScore;
  if(bfMatches > 0){
- reasons.push({rule:"Best For Match",points:bfScore,max:20,detail:bfMatches + " of " + selectedUseCases.length + " use cases in bestFor",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Best For Match",points:bfScore,max:20,detail:bfMatches + " of " + selectedUseCases.length + " use cases in bestFor",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"best_for_match",
  field:"bestFor",
  rule:"Best For Match",
  points:bfScore,
  max:20,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
+ } else {
+ recommendationTrace.push({requirement:"best_for_match",field:"bestFor",rule:"Best For Match",points:0,max:20,state:"RECORDED_MISMATCH",unknown_effect:"none"});
  }
  } else {
  // UNKNOWN — no bestFor data, do NOT score positively
@@ -1125,14 +1131,14 @@ function renderFilters(){
  var platScore = Math.round((platMatches / selectedPlatforms.length) * 10);
  score += platScore;
  if(platMatches > 0){
- reasons.push({rule:"Platform Match",points:platScore,max:10,detail:"Available on " + platMatches + " of " + selectedPlatforms.length + " selected platforms",state:"VERIFIED_MATCH"});
+ reasons.push({rule:"Platform Match",points:platScore,max:10,detail:"Available on " + platMatches + " of " + selectedPlatforms.length + " selected platforms",state:"RECORDED_MATCH"});
  recommendationTrace.push({
  requirement:"platform_match",
  field:"platforms",
  rule:"Platform Match",
  points:platScore,
  max:10,
- state:"VERIFIED_MATCH",
+ state:"RECORDED_MATCH",
  unknown_effect:"none"
  });
  } else {
@@ -1144,7 +1150,7 @@ function renderFilters(){
  rule:"Platform Match",
  points:0,
  max:10,
- state:"VERIFIED_MISMATCH",
+ state:"RECORDED_MISMATCH",
  unknown_effect:"none"
  });
  }
@@ -1181,7 +1187,8 @@ function renderFilters(){
  evidenceNotes: evidenceNotes,
  isCategoryOnly: isCategoryOnly,
  hasConflict: hasConflict,
- recommendationTrace: recommendationTrace
+ recommendationTrace: recommendationTrace,
+ evidenceSummary: evidenceConfidence
  });
  }
  }
@@ -1320,6 +1327,11 @@ function renderFilters(){
  html += '</p></div></details>';
  }
 
+ // Explanatory trace is separate from fit weights and evidence approval.
+ if(window.ToolNestDecisionTrace){
+ html += window.ToolNestDecisionTrace.render(r.recommendationTrace, r.evidenceSummary);
+ }
+
  // Actions
  html += '<div class="de-card-actions">';
  html += '<a class="de-action-profile" href="/tools/' + escapeHtml(t.id) + '.html">View full profile</a>';
@@ -1338,7 +1350,7 @@ function renderFilters(){
  console.warn("Decision Engine: evidence bundle unavailable — showing limited-data notice");
  }
 
- html += '<p class="de-note">⚠️ <strong>Transparency note:</strong> Scores are based on structured data from ' + tools.length + ' reviewed tools. Each result shows a separate <strong>Fit Score</strong> (how well the tool matches your criteria) and <strong>Evidence Confidence</strong> (how much verified data supports this tool). When data is missing, the engine shows gaps rather than guessing. <a href="/how-we-test.html">Learn about our data standards</a>.</p>';
+ html += '<p class="de-note">⚠️ <strong>Transparency note:</strong> Scores are based on structured data from ' + tools.length + ' catalogue records with explicit IDs. Each result shows a separate <strong>Fit Score</strong> (recorded-field matching points) and <strong>Evidence Confidence</strong> (a legacy claim-count heuristic, not a verification of every matching field). When data is missing, the engine shows gaps rather than guessing. <a href="/how-we-test.html">Learn about our data standards</a>.</p>';
 
  elResults.innerHTML = html;
  }

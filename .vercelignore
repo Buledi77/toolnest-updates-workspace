@@ -57,3 +57,6 @@ chrome
 
 # Rebuilt from approved inputs on the deployment platform
 dist/
+
+# Isolated design preview; never deploy without a separate promotion gate
+ui/
