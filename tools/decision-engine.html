@@ -379,7 +379,7 @@
 <div class="p-feats">
 <div class="p-feat">
 <b>Select your use cases</b>
-<p>Choose what you want to accomplish. The engine matches tools by their verified use case tags.</p>
+<p>Choose what you want to accomplish. The engine matches tools by their recorded use case tags; these are not independently verified by the matching process.</p>
 </div>
 <div class="p-feat">
 <b>Filter by category &amp; platform</b>
@@ -391,7 +391,7 @@
 </div>
 <div class="p-feat">
 <b>No fabricated data</b>
-<p>Scoring uses only verified structured data. When data is missing, the engine shows "unknown" instead of guessing.</p>
+<p>Fit scoring uses recorded structured catalogue data, not a guarantee of verified capabilities. Missing data is shown as "unknown" instead of guessed.</p>
 </div>
 </div>
 </section>
@@ -419,19 +419,19 @@
 </div>
 </div>
 <h3>Evidence Confidence</h3>
-<p>Shows how much verified data supports each recommendation:</p>
+<p>Summarizes legacy evidence claims, separately from fit scoring. This is a claim-count heuristic, not a scientific confidence score or a hands-on testing badge:</p>
 <div class="p-feats">
 <div class="p-feat">
 <b>Strong evidence</b>
-<p>3+ verified data fields (use cases, category, best-for, platform, pricing). Recommendation is well-supported.</p>
+<p>3+ distinct current legacy verified claims before conflict downgrades. Claims may cover overlapping fields and do not verify every matching tag.</p>
 </div>
 <div class="p-feat">
 <b>Moderate evidence</b>
-<p>1-2 verified data fields. Some gaps remain — check the full profile for details.</p>
+<p>At least one current legacy verified claim, or two editorial assessments, before conflict downgrades. Editorial assessments are not factual verification.</p>
 </div>
 <div class="p-feat">
 <b>Limited evidence</b>
-<p>Few or no verified data fields. Recommendation may be based on category match alone.</p>
+<p>Insufficient current legacy evidence, or confidence reduced by conflicts. Fit matching may still use recorded catalogue tags.</p>
 </div>
 </div>
 <p class="de-note">⚠️ <strong>Three-state reasoning:</strong> When data is missing (UNKNOWN), the engine does not count it as a match or mismatch — it simply skips that dimension and reports the gap. This prevents tools with incomplete data from being unfairly ranked. <a href="/how-we-test.html">Learn about our data standards</a>.</p>
@@ -490,6 +490,7 @@
 <nav aria-label="ToolNest utilities" class="f-col" data-tn-utilities><h3>Decision tools</h3><a href="/tools/seo-cost-calculator.html">SEO cost calculator</a><a href="/tools/price-and-limit-changes.html">Price and limit changes</a><a href="/tools/state-of-seo-pricing-2026.html">State of SEO pricing 2026</a><a href="/tools/index.html">All tools</a><a href="/category/index.html">Categories</a><a href="/best/index.html">Best-of lists</a><a href="/compare/index.html">Comparisons</a><a href="/goals/index.html">Goals</a><a href="/alternatives/index.html">Alternatives</a><a href="/how-we-test.html">How we test</a><a href="/corrections.html">Corrections</a></nav>
 
 
+<script src="/assets/js/decision-evidence.js"></script>
 <script>
 (function(){
  "use strict";
@@ -956,7 +957,9 @@ function renderFilters(){
  var hasConsData = !!(t.cons && t.cons.length > 0);
 
  // Evidence confidence from bundle (Step 2: evidence-to-scoring integration)
- var evidenceConfidence = t.evidence_confidence || null;
+ // Never trust build-time confidence after a claim's expiry date.
+ var evidenceConfidence = window.ToolNestDecisionEvidence ?
+ window.ToolNestDecisionEvidence.confidence(t.evidence_claims) : null;
  var evidenceLevel, verifiedFields, hasConflict;
  if(evidenceConfidence){
  // Use evidence-based confidence from the ledger
@@ -1269,7 +1272,7 @@ function renderFilters(){
  html += '</div>';
 
  // Evidence confidence badge
- var evDetail = r.verifiedFields + ' verified field' + (r.verifiedFields !== 1 ? 's' : '');
+ var evDetail = r.verifiedFields + ' supporting claim' + (r.verifiedFields !== 1 ? 's' : '') + ' (legacy verified or editorial)';
  if(r.hasConflict){
  evDetail += ' · ⚠️ Conflicting sources detected';
  }

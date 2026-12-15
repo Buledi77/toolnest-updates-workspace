@@ -172,3 +172,30 @@ def test_repaired_routes_have_no_uncaught_errors(browser_page, path):
         assert errors == []
     finally:
         page.remove_listener('pageerror', collect)
+
+
+def test_decision_badge_rechecks_stale_bundle_in_browser(browser_page):
+    """Even a stale bundle advertising strong evidence must render limited."""
+    import json
+    page, base = browser_page
+    bundle = json.loads((ROOT / 'data/decision-engine-bundle.json').read_text())
+    for tool in bundle['tools']:
+        tool['evidence_confidence'] = {'level': 'strong', 'verified_count': 3, 'editorial_count': 0}
+        tool['evidence_claims'] = [{'claim_id': 'synthetic-expired-' + str(i), 'status': 'verified',
+            'scoring_state': 'VERIFIED_MATCH', 'verified_at': '2000-01-01', 'stale_after': '2000-02-01'} for i in range(3)]
+    pattern = '**/data/decision-engine-bundle.json'
+    page.route(pattern, lambda route: route.fulfill(json=bundle))
+    try:
+        with page.expect_response(lambda response: response.url.endswith('/data/decision-engine-bundle.json')):
+            page.goto(base + '/tools/decision-engine.html')
+        page.wait_for_function('!!window.ToolNestDecisionEvidence')
+        page.locator('#deCategories .de-chip').first.click()
+        page.locator('#deRunBtn').click()
+        page.wait_for_selector('.de-card')
+        text = page.locator('#deResults').inner_text()
+        assert 'Limited evidence' in text
+        assert 'Strong evidence' not in text
+        assert 'Moderate evidence' not in text
+        assert '0 supporting claims' in text
+    finally:
+        page.unroute(pattern)

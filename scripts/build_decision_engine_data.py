@@ -92,6 +92,7 @@ def build_evidence_map(ledger):
             "status": status,
             "scoring_state": scoring_state,
             "source_ids": source_ids,
+            "verified_at": claim.get("verified_at"),
             "stale_after": stale_after,
         }
 
