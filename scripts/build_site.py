@@ -586,6 +586,26 @@ def add_analytics_and_verification(content: str, config: dict, url: str, title: 
     return content
 
 
+CHATZY_WIDGET_SNIPPET = (
+    '<link rel="stylesheet" href="https://cdn.chatzy.ai/icons/5ab07987-b5db-477c-82ff-1287e0883acb"/>\n'
+    '<script src="https://cdn.chatzy.ai/icons/56706cc4-b3ba-4eba-9610-f2fb07008a5c" '
+    'id="db198537-894e-46f8-859f-4919980db377" class="chatzy_widget_script" defer></script>'
+)
+
+
+def ensure_chatzy_widget(content: str) -> str:
+    if "</head>" not in content:
+        return content
+    # Drop any existing Chatzy tags so the current snippet is always the one used.
+    content = re.sub(
+        r'<link rel="stylesheet" href="https://cdn\.chatzy\.ai/[^"]*"/>\n?'
+        r'|<script src="https://cdn\.chatzy\.ai/[^"]*"[^>]*></script>\n?',
+        "",
+        content,
+    )
+    return content.replace("</head>", CHATZY_WIDGET_SNIPPET + "\n</head>", 1)
+
+
 def add_font_hints(content: str) -> str:
     if "fonts.googleapis.com" in content:
         return content
@@ -2218,6 +2238,7 @@ def main() -> None:
         content = fix_ai_capitalization(content)
         # Remove boilerplate phrases
         content = remove_boilerplate_from_content(content)
+        content = ensure_chatzy_widget(content)
         content = re.sub(r"\n{4,}", "\n\n\n", content)
         write_utf8(path, content)
         pages.append((path, content))
