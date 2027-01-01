@@ -197,7 +197,7 @@ def build_bundle():
         except Exception:
             pass
 
-    tools = tools_data.get("tools", [])
+    tools = [t for t in (tools_data if isinstance(tools_data, list) else tools_data["tools"]) if t.get("id")]
     evidence_map = build_evidence_map(ledger)
 
     bundle_tools = []

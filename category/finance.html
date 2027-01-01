@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Finance tools: Compare software | ToolNest</title>
+    <meta name="description" content="Browse 6 Finance listings, compare tools and check plan availability.">
+    <meta name="robots" content="index,follow"><link rel="canonical" href="https://www.toolnestai.tech/category/finance.html">
+    <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/directory.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Finance tools", "url": "https://www.toolnestai.tech/category/finance.html"}</script></head>
+    <body><header><a class="brand" href="/"><img width="34" height="34" alt="" src="/mark.svg">ToolNest</a>
+    <a href="/category/index.html">Categories</a><a href="/best/index.html">Guides</a></header>
+    <main><section><h1>Finance tools</h1><p>Browse 6 Finance listings, compare tools and check plan availability.</p>
+    <a class="browse" href="/?cat=Finance#picker">Filter &amp; compare →</a></section>
+    <label>Search this directory <input type="search" placeholder="Tool name or category"></label>
+    <div class="cards"><a class="entry product" href="/tools/bill.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/bill.png">
+        <span>BILL<small>Finance · Not verified yet</small>
+        <small>AP/automation</small></span></a><a class="entry product" href="/tools/dext.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/dext.png">
+        <span>Dext<small>Finance · Not verified yet</small>
+        <small>AI-powered receipt scanning</small></span></a><a class="entry product" href="/tools/freshbooks.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/freshbooks.png">
+        <span>FreshBooks<small>Finance · Not verified yet</small>
+        <small>Intuitive accounting for SMB</small></span></a><a class="entry product" href="/tools/quickbooks.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/quickbooks.png">
+        <span>QuickBooks<small>Finance · Not verified yet</small>
+        <small>Industry-standard accounting</small></span></a><a class="entry product" href="/tools/shoeboxed.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/shoeboxed.png">
+        <span>Shoeboxed<small>Finance · Not verified yet</small>
+        <small>Unlimited receipt scanning</small></span></a><a class="entry product" href="/tools/xero.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/xero.png">
+        <span>Xero<small>Finance · Not verified yet</small>
+        <small>Cloud accounting for SMB</small></span></a></div><p hidden id="empty">No results. Try another name.</p></main>
+    <footer><a href="/how-we-test.html">Research method</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a><a href="/contact.html">Contact</a></footer>
+    <script>
+    const field=document.querySelector('input'), params=new URLSearchParams(location.search);
+    field.value=params.get('q')||(params.get('cat')==='All tools'?'':params.get('cat'))||'';
+    function filter(){
+      const q=field.value.trim().toLowerCase();
+      for(const link of document.querySelectorAll('.entry'))link.hidden=!link.textContent.toLowerCase().includes(q);
+      document.querySelector('#empty').hidden=!!document.querySelector('.entry:not([hidden])');
+    }
+    field.oninput=filter;filter()
+    </script></body></html>

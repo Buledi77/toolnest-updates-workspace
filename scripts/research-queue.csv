@@ -1,0 +1,154 @@
+record,canonical,category,vendor,HTTP HEAD,catalog price status
+activecampaign,activecampaign,Email Marketing,https://www.activecampaign.com,200,Not verified yet
+adcreative,adcreative,Marketing,https://www.adcreative.ai,200,Not verified yet
+adobeexpress,adobeexpress,Design,https://www.adobe.com/express/,200,Source-checked 2026-11-23
+adwisely,adwisely,Marketing,https://www.adwisely.com,200,Source-checked 2026-11-23
+ahrefs,ahrefs,SEO,https://ahrefs.com,429,Not verified yet
+aircall,aircall,Customer Support,https://www.aircall.io,200,Source-checked 2026-11-23
+amplitude,amplitude,Analytics,https://amplitude.com,200,Source-checked 2026-11-23
+apollo,apollo,Sales,https://www.apollo.io,200,Not verified yet
+asana,asana,Productivity,https://asana.com,200,Source-checked 2026-11-22
+beautifulai,beautifulai,Design,https://www.beautiful.ai,200,Not verified yet
+beehiiv,beehiiv,Email Marketing,https://www.beehiiv.com,403,Source-checked 2026-11-23
+bill,bill,Finance,https://www.bill.com,200,Not verified yet
+brand24,brand24,Marketing,https://brand24.com,200,Source-checked 2026-11-24
+breadbutter,breadbutter,Research,https://www.breadandbutter.io,000,Source-checked 2026-11-24
+brevo,brevo,Email Marketing,https://www.brevo.com,200,Source-checked 2026-11-23
+browseai,browseai,Automation,https://www.browse.ai,200,Source-checked 2026-11-24
+callrail,callrail,Sales,https://www.callrail.com,200,Source-checked 2026-11-24
+campaignmonitor,campaignmonitor,Email Marketing,https://www.campaignmonitor.com,200,Source-checked 2026-11-24
+canva,canva,Design,https://www.canva.com,403,Source-checked 2026-12-13
+capsule,capsule,Sales,https://www.capsulecrm.com,200,Not verified yet
+castmagic,castmagic,Voice & Video,https://castmagic.ai,200,Source-checked 2026-11-23
+chatgpt,chatgpt,AI Assistants,https://chatgpt.com,200,Not verified yet
+circle,circle,Marketing,https://www.circle.so,403,Source-checked 2026-11-24
+claude,claude,AI Assistants,https://claude.ai,403,Source-checked 2026-12-13
+clevertap,clevertap,Sales,https://www.clevertap.com,200,Source-checked 2026-11-23
+clickup,clickup,Productivity,https://clickup.com,200,Source-checked 2026-11-22
+close,close,Sales,https://www.closerm.com,525,Source-checked 2026-11-24
+closely,closely,Sales,https://www.closely.com,530,Not verified yet
+cloudtalk,cloudtalk,Customer Support,https://www.cloudtalk.io,200,Source-checked 2026-11-23
+confetti,confetti,Productivity,https://www.confetti.life,200,Not verified yet
+connecteam,connecteam,Productivity,https://www.connecteam.com,200,Not verified yet
+consensus,consensus,Research,https://consensus.app,200,Source-checked 2026-11-24
+copyai,copyai,Marketing,https://www.copy.ai,200,Source-checked 2026-11-23
+deel,deel,Productivity,https://www.deel.com,200,Source-checked 2026-11-24
+descript,descript,Voice & Video,https://www.descript.com,200,Source-checked 2026-11-23
+dext,dext,Finance,https://www.go-dext.com,530,Not verified yet
+dripify,dripify,Sales,https://dripify.org,530,Source-checked 2026-11-23
+elevenlabs,elevenlabs,Voice & Video,https://elevenlabs.io,200,Source-checked 2026-12-13
+expertex,expertex,Image Generation,https://www.expertex.ai,200,Source-checked 2026-11-24
+figma,figma,Design,https://www.figma.com,200,Source-checked 2026-11-23
+fireflies,fireflies,Productivity,https://fireflies.ai,200,Source-checked 2026-11-23
+flexiquiz,flexiquiz,Marketing,https://www.flexiquiz.com,200,Source-checked 2026-11-24
+flocksy,flocksy,Design,https://www.flocksy.com,200,Source-checked 2026-11-24
+framer,framer,Website Builder,https://www.framer.com,200,Source-checked 2026-11-23
+freshbooks,freshbooks,Finance,https://www.freshbooks.com,403,Not verified yet
+freshdesk,freshdesk,Customer Support,https://www.freshworks.com/freshdesk,403,Source-checked 2026-11-23
+gamma,gamma,Design,https://gamma.app,403,Source-checked 2026-11-24
+gemini,gemini,AI Assistants,https://gemini.google.com,200,Source-checked 2026-11-24
+getresponse,getresponse,Email Marketing,https://www.getresponse.com,200,Not verified yet
+glide,glide,Website Builder,https://www.glideapps.com,200,Source-checked 2026-11-23
+gorgias,gorgias,Customer Support,https://www.gorgias.com,200,Source-checked 2026-11-24
+grammarly,grammarly,Writing,https://www.grammarly.com,405,Source-checked 2026-11-23
+helpscout,helpscout,Customer Support,https://www.helpscout.com,200,Source-checked 2026-11-23
+hemingway,hemingway,Writing,https://hemingwayapp.com,200,Source-checked 2026-11-23
+hibob,hibob,Productivity,https://www.hibob.com,200,Source-checked 2026-11-23
+hightouch,hightouch,Automation,https://www.hightouch.com,200,Source-checked 2026-11-24
+hostinger,hostinger,Hosting,https://www.hostinger.com,200,Source-checked 2026-11-22
+hubspot,hubspot,Sales,https://www.hubspot.com,200,Source-checked 2026-11-23
+ifttt,ifttt,Automation,https://ifttt.com,200,Source-checked 2026-11-23
+instantly,instantly,Email Marketing,https://instantly.ai,200,Source-checked 2026-11-23
+instapage,instapage,Marketing,https://www.instapage.com,200,Source-checked 2026-11-24
+intercom,intercom,Customer Support,https://www.intercom.com,200,Source-checked 2026-11-23
+invideo,invideo,Voice & Video,https://invideo.io,200,Source-checked 2026-11-23
+jasper,jasper,Marketing,https://www.jasper.ai,200,Source-checked 2026-11-23
+kapwing,kapwing,Voice & Video,https://www.kapwing.com,200,Source-checked 2026-11-23
+keap,keap,Sales,https://www.keap.com,200,Source-checked 2026-11-24
+kit,kit,Email Marketing,https://kit.com,403,Source-checked 2026-11-23
+krispcall,krispcall,Customer Support,https://www.krispcall.com,200,Source-checked 2026-11-23
+learnworlds,learnworlds,Education,https://www.learnworlds.com,200,Source-checked 2026-11-23
+lemlist,lemlist,Marketing,https://www.lemlist.com,200,Source-checked 2026-11-24
+leonardo,leonardo,Image Generation,https://leonardo.ai,403,Source-checked 2026-11-24
+logome,logome,Design,https://www.logome.ai,525,Source-checked 2026-11-24
+lusha,lusha,Sales,https://www.lusha.com,200,Source-checked 2026-11-23
+mailchimp,mailchimp,Email Marketing,https://mailchimp.com,200,Source-checked 2026-11-23
+make,make,Automation,https://www.make.com,200,Source-checked 2026-11-23
+manychat,manychat,Marketing,https://manychat.com,403,Source-checked 2026-11-24
+meetgeek,meetgeek,Productivity,https://www.meetgeek.ai,200,Not verified yet
+midjourney,midjourney,Image Generation,https://www.midjourney.com,403,Source-checked 2026-12-13
+mixpanel,mixpanel,Analytics,https://mixpanel.com,200,Source-checked 2026-11-23
+monday,monday,Productivity,https://monday.com,200,Source-checked 2026-11-23
+moosend,moosend,Email Marketing,https://www.moosend.com,200,Source-checked 2026-11-24
+mozpro,mozpro,SEO,https://moz.com/products/pro,200,Source-checked 2026-11-18
+murf,murf,Voice & Video,https://murf.ai,200,Source-checked 2026-11-24
+n8n,n8n,Automation,https://n8n.io,200,Source-checked 2026-11-23
+netlify,netlify,Hosting,https://www.netlify.com,200,Source-checked 2026-11-24
+notebooklm,notebooklm,Research,https://notebooklm.google.com,200,Source-checked 2026-11-24
+notion,notion,Productivity,https://www.notion.com,200,Source-checked 2026-12-13
+nutshell,nutshell,Sales,https://www.nutshell.com,200,Source-checked 2026-11-24
+omnisend,omnisend,Email Marketing,https://www.omnisend.com,200,Source-checked 2026-11-23
+omniseo,omniseo,Marketing,https://www.omniseo.com,200,Source-checked 2026-11-24
+otter,otter,Productivity,https://otter.ai,200,Source-checked 2026-11-24
+pandadoc,pandadoc,Productivity,https://www.pandadoc.com,200,Not verified yet
+perplexity,perplexity,Research,https://www.perplexity.ai,403,Source-checked 2026-12-13
+pipedrive,pipedrive,Sales,https://www.pipedrive.com,200,Not verified yet
+pixelunion,pixelunion,Design,https://www.pixelunion.ai,530,Source-checked 2026-11-24
+prowritingaid,prowritingaid,Writing,https://prowritingaid.com,200,Source-checked 2026-11-24
+quickbooks,quickbooks,Finance,https://quickbooks.intuit.com,200,Not verified yet
+quillbot,quillbot,Writing,https://quillbot.com,403,Not verified yet
+quo,quo,Customer Support,https://www.quo.com,200,Source-checked 2026-11-24
+rgestudio,rgestudio,Email Marketing,https://www.reallygoodemails.com,200,Source-checked 2026-11-24
+removebg,removebg,Design,https://www.remove.bg,403,Source-checked 2026-11-24
+replyio,replyio,Sales,https://www.reply.io,200,Source-checked 2026-11-23
+runway,runway,Voice & Video,https://runwayml.com,200,Source-checked 2026-11-24
+salesforce-smb,salesforce-smb,Sales,https://www.salesforce.com/products/crm/essentials/,404,Source-checked 2026-11-24
+screamingfrog,screamingfrog,SEO,https://www.screamingfrog.co.uk/seo-spider/,403,Source-checked 2026-11-22
+semrush,semrush,SEO,https://www.semrush.com,405,Not verified yet
+shoeboxed,shoeboxed,Finance,https://www.shoeboxed.com,200,Not verified yet
+simpletexting,simpletexting,Marketing,https://www.simpletexting.com,301,Source-checked 2026-11-23
+smartlead,smartlead,Email Marketing,https://www.smartlead.ai,200,Source-checked 2026-11-23
+smartli,smartli,Writing,https://www.smartli.io,200,Source-checked 2026-11-24
+softr,softr,Website Builder,https://www.softr.io,200,Source-checked 2026-11-24
+softsync,softsync,Sales,https://www.softsync.ai,200,Source-checked 2026-11-23
+spiky,spiky,Sales,https://www.spiky.ai,200,Source-checked 2026-11-23
+sproutsocial,sproutsocial,Marketing,https://sproutsocial.com,200,Source-checked 2026-11-23
+squarespace,squarespace,Website Builder,https://www.squarespace.com,200,Source-checked 2026-11-24
+stamped,stamped,Marketing,https://www.stamped.io,403,Source-checked 2026-11-24
+storydoc,storydoc,Writing,https://www.storydoc.com,200,Source-checked 2026-11-24
+storylane,storylane,Sales,https://www.storylane.com,200,Source-checked 2026-11-24
+streak,streak,Sales,https://www.streak.com,200,Source-checked 2026-11-23
+surferseo,surferseo,SEO,https://surferseo.com,200,Source-checked 2026-11-22
+surveymonkey,surveymonkey,Marketing,https://www.surveymonkey.com,200,Source-checked 2026-11-23
+survicate,survicate,Customer Support,https://www.survicate.com,200,Source-checked 2026-11-24
+synthesia,synthesia,Voice & Video,https://www.synthesia.io,200,Source-checked 2026-11-24
+systeme,systeme,Sales,https://systeme.io,200,Source-checked 2026-11-24
+teachable,teachable,Education,https://www.teachable.com,200,Source-checked 2026-11-23
+teamwork,teamwork,Productivity,https://www.teamwork.com,200,Not verified yet
+teikametrics,teikametrics,SEO,https://www.teikametrics.com,200,Source-checked 2026-11-24
+textline,textline,Customer Support,https://www.textline.com,200,Source-checked 2026-11-24
+thetop,thetop,AI Assistants,https://www.thetop.ai,000,Not verified yet
+tidio,tidio,Customer Support,https://www.tidio.com,200,Source-checked 2026-11-24
+timedoctor,timedoctor,Productivity,https://www.timedoctor.com,200,Not verified yet
+todoist,todoist,Productivity,https://todoist.com,200,Not verified yet
+trainual,trainual,Productivity,https://www.trainual.com,200,Source-checked 2026-11-23
+transpond,transpond,Marketing,https://www.transpond.com,403,Source-checked 2026-11-24
+ueni,ueni,Website Builder,https://ueni.com,200,Source-checked 2026-11-24
+unbounce,unbounce,Website Builder,https://unbounce.com,403,Source-checked 2026-11-24
+upfluence,upfluence,Marketing,https://www.upfluence.com,200,Source-checked 2026-11-24
+upwork,upwork,Productivity,https://www.upwork.com,403,Source-checked 2026-11-23
+webflow,webflow,Website Builder,https://webflow.com,200,Source-checked 2026-11-22
+windsorai,windsorai,Analytics,https://www.windsor.ai,200,Source-checked 2026-11-24
+wingify,wingify,Marketing,https://vwo.com,200,Source-checked 2026-11-24
+wrike,wrike,Productivity,https://www.wrike.com,200,Not verified yet
+writesonic,writesonic,Writing,https://writesonic.com,200,Not verified yet
+xero,xero,Finance,https://www.xero.com,200,Not verified yet
+xtiles,xtiles,Design,https://www.xtiles.com,200,Source-checked 2026-11-24
+zapier,zapier,Automation,https://zapier.com,200,Source-checked 2026-11-22
+zendesk,zendesk,Customer Support,https://www.zendesk.com,403,Source-checked 2026-11-23
+bolt,bolt,Development,https://bolt.new,200,Source-checked 2026-11-22
+cursor,cursor,Development,https://www.cursor.com,200,Source-checked 2026-12-13
+github-copilot,github-copilot,Development,https://github.com/features/copilot,200,Source-checked 2026-12-13
+heygen,heygen,Voice & Video,https://www.heygen.com,200,Source-checked 2026-11-28
+ideogram,ideogram,Image Generation,https://ideogram.ai,200,Source-checked 2026-11-23
+lovable,lovable,Website Builder,https://lovable.dev,403,Source-checked 2026-11-22

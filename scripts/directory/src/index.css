@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&display=swap');
+@import 'tailwindcss' source('../src');
+
+@theme {
+  --font-sans: 'DM Sans', Arial, sans-serif;
+  --color-brand: #6942ed;
+  --color-line: #e3e3eb;
+  --color-muted: #606176;
+}
+
+@layer base {
+  html {
+    color: #181829;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  button:not(:disabled), select, summary {cursor:pointer}
+  button, a {transition:color .15s, background-color .15s, border-color .15s}
+  button:disabled {opacity:.45}
+  :focus-visible {outline:3px solid #9981ff;outline-offset:3px}
+  dialog {margin:auto}
+}
