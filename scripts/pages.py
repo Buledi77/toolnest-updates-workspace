@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import quote_plus
 from xml.etree import ElementTree as xml
 import json
+from field_guide import apply
 import re
 
 root = Path('.')
@@ -206,3 +207,5 @@ for route in sorted(urls):
 xml.indent(tree)
 tree.write(root/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 print(len(urls),'indexable URLs')
+
+apply()

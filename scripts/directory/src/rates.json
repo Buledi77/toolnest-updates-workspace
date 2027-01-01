@@ -1,0 +1,7 @@
+{
+ "asana":{"plan":"Starter","amount":10.99,"url":"https://asana.com/pricing","note":"Per user per month, billed annually. Monthly billing is $13.49. Check seat bundles.","free":"Two users, unlimited projects"},
+ "clickup":{"plan":"Core","amount":9,"url":"https://clickup.com/pricing","note":"Per user per month, billed yearly. Promotional rate; regular price shown is $12. Check renewal terms.","free":"60 MB storage, unlimited members"},
+ "notion":{"plan":"Plus","amount":10,"url":"https://www.notion.com/pricing","note":"Displayed monthly equivalent per seat. Confirm billing frequency at checkout.","free":"5 MB per file upload"},
+ "zapier":{"plan":"Professional","amount":19.99,"url":"https://zapier.com/pricing","note":"Starting price per month, billed annually. Includes 750 tasks per month.","free":"100 tasks/month, two-step Zaps"},
+ "figma":{"plan":"Professional full seat","amount":16,"url":"https://www.figma.com/pricing/","note":"Per full seat per month at the displayed rate. Developer and collaboration seats cost less. Check billing frequency.","free":"Unlimited drafts on Starter"}
+}

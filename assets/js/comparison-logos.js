@@ -4,7 +4,7 @@
   var cards = document.querySelectorAll(".comparison-card");
   if (!cards.length) return;
 
-  fetch("/data/tools.json")
+  fetch("/data/tools-v1.json")
     .then(function (response) {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
