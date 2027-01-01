@@ -1,6 +1,8 @@
 import {useEffect, useRef, useState} from 'react'
 import {ArrowRight, ArrowUpRight, Bookmark, ChevronDown, CodeXml, Grid2X2, Layers, List, Megaphone, Menu, Palette, Plus, Scale, Search, SlidersHorizontal, Sparkles, X, Zap, ChartNoAxesCombined, Check} from 'lucide-react'
 import catalog from './catalog.json'
+import rates from './rates.json'
+import Budget from './Budget'
 import Artwork from './Artwork'
 
 type Tool = (typeof catalog)[number]
@@ -14,13 +16,9 @@ const copy:Record<string,string> = {
   zapier:'Connect your favorite apps and automate repetitive tasks without writing code.',
   cursor:'Write, edit, and understand code with AI assistance in your editor.',
 }
-const limits: Record<string,string> = {
-  notion:'5 MB per file upload', figma:'Unlimited drafts on Starter',
-  zapier:'100 tasks/month, two-step Zaps', asana:'Two users, unlimited projects',
-}
-const plans: Record<string, string> = {
-  asana:'https://asana.com/pricing', zapier:'https://zapier.com/pricing',
-  notion:'https://www.notion.com/pricing', figma:'https://www.figma.com/pricing/',
+const limits: Record<string,string> = Object.fromEntries(Object.entries(rates).map(([id,r])=>[id,r.free]))
+const plans: Record<string,string> = {
+  ...Object.fromEntries(Object.entries(rates).map(([id,r])=>[id,r.url])),
   chatgpt:'https://chatgpt.com/pricing/', claude:'https://claude.com/pricing'
 }
 const matchups = [
@@ -74,19 +72,22 @@ export default function App(){
   const [saved,setSaved]=useState(()=>load('tn-saved'))
   const shared=[...new Set(params.get('compare')?.split(',')??[])].filter(id=>tools.some(t=>t.id===id)).slice(0,3)
   const [compared,setCompared]=useState(()=>shared.length?shared:load('tn-compare'))
-  const [savedOnly,setSavedOnly]=useState(false)
+  const [savedOnly,setSavedOnly]=useState(params.has('saved'))
+  const [budget,setBudget]=useState<string[]|null>(()=>params.has('budget')?[...new Set(params.get('budget')!.split(','))].filter(id=>tools.some(t=>t.id===id)).slice(0,3):null)
+  function openBudget(ids:string[]){setMenu('');setBudget(ids);measure('budget_open',ids)}
   const [detail,setDetail]=useState<Tool>()
   useEffect(()=>{if(detail)measure('tool_preview',[detail.id])},[detail])
-  const [compare,setCompare]=useState(shared.length>0)
+  const [compare,setCompare]=useState(params.has('compare'))
   const [shareFeedback,setShareFeedback]=useState('')
   useEffect(()=>{
     setShareFeedback('')
     const url=new URL(location.href)
     if(compare&&compared.length)url.searchParams.set('compare',compared.join(','))
     else url.searchParams.delete('compare')
+    if(!budget)url.searchParams.delete('budget')
     if(compare&&compared.length>=2)measure('tool_comparison',compared)
     history.replaceState(null,'',url)
-  },[compare,compared])
+  },[compare,compared,budget])
   async function share(){
     const link=new URL(location.pathname,location.origin)
     link.searchParams.set('compare',compared.join(','))
@@ -103,11 +104,11 @@ export default function App(){
   useEffect(()=>{
     function esc(e:KeyboardEvent){
       if(e.key==='Escape')setMenu('')
-      if(e.key==='/'&&!['INPUT','TEXTAREA'].includes((e.target as HTMLElement).tagName)&&!detail&&!compare){e.preventDefault();search.current?.focus()}
+      if(e.key==='/'&&!['INPUT','TEXTAREA'].includes((e.target as HTMLElement).tagName)&&!detail&&!compare&&!budget){e.preventDefault();search.current?.focus()}
     }
     document.addEventListener('keydown',esc)
     return ()=>document.removeEventListener('keydown',esc)
-  },[detail,compare])
+  },[detail,compare,budget])
   useEffect(()=>{
     try{localStorage.setItem('tn-saved',JSON.stringify(saved));localStorage.setItem('tn-compare',JSON.stringify(compared))}catch{/* Session-only in private browsers */}
   },[saved,compared])
@@ -115,6 +116,7 @@ export default function App(){
     setCategory(cat); setQuery(term); setInput(term); setLimit(12); setMenu('');setSavedOnly(only);if(scroll||cat===quick[0]&&!term&&!only)setFilters([])
     const url=new URL(location.href)
     url.search='';url.hash=''
+    if(only)url.searchParams.set('saved','1')
     if(term)url.searchParams.set('q',term)
     if(cat!==quick[0])url.searchParams.set('cat',cat)
     history.replaceState(null,'',url)
@@ -145,21 +147,22 @@ export default function App(){
         <button className="relative after:absolute after:inset-x-0 after:-bottom-2 after:h-[3px] after:bg-accent" onClick={()=>browse()}>Explore</button>
         <div className="relative"><button onClick={()=>dropdown('cats')} className="flex items-center gap-1.5 hover:text-brand">Categories <ChevronDown size={16}/></button>{menu==='cats'&&categoryMenu}</div>
         <button className="hover:text-brand" onClick={()=>setCompare(true)}>Compare{compared.length?` (${compared.length})`:''}</button>
+        <button className="hover:text-brand" onClick={()=>openBudget(compared)}>Cost calculator</button>
         <div className="relative"><button className="flex items-center gap-1.5 hover:text-brand" onClick={()=>dropdown('guides')}>Resources <ChevronDown size={16}/></button>{menu==='guides'&&<div className={`${popup} left-0 w-56`}>{resources}</div>}</div>
       </nav>
       <div className="flex items-center gap-4 sm:gap-6">
         <button aria-label="Saved tools" onClick={()=>browse(quick[0],'',true)} className="flex items-center gap-2 hover:text-brand"><Bookmark size={19}/><span className="hidden sm:inline">Saved</span>{saved.length>0&&<span>{saved.length}</span>}</button>
         <a className={`${primary} max-sm:hidden`} href="/tools/decision-engine.html">Tool finder <ArrowUpRight size={17}/></a>
         <button aria-label="Menu" data-menu className="lg:hidden" onClick={()=>dropdown('mobile')}><Menu/></button>
-        {menu==='mobile'&&<div data-menu className={`${popup} top-14 right-0 w-60`}><button className={item} onClick={()=>browse()}>Explore tools</button><a className={item} href="/category/index.html">Categories</a><button className={item} onClick={()=>{setMenu('');setCompare(true)}}>Compare</button><a className={item} href="/tools/decision-engine.html">Tool finder</a>{resources}</div>}
+        {menu==='mobile'&&<div data-menu className={`${popup} top-14 right-0 w-60`}><button className={item} onClick={()=>browse()}>Explore tools</button><a className={item} href="/category/index.html">Categories</a><button className={item} onClick={()=>{setMenu('');setCompare(true)}}>Compare</button><a className={item} href="/tools/decision-engine.html">Tool finder</a><button className={item} onClick={()=>openBudget(compared)}>Cost calculator</button>{resources}</div>}
       </div>
     </header>
     <main>
-      <section className="relative flex flex-col-reverse border-y border-[#dedfd4] bg-paper">
+      <section className="relative flex flex-col-reverse border-y border-[#dddacb] bg-[#f8f1dd]">
         <Artwork/>
-        <div className={`${shell} relative py-9 max-md:pb-0 lg:py-[46px]`}>
+        <div className={`${shell} relative py-9 max-md:pb-0 lg:py-[48px]`}>
           <h1 className="font-display text-[clamp(55px,6.55vw,96px)] leading-[.95] font-semibold tracking-[-.055em]">Find the right<br/><span className="relative">software.<svg aria-hidden="true" viewBox="0 0 355 18" className="absolute -bottom-[.03em] left-0 w-full fill-accent"><path d="M2 13Q138 -8 328 7L350 12Q175 2 4 17Z"/></svg></span></h1>
-          <p className="mt-5 text-[16px] font-medium text-[#45574c] lg:text-[18px]">Explore {tools.length} tools across {categories.length} categories. Compare what matters.</p>
+          <p className="mt-5 text-[16px] font-medium text-[#374c41] md:max-w-[48%] lg:text-[18px]">Compare {tools.length} tools, check limits, and price your shortlist.</p>
           <div className="relative mt-6 max-w-[600px] md:w-[49%]" data-menu>
             <form role="search" onSubmit={e=>{e.preventDefault();browse(quick[0],input.trim())}} className="flex h-[62px] items-center gap-3 rounded-xl border-[1.5px] border-ink bg-white py-1.5 pr-1.5 pl-4 shadow-[0_3px_0_#173c2e] focus-within:ring-2 focus-within:ring-accent">
               <Search size={22} className="shrink-0"/><input ref={search} aria-label="Search tools" type="search" placeholder="Search tools, categories, or tasks..." value={input} onChange={e=>{setInput(e.target.value);setMenu('search')}} onFocus={()=>setMenu('search')} className="min-w-0 flex-1 text-base outline-none placeholder:text-[#707972]"/>
@@ -206,16 +209,18 @@ export default function App(){
     </main>
     <footer className={`${shell} flex flex-wrap gap-6 border-t border-line py-10 text-sm text-muted`}><b>ToolNest</b>{['About','Contact','Editorial policy','Corrections','Affiliate disclosure','Privacy','Terms'].map(n=><a key={n} href={`/${n.toLowerCase().replace(' ','-')}.html`}>{n}</a>)}</footer>
     {selected.length>0&&!compare&&<div className="fixed inset-x-0 bottom-4 z-20 mx-auto flex w-fit items-center gap-4 rounded-2xl bg-[#0d291f] p-3 pl-5 text-sm text-white shadow-xl">{selected.length}/3 selected<button className={primary} onClick={()=>setCompare(true)}>Compare <Scale size={16}/></button><button aria-label="Clear comparison" onClick={()=>setCompared([])}><X size={18}/></button></div>}
-    {detail&&<Modal title={detail.name} close={()=>setDetail(undefined)}>
+    {budget&&<Modal title="Team cost calculator" close={()=>setBudget(null)}><Budget ids={budget}/></Modal>}
+    {detail&&!budget&&<Modal title={detail.name} close={()=>setDetail(undefined)}>
       <div className="flex items-center gap-3"><Logo tool={detail}/><p className="flex-1 font-semibold text-muted">{detail.category}</p>{save(detail)}{compareButton(detail)}</div>
       <p className="my-6 text-lg">{summary(detail)}</p>{limits[detail.id]&&<p className="mb-4"><b>Free tier:</b> {limits[detail.id]}</p>}
       <p className="mb-5 rounded-xl bg-amber-50 p-4">{detail.skip}</p>
       <p className="mb-2 text-sm font-semibold">Evidence status: {detail.status}</p>
       <div className="mb-6 rounded-xl bg-[#eef3eb] p-4 text-sm leading-7"><b>Research profile</b> · {detail.sources} recorded sources<br/>Catalog check: {detail.checked || 'Not recorded'}<br/>{plans[detail.id]?<a className="font-semibold text-brand underline" href={plans[detail.id]} onClick={()=>measure('pricing_click',[detail.id])} target="_blank" rel="noreferrer">View official pricing and limits</a>:'Confirm pricing and limits with the provider.'}</div>
-      <div className="flex flex-wrap items-center gap-5"><a className={primary} href={profile(detail)}>Full profile <ArrowRight size={16}/></a>{detail.url&&<a className="flex items-center gap-1 font-semibold text-brand" href={detail.url} target="_blank" rel="noreferrer">Official site <ArrowUpRight size={16}/></a>}</div>
+      <div className="flex flex-wrap items-center gap-5"><button className={control} onClick={()=>openBudget([detail.id])}>Calculate cost</button><a className={primary} href={profile(detail)}>Full profile <ArrowRight size={16}/></a>{detail.url&&<a className="flex items-center gap-1 font-semibold text-brand" href={detail.url} target="_blank" rel="noreferrer">Official site <ArrowUpRight size={16}/></a>}</div>
     </Modal>}
-    {compare&&<Modal title="Compare tools" close={()=>{setCompare(false);setPick('')}}>
+    {compare&&!budget&&<Modal title="Compare tools" close={()=>{setCompare(false);setPick('')}}>
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm text-muted"><p>Choose up to three tools to compare fit, trade-offs, and sources.</p>
+        {selected.length>0&&<button className={primary} onClick={()=>openBudget(compared)}>Compare costs</button>}
         {selected.length>1&&<button className={control} onClick={share}>Copy comparison link</button>}
         {shareFeedback&&<span className="break-all select-all" role="status">{shareFeedback}</span>}
       </div>
