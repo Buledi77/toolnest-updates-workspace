@@ -26,6 +26,9 @@ scripts/
 # Data directories - exclude all except public runtime files
 data/*
 !data/tools-v1.json
+!data/decision-engine-bundle.json
+!data/decision-engine-config.json
+.figma/
 data/evidence/
 data/research/
 data/leads/

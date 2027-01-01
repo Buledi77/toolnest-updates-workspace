@@ -1,0 +1,20 @@
+{
+  "title": "ToolNest \u2014 Discover and compare software tools",
+  "description": "Find software by workflow, explore free plans and compare tools side by side with ToolNest.",
+  "icons": {
+    "icon": "/mark.svg"
+  },
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "customScripts": {
+    "headEnd": "<link rel=\"stylesheet\" href=\"https://cdn.chatzy.ai/icons/5ab07987-b5db-477c-82ff-1287e0883acb\"/>\n<script src=\"https://cdn.chatzy.ai/icons/56706cc4-b3ba-4eba-9610-f2fb07008a5c\" id=\"db198537-894e-46f8-859f-4919980db377\" class=\"chatzy_widget_script\" defer></script>"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-VS0TB85N2G"
+  }
+}

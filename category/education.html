@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Education tools: Compare software | ToolNest</title>
+    <meta name="description" content="Browse 2 Education listings, compare tools and check plan availability.">
+    <meta name="robots" content="index,follow"><link rel="canonical" href="https://www.toolnestai.tech/category/education.html">
+    <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/directory.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Education tools", "url": "https://www.toolnestai.tech/category/education.html"}</script></head>
+    <body><header><a class="brand" href="/"><img width="34" height="34" alt="" src="/mark.svg">ToolNest</a>
+    <a href="/category/index.html">Categories</a><a href="/best/index.html">Guides</a></header>
+    <main><section><h1>Education tools</h1><p>Browse 2 Education listings, compare tools and check plan availability.</p>
+    <a class="browse" href="/?cat=Education#picker">Filter &amp; compare →</a></section>
+    <label>Search this directory <input type="search" placeholder="Tool name or category"></label>
+    <div class="cards"><a class="entry product" href="/tools/learnworlds.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/learnworlds.png">
+        <span>LearnWorlds<small>Education · Decision-ready</small>
+        <small>Interactive course builder</small></span></a><a class="entry product" href="/tools/teachable.html"><img loading="lazy" width="42" height="42" alt="" src="/assets/logos/teachable.png">
+        <span>Teachable<small>Education · Decision-ready</small>
+        <small>Easy course creation and hosting</small></span></a></div><p hidden id="empty">No results. Try another name.</p></main>
+    <footer><a href="/how-we-test.html">Research method</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a><a href="/contact.html">Contact</a></footer>
+    <script>
+    const field=document.querySelector('input'), params=new URLSearchParams(location.search);
+    field.value=params.get('q')||(params.get('cat')==='All tools'?'':params.get('cat'))||'';
+    function filter(){
+      const q=field.value.trim().toLowerCase();
+      for(const link of document.querySelectorAll('.entry'))link.hidden=!link.textContent.toLowerCase().includes(q);
+      document.querySelector('#empty').hidden=!!document.querySelector('.entry:not([hidden])');
+    }
+    field.oninput=filter;filter()
+    </script></body></html>

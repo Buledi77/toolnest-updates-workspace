@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&family=Newsreader:opsz,wght@60,550;60,600&display=swap');
+@import 'tailwindcss' source('../src');
+@theme {
+  --font-sans: 'DM Sans',Arial,sans-serif;
+  --font-display: 'Newsreader',Georgia,serif;
+  --color-brand:#174a39;
+  --color-ink:#142d24;
+  --color-accent:#ff692e;
+  --color-paper:#faf7ec;
+  --color-line:#dbded5;
+  --color-muted:#59655f;
+}
+@layer base {
+  html {color:#142d24;background:#fffefa;-webkit-font-smoothing:antialiased}
+  button:not(:disabled),select,summary {cursor:pointer}
+  button,a {transition:color .15s,background-color .15s,border-color .15s}
+  button:disabled {opacity:.5}
+  :focus-visible {outline:3px solid #f27940;outline-offset:3px}
+  dialog {margin:auto}
+  ::selection {background:#ffdab9}
+}

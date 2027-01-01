@@ -16,6 +16,8 @@ Allow: /
 
 # The homepage and tool search load this file with JavaScript, so it must stay crawlable.
 Allow: /data/tools-v1.json
+Allow: /data/decision-engine-config.json
+Allow: /data/decision-engine-bundle.json
 
 # Disallow admin and utility paths
 Disallow: /node_modules/
